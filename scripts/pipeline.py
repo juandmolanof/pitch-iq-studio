@@ -47,7 +47,9 @@ def validate_production(d,eid):
     require(locales in (('en','es'),('en',)), 'invalid required locales')
     row=lookup(eid)[1]
     require(locales==registry_locales(row), 'production locales mismatch')
-    if row.get('channel_id'): require(d['sport']==row['sport'], 'production sport mismatch')
+    if row.get('channel_id'):
+        require(d.get('schema_version')==3, 'production schema version mismatch')
+        require(d['sport']==row['sport'], 'production sport mismatch')
     if row.get('channel_id'):
         require(d.get('channel_targets')==(['football-en','football-es'] if locales==('en','es') else ['multisport-en']), 'production routing mismatch')
     require(text_ok(d['sport']) and text_ok(d['coordinate_system']), 'sport/coordinates required')
@@ -92,6 +94,7 @@ def manifest(eid):
     expected={x.upper() for x in registry_locales(row)}
     require(d['episode_id']==eid and text_ok(d['visual_master_id']) and set(d['versions'])==expected,'manifest versions do not match required locales')
     if row.get('channel_id'):
+        require(d.get('schema_version')==3 and d.get('required_locales')==list(expected if expected=={'EN'} else ['EN','ES']), 'manifest schema/locales mismatch')
         require(d.get('channel_targets')==(['football-en','football-es'] if expected=={'EN','ES'} else ['multisport-en']), 'manifest routing mismatch')
     for lang,v in d['versions'].items():
         m=Path(v['media_path']); require(not m.is_absolute() and '..' not in m.parts and m.parent==Path('renders')/eid and re.fullmatch(fr'{eid}_{lang}_v\d+\.mp4',m.name),'invalid render path')

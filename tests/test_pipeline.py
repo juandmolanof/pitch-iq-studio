@@ -65,14 +65,14 @@ class V3Tests(unittest.TestCase):
         import json
         folder=p.ROOT/'renders/EP007';folder.mkdir(parents=True)
         v={'media_path':'renders/EP007/EP007_EN_v01.mp4','sha256':'a'*64,'duration_sec':35}
-        data={'episode_id':'EP007','visual_master_id':'EP007-base','channel_targets':['multisport-en'],'versions':{'EN':v}}
+        data={'schema_version':3,'required_locales':['EN'],'episode_id':'EP007','visual_master_id':'EP007-base','channel_targets':['multisport-en'],'versions':{'EN':v}}
         (folder/'manifest.json').write_text(json.dumps(data));p.manifest('EP007')
         data['versions']['ES']=v;(folder/'manifest.json').write_text(json.dumps(data))
         with self.assertRaises(ValueError):p.manifest('EP007')
     def test_en_only_production(self):
         import copy
         scene=dict(id='s1',start_sec=0,end_sec=30,camera={},initial_state={},events=[],overlays=[dict(start_sec=0,end_sec=1,type='label',text_en='Go',target='court')],voiceover_en='Go',caption_cues_en=[dict(start_sec=0,end_sec=1,text='Go')],transition='cut',sfx=[])
-        d=dict(episode_id='EP007',sport='basketball',required_locales=['EN'],channel_targets=['multisport-en'],coordinate_system='court 0-100',width=1080,height=1920,fps=30,duration_sec=30,teams=[dict(id='a')],players=[dict(id='p',team='a',role_en='guard',initial_position=dict(x=50,y=50))],initial_state={},audio={},assets=[],qa_checks=['review'],scenes=[scene])
+        d=dict(schema_version=3,episode_id='EP007',sport='basketball',required_locales=['EN'],channel_targets=['multisport-en'],coordinate_system='court 0-100',width=1080,height=1920,fps=30,duration_sec=30,teams=[dict(id='a')],players=[dict(id='p',team='a',role_en='guard',initial_position=dict(x=50,y=50))],initial_state={},audio={},assets=[],qa_checks=['review'],scenes=[scene])
         p.validate_production(d,'EP007')
         d['scenes'][0]['voiceover_es']='Hola'
         with self.assertRaises(ValueError):p.validate_production(d,'EP007')

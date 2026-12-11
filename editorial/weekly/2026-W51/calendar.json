@@ -4,7 +4,7 @@
   "start_date": "2026-12-14",
   "end_date": "2026-12-20",
   "data_status": "NO_DATA",
-  "planning_status": "SEED_REQUIRES_CODEX_REVIEW",
+  "planning_status": "REVIEWED",
   "episodes": [
     {
       "episode_id": "EP001",
@@ -14,8 +14,8 @@
       "proposed_publish_date": "2026-12-14",
       "title_en": "The Third Man Run",
       "title_es": "El movimiento del tercer hombre",
-      "hook_en": "Why force the pass when a third player can open the lane?",
-      "hook_es": "¿Por qué forzar el pase si un tercer jugador puede abrir la línea?",
+      "hook_en": "The pass is blocked. Who actually opens the lane?",
+      "hook_es": "El pase está cerrado. ¿Quién abre realmente la línea?",
       "learning_objective_en": "Recognize the third-player combination",
       "learning_objective_es": "Reconocer la combinación con el tercer hombre",
       "problem": "A direct passing lane is closed",
@@ -23,13 +23,30 @@
       "key_takeaway": "Move after the defender commits",
       "visual_format": "error / rewind / solution",
       "target_duration_sec": 35,
-      "cta_en": "Save this for your next game.",
-      "cta_es": "Guárdalo para tu próximo partido.",
-      "sources": [],
-      "score": null,
-      "risk_notes": "Seed idea only; validate tactical sources and rights.",
-      "production_notes": "Original simulation; bilingual shared visual master.",
-      "status": "PLANNED"
+      "cta_en": "Which player makes the move possible?",
+      "cta_es": "¿Qué jugador hace posible la jugada?",
+      "sources": [
+        {
+          "title": "Burnley FC academy: receive, pass and move",
+          "url": "https://www.thefa.com/bootroom/resources/coaching/burnley-fc-academy-receive-pass-and-move",
+          "accessed_on": "2026-12-11",
+          "note": "Receiving and identifying the third player; original pilot is a reference, not a published episode."
+        }
+      ],
+      "score": 4.35,
+      "risk_notes": "Pilot rights/audio and actual QA pending; never assert this reference is published.",
+      "production_notes": "Use the existing pilot as reference only. Claude should verify the tactical explanation and source; do not imply the pilot is a final published export. One tactical master, separate natural EN/ES VO, overlays and captions. Mark QA per locale.",
+      "status": "PLANNED",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "performance_hypothesis": "Can a rewind plus third-player reveal make the blocked lane understandable?"
     },
     {
       "episode_id": "EP002",
@@ -39,8 +56,8 @@
       "proposed_publish_date": "2026-12-16",
       "title_en": "Overlap vs. Underlap",
       "title_es": "Desdoblamiento exterior vs. interior",
-      "hook_en": "Same teammate, two very different runs.",
-      "hook_es": "El mismo compañero, dos desmarques muy distintos.",
+      "hook_en": "Outside or inside: which run changes this defender’s choice?",
+      "hook_es": "¿Por fuera o por dentro? ¿Qué carrera cambia la decisión del defensor?",
       "learning_objective_en": "Distinguish overlapping and underlapping runs",
       "learning_objective_es": "Distinguir desdoblamientos exteriores e interiores",
       "problem": "The ball carrier needs a support option",
@@ -48,13 +65,30 @@
       "key_takeaway": "Choose the run according to available space",
       "visual_format": "comparison A/B",
       "target_duration_sec": 35,
-      "cta_en": "Save this for your next game.",
-      "cta_es": "Guárdalo para tu próximo partido.",
-      "sources": [],
-      "score": null,
-      "risk_notes": "Seed idea only; validate tactical sources and rights.",
-      "production_notes": "Original simulation; bilingual shared visual master.",
-      "status": "PLANNED"
+      "cta_en": "Which lane would you choose here?",
+      "cta_es": "¿Qué espacio elegirías aquí?",
+      "sources": [
+        {
+          "title": "In possession and on the move: how running off the ball is the engine behind great attacks",
+          "url": "https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/in-possession-and-on-the-move-how-running-off-the-ball-is-the-engine-behind-great-attacks",
+          "accessed_on": "2026-12-11",
+          "note": "Overlap and underlap as distinct runs; contextual space and timing."
+        }
+      ],
+      "score": 4.55,
+      "risk_notes": "Overlap/underlap depend on space and timing; no guaranteed success.",
+      "production_notes": "Same start frame: winger with ball, teammate can run outside or inside; show defender, space and timing, not that either route always wins. One tactical master, separate natural EN/ES VO, overlays and captions. Mark QA per locale.",
+      "status": "PLANNED",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "performance_hypothesis": "Does an A/B comparison clarify which lane the defender leaves?"
     },
     {
       "episode_id": "EP003",
@@ -64,8 +98,8 @@
       "proposed_publish_date": "2026-12-18",
       "title_en": "Scan Before You Receive",
       "title_es": "Escanea antes de recibir",
-      "hook_en": "What should you see before the ball arrives?",
-      "hook_es": "¿Qué debes mirar antes de que llegue el balón?",
+      "hook_en": "The ball is coming. Where is the pressure you cannot see?",
+      "hook_es": "Llega el balón. ¿Dónde está la presión que todavía no ves?",
       "learning_objective_en": "Identify information to gather before receiving",
       "learning_objective_es": "Identificar información antes de recibir",
       "problem": "The receiver is unaware of nearby pressure",
@@ -73,28 +107,350 @@
       "key_takeaway": "Look for space and pressure before controlling",
       "visual_format": "error / solution",
       "target_duration_sec": 35,
-      "cta_en": "Save this for your next game.",
-      "cta_es": "Guárdalo para tu próximo partido.",
-      "sources": [],
-      "score": null,
-      "risk_notes": "Seed idea only; validate tactical sources and rights.",
-      "production_notes": "Original simulation; bilingual shared visual master.",
+      "cta_en": "What would you check before the pass?",
+      "cta_es": "¿Qué mirarías antes del pase?",
+      "sources": [
+        {
+          "title": "How to coach passing in football",
+          "url": "https://www.thefa.com/bootroom/resources/coaching/how-to-coach-passing-in-football",
+          "accessed_on": "2026-12-11",
+          "note": "Scanning, body orientation and positioning shape receiving options."
+        }
+      ],
+      "score": 4.45,
+      "risk_notes": "Do not prescribe a fixed number of shoulder checks; timing and safety vary.",
+      "production_notes": "Show receiver POV inset and overhead view; scanning is an information-gathering cue, not a guaranteed escape. One tactical master, separate natural EN/ES VO, overlays and captions. Mark QA per locale.",
+      "status": "PLANNED",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "performance_hypothesis": "Does a freeze before receiving make the unseen defender more legible?"
+    },
+    {
+      "episode_id": "EP004",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "tactical decision",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-15",
+      "title_en": "The Second Defender Decides the Pick-and-Roll",
+      "hook_en": "The screen worked. Why is the shot still wrong?",
+      "learning_objective_en": "Read whether the screen defender drops or steps up before choosing a pass or drive.",
+      "problem": "The ball handler attacks the screen without reading the second defender.",
+      "solution": "Freeze a 2v2 at the screen: defender drops in branch A, steps up in branch B; show two conditional choices.",
+      "key_takeaway": "The screen creates a decision; read the second defender before choosing.",
+      "visual_format": "Overhead half court, A/B branching from identical setup.",
+      "target_duration_sec": 38,
+      "cta_en": "Which defender would you read first?",
+      "sources": [
+        {
+          "title": "MVP Practice Plans — Pick & Roll Situational Shooting",
+          "url": "https://jr.nba.com/basketball-practice-plans/mvp/",
+          "accessed_on": "2026-12-11",
+          "note": "Read the screen defender: hedge, drop or split; simplified 2v2 example."
+        }
+      ],
+      "score": 4.6,
+      "performance_hypothesis": "A/B defensive branches may increase saves; test the branch format only.",
+      "risk_notes": "A screen is not automatically legal/effective; validate spacing and contact with basketball specialist.",
+      "production_notes": "Court adapter, hoop, ball, screen contact and defenders. English VO/captions/overlays only. No NBA likenesses.",
+      "status": "PLANNED"
+    },
+    {
+      "episode_id": "EP005",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "tactical decision",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-17",
+      "title_en": "Play-Action: One Step That Opens a Window",
+      "hook_en": "Why did the linebacker step forward when the ball went backward?",
+      "learning_objective_en": "See how a credible run fake can influence a linebacker and alter a passing window.",
+      "problem": "Defense initially responds to a run look; quarterback needs time and a legal passing lane.",
+      "solution": "Show run and play-action from identical pre-snap alignment; pause on linebacker reaction, then reveal a crossing route.",
+      "key_takeaway": "The fake may move a defender; the quarterback must still read coverage and protect the ball.",
+      "visual_format": "Top-down field with pre-snap rewind and passing-window highlight.",
+      "target_duration_sec": 42,
+      "cta_en": "Would you bite on the run fake?",
+      "sources": [
+        {
+          "title": "How Kyle Shanahan’s deep cross concept works",
+          "url": "https://blogs.usafootball.com/blog/6053/how-kyle-shanahan-s-deep-cross-concept-works/1000",
+          "accessed_on": "2026-12-11",
+          "note": "Run fake can draw inside linebackers forward, changing the passing window; simulated generic play."
+        }
+      ],
+      "score": 4.35,
+      "performance_hypothesis": "A pre-snap prediction pause may attract useful comments; test the pause only.",
+      "risk_notes": "No team playbook/actual clip; a disciplined linebacker may not bite. Check legal timing and alignment.",
+      "production_notes": "Gridiron adapter, line of scrimmage, QB/RB, linebackers and route; English only; generic uniforms.",
+      "status": "PLANNED"
+    },
+    {
+      "episode_id": "EP006",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "formula_1",
+      "category": "tactical decision",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-19",
+      "title_en": "The Undercut: Pass Without Overtaking on Track",
+      "hook_en": "How can the car behind emerge ahead after both cars pit?",
+      "learning_objective_en": "Explain how an earlier pit stop and faster laps on fresher tyres can change net track position.",
+      "problem": "A trailing car cannot pass on track and remains behind in dirty air.",
+      "solution": "Compare two synchronized lap timelines with pit losses: trailing car pits first, gains time on fresh tyres, rival responds later.",
+      "key_takeaway": "The undercut depends on pace, pit loss and traffic; it is an opportunity, not a guaranteed pass.",
+      "visual_format": "Split track map and two stacked time bars, explicitly illustrative numbers only if sourced.",
+      "target_duration_sec": 42,
+      "cta_en": "When would you cover the undercut?",
+      "sources": [
+        {
+          "title": "F1 Glossary U–Z: Undercut",
+          "url": "https://www.formula1.com/en/latest/article/f1-glossary-u-z.5JSlDsnyvYmbK0TCjTs7KB",
+          "accessed_on": "2026-12-11",
+          "note": "Early pit stop on fresher tyres may gain track position; not guaranteed."
+        }
+      ],
+      "score": 4.7,
+      "performance_hypothesis": "A lap-by-lap time bar may improve completion; test timing visualization only.",
+      "risk_notes": "Do not claim actual 2026 race data, fixed pit loss or outcome; no logos, footage or proprietary broadcast graphics.",
+      "production_notes": "F1 adapter with cars, circuit, pit lane, tyre state and relative gap. English only. Simulated gaps labeled illustrative.",
       "status": "PLANNED"
     }
   ],
   "backup_ideas": [
     {
-      "title_en": "The False Nine",
-      "title_es": "El falso nueve"
+      "channel_id": "football",
+      "title_en": "The Blind-Side Run",
+      "title_es": "El desmarque por el lado ciego",
+      "note": "Reserve if pilot/EP001 is blocked; verify source before substitution; no ID."
     },
     {
-      "title_en": "The Blind-Side Run",
-      "title_es": "El desmarque por el lado ciego"
+      "channel_id": "multisport-en",
+      "title_en": "Tennis: Why Cross-Court Buys Time",
+      "sport": "tennis",
+      "note": "Reserve if a sport adapter is blocked; verify court geometry and sources before substitution; no ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "title_en": "Basketball: Help Defense Leaves the Corner",
+      "sport": "basketball",
+      "note": "Secondary reserve; research and feasibility gate; no ID."
     }
   ],
-  "weekly_experiment": "Compare clarity of three hook formats; no claim of causal results from small sample.",
+  "weekly_experiment": "One visual presentation hypothesis per concept; review 24 h and 7 d metrics separately by channel, language and platform. Times are experimental.",
   "blockers": [
-    "Sources and scores not verified. Codex must review this seed before Claude starts.",
-    "No audience analytics or approved publication schedule."
+    "NO_DATA: no published channel performance supplied.",
+    "EP001 pilot file exists in repository, but audio/rights/full frame audit is pending; do not treat as published or re-render automatically.",
+    "Sport adapters and final media do not yet exist; dates are editorial targets contingent on Juan approvals and production readiness."
+  ],
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "candidates": [
+    {
+      "idea": "Third-player combination",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.3,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Overlap or underlap",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.55,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Scan before receiving",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 5
+      },
+      "weighted_score": 4.4,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Pick-and-roll second defender",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 5,
+        "visual": 5,
+        "audience": 5,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.75,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Play-action linebacker window",
+      "sport": "american_football",
+      "criteria": {
+        "clarity": 4,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.25,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "F1 undercut time gap",
+      "sport": "formula_1",
+      "criteria": {
+        "clarity": 5,
+        "visual": 5,
+        "audience": 5,
+        "originality": 5,
+        "bilingual_or_english_feasibility": 3
+      },
+      "weighted_score": 4.8,
+      "decision": "selected",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Blind-side run",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.25,
+      "decision": "reserve",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Pressing trigger",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4,
+        "audience": 4,
+        "originality": 3,
+        "bilingual_or_english_feasibility": 5
+      },
+      "weighted_score": 4.25,
+      "decision": "later",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Tennis cross-court recovery",
+      "sport": "tennis",
+      "criteria": {
+        "clarity": 4,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.25,
+      "decision": "reserve",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Hockey power-play overload",
+      "sport": "ice_hockey",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 3
+      },
+      "weighted_score": 3.9,
+      "decision": "later",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Baseball curveball tunneling",
+      "sport": "baseball",
+      "criteria": {
+        "clarity": 3,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 3
+      },
+      "weighted_score": 3.85,
+      "decision": "later",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Rugby 2v1 draw and pass",
+      "sport": "rugby",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4,
+        "audience": 3,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 4
+      },
+      "weighted_score": 4.1,
+      "decision": "later",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    },
+    {
+      "idea": "Volleyball quick attack tempo",
+      "sport": "volleyball",
+      "criteria": {
+        "clarity": 4,
+        "visual": 5,
+        "audience": 3,
+        "originality": 4,
+        "bilingual_or_english_feasibility": 3
+      },
+      "weighted_score": 3.95,
+      "decision": "later",
+      "rationale": "Clear single tactical decision, visual contrast and production scope; score is editorial judgment, not viral probability."
+    }
   ]
 }

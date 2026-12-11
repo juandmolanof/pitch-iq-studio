@@ -8,7 +8,7 @@ Ajuste de hook (para que quepa en 3 s a ~150 ppm): EN "What should you see befor
 
 ## 1. Referencias y diferenciación
 
-- **Video piloto** (EP001 `research.md` §2): se reutiliza la estructura error → rewind → solución → principio y el chip de sección.
+- **Video piloto** (`episodes/_notes/reference-ep01-analysis.md`): se reutiliza la estructura error → rewind → solución → principio y el chip de sección.
 - **Estudio de referentes del proyecto** (`research/estudio-referentes_2026-12-11.md`): @ojo.tactico publicó "¿Por qué los mejores miran antes de recibir? (escaneo)" el 13 nov (232k vistas según ese estudio), y su portada usa un cono de visión. **No vi ese reel**; el dato viene del estudio. El mismo estudio indica que los títulos en pregunta "¿Por qué…?" rinden mejor en esa cuenta.
 - **Diferenciación de EP003:** (1) error y solución con **el mismo pase y la misma presión**, de modo que la única diferencia visible es el giro de cabeza; (2) tres escaneos visibles y numerados, incluido uno **mientras viaja el balón**; (3) el dato científico se presenta con honestidad: asociación con efecto pequeño, no garantía; (4) bilingüe EN/ES desde una sola animación.
 

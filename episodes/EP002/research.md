@@ -6,7 +6,7 @@ Concepto del calendario (semilla Codex): *Same teammate, two very different runs
 
 ## 1. Referencias y formato
 
-- **Video piloto `references/ep01-third-man-run_final.mp4`** (analizado en EP001 `research.md` §2): se adopta el chip de sección, las etiquetas de rol y la zona verde de espacio. Se evita lo que mejoramos allí: cámara con mucha tribuna, jugadores pequeños y ausencia de un "por qué".
+- **Video piloto `references/ep01-third-man-run_final.mp4`** (analizado en `episodes/_notes/reference-ep01-analysis.md`): se adopta el chip de sección, las etiquetas de rol y la zona verde de espacio. Se evita lo que mejoramos allí: cámara con mucha tribuna, jugadores pequeños y ausencia de un "por qué".
 - **Estudio de referentes del proyecto** (`research/estudio-referentes_2026-12-11.md` en los archivos del proyecto): duración objetivo de 25–35 s. No se vio ningún reel ajeno sobre este tema en esta sesión; no se afirma nada sobre cómo lo tratan otros perfiles.
 - **Diferenciación:** muchos videos explican el overlap y el underlap por separado o como dos movimientos "buenos". EP002 los compara **desde el mismo estado exacto** (reinicio en S4) y enseña **quién decide**: el lateral rival. La regla no es "haz overlap" o "haz underlap", sino "lee dónde está su lateral".
 

@@ -30,7 +30,7 @@
 - En S2, D8 nunca entra en el cono de A6 antes del robo.
 - Los tres giros de cabeza de S4 se distinguen en un móvil a tamaño real.
 - La frase del estudio dice "linked / asoció", nunca "proved / demostró".
-- Entregables en `renders/EP003/` con el mismo esquema que EP001/EP002.
+- Entregables en `renders/EP003/` con el mismo esquema que EP002.
 
 ## Riesgos
 - Si el motor no puede girar la cabeza, el episodio no funciona: avisar antes de producir (bloqueo, no sustituir por otro gesto).

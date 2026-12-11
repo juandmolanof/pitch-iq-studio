@@ -1,0 +1,100 @@
+{
+  "week_id": "2026-W51",
+  "timezone": "America/Bogota",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "data_status": "NO_DATA",
+  "planning_status": "SEED_REQUIRES_CODEX_REVIEW",
+  "episodes": [
+    {
+      "episode_id": "EP001",
+      "sport": "football",
+      "category": "fundamentals",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-14",
+      "title_en": "The Third Man Run",
+      "title_es": "El movimiento del tercer hombre",
+      "hook_en": "Why force the pass when a third player can open the lane?",
+      "hook_es": "¿Por qué forzar el pase si un tercer jugador puede abrir la línea?",
+      "learning_objective_en": "Recognize the third-player combination",
+      "learning_objective_es": "Reconocer la combinación con el tercer hombre",
+      "problem": "A direct passing lane is closed",
+      "solution": "Use a supporting player to release the third runner",
+      "key_takeaway": "Move after the defender commits",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Save this for your next game.",
+      "cta_es": "Guárdalo para tu próximo partido.",
+      "sources": [],
+      "score": null,
+      "risk_notes": "Seed idea only; validate tactical sources and rights.",
+      "production_notes": "Original simulation; bilingual shared visual master.",
+      "status": "PLANNED"
+    },
+    {
+      "episode_id": "EP002",
+      "sport": "football",
+      "category": "fundamentals",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-16",
+      "title_en": "Overlap vs. Underlap",
+      "title_es": "Desdoblamiento exterior vs. interior",
+      "hook_en": "Same teammate, two very different runs.",
+      "hook_es": "El mismo compañero, dos desmarques muy distintos.",
+      "learning_objective_en": "Distinguish overlapping and underlapping runs",
+      "learning_objective_es": "Distinguir desdoblamientos exteriores e interiores",
+      "problem": "The ball carrier needs a support option",
+      "solution": "Compare a run outside and one inside the carrier",
+      "key_takeaway": "Choose the run according to available space",
+      "visual_format": "comparison A/B",
+      "target_duration_sec": 35,
+      "cta_en": "Save this for your next game.",
+      "cta_es": "Guárdalo para tu próximo partido.",
+      "sources": [],
+      "score": null,
+      "risk_notes": "Seed idea only; validate tactical sources and rights.",
+      "production_notes": "Original simulation; bilingual shared visual master.",
+      "status": "PLANNED"
+    },
+    {
+      "episode_id": "EP003",
+      "sport": "football",
+      "category": "fundamentals",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-18",
+      "title_en": "Scan Before You Receive",
+      "title_es": "Escanea antes de recibir",
+      "hook_en": "What should you see before the ball arrives?",
+      "hook_es": "¿Qué debes mirar antes de que llegue el balón?",
+      "learning_objective_en": "Identify information to gather before receiving",
+      "learning_objective_es": "Identificar información antes de recibir",
+      "problem": "The receiver is unaware of nearby pressure",
+      "solution": "Check shoulders before receiving when safe",
+      "key_takeaway": "Look for space and pressure before controlling",
+      "visual_format": "error / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Save this for your next game.",
+      "cta_es": "Guárdalo para tu próximo partido.",
+      "sources": [],
+      "score": null,
+      "risk_notes": "Seed idea only; validate tactical sources and rights.",
+      "production_notes": "Original simulation; bilingual shared visual master.",
+      "status": "PLANNED"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "title_en": "The False Nine",
+      "title_es": "El falso nueve"
+    },
+    {
+      "title_en": "The Blind-Side Run",
+      "title_es": "El desmarque por el lado ciego"
+    }
+  ],
+  "weekly_experiment": "Compare clarity of three hook formats; no claim of causal results from small sample.",
+  "blockers": [
+    "Sources and scores not verified. Codex must review this seed before Claude starts.",
+    "No audience analytics or approved publication schedule."
+  ]
+}

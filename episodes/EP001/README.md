@@ -1,0 +1,2 @@
+# EP001 | Third Man Run / Movimiento del tercer hombre
+Pilot reference: `references/ep01-third-man-run_final.mp4`. The original file is not a bilingual deliverable nor proof of publication. Claude: after Codex reviews the seed calendar, create the seven required files. Juan: review before script approval. Antigravity: build reusable engine and two localized renders after approval. No script or final files have been generated here.

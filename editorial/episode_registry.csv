@@ -1,4 +1,7 @@
-episode_id,sport,title_en,title_es,week_id,status,qa_en,qa_es,published_en,published_es,updated_at,notes
-EP001,football,The Third Man Run,El movimiento del tercer hombre,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
-EP002,football,Overlap vs. Underlap,Desdoblamiento exterior vs. interior,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
-EP003,football,Scan Before You Receive,Escanea antes de recibir,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
+episode_id,sport,title_en,title_es,week_id,status,qa_en,qa_es,published_en,published_es,updated_at,notes,channel_id,required_locales
+EP001,football,The Third Man Run,El movimiento del tercer hombre,2026-W51,PLANNED,PENDING,PENDING,,,2026-12-11T09:00:00-05:00,Seed researched and routed in editorial PR; pilot/approvals unchanged,football-en,"EN,ES"
+EP002,football,Overlap vs. Underlap,Desdoblamiento exterior vs. interior,2026-W51,PLANNED,PENDING,PENDING,,,2026-12-11T09:00:00-05:00,Seed researched and routed in editorial PR; awaits script,football-en,"EN,ES"
+EP003,football,Scan Before You Receive,Escanea antes de recibir,2026-W51,PLANNED,PENDING,PENDING,,,2026-12-11T09:00:00-05:00,Seed researched and routed in editorial PR; awaits script,football-en,"EN,ES"
+EP004,basketball,The Second Defender Decides the Pick-and-Roll,,2026-W51,PLANNED,PENDING,,,,2026-12-11T09:00:00-05:00,Editorial proposal; no script/render approval,multisport-en,EN
+EP005,american_football,Play-Action: One Step That Opens a Window,,2026-W51,PLANNED,PENDING,,,,2026-12-11T09:00:00-05:00,Editorial proposal; no script/render approval,multisport-en,EN
+EP006,formula_1,The Undercut: Pass Without Overtaking on Track,,2026-W51,PLANNED,PENDING,,,,2026-12-11T09:00:00-05:00,Editorial proposal; no script/render approval,multisport-en,EN

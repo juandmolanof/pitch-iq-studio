@@ -22,3 +22,6 @@ El QA report debe incluir: rutas reales, estado de cada idioma, duración, resol
 
 ## First run / Primera ejecución
 Construye la base reutilizable con EP001 Third Man Run como piloto, usando el video adjunto solo como referencia visual y los archivos de Claude como especificación. Compara calidad contra referencia: claridad espacial, ritmo, rewind, pases, textos, iluminación y legibilidad. El objetivo es un episodio reproducible en dos idiomas, con un motor que permita producir EP002 en adelante cambiando principalmente los datos de la escena, no reconstruyendo todo. No pases al resto del calendario antes de comprobar que el piloto funciona y Juan aprueba la estética y el formato.
+
+## Studio v3 production handoff
+Read config/channels.v3.json and the production contract before rendering. Preserve the football engine and original EP001 media. Use sport adapters for court, field, track, rink, actors, equipment, rules, motion, camera and overlays; do not force non-ball sports into a ball schema. Football: one visual master with EN and ES voice, captions and render files. Multisport: one EN-only master/export with no ES output. Manifest versions, real media checks and QA must match the episode's required locales. Keep owner script and final approval gates; no unapproved publication or spending.

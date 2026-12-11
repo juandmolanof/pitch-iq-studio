@@ -68,3 +68,6 @@ Zona: America/Bogota. Propuesta inicial: jueves 09:00, Codex prepara la semana I
 
 ## Metrics / Métricas
 Vistas, duración media vista, porcentaje medio reproducido, finalización si existe, compartidos, guardados, seguidores atribuibles y comentarios útiles, por plataforma e idioma. Registrar período, duración de pieza y fuente. Calcular proporciones con denominadores explícitos; no confundir porcentaje medio reproducido con porcentaje de finalización. No comparar métricas incompatibles entre plataformas ni inventar valores. Medir primero 4 semanas y ajustar hipótesis. Evitar comprar vistas o engagement.
+
+## Studio v3 amendment — 2026-12-10
+This supersedes the first-month three-concept scope for future schema v3 calendars after migration approval. Maintain three independent channels defined in `config/channels.v3.json`: football-en, football-es, multisport-en (working brand SPORT IQ). Three shared football concepts yield six localized exports; three non-football concepts yield three English-only exports. Weekly total six concepts and nine exports. Existing EP001–EP003, pilot and W51 seed are historical v2 inputs, not evidence of publication. Approval and rights rules above remain binding. See docs/CHANNEL_MIGRATION.md.

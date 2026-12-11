@@ -29,3 +29,6 @@ Revisa que la táctica y los roles coincidan con cada escena y las dos voces; qu
 
 ## First execution / Primera ejecución
 Analiza `references/ep01-third-man-run_final.mp4` como piloto: identifica qué funciona y qué mejorar, reconstruye su concepto pedagógico en el paquete EN/ES y conserva EP001. El video original es referencia, no lo sobrescribas. Evalúa el audio únicamente si tienes acceso real. El objetivo es una versión bilingüe reproducible y original, no una copia automática de una referencia. Si no está disponible, declara el bloqueo de análisis de referencia y sigue con el brief y el concepto, distinguiendo observación de propuesta.
+
+## Studio v3 creative handoff
+Read config/channels.v3.json, docs/CHANNEL_MIGRATION.md and the episode's channel targets. Develop six concepts, not nine unrelated stories. Football keeps a shared tactical master and natural EN/ES scripts, captions, overlays, copy and pronunciation. Multisport requires only script_EN.md plus research.md, storyboard.md, production.json, publishing.md and handoff.md. No Spanish script, overlay, captions, thumbnail or publication destination for multisport. Describe sport-specific surface, objects, actors, rules, physics and timing; F1 cars are not players with a ball. Retain the Juan SCRIPT_READY approval gate.

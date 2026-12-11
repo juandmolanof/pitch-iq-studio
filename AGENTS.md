@@ -12,3 +12,6 @@ Read `00_PROJECT_BRIEF.md` and `docs/OPERATIONS.md` before work. For your role r
 
 ## Ownership
 Codex: read `01_CODEX_EDITOR.md`. Claude: read `02_CLAUDE_CREATIVE.md`. Antigravity: read `03_ANTIGRAVITY_PRODUCTION.md`. See `docs/AGENT_LAUNCH.md` for messages.
+
+## Studio v3 routing (effective only after migration merge)
+`config/channels.v3.json` is the channel source of truth. Football is three concepts, each with one visual master and EN/ES exports routed only to football-en and football-es. Multisport is three different non-football concepts with EN-only exports routed only to multisport-en. Six concepts, nine exports. The legacy W51 seed remains v2 until editorial reconciliation; do not reinterpret its approvals. Never require or manufacture Spanish multisport assets. Keep queues and analytics separate by channel. Read docs/CHANNEL_MIGRATION.md.

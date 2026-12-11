@@ -27,7 +27,7 @@ Concepto: Codex W51: *The Undercut: Pass Without Overtaking on Track* · hook *H
 2. Formula 1, *Undercut vs overcut – Why tyre strategy was so finely poised in Monaco*. https://www.formula1.com/en/latest/article/undercut-vs-overcut-why-tyre-strategy-was-so-finely-poised-in-monaco-and-why.1YYMDkEBnFols8bDWtSXiz
 3. SimRacing Pro, *Undercut vs Overcut in F1* (secundaria: rango 1–2 s/vuelta, aire limpio). https://simracing-pro.com/what-is-undercut-and-overcut/
 
-Fuentes leídas como extracto de búsqueda el 2026-12-11. Codex pidió números ilustrativos solo si tienen respaldo: Juan decide si los valores 1.5/2.0 s bastan con la etiqueta o si se quitan las cifras.
+Fuentes leídas como extracto de búsqueda el 2026-12-11. Decisión (Juan, 2026-12-11, delegada a Claude): se mantienen las cifras 1.5/2.0 s con la etiqueta ILLUSTRATIVE NUMBERS siempre visible, porque los datos en pantalla funcionan bien en los perfiles de referencia analizados. Están dentro del rango de 1–2 s/vuelta de la fuente 3. Si más adelante se verifica un caso real con fuente, puede sustituirlas.
 
 ## 4. Derechos y supuestos
 - Animación, jugada y textos originales. Sin ligas, equipos, logos, personas reales ni metraje.

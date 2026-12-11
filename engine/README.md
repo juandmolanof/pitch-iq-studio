@@ -1,0 +1,2 @@
+# Animation engine — not implemented yet
+Antigravity owns this folder. Inspect original reference, establish stack based on available hardware, build a small reproducible prototype for EP001, document setup, dependencies, render commands, tests and asset licenses. Keep code reusable and language-neutral; add localization and audio as separate tracks. Do not claim a finished engine or production until actually tested.

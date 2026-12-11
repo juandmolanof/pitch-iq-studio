@@ -1,0 +1,13 @@
+name: Episode / Episodio
+description: Track an episode
+title: "EPxxx — "
+body:
+  - type: textarea
+    attributes:
+      label: Scope / Alcance
+      description: ID, week, current state, responsible agent, files and next action.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Blockers / Bloqueos

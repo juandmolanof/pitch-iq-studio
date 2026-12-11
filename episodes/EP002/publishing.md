@@ -1,6 +1,6 @@
 # EP002 · publishing.md (NO PUBLICAR sin aprobación de Juan)
 
-Estado: borrador v01 (pendiente de revisión de Codex y aprobación de Juan). No se ha publicado ni programado nada.
+Estado: SCRIPT_READY v02, pendiente de la aprobación de Juan. No se ha publicado ni programado nada.
 
 ## English
 
@@ -16,7 +16,7 @@ Defender wide → go through
 
 Simulated example for teaching purposes.
 
-**CTA:** Save this for your next game. Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Which lane would you choose? Follow PITCH IQ for one tactical idea at a time.
 
 **Cover text (2 lines):** OVERLAP OR UNDERLAP? / *their full-back decides* (highlight "full-back")
 
@@ -36,7 +36,7 @@ Defensor afuera → por dentro
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** Guárdalo para tu próximo partido. Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿Qué espacio elegirías? Sigue a PITCH IQ: una idea táctica a la vez.
 
 **Texto de portada (2 líneas):** ¿POR FUERA O POR DENTRO? / *decide su lateral* (resaltar "lateral")
 
@@ -49,4 +49,4 @@ No hace falta atribución pública: simulación original sin material de tercero
 ## Notas
 - EN y ES son piezas separadas, sin mezclar idiomas.
 - Sin promesas de alcance. Métricas por idioma a 24 h y 7 días, según el brief.
-- Fecha propuesta por el calendario semilla: miércoles 16 dic 2026 (no validada).
+- Fecha propuesta por el calendario W51 de Codex: miércoles 16 dic 2026.

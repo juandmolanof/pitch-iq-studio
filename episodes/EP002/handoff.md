@@ -1,7 +1,7 @@
 # EP002 · handoff.md — para Google Antigravity
 
-**Episodio:** EP002 · Overlap vs. Underlap / Desdoblamiento exterior vs. interior · v01
-**Estado:** borrador; el registro sigue en PLANNED hasta que Codex revise el calendario W51. Luego SCRIPT_READY y aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
+**Episodio:** EP002 · Overlap vs. Underlap / Desdoblamiento exterior vs. interior · v02
+**Estado:** SCRIPT_READY (v02), pendiente de la aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
 
 ## Archivos
 - `episodes/EP002/production.json`: **fuente de verdad** (posiciones, eventos, overlays, VO, cues, QA). Pasa `validate_production` del repo.

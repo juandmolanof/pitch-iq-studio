@@ -35,9 +35,9 @@ s1 = {"id": "S1", "name": "Hook: one runner, two possible runs", "start_sec": 0.
  "overlays": [ov(0.0, 3.0, "brand_chip_top_left", "PITCH IQ · OVERLAP vs UNDERLAP", "PITCH IQ · POR FUERA vs POR DENTRO", "screen"),
               ov(0.4, 3.0, "ghost_arrow_dashed_white", "", "", "A2->(82,93)"), ov(0.4, 3.0, "ghost_arrow_dashed_white", "", "", "A2->(83,75)"),
               ov(0.8, 3.0, "label_chip_question", "OUTSIDE OR INSIDE?", "¿POR FUERA O POR DENTRO?", "A2")],
- "voiceover_en": "Same teammate. Two very different runs.", "voiceover_es": "El mismo compañero. Dos desmarques muy distintos.",
- "caption_cues_en": [cue(0.2, 1.3, "Same teammate."), cue(1.3, 2.9, "Two very different runs.")],
- "caption_cues_es": [cue(0.2, 1.4, "El mismo compañero."), cue(1.4, 2.9, "Dos desmarques muy distintos.")],
+ "voiceover_en": "Outside or inside? Which run changes his choice?", "voiceover_es": "¿Por fuera o por dentro? ¿Cuál cambia su decisión?",
+ "caption_cues_en": [cue(0.2, 1.3, "Outside or inside?"), cue(1.3, 2.9, "Which run changes his choice?")],
+ "caption_cues_es": [cue(0.2, 1.4, "¿Por fuera o por dentro?"), cue(1.4, 2.9, "¿Cuál cambia su decisión?")],
  "transition": "cut", "sfx": [{"time_sec": 0.0, "desc": "low stadium ambience bed"}, {"time_sec": 2.7, "desc": "short riser 0.3 s"}]}
 scenes.append(s1)
 
@@ -148,11 +148,11 @@ s7 = {"id": "S7", "name": "Rule card + CTA", "start_sec": 29.5, "end_sec": 35.0,
  "overlays": [ov(29.6, 35.0, "title_card", "OVERLAP vs UNDERLAP", "POR FUERA vs POR DENTRO", "screen"),
               ov(30.0, 35.0, "rule_line_1", "Defender inside → go around", "Defensor adentro → por fuera", "screen"),
               ov(30.8, 35.0, "rule_line_2", "Defender wide → go through", "Defensor afuera → por dentro", "screen"),
-              ov(33.0, 35.0, "cta_chip", "Save this for your next game", "Guárdalo para tu próximo partido", "screen")],
- "voiceover_en": "Space outside? Go around. Gap inside? Go through. Save this for your next game.",
- "voiceover_es": "¿Espacio afuera? Por fuera. ¿Hueco adentro? Por dentro. Guárdalo para tu próximo partido.",
- "caption_cues_en": [cue(29.6, 31.0, "Space outside? Go around."), cue(31.0, 32.4, "Gap inside? Go through."), cue(32.4, 34.6, "Save this for your next game.")],
- "caption_cues_es": [cue(29.6, 31.0, "¿Espacio afuera? Por fuera."), cue(31.0, 32.4, "¿Hueco adentro? Por dentro."), cue(32.4, 34.8, "Guárdalo para tu próximo partido.")],
+              ov(33.0, 35.0, "cta_chip", "Which lane would you choose here?", "¿Qué espacio elegirías aquí?", "screen")],
+ "voiceover_en": "Space outside? Go around. Gap inside? Go through. Which lane would you choose?",
+ "voiceover_es": "¿Espacio afuera? Por fuera. ¿Hueco adentro? Por dentro. ¿Qué espacio elegirías?",
+ "caption_cues_en": [cue(29.6, 31.0, "Space outside? Go around."), cue(31.0, 32.4, "Gap inside? Go through."), cue(32.4, 34.6, "Which lane would you choose?")],
+ "caption_cues_es": [cue(29.6, 31.0, "¿Espacio afuera? Por fuera."), cue(31.0, 32.4, "¿Hueco adentro? Por dentro."), cue(32.4, 34.8, "¿Qué espacio elegirías?")],
  "transition": "end", "sfx": [{"time_sec": 30.0, "desc": "soft UI tick per rule line (30.0, 30.8)"}]}
 scenes.append(s7)
 
@@ -163,7 +163,7 @@ for sc in scenes:
     if sc["id"] != "S1": sc["overlays"].append(ov(sc["start_sec"], sc["end_sec"], "brand_chip_top_left", s1["overlays"][0]["text_en"], s1["overlays"][0]["text_es"], "screen"))
 
 prod = {"episode_id": "EP002", "title_en": "Overlap vs. Underlap", "title_es": "Desdoblamiento exterior vs. interior",
- "status": "DRAFT_PENDING_CODEX_CALENDAR_REVIEW", "version": "v01", "sport": "football (soccer)", "visual_format": "comparison A/B",
+ "status": "SCRIPT_READY", "version": "v02", "sport": "football", "visual_format": "comparison A/B",
  "duration_sec": 35.0, "fps": 30, "width": 1080, "height": 1920,
  "coordinate_system": {"units": "normalized 0-100", "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x", "origin": "corner of team A goal line and left touchline",
@@ -192,4 +192,5 @@ prod = {"episode_id": "EP002", "title_en": "Overlap vs. Underlap", "title_es": "
    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
    "Blue/orange team pair; green/red meanings always also carried by icon and text"]}
 
+prod = to_v3(prod, football=True, initial_state={"ball_holder": "A7", "ball_position": {"x": BALL0[0], "y": BALL0[1], "z_m": 0.11}, "positions": "players[].initial_position"})
 finish(prod, PIDS, OUT, REPO)

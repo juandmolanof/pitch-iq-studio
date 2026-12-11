@@ -1,0 +1,1182 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP006",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "The Undercut: Pass Without Overtaking on Track",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "formula_1",
+  "visual_format": "schematic track map + stacked time bars",
+  "duration_sec": 42.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 on a SCHEMATIC circuit map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame); direction: cars run left-to-right along the bottom (main) straight y=80, up the right side, right-to-left along the top straight, down the left side; pit_lane: parallel to the main straight at y=90: entry (22,80)->(25,90), pit box (50,90), exit (75,90)->(84,80); timing: map speeds are schematic and compressed; time gaps are carried ONLY by the timing panel (illustrative seconds)",
+  "teams": [
+    {
+      "id": "TA",
+      "name_en": "Car A team (generic)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "TB",
+      "name_en": "Car B team (generic)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "CA",
+      "team": "TA",
+      "role_en": "Car A: the chasing car (undercuts)",
+      "initial_position": {
+        "x": 52,
+        "y": 80
+      }
+    },
+    {
+      "id": "CB",
+      "team": "TB",
+      "role_en": "Car B: the leading car",
+      "initial_position": {
+        "x": 60,
+        "y": 80
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: both pit, the one behind ends up ahead",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 52,
+            "y": 80
+          },
+          "CB": {
+            "x": 60,
+            "y": 80
+          }
+        },
+        "tyres": {
+          "CA": "worn",
+          "CB": "worn"
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.0,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 60,
+            "y": 80
+          },
+          "to": {
+            "x": 80,
+            "y": 80
+          },
+          "duration_sec": 3.5,
+          "notes": "Main straight, worn tyres."
+        },
+        {
+          "time_sec": 0.0,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 52,
+            "y": 80
+          },
+          "to": {
+            "x": 72,
+            "y": 80
+          },
+          "duration_sec": 3.5,
+          "notes": "Right behind CB, cannot get alongside."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.5,
+          "type": "gap_chip",
+          "text_en": "GAP 1.5 s",
+          "target": "CA-CB"
+        },
+        {
+          "start_sec": 1.6,
+          "end_sec": 3.5,
+          "type": "question_card_center",
+          "text_en": "BEHIND → AHEAD?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE QUESTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Both cars pit. The one behind comes out ahead. How?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 1.4,
+          "text": "Both cars pit."
+        },
+        {
+          "start_sec": 1.4,
+          "end_sec": 2.6,
+          "text": "The one behind comes out ahead."
+        },
+        {
+          "start_sec": 2.6,
+          "end_sec": 3.4,
+          "text": "How?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "engine pass-by (synthesised, generic; no real car sound)"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Problem: stuck behind in dirty air",
+      "start_sec": 3.5,
+      "end_sec": 9.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 72,
+            "y": 80
+          },
+          "CB": {
+            "x": 80,
+            "y": 80
+          }
+        },
+        "tyres": {
+          "CA": "worn",
+          "CB": "worn"
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.5,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 80,
+            "y": 80
+          },
+          "to": {
+            "x": 30,
+            "y": 80
+          },
+          "duration_sec": 5.5,
+          "notes": "Around the loop via the track polyline (right curve, top straight, hairpin, left curve)."
+        },
+        {
+          "time_sec": 3.5,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 72,
+            "y": 80
+          },
+          "to": {
+            "x": 22,
+            "y": 80
+          },
+          "duration_sec": 5.5,
+          "notes": "Follows CB around the loop."
+        },
+        {
+          "time_sec": 6.0,
+          "type": "pass_attempt_fails",
+          "actor_id": "CA",
+          "duration_sec": 0.8,
+          "notes": "At the top-left hairpin (~(18,28)) CA pulls out, cannot get alongside, tucks back in. Turbulent-air ripples drawn behind CB."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.6,
+          "end_sec": 9.0,
+          "type": "dirty_air_ripples",
+          "text_en": "DIRTY AIR",
+          "target": "behind CB"
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 7.0,
+          "type": "red_x_icon",
+          "text_en": "NO WAY PAST",
+          "target": "CA"
+        },
+        {
+          "start_sec": 3.6,
+          "end_sec": 9.0,
+          "type": "gap_chip",
+          "text_en": "GAP 1.5 s",
+          "target": "CA-CB"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 9.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE PROBLEM",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 9.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Car A is quicker, but it's stuck behind. Passing on track isn't working.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.6,
+          "end_sec": 5.8,
+          "text": "Car A is quicker, but it's stuck behind."
+        },
+        {
+          "start_sec": 5.8,
+          "end_sec": 8.4,
+          "text": "Passing on track isn't working."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 6.0,
+          "desc": "engine note lifts then backs off"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "Undercut: Car A pits first",
+      "start_sec": 9.0,
+      "end_sec": 15.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 22,
+            "y": 80
+          },
+          "CB": {
+            "x": 30,
+            "y": 80
+          }
+        },
+        "tyres": {
+          "CA": "worn",
+          "CB": "worn"
+        }
+      },
+      "events": [
+        {
+          "time_sec": 9.0,
+          "type": "pit_entry",
+          "actor_id": "CA",
+          "from": {
+            "x": 22,
+            "y": 80
+          },
+          "to": {
+            "x": 25,
+            "y": 90
+          },
+          "duration_sec": 0.8,
+          "notes": "Leaves the racing line into the pit lane (pit-lane speed limit applies)."
+        },
+        {
+          "time_sec": 9.8,
+          "type": "pit_lane",
+          "actor_id": "CA",
+          "from": {
+            "x": 25,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.4,
+          "notes": "Pit lane at the limited speed."
+        },
+        {
+          "time_sec": 11.2,
+          "type": "pit_stop",
+          "actor_id": "CA",
+          "from": {
+            "x": 50,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.0,
+          "notes": "Stationary tyre change. CA gets NEW tyres."
+        },
+        {
+          "time_sec": 12.2,
+          "type": "pit_lane",
+          "actor_id": "CA",
+          "from": {
+            "x": 50,
+            "y": 90
+          },
+          "to": {
+            "x": 75,
+            "y": 90
+          },
+          "duration_sec": 1.4,
+          "notes": "Pit lane at the limited speed."
+        },
+        {
+          "time_sec": 13.6,
+          "type": "pit_exit",
+          "actor_id": "CA",
+          "from": {
+            "x": 75,
+            "y": 90
+          },
+          "to": {
+            "x": 84,
+            "y": 80
+          },
+          "duration_sec": 0.8,
+          "notes": "Rejoins the track at the end of the main straight."
+        },
+        {
+          "time_sec": 14.4,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 84,
+            "y": 80
+          },
+          "to": {
+            "x": 88,
+            "y": 72
+          },
+          "duration_sec": 0.6,
+          "notes": "Out-lap begins on new tyres."
+        },
+        {
+          "time_sec": 9.0,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 30,
+            "y": 80
+          },
+          "to": {
+            "x": 50,
+            "y": 20
+          },
+          "duration_sec": 6.0,
+          "notes": "CB stays out on worn tyres; now well ahead on the map because CA lost the pit time."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.0,
+          "end_sec": 15.0,
+          "type": "time_bar_A",
+          "text_en": "CAR A · PIT LOSS",
+          "target": "panel top bar"
+        },
+        {
+          "start_sec": 11.2,
+          "end_sec": 12.2,
+          "type": "tyre_icon_new",
+          "text_en": "NEW TYRES",
+          "target": "CA"
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 15.0,
+          "type": "time_bar_B",
+          "text_en": "CAR B · STAYS OUT",
+          "target": "panel bottom bar"
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 15.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "PIT FIRST",
+          "target": "screen"
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 15.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "So the team pits Car A first. It loses time in the pit lane.",
+      "caption_cues_en": [
+        {
+          "start_sec": 9.1,
+          "end_sec": 11.6,
+          "text": "So the team pits Car A first."
+        },
+        {
+          "start_sec": 11.6,
+          "end_sec": 14.4,
+          "text": "It loses time in the pit lane."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 11.2,
+          "desc": "wheel-gun burst (synthesised)"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Fresh tyres vs worn tyres",
+      "start_sec": 15.0,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 88,
+            "y": 72
+          },
+          "CB": {
+            "x": 50,
+            "y": 20
+          }
+        },
+        "tyres": {
+          "CA": "new",
+          "CB": "worn"
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.0,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 88,
+            "y": 72
+          },
+          "to": {
+            "x": 50,
+            "y": 20
+          },
+          "duration_sec": 8.0,
+          "notes": "Flying lap on new tyres (map speed schematic; the timing panel carries the gain)."
+        },
+        {
+          "time_sec": 15.0,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 50,
+            "y": 20
+          },
+          "to": {
+            "x": 22,
+            "y": 80
+          },
+          "duration_sec": 8.0,
+          "notes": "Last lap on worn tyres before its own stop."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.2,
+          "end_sec": 23.0,
+          "type": "lap_compare_card",
+          "text_en": "SAME LAP · NEW TYRES vs WORN",
+          "target": "panel"
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 23.0,
+          "type": "time_gain_counter",
+          "text_en": "CAR A GAINS 2.0 s",
+          "target": "panel top bar"
+        },
+        {
+          "start_sec": 15.2,
+          "end_sec": 23.0,
+          "type": "illustrative_tag",
+          "text_en": "ILLUSTRATIVE NUMBERS",
+          "target": "panel corner"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "NEW vs WORN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "But on new tyres, Car A laps much faster than Car B on worn ones.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.2,
+          "end_sec": 17.8,
+          "text": "But on new tyres,"
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 20.2,
+          "text": "Car A laps much faster"
+        },
+        {
+          "start_sec": 20.2,
+          "end_sec": 22.6,
+          "text": "than Car B on worn ones."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 17.0,
+          "desc": "soft counter ticks"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "Car B pits a lap later and comes out behind",
+      "start_sec": 23.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 50,
+            "y": 20
+          },
+          "CB": {
+            "x": 22,
+            "y": 80
+          }
+        },
+        "tyres": {
+          "CA": "new",
+          "CB": "worn"
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.0,
+          "type": "pit_entry",
+          "actor_id": "CB",
+          "from": {
+            "x": 22,
+            "y": 80
+          },
+          "to": {
+            "x": 25,
+            "y": 90
+          },
+          "duration_sec": 0.8,
+          "notes": "Leaves the racing line into the pit lane (pit-lane speed limit applies)."
+        },
+        {
+          "time_sec": 23.8,
+          "type": "pit_lane",
+          "actor_id": "CB",
+          "from": {
+            "x": 25,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.4,
+          "notes": "Pit lane at the limited speed."
+        },
+        {
+          "time_sec": 25.2,
+          "type": "pit_stop",
+          "actor_id": "CB",
+          "from": {
+            "x": 50,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.0,
+          "notes": "Stationary tyre change. CB gets new tyres."
+        },
+        {
+          "time_sec": 26.2,
+          "type": "pit_lane",
+          "actor_id": "CB",
+          "from": {
+            "x": 50,
+            "y": 90
+          },
+          "to": {
+            "x": 75,
+            "y": 90
+          },
+          "duration_sec": 1.4,
+          "notes": "Pit lane at the limited speed."
+        },
+        {
+          "time_sec": 27.6,
+          "type": "pit_exit",
+          "actor_id": "CB",
+          "from": {
+            "x": 75,
+            "y": 90
+          },
+          "to": {
+            "x": 84,
+            "y": 80
+          },
+          "duration_sec": 0.8,
+          "notes": "Rejoins the track at the end of the main straight."
+        },
+        {
+          "time_sec": 23.0,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 50,
+            "y": 20
+          },
+          "to": {
+            "x": 90,
+            "y": 66
+          },
+          "duration_sec": 5.4,
+          "notes": "Keeps lapping. Passes the pit exit just before CB rejoins."
+        },
+        {
+          "time_sec": 28.4,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 90,
+            "y": 66
+          },
+          "to": {
+            "x": 85,
+            "y": 40
+          },
+          "duration_sec": 1.6,
+          "notes": "Ahead."
+        },
+        {
+          "time_sec": 28.4,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 84,
+            "y": 80
+          },
+          "to": {
+            "x": 90,
+            "y": 62
+          },
+          "duration_sec": 1.6,
+          "notes": "Rejoins right behind CA."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.0,
+          "end_sec": 30.0,
+          "type": "time_bar_B",
+          "text_en": "CAR B · SAME PIT LOSS",
+          "target": "panel bottom bar"
+        },
+        {
+          "start_sec": 28.4,
+          "end_sec": 30.0,
+          "type": "position_swap_chip",
+          "text_en": "CAR A AHEAD · 0.5 s",
+          "target": "CA"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SWAP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Car B pits one lap later, loses the same time, and comes out behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.1,
+          "end_sec": 25.2,
+          "text": "Car B pits one lap later,"
+        },
+        {
+          "start_sec": 25.2,
+          "end_sec": 27.0,
+          "text": "loses the same time,"
+        },
+        {
+          "start_sec": 27.0,
+          "end_sec": 29.4,
+          "text": "and comes out behind."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 25.2,
+          "desc": "wheel-gun burst"
+        },
+        {
+          "time_sec": 28.4,
+          "desc": "position-change chime"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the gain has to beat the gap",
+      "start_sec": 30.0,
+      "end_sec": 37.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 85,
+            "y": 40
+          },
+          "CB": {
+            "x": 90,
+            "y": 62
+          }
+        },
+        "tyres": {
+          "CA": "new",
+          "CB": "new"
+        },
+        "freeze_of_master_time_sec": 30.0
+      },
+      "events": [
+        {
+          "time_sec": 30.2,
+          "type": "highlight",
+          "actor_id": null,
+          "duration_sec": 6.8,
+          "notes": "Timing panel becomes an equation: GAP 1.5 s (orange bar) vs FRESH-TYRE GAIN 2.0 s (blue bar) -> CAR A AHEAD 0.5 s. Pit losses shown as two equal grey bars that cancel out."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 30.2,
+          "end_sec": 37.0,
+          "type": "equation_bars",
+          "text_en": "GAIN 2.0 s  >  GAP 1.5 s",
+          "target": "panel"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 37.0,
+          "type": "equal_bars_cancel",
+          "text_en": "PIT LOSS = PIT LOSS",
+          "target": "panel"
+        },
+        {
+          "start_sec": 33.6,
+          "end_sec": 37.0,
+          "type": "condition_chip",
+          "text_en": "+ CLEAN AIR ON REJOIN",
+          "target": "panel"
+        },
+        {
+          "start_sec": 35.0,
+          "end_sec": 37.0,
+          "type": "condition_chip",
+          "text_en": "LEADER CAN PIT NEXT LAP TO COVER",
+          "target": "panel"
+        },
+        {
+          "start_sec": 30.2,
+          "end_sec": 37.0,
+          "type": "illustrative_tag",
+          "text_en": "ILLUSTRATIVE NUMBERS",
+          "target": "panel corner"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 37.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 37.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "It only works if the fresh-tyre gain beats the gap, and Car A rejoins in clean air.",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.2,
+          "end_sec": 32.8,
+          "text": "It only works if the fresh-tyre gain"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 34.2,
+          "text": "beats the gap,"
+        },
+        {
+          "start_sec": 34.2,
+          "end_sec": 36.6,
+          "text": "and Car A rejoins in clean air."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 37.0,
+      "end_sec": 42.0,
+      "camera": {
+        "type": "top_down_map",
+        "position_desc": "Orthographic top-down of the schematic circuit in the TOP 55% of the frame; the bottom 45% holds the timing panel (two stacked time bars).",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static; map dimmed 80%"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 85,
+            "y": 40
+          },
+          "CB": {
+            "x": 90,
+            "y": 62
+          }
+        },
+        "freeze_of_master_time_sec": 30.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 37.1,
+          "end_sec": 42.0,
+          "type": "title_card",
+          "text_en": "THE UNDERCUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 37.5,
+          "end_sec": 42.0,
+          "type": "rule_line_1",
+          "text_en": "Pit first · gain on new tyres",
+          "target": "screen"
+        },
+        {
+          "start_sec": 38.0,
+          "end_sec": 42.0,
+          "type": "rule_line_2",
+          "text_en": "Depends on pace, pit loss, traffic",
+          "target": "screen"
+        },
+        {
+          "start_sec": 39.6,
+          "end_sec": 42.0,
+          "type": "cta_chip",
+          "text_en": "When would you cover the undercut?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 37.0,
+          "end_sec": 42.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 37.0,
+          "end_sec": 42.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 UNDERCUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "An undercut is a chance, not a guarantee. When would you cover it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 37.1,
+          "end_sec": 39.4,
+          "text": "An undercut is a chance, not a guarantee."
+        },
+        {
+          "start_sec": 39.4,
+          "end_sec": 41.6,
+          "text": "When would you cover it?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 37.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm strategist; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO"
+      },
+      "pronunciation": [
+        {
+          "term": "undercut",
+          "note": "UN-der-cut"
+        }
+      ],
+      "word_count": {
+        "en": 96
+      }
+    },
+    "music": {
+      "suggestion": "minimal electronic pulse; ticking clock motif under the timing panel",
+      "status": "PENDING: original or licensed"
+    },
+    "sfx_status": "PENDING: synthesised engine and wheel-gun sounds; no real car or broadcast audio",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP"
+  },
+  "assets": [
+    {
+      "name": "F1 schematic adapter: track polyline, pit lane, two generic open-wheel cars (top-down), tyre state icons",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "timing panel: two stacked time bars, gap chip, equation view",
+      "status": "to be built (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL)"
+    },
+    {
+      "name": "F1/FIA/team logos or liveries",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real driver names or helmets",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real circuit layouts",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "broadcast graphics or footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real race timing data",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md v3 (EN only, multisport-en); no ball, no possession",
+    "Every number on screen carries the ILLUSTRATIVE NUMBERS tag; no real race, driver, team or circuit is named or implied",
+    "Both pit losses are drawn as equal bars (they cancel out); the 2.0 s gain > 1.5 s gap gives the 0.5 s result",
+    "Cars stay on the polyline or pit lane at all times; the pit sequence order is entry -> lane -> stop -> lane -> exit",
+    "Car A is ahead when Car B rejoins (28.4 s)",
+    "Captions <= 42 chars per cue, safe area; English only"
+  ],
+  "initial_state": {
+    "cars": {
+      "CA": {
+        "x": 52,
+        "y": 80,
+        "tyres": "worn"
+      },
+      "CB": {
+        "x": 60,
+        "y": 80,
+        "tyres": "worn"
+      }
+    },
+    "gap_sec_illustrative": 1.5,
+    "ball": null
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 on a SCHEMATIC circuit map (not to scale, not a real circuit)",
+    "x": "0 = left edge of the map, 100 = right edge",
+    "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)",
+    "track_polyline_clockwise_on_screen": [
+      [
+        15,
+        80
+      ],
+      [
+        85,
+        80
+      ],
+      [
+        92,
+        70
+      ],
+      [
+        92,
+        30
+      ],
+      [
+        85,
+        20
+      ],
+      [
+        25,
+        20
+      ],
+      [
+        15,
+        28
+      ],
+      [
+        12,
+        60
+      ],
+      [
+        15,
+        80
+      ]
+    ],
+    "direction": "cars run left-to-right along the bottom (main) straight y=80, up the right side, right-to-left along the top straight, down the left side",
+    "pit_lane": "parallel to the main straight at y=90: entry (22,80)->(25,90), pit box (50,90), exit (75,90)->(84,80)",
+    "timing": "map speeds are schematic and compressed; time gaps are carried ONLY by the timing panel (illustrative seconds)"
+  }
+}

@@ -1,10 +1,19 @@
 {
+  "schema_version": 3,
   "episode_id": "EP003",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
   "title_en": "Scan Before You Receive",
   "title_es": "Escanea antes de recibir",
-  "status": "DRAFT_PENDING_CODEX_CALENDAR_REVIEW",
-  "version": "v01",
-  "sport": "football (soccer)",
+  "status": "SCRIPT_READY",
+  "version": "v02",
+  "sport": "football",
   "visual_format": "error / rewind / solution",
   "duration_sec": 35.0,
   "fps": 30,
@@ -262,9 +271,9 @@
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: what is behind you?",
+      "name": "Hook: the pressure you cannot see",
       "start_sec": 0.0,
-      "end_sec": 3.0,
+      "end_sec": 3.5,
       "camera": {
         "type": "tactical_high",
         "position_desc": "Behind and above team A's centre-backs, ~25 m behind target, 22 m high, looking toward +x",
@@ -385,14 +394,14 @@
           "time_sec": 0.6,
           "type": "highlight",
           "actor_id": "D8",
-          "duration_sec": 2.4,
+          "duration_sec": 2.9,
           "notes": "D8 outside A6's vision cone, softly outlined with a question mark."
         }
       ],
       "overlays": [
         {
           "start_sec": 0.0,
-          "end_sec": 3.0,
+          "end_sec": 3.5,
           "type": "brand_chip_top_left",
           "text_en": "PITCH IQ · SCANNING",
           "text_es": "PITCH IQ · ESCANEAR",
@@ -400,7 +409,7 @@
         },
         {
           "start_sec": 0.2,
-          "end_sec": 3.0,
+          "end_sec": 3.5,
           "type": "vision_cone_white",
           "text_en": "",
           "text_es": "",
@@ -408,7 +417,7 @@
         },
         {
           "start_sec": 0.8,
-          "end_sec": 3.0,
+          "end_sec": 3.5,
           "type": "label_chip_question",
           "text_en": "?",
           "text_es": "?",
@@ -416,37 +425,37 @@
         },
         {
           "start_sec": 0.0,
-          "end_sec": 3.0,
+          "end_sec": 3.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE QUESTION",
           "text_es": "LA PREGUNTA",
           "target": "screen"
         }
       ],
-      "voiceover_en": "What should you see before it arrives?",
-      "voiceover_es": "¿Qué debes ver antes de recibir?",
+      "voiceover_en": "The ball's coming. Where's the pressure you can't see?",
+      "voiceover_es": "Llega el balón. ¿Dónde está la presión que no ves?",
       "caption_cues_en": [
         {
           "start_sec": 0.2,
-          "end_sec": 1.5,
-          "text": "What should you see"
+          "end_sec": 1.3,
+          "text": "The ball's coming."
         },
         {
-          "start_sec": 1.5,
-          "end_sec": 2.9,
-          "text": "before it arrives?"
+          "start_sec": 1.3,
+          "end_sec": 3.4,
+          "text": "Where's the pressure you can't see?"
         }
       ],
       "caption_cues_es": [
         {
           "start_sec": 0.2,
-          "end_sec": 1.5,
-          "text": "¿Qué debes ver"
+          "end_sec": 1.3,
+          "text": "Llega el balón."
         },
         {
-          "start_sec": 1.5,
-          "end_sec": 2.9,
-          "text": "antes de recibir?"
+          "start_sec": 1.3,
+          "end_sec": 3.4,
+          "text": "¿Dónde está la presión que no ves?"
         }
       ],
       "transition": "cut",
@@ -464,7 +473,7 @@
     {
       "id": "S2",
       "name": "Error: only watching the ball, turns into pressure",
-      "start_sec": 3.0,
+      "start_sec": 3.5,
       "end_sec": 9.0,
       "camera": {
         "type": "tactical_high",
@@ -576,7 +585,7 @@
       },
       "events": [
         {
-          "time_sec": 3.0,
+          "time_sec": 3.5,
           "type": "idle",
           "actor_id": "A6",
           "duration_sec": 0.0,
@@ -722,7 +731,7 @@
       ],
       "overlays": [
         {
-          "start_sec": 3.0,
+          "start_sec": 3.5,
           "end_sec": 5.4,
           "type": "vision_cone_white",
           "text_en": "",
@@ -754,7 +763,7 @@
           "target": "D8"
         },
         {
-          "start_sec": 3.0,
+          "start_sec": 3.5,
           "end_sec": 9.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE MISTAKE",
@@ -762,7 +771,7 @@
           "target": "screen"
         },
         {
-          "start_sec": 3.0,
+          "start_sec": 3.5,
           "end_sec": 9.0,
           "type": "brand_chip_top_left",
           "text_en": "PITCH IQ · SCANNING",
@@ -774,7 +783,7 @@
       "voiceover_es": "Solo está mirando el balón. La presión llega por la espalda y gira hacia ella.",
       "caption_cues_en": [
         {
-          "start_sec": 3.2,
+          "start_sec": 3.6,
           "end_sec": 4.8,
           "text": "He only watches the ball."
         },
@@ -791,7 +800,7 @@
       ],
       "caption_cues_es": [
         {
-          "start_sec": 3.2,
+          "start_sec": 3.6,
           "end_sec": 4.8,
           "text": "Solo está mirando el balón."
         },
@@ -937,7 +946,7 @@
           "type": "rewind",
           "actor_id": null,
           "duration_sec": 2.0,
-          "notes": "Reverse S2 motion (7.0 -> 3.0 s master) at ~2x with rewind treatment. Ends EXACTLY at restore_state_at_end."
+          "notes": "Reverse S2 motion (7.0 -> 3.5 s master) at ~2x with rewind treatment. Ends EXACTLY at restore_state_at_end."
         }
       ],
       "restore_state_at_end": {
@@ -1037,7 +1046,7 @@
           "y": 40.4,
           "z_m": 0.11
         },
-        "restored_from_time_sec": 3.0
+        "restored_from_time_sec": 3.5
       },
       "overlays": [
         {
@@ -1386,6 +1395,14 @@
           "text_en": "",
           "text_es": "",
           "target": "A6 scan 2"
+        },
+        {
+          "start_sec": 11.2,
+          "end_sec": 12.4,
+          "type": "pov_inset_top_right",
+          "text_en": "WHAT HE SEES",
+          "text_es": "LO QUE VE",
+          "target": "A6 head camera: first D8 approaching, then open space and A10"
         },
         {
           "start_sec": 12.0,
@@ -1854,7 +1871,7 @@
           "type": "highlight",
           "actor_id": "A6",
           "duration_sec": 3.0,
-          "notes": "Replay the three vision-cone sweeps as faint numbered arcs 1-2-3 around A6's head."
+          "notes": "Replay the vision-cone sweeps as faint arcs around A6's head (not numbered: the episode does not prescribe a fixed number of checks)."
         },
         {
           "time_sec": 25.6,
@@ -1868,7 +1885,7 @@
         {
           "start_sec": 22.6,
           "end_sec": 29.5,
-          "type": "scan_arcs_numbered",
+          "type": "scan_arcs",
           "text_en": "",
           "text_es": "",
           "target": "A6"
@@ -2102,8 +2119,8 @@
           "start_sec": 33.2,
           "end_sec": 35.0,
           "type": "cta_chip",
-          "text_en": "Save this for your next game",
-          "text_es": "Guárdalo para tu próximo partido",
+          "text_en": "What would you check before the pass?",
+          "text_es": "¿Qué mirarías antes del pase?",
           "target": "screen"
         },
         {
@@ -2181,8 +2198,8 @@
         }
       ],
       "word_count": {
-        "en": 75,
-        "es": 76
+        "en": 77,
+        "es": 80
       }
     },
     "music": {
@@ -2233,13 +2250,22 @@
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md",
     "S2: A6 head never turns; D8 never enters A6's vision cone before the tackle",
-    "S4: three visible head turns (11.2, 11.9, 13.4 s), each >= 0.3 s and >= 60 deg away from the ball",
+    "S4: visible head turns at 11.2, 11.9 and 13.4 s, each >= 0.3 s and >= 60 deg away from the ball (staging only; the VO never prescribes a number of checks)",
     "S2 and S4 pass have the same speed and D8 the same pressing run, so the only difference is the scanning",
     "S3 rewind ends exactly on restore_state_at_end (= S2 initial)",
     "Research claim worded as association ('linked'), never as cause or guarantee; source chip visible >= 3 s",
     "No left/right wording in VO (A6 faces his own goal, so left/right is ambiguous); use on-screen markers 'here/there'",
     "EN and ES share the same animation; no mixed language; captions <= 42 chars per cue in safe area"
   ],
+  "initial_state": {
+    "ball_holder": "A4",
+    "ball_position": {
+      "x": 30.6,
+      "y": 40.4,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
   "coordinate_system_detail": {
     "units": "normalized 0-100",
     "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",

@@ -1,8 +1,8 @@
 # EP002 — Overlap vs. Underlap / Desdoblamiento exterior vs. interior · research.md
 
-Estado: **borrador v01 (2026-12-11), pendiente de la revisión del calendario W51 por Codex.** El registro sigue en PLANNED. Después de la revisión: SCRIPT_READY y aprobación de Juan.
+Estado: **SCRIPT_READY v02 (2026-12-11)**, sobre el calendario W51 revisado por Codex (planning_status REVIEWED, PR #4). Pendiente de la aprobación de Juan. Canales: football-en + football-es (una animación maestra, EN y ES).
 
-Concepto del calendario (semilla Codex): *Same teammate, two very different runs* · formato comparación A/B · objetivo: distinguir el desmarque exterior del interior · regla: elegir la carrera según el espacio disponible.
+Concepto del calendario (Codex W51). Hook v02 (Codex): EN "Outside or inside? Which run changes his choice?" / ES "¿Por fuera o por dentro? ¿Cuál cambia su decisión?". CTA v02 (Codex): "Which lane would you choose?" / "¿Qué espacio elegirías?". Concepto original de la semilla: *Same teammate, two very different runs* · formato comparación A/B · objetivo: distinguir el desmarque exterior del interior · regla: elegir la carrera según el espacio disponible.
 
 ## 1. Referencias y formato
 
@@ -47,11 +47,12 @@ Concepto del calendario (semilla Codex): *Same teammate, two very different runs
 5. The Coaches' Voice, "The half-spaces: football tactics explained". https://learning.coachesvoice.com/cv/half-spaces-football-tactics-explained/
 6. YouTube Short "Desdoblamientos de lateral: cuándo ir por fuera y cuándo por dentro" (solo el título, como evidencia de uso del término; no se vio el video). https://www.youtube.com/shorts/F6KeYHEswQM
 7. IFAB, Laws of the Game, Law 11 Offside. https://www.theifab.com/laws/latest/offside/
+8. The FA, "In possession and on the move: how running off the ball is the engine behind great attacks" (fuente del calendario de Codex). https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/in-possession-and-on-the-move-how-running-off-the-ball-is-the-engine-behind-great-attacks
 
-Las fuentes 1, 3 y 6 se leyeron solo como fragmento de búsqueda; la 2 como resumen de la página. Codex debe confirmarlas al revisar el calendario.
+Las fuentes 1, 3 y 6 se leyeron solo como fragmento de búsqueda; la 2 como resumen de la página. La 8 la aportó Codex en el calendario W51.
 
 ## 4. Derechos y supuestos
 
 - Animación, jugada y textos originales. Sin clubes, escudos, jugadores reales ni metraje.
 - Voz, música, SFX y tipografía: **pendientes de licencia**; no se inventa ninguna ruta.
-- El CTA "Save this for your next game" / "Guárdalo para tu próximo partido" viene del calendario semilla.
+- El CTA v02 "Which lane would you choose?" / "¿Qué espacio elegirías?" viene del calendario W51 de Codex (sustituye al CTA de la semilla).

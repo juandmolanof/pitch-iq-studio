@@ -5,8 +5,10 @@ import json, math, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from contract import normalize, repo_validate
 
-PITCH_M = (105.0, 68.0)
-BALL_EVENTS = {"receive_open_body", "pass_ground", "through_pass", "cross_ground", "cutback", "shot_ground", "layoff_one_touch", "first_touch", "touch_turn"}
+PITCH_M = (105.0, 68.0)   # metres covered by x=0..100 and y=0..100; gens for other sports override this
+PLAYER_LIMIT = 9.5         # m/s sanity limit for actors (override per sport)
+BALL_LIMIT = 35.0          # m/s sanity limit for ball/object events
+BALL_EVENTS = {"handoff", "receive_open_body", "pass_ground", "bounce_pass", "pocket_pass", "jump_shot", "throw", "snap", "through_pass", "cross_ground", "cutback", "shot_ground", "layoff_one_touch", "first_touch", "touch_turn"}
 MOVE_EXEMPT = BALL_EVENTS | {"tackle", "interception", "receive", "goal", "highlight", "rewind", "freeze_frame", "scan_head_turn", "idle"}
 
 def dist_m(a, b):
@@ -26,6 +28,10 @@ def ev(t, type, actor, frm=None, to=None, dur=0.0, target=None, notes=""):
 
 def ov(s, e, type, en, es, target):
     return {"start_sec": s, "end_sec": e, "type": type, "text_en": en, "text_es": es, "target": target}
+
+def ov1(s, e, type, en, target):
+    """English-only overlay (multisport)."""
+    return {"start_sec": s, "end_sec": e, "type": type, "text_en": en, "target": target}
 
 def cue(s, e, t): return {"start_sec": s, "end_sec": e, "text": t}
 
@@ -70,11 +76,11 @@ def check(prod, pids, continuity_skip=(), speed_report=True):
                 if k in e and not (0 <= e[k]["x"] <= 100 and 0 <= e[k]["y"] <= 100): errs.append(f"{s['id']} {k} out of range")
             if speed_report and "from" in e and "to" in e and e["duration_sec"] > 0:
                 d = dist_m((e["from"]["x"], e["from"]["y"]), (e["to"]["x"], e["to"]["y"])); v = d / e["duration_sec"]
-                lim = 35 if e["type"] in BALL_EVENTS else 9.5
+                lim = BALL_LIMIT if e["type"] in BALL_EVENTS else PLAYER_LIMIT
                 flag = "  <-- TOO FAST" if v > lim else ""
                 if flag: errs.append(f"{s['id']} {e['type']} {e['actor_id']} {v:.1f} m/s too fast")
                 print(f"  {s['id']} {e['type']:18s} {e['actor_id']:4s} {d:5.1f} m in {e['duration_sec']:.1f} s = {v:4.1f} m/s{flag}")
-        for lang in ("en", "es"):
+        for lang in [l.lower() for l in prod.get("required_locales", ["EN", "ES"])]:
             cues = s[f"caption_cues_{lang}"]
             for c in cues:
                 if not (s["start_sec"] <= c["start_sec"] < c["end_sec"] <= s["end_sec"]): errs.append(f"{s['id']} cue out of scene {c['text']}")
@@ -92,7 +98,7 @@ def check(prod, pids, continuity_skip=(), speed_report=True):
     return errs
 
 def finish(prod, pids, out, repo=None, continuity_skip=()):
-    for lang in ("en", "es"):
+    for lang in [l.lower() for l in prod.get("required_locales", ["EN", "ES"])]:
         prod["audio"]["voiceover"]["word_count"][lang] = sum(len(s[f"voiceover_{lang}"].split()) for s in prod["scenes"])
     errs = check(prod, pids, continuity_skip)
     p = normalize(prod)
@@ -101,3 +107,13 @@ def finish(prod, pids, out, repo=None, continuity_skip=()):
     if repo: print(repo_validate(p, repo))
     print("ERRORS:" if errs else "VALID: no errors", *errs, sep="\n  ")
     return errs
+
+def to_v3(prod, football=True, initial_state=None):
+    """Wrap a production dict in the Studio v3 contract (docs/PRODUCTION_CONTRACT.md, schema_version 3)."""
+    head = {"schema_version": 3, "episode_id": prod["episode_id"],
+            "channel_targets": ["football-en", "football-es"] if football else ["multisport-en"],
+            "required_locales": ["EN", "ES"] if football else ["EN"]}
+    out = dict(head); out.update({k: v for k, v in prod.items() if k not in head})
+    if initial_state is not None: out["initial_state"] = initial_state
+    elif "initial_state" not in out and "initial_ball_state" in out: out["initial_state"] = {"ball": out["initial_ball_state"]}
+    return out

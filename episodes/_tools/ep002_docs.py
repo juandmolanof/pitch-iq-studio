@@ -3,13 +3,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from docslib import build_docs
 HDR = {
  "en": dict(title="EP002 — Overlap vs. Underlap · script_EN.md", lang="English (international). 'Football' context; 'full-back', 'winger'.",
-            hook="Same teammate. Two very different runs.", cta="Spoken + on-screen: 'Save this for your next game.' (from the Codex calendar seed).",
+            hook="Outside or inside? Which run changes his choice?", cta="Spoken + on-screen: 'Which lane would you choose (here)?' (Codex W51 calendar).",
             notes=["Tone: calm coach, curious. The two versions (A and B) must sound equally positive: neither run is 'the wrong one'.",
                    "Pace ~150 wpm. Slight pause at each colon ('Go around him: that's the overlap.').",
                    "Pronunciation: 'underlap' = UN-der-lap.",
                    "'Their full-back' = the opponent defender (D3); 'your full-back' = our runner (A2). Stress 'their' in S2 and S5."]),
  "es": dict(title="EP002 — Desdoblamiento exterior vs. interior · script_ES.md", lang="Español latinoamericano neutro (tuteo; 'arco', 'balón', 'lateral', 'extremo').",
-            hook="El mismo compañero. Dos desmarques muy distintos.", cta="Hablado + en pantalla: 'Guárdalo para tu próximo partido.' (del calendario semilla de Codex).",
+            hook="¿Por fuera o por dentro? ¿Cuál cambia su decisión?", cta="Hablado + en pantalla: '¿Qué espacio elegirías (aquí)?' (calendario W51 de Codex).",
             notes=["Tono: entrenador tranquilo. Las dos versiones (A y B) suenan igual de positivas: ninguna es 'la incorrecta'.",
                    "Ritmo ~150 ppm. Pausa breve en cada dos puntos.",
                    "Pronunciación: 'desdoblamiento' = des-do-bla-MIEN-to.",

@@ -1,10 +1,10 @@
 # EP003 — Scan Before You Receive / Escanea antes de recibir · research.md
 
-Estado: **borrador v01 (2026-12-11), pendiente de la revisión del calendario W51 por Codex.** El registro sigue en PLANNED. Después de la revisión: SCRIPT_READY y aprobación de Juan.
+Estado: **SCRIPT_READY v02 (2026-12-11)**, sobre el calendario W51 revisado por Codex (planning_status REVIEWED, PR #4). Pendiente de la aprobación de Juan. Canales: football-en + football-es (una animación maestra, EN y ES).
 
-Concepto del calendario (semilla Codex): *What should you see before the ball arrives?* · formato error/solución · objetivo: identificar qué información recoger antes de recibir · regla: mirar espacio y presión antes de controlar.
+Concepto original de la semilla Codex: *What should you see before the ball arrives?* · formato error/solución · objetivo: identificar qué información recoger antes de recibir · regla: mirar espacio y presión antes de controlar.
 
-Ajuste de hook (para que quepa en 3 s a ~150 ppm): EN "What should you see before it arrives?"; ES "¿Qué debes ver antes de recibir?". Mismo sentido que la semilla. Se registra como propuesta para Codex/Juan.
+Hook v02 (calendario W51 de Codex): EN "The ball's coming. Where's the pressure you can't see?" / ES "Llega el balón. ¿Dónde está la presión que no ves?" (S1 dura 3.5 s). CTA v02: "What would you check before the pass?" / "¿Qué mirarías antes del pase?". Riesgo de Codex respetado: no se prescribe un número fijo de miradas (los arcos de escaneo no van numerados).
 
 ## 1. Referencias y diferenciación
 
@@ -50,6 +50,7 @@ Ajuste de hook (para que quepa en 3 s a ~150 ppm): EN "What should you see befor
 1. Jordet, G., Aksum, K. M., Pedersen, D. N., Walvekar, A., Trivedi, A., McCall, A., Ivarsson, A., Priestley, D. (2020). "Scanning, Contextual Factors, and Association With Performance in English Premier League Footballers: An Investigation Across a Season". *Frontiers in Psychology* 11:553813. doi:10.3389/fpsyg.2020.553813. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.553813/full (resumen leído completo).
 2. Coach OS, "Coaching Scanning – Jordet's Research in Training". https://www.coach-os.com/en/wiki/scanning-trainieren-jordet (fragmento extenso de búsqueda; fuente secundaria).
 3. Training Ground Guru, "Geir Jordet: Why scanning is about more than just frequency". https://archive.trainingground.guru/articles/geir-jordet-why-scanning-is-about-more-than-just-frequency (solo fragmento; **no se usa ninguna cifra de aquí**).
+4. The FA, "How to coach passing in football" (fuente del calendario de Codex). https://www.thefa.com/bootroom/resources/coaching/how-to-coach-passing-in-football
 
 ## 4. Derechos y supuestos
 

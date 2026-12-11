@@ -1,0 +1,22 @@
+# Credentials / local configuration
+.env
+.env.*
+!.env.example
+.local/
+*.pem
+*.key
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+# Generated media, caches and temporary files
+renders/**
+!renders/README.md
+!renders/**/
+!renders/**/qa_report.md
+!renders/**/manifest.json
+!renders/**/*.srt
+*.blend1
+*.tmp
+engine/cache/
+assets/private/

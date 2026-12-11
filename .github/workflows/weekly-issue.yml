@@ -1,0 +1,30 @@
+name: Weekly editorial tracking issue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * 4'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: pitch-iq-weekly-issue
+  cancel-in-progress: false
+jobs:
+  track:
+    if: github.event_name == 'workflow_dispatch' || vars.PITCH_IQ_WEEKLY_ISSUES == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create next-week issue once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          WEEK=$(python3 scripts/pipeline.py next-week)
+          TITLE="Editorial — $WEEK"
+          FOUND=$(gh issue list --state all --search "$WEEK in:title" --limit 100 --json title --jq '.[].title')
+          if printf '%s\n' "$FOUND" | grep -Fxq "$TITLE"; then
+            echo "Already exists: $TITLE"
+          else
+            gh issue create --title "$TITLE" --body "Codex: execute the weekly editorial job for $WEEK following AGENTS.md and 01_CODEX_EDITOR.md. Reuse existing calendar; validate, open PR, then hand off to Claude. This issue does not launch an AI agent."
+          fi

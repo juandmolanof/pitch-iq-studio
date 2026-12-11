@@ -1,0 +1,8 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PITCH IQ Studio production v3",
+  "type":"object",
+  "required":["schema_version","episode_id","sport","channel_targets","required_locales","duration_sec","fps","width","height","coordinate_system","teams","players","initial_state","scenes","audio","assets","qa_checks"],
+  "properties":{"schema_version":{"const":3},"episode_id":{"type":"string","pattern":"^EP[0-9]{3,}$"},"sport":{"type":"string","minLength":1},"duration_sec":{"type":"number","minimum":20,"maximum":60},"fps":{"const":30},"width":{"const":1080},"height":{"const":1920},"coordinate_system":{"type":"string","minLength":1},"teams":{"type":"array","minItems":1},"players":{"type":"array","minItems":1},"initial_state":{"type":"object"},"scenes":{"type":"array","minItems":1},"audio":{"type":"object"},"assets":{"type":"array"},"qa_checks":{"type":"array","minItems":1},"required_locales":{"oneOf":[{"const":["EN","ES"]},{"const":["EN"]}]},"channel_targets":{"oneOf":[{"const":["football-en","football-es"]},{"const":["multisport-en"]}]}},
+  "allOf":[{"if":{"properties":{"required_locales":{"const":["EN"]}}},"then":{"properties":{"channel_targets":{"const":["multisport-en"]}}}},{"if":{"properties":{"required_locales":{"const":["EN","ES"]}}},"then":{"properties":{"channel_targets":{"const":["football-en","football-es"]}}}}]
+}

@@ -1,4 +1,4 @@
-episode_id,sport,title_en,title_es,week_id,status,qa_en,qa_es,published_en,published_es,updated_at,notes
-EP001,football,The Third Man Run,El movimiento del tercer hombre,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
-EP002,football,Overlap vs. Underlap,Desdoblamiento exterior vs. interior,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
-EP003,football,Scan Before You Receive,Escanea antes de recibir,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification
+episode_id,sport,title_en,title_es,week_id,status,qa_en,qa_es,published_en,published_es,updated_at,notes,channel_id,required_locales
+EP001,football,The Third Man Run,El movimiento del tercer hombre,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification,,
+EP002,football,Overlap vs. Underlap,Desdoblamiento exterior vs. interior,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification,,
+EP003,football,Scan Before You Receive,Escanea antes de recibir,2026-W51,PLANNED,PENDING,PENDING,,,,Seed; awaiting Codex verification,,

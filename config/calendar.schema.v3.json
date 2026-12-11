@@ -1,0 +1,19 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://github.com/juandmolanof/pitch-iq-studio/blob/main/config/calendar.schema.v3.json",
+  "title":"PITCH IQ Studio calendar v3",
+  "type":"object",
+  "required":["schema_version","channel_config_version","week_id","timezone","start_date","end_date","planning_status","episodes","backup_ideas"],
+  "properties":{
+    "schema_version":{"const":3},"channel_config_version":{"const":"3.0"},"timezone":{"const":"America/Bogota"},
+    "week_id":{"type":"string","pattern":"^[0-9]{4}-W[0-9]{2}$"},"start_date":{"type":"string","format":"date"},"end_date":{"type":"string","format":"date"},
+    "planning_status":{"enum":["SEED_REQUIRES_CODEX_REVIEW","REVIEWED"]},
+    "episodes":{"type":"array","minItems":6,"maxItems":6,"items":{"oneOf":[{"$ref":"#/$defs/football"},{"$ref":"#/$defs/multisport"}]}},
+    "backup_ideas":{"type":"array","minItems":2,"items":{"type":"object","required":["channel_id"],"properties":{"channel_id":{"enum":["football","multisport-en"]}}}}
+  },
+  "$defs":{
+    "common":{"type":"object","required":["episode_id","sport","channel_id","channel_targets","required_locales","title_en","hook_en","learning_objective_en","proposed_publish_date"],"properties":{"episode_id":{"type":"string","pattern":"^EP[0-9]{3,}$"},"title_en":{"type":"string","minLength":1},"hook_en":{"type":"string","minLength":1},"learning_objective_en":{"type":"string","minLength":1},"proposed_publish_date":{"type":"string","format":"date"}}},
+    "football":{"allOf":[{"$ref":"#/$defs/common"},{"type":"object","required":["title_es","hook_es","learning_objective_es"],"properties":{"sport":{"const":"football"},"channel_id":{"const":"football"},"channel_targets":{"const":["football-en","football-es"]},"required_locales":{"const":["EN","ES"]},"title_es":{"type":"string","minLength":1},"hook_es":{"type":"string","minLength":1},"learning_objective_es":{"type":"string","minLength":1}}}]},
+    "multisport":{"allOf":[{"$ref":"#/$defs/common"},{"type":"object","properties":{"sport":{"type":"string","not":{"const":"football"}},"channel_id":{"const":"multisport-en"},"channel_targets":{"const":["multisport-en"]},"required_locales":{"const":["EN"]}},"not":{"anyOf":[{"required":["title_es"]},{"required":["hook_es"]},{"required":["learning_objective_es"]},{"required":["cta_es"]}]}}]}
+  }
+}

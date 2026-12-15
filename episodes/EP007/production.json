@@ -1,0 +1,1598 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP007",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "The Blind-Side Run",
+  "title_es": "El desmarque por el lado ciego",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 36.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Central midfielder (ON THE BALL)",
+      "role_es": "Volante (CON BALÓN)",
+      "initial_position": {
+        "x": 62,
+        "y": 62
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker (THE RUNNER)",
+      "role_es": "Delantero (EL QUE SE DESMARCA)",
+      "initial_position": {
+        "x": 78,
+        "y": 57
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder",
+      "role_es": "Mediapunta",
+      "initial_position": {
+        "x": 68,
+        "y": 40
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Right winger",
+      "role_es": "Extremo derecho",
+      "initial_position": {
+        "x": 75,
+        "y": 88
+      }
+    },
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Left winger",
+      "role_es": "Extremo izquierdo",
+      "initial_position": {
+        "x": 76,
+        "y": 14
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Right centre-back (THE KEY DEFENDER)",
+      "role_es": "Central derecho (EL DEFENSOR CLAVE)",
+      "initial_position": {
+        "x": 80.5,
+        "y": 56
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Left centre-back",
+      "role_es": "Central izquierdo",
+      "initial_position": {
+        "x": 81,
+        "y": 42
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Full-back marking A7",
+      "role_es": "Lateral que marca a A7",
+      "initial_position": {
+        "x": 79,
+        "y": 80
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Full-back (far side)",
+      "role_es": "Lateral (lado lejano)",
+      "initial_position": {
+        "x": 79,
+        "y": 22
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Holding midfielder",
+      "role_es": "Mediocampista de contención",
+      "initial_position": {
+        "x": 66,
+        "y": 55
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Goalkeeper",
+      "role_es": "Arquero",
+      "initial_position": {
+        "x": 97,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A8",
+    "position": {
+      "x": 62.6,
+      "y": 62,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: marked striker",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 78,
+            "y": 57
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80.5,
+            "y": 56
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62.6,
+          "y": 62,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D5",
+          "duration_sec": 2.8,
+          "notes": "Vision cone from D5 toward the ball; A9 inside it."
+        },
+        {
+          "time_sec": 0.6,
+          "type": "highlight",
+          "actor_id": "A9",
+          "duration_sec": 2.4,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.5,
+          "type": "vision_cone_white",
+          "text_en": "",
+          "target": "D5->ball",
+          "text_es": ""
+        },
+        {
+          "start_sec": 0.8,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "IN BEHIND?",
+          "target": "A9",
+          "text_es": "¿A LA ESPALDA?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "HOW DOES HE GET IN?",
+          "target": "screen",
+          "text_es": "¿CÓMO SE METE?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "The defender sees him. How does he get in behind?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.64,
+          "text": "The defender sees him."
+        },
+        {
+          "start_sec": 1.64,
+          "end_sec": 3.35,
+          "text": "How does he get in behind?"
+        }
+      ],
+      "voiceover_es": "El central lo ve. ¿Cómo se mete a la espalda?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.46,
+          "text": "El central lo ve."
+        },
+        {
+          "start_sec": 1.46,
+          "end_sec": 3.35,
+          "text": "¿Cómo se mete a la espalda?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 2.7,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: ball in midfield, space behind",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 78,
+            "y": 57
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80.5,
+            "y": 56
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 62,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.5,
+          "type": "idle",
+          "actor_id": "A8",
+          "duration_sec": 0.0,
+          "notes": "A8 on the ball, head up."
+        },
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D5",
+          "duration_sec": 3.2,
+          "notes": "Orange ring under D5."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "YOUR MIDFIELDER",
+          "target": "A8",
+          "text_es": "TU VOLANTE"
+        },
+        {
+          "start_sec": 3.9,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "YOUR STRIKER",
+          "target": "A9",
+          "text_es": "TU DELANTERO"
+        },
+        {
+          "start_sec": 4.3,
+          "end_sec": 7.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE",
+          "target": "polygon:(84,46)(95,46)(95,68)(84,68)",
+          "text_es": "ESPACIO"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "Your midfielder has the ball. Your striker wants in behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.5,
+          "text": "Your midfielder has the ball."
+        },
+        {
+          "start_sec": 5.5,
+          "end_sec": 7.35,
+          "text": "Your striker wants in behind."
+        }
+      ],
+      "voiceover_es": "Tu volante tiene el balón. Tu delantero quiere la espalda.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.37,
+          "text": "Tu volante tiene el balón."
+        },
+        {
+          "start_sec": 5.37,
+          "end_sec": 7.35,
+          "text": "Tu delantero quiere la espalda."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Runs in front: defender sees it",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 78,
+            "y": 57
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80.5,
+            "y": 56
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 62,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.8,
+          "type": "run_in_front",
+          "actor_id": "A9",
+          "from": {
+            "x": 78,
+            "y": 57
+          },
+          "to": {
+            "x": 88,
+            "y": 61
+          },
+          "duration_sec": 1.6,
+          "notes": "Straight run across D5's face, inside his vision cone."
+        },
+        {
+          "time_sec": 7.9,
+          "type": "track_goal_side",
+          "actor_id": "D5",
+          "from": {
+            "x": 80.5,
+            "y": 56
+          },
+          "to": {
+            "x": 88.5,
+            "y": 59.5
+          },
+          "duration_sec": 1.5,
+          "notes": "D5 sees the run early, turns and stays goal-side."
+        },
+        {
+          "time_sec": 8.0,
+          "type": "cover_shift",
+          "actor_id": "D4",
+          "from": {
+            "x": 81,
+            "y": 42
+          },
+          "to": {
+            "x": 84,
+            "y": 50
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.7,
+          "type": "through_pass",
+          "actor_id": "A8",
+          "target_id": "D5",
+          "from": {
+            "x": 62,
+            "y": 62
+          },
+          "to": {
+            "x": 88.5,
+            "y": 59.5
+          },
+          "duration_sec": 1.0,
+          "notes": "Through pass toward the channel. D5 is already there: interception at 2.2 s."
+        },
+        {
+          "time_sec": 9.7,
+          "type": "interception",
+          "actor_id": "D5",
+          "duration_sec": 0.0,
+          "notes": "D5 intercepts. New ball holder: D5."
+        },
+        {
+          "time_sec": 9.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.6,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.8,
+          "end_sec": 14.5,
+          "type": "run_line_dashed_red",
+          "text_en": "",
+          "target": "A9 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 7.8,
+          "end_sec": 14.5,
+          "type": "vision_cone_white",
+          "text_en": "",
+          "target": "D5->ball",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.9,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "HE SAW IT",
+          "target": "D5",
+          "text_es": "LO VIO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · IN FRONT",
+          "target": "screen",
+          "text_es": "A · POR DELANTE"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "He runs in front of the defender. The defender sees it, goes with him and wins the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.16,
+          "text": "He runs in front of the defender."
+        },
+        {
+          "start_sec": 10.16,
+          "end_sec": 11.9,
+          "text": "The defender sees it,"
+        },
+        {
+          "start_sec": 11.9,
+          "end_sec": 14.35,
+          "text": "goes with him and wins the ball."
+        }
+      ],
+      "voiceover_es": "Corre por delante del defensor. El defensor lo ve, lo acompaña y gana el balón.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.26,
+          "text": "Corre por delante del defensor."
+        },
+        {
+          "start_sec": 10.26,
+          "end_sec": 11.95,
+          "text": "El defensor lo ve,"
+        },
+        {
+          "start_sec": 11.95,
+          "end_sec": 14.35,
+          "text": "lo acompaña y gana el balón."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.7,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 9.7,
+          "desc": "interception thud"
+        },
+        {
+          "time_sec": 9.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 78,
+            "y": 57
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80.5,
+            "y": 56
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62.6,
+          "y": 62,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 88,
+            "y": 61
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 88.5,
+            "y": 59.5
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "D5",
+        "ball_position": {
+          "x": 88.5,
+          "y": 59.5,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Blind side first, then in behind",
+      "start_sec": 16.5,
+      "end_sec": 25.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "follow ball, 0.2 s lag"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 78,
+            "y": 57
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80.5,
+            "y": 56
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62.6,
+          "y": 62,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "drift_blind_side",
+          "actor_id": "A9",
+          "from": {
+            "x": 78,
+            "y": 57
+          },
+          "to": {
+            "x": 79.6,
+            "y": 47
+          },
+          "duration_sec": 1.4,
+          "notes": "A9 walks/jogs behind D5's far shoulder, away from the ball. Outside the vision cone from 1.0 s."
+        },
+        {
+          "time_sec": 16.9,
+          "type": "ball_watch_step",
+          "actor_id": "D5",
+          "from": {
+            "x": 80.5,
+            "y": 56
+          },
+          "to": {
+            "x": 80,
+            "y": 57.5
+          },
+          "duration_sec": 1.0,
+          "notes": "D5 steps toward the ball, eyes on A8."
+        },
+        {
+          "time_sec": 18.7,
+          "type": "run_off_shoulder",
+          "actor_id": "A9",
+          "from": {
+            "x": 79.6,
+            "y": 47
+          },
+          "to": {
+            "x": 90,
+            "y": 58
+          },
+          "duration_sec": 1.7,
+          "notes": "Curved run behind D5 into the channel. Level with D4 (x 81) at the pass -> onside."
+        },
+        {
+          "time_sec": 18.8,
+          "type": "through_pass",
+          "actor_id": "A8",
+          "target_id": "A9",
+          "from": {
+            "x": 62,
+            "y": 62
+          },
+          "to": {
+            "x": 87.55,
+            "y": 55.41
+          },
+          "duration_sec": 1.2,
+          "notes": "Pass into A9's path. Arrives 3.5 s."
+        },
+        {
+          "time_sec": 18.9,
+          "type": "cover_shift",
+          "actor_id": "D4",
+          "from": {
+            "x": 81,
+            "y": 42
+          },
+          "to": {
+            "x": 84,
+            "y": 47
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 19.2,
+          "type": "turn_late",
+          "actor_id": "D5",
+          "from": {
+            "x": 80,
+            "y": 57.5
+          },
+          "to": {
+            "x": 85,
+            "y": 56
+          },
+          "duration_sec": 1.3,
+          "notes": "D5 only reacts when the ball is played: late."
+        },
+        {
+          "time_sec": 20.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Freeze on A9's first touch. No shot, no goal."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.7,
+          "end_sec": 25.5,
+          "type": "vision_cone_white",
+          "text_en": "",
+          "target": "D5->ball",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.1,
+          "end_sec": 18.7,
+          "type": "label_chip_green",
+          "text_en": "BLIND SIDE",
+          "target": "A9",
+          "text_es": "LADO CIEGO"
+        },
+        {
+          "start_sec": 18.7,
+          "end_sec": 25.5,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "A9 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.8,
+          "end_sec": 20.0,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A8->A9",
+          "text_es": ""
+        },
+        {
+          "start_sec": 20.7,
+          "end_sec": 25.5,
+          "type": "label_chip_green_check",
+          "text_en": "IN BEHIND",
+          "target": "A9",
+          "text_es": "A LA ESPALDA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · BLIND SIDE",
+          "target": "screen",
+          "text_es": "B · LADO CIEGO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "Now he drifts to the defender's blind side. The defender can't watch him and the ball at once. Then he goes in behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.22,
+          "text": "Now he drifts to the"
+        },
+        {
+          "start_sec": 18.22,
+          "end_sec": 19.91,
+          "text": "defender's blind side."
+        },
+        {
+          "start_sec": 19.91,
+          "end_sec": 21.72,
+          "text": "The defender can't watch"
+        },
+        {
+          "start_sec": 21.72,
+          "end_sec": 23.59,
+          "text": "him and the ball at once."
+        },
+        {
+          "start_sec": 23.59,
+          "end_sec": 25.35,
+          "text": "Then he goes in behind."
+        }
+      ],
+      "voiceover_es": "Ahora se va al lado ciego del defensor. No puede mirarlo a él y al balón a la vez. Entonces ataca la espalda.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 19.78,
+          "text": "Ahora se va al lado ciego del defensor."
+        },
+        {
+          "start_sec": 19.78,
+          "end_sec": 23.12,
+          "text": "No puede mirarlo a él y al balón a la vez."
+        },
+        {
+          "start_sec": 23.12,
+          "end_sec": 25.35,
+          "text": "Entonces ataca la espalda."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.8,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 20.7,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: he can't watch both",
+      "start_sec": 25.5,
+      "end_sec": 31.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 79.6,
+            "y": 47
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 80,
+            "y": 57.5
+          },
+          "D4": {
+            "x": 81,
+            "y": 42
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 62,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.3,
+        "ghost_of_master_time_sec": 8.5,
+        "ghost_positions": {
+          "A9": {
+            "x": 82.38,
+            "y": 58.75
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 25.7,
+          "type": "highlight",
+          "actor_id": "D5",
+          "duration_sec": 2.5,
+          "notes": "Vision cone pulses: ball inside, A9 outside."
+        },
+        {
+          "time_sec": 27.3,
+          "type": "highlight",
+          "actor_id": "A9",
+          "duration_sec": 3.5,
+          "notes": "Green eye-slash icon over A9."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 25.7,
+          "end_sec": 31.0,
+          "type": "vision_cone_white",
+          "text_en": "",
+          "target": "D5->ball",
+          "text_es": ""
+        },
+        {
+          "start_sec": 26.1,
+          "end_sec": 31.0,
+          "type": "label_chip_orange",
+          "text_en": "WATCHING THE BALL",
+          "target": "D5",
+          "text_es": "MIRA EL BALÓN"
+        },
+        {
+          "start_sec": 27.3,
+          "end_sec": 31.0,
+          "type": "eye_slash_icon_green",
+          "text_en": "OUT OF SIGHT",
+          "target": "A9",
+          "text_es": "FUERA DE SU VISTA"
+        },
+        {
+          "start_sec": 25.5,
+          "end_sec": 31.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 25.5,
+          "end_sec": 31.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "The defender watches the ball. Stand where his eyes can't follow you.",
+      "caption_cues_en": [
+        {
+          "start_sec": 25.65,
+          "end_sec": 27.99,
+          "text": "The defender watches the ball."
+        },
+        {
+          "start_sec": 27.99,
+          "end_sec": 30.85,
+          "text": "Stand where his eyes can't follow you."
+        }
+      ],
+      "voiceover_es": "El defensor mira el balón. Ubícate donde sus ojos no te sigan.",
+      "caption_cues_es": [
+        {
+          "start_sec": 25.65,
+          "end_sec": 27.93,
+          "text": "El defensor mira el balón."
+        },
+        {
+          "start_sec": 27.93,
+          "end_sec": 30.85,
+          "text": "Ubícate donde sus ojos no te sigan."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 25.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 31.0,
+      "end_sec": 36.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~26 m behind target, 22 m high, looking toward +x; frame x 58-98",
+        "target": {
+          "x": 76,
+          "y": 54
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 62
+          },
+          "A9": {
+            "x": 90,
+            "y": 58
+          },
+          "A10": {
+            "x": 68,
+            "y": 40
+          },
+          "A7": {
+            "x": 75,
+            "y": 88
+          },
+          "A11": {
+            "x": 76,
+            "y": 14
+          },
+          "D5": {
+            "x": 85,
+            "y": 56
+          },
+          "D4": {
+            "x": 84,
+            "y": 47
+          },
+          "D2": {
+            "x": 79,
+            "y": 80
+          },
+          "D3": {
+            "x": 79,
+            "y": 22
+          },
+          "D6": {
+            "x": 66,
+            "y": 55
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A9",
+        "ball_position": {
+          "x": 90,
+          "y": 58,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 25.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 31.1,
+          "end_sec": 36.0,
+          "type": "title_card",
+          "text_en": "BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "DESMARQUE AL LADO CIEGO"
+        },
+        {
+          "start_sec": 31.5,
+          "end_sec": 36.0,
+          "type": "rule_line_1",
+          "text_en": "Get out of his sight",
+          "target": "screen",
+          "text_es": "Sal de su vista"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 36.0,
+          "type": "rule_line_2",
+          "text_en": "Then run in behind",
+          "target": "screen",
+          "text_es": "Luego ataca su espalda"
+        },
+        {
+          "start_sec": 33.8,
+          "end_sec": 36.0,
+          "type": "cta_chip",
+          "text_en": "Where would you start your run?",
+          "target": "screen",
+          "text_es": "¿Desde dónde arrancarías tu desmarque?"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BLIND-SIDE RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · LADO CIEGO"
+        }
+      ],
+      "voiceover_en": "Out of his sight, then in behind. Where would you start your run?",
+      "caption_cues_en": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 33.56,
+          "text": "Out of his sight, then in behind."
+        },
+        {
+          "start_sec": 33.56,
+          "end_sec": 35.85,
+          "text": "Where would you start your run?"
+        }
+      ],
+      "voiceover_es": "Fuera de su vista, y luego a la espalda. ¿Desde dónde arrancarías?",
+      "caption_cues_es": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 33.96,
+          "text": "Fuera de su vista, y luego a la espalda."
+        },
+        {
+          "start_sec": 33.96,
+          "end_sec": 35.85,
+          "text": "¿Desde dónde arrancarías?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [
+        {
+          "term": "shoulder",
+          "note": "SHOWL-der"
+        }
+      ],
+      "word_count": {
+        "en": 88,
+        "es": 84
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: A9 runs in FRONT of D5 (inside the vision cone); S5: A9 starts on D5's far side (outside the cone) and runs behind him",
+    "A9 onside at both passes (level with or behind the second-last defender)",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A8",
+    "ball_position": {
+      "x": 62.6,
+      "y": 62,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

@@ -1,0 +1,983 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP011",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Tennis: Why Cross-Court Buys Time",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "tennis",
+  "visual_format": "comparison A/B",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
+  "teams": [
+    {
+      "id": "PA",
+      "name_en": "Player A / our side (blue)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "PB",
+      "name_en": "Player B / opponent (orange)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "PA",
+      "team": "PA",
+      "role_en": "Player A (us): pulled wide on the forehand",
+      "initial_position": {
+        "x": 8,
+        "y": 82
+      }
+    },
+    {
+      "id": "PB",
+      "team": "PB",
+      "role_en": "Player B (opponent)",
+      "initial_position": {
+        "x": 90,
+        "y": 45
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": null,
+    "position": {
+      "x": 10,
+      "y": 84,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: two choices from wide",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 8,
+            "y": 82
+          },
+          "PB": {
+            "x": 90,
+            "y": 45
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 10,
+          "y": 84,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 3.3,
+          "notes": "Two ghost arrows from PA: down the line and cross-court."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.5,
+          "type": "ghost_arrow_dashed_white",
+          "text_en": "",
+          "target": "PA->(82,74)"
+        },
+        {
+          "start_sec": 0.2,
+          "end_sec": 3.5,
+          "type": "ghost_arrow_dashed_white",
+          "text_en": "",
+          "target": "PA->(84,26)"
+        },
+        {
+          "start_sec": 0.8,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHICH WAY?",
+          "target": "PA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RISKY CHOICE?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Pulled wide. Why is down the line the risky choice?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.08,
+          "text": "Pulled wide."
+        },
+        {
+          "start_sec": 1.08,
+          "end_sec": 3.35,
+          "text": "Why is down the line the risky choice?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "outdoor court ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: stretched on the forehand",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 8,
+            "y": 82
+          },
+          "PB": {
+            "x": 90,
+            "y": 45
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 10,
+          "y": 84,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 3.5,
+          "notes": "Blue ring under PA, outside the singles sideline."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "STRETCHED",
+          "target": "PA"
+        },
+        {
+          "start_sec": 4.5,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "OPPONENT",
+          "target": "PB"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Your player is stretched wide. Where should the ball go?",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.64,
+          "text": "Your player is stretched wide."
+        },
+        {
+          "start_sec": 5.64,
+          "end_sec": 7.35,
+          "text": "Where should the ball go?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Down the line",
+      "start_sec": 7.5,
+      "end_sec": 15.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 8,
+            "y": 82
+          },
+          "PB": {
+            "x": 90,
+            "y": 45
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 10,
+          "y": 84,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "groundstroke",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 84
+          },
+          "to": {
+            "x": 82,
+            "y": 74
+          },
+          "duration_sec": 1.1,
+          "notes": "Forehand down the line from a stretched position; crosses the net near the singles stick."
+        },
+        {
+          "time_sec": 7.8,
+          "type": "move_to_ball",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 45
+          },
+          "to": {
+            "x": 86,
+            "y": 72
+          },
+          "duration_sec": 1.0,
+          "notes": "PB reaches the ball comfortably."
+        },
+        {
+          "time_sec": 7.9,
+          "type": "recovery_shuffle",
+          "actor_id": "PA",
+          "from": {
+            "x": 8,
+            "y": 82
+          },
+          "to": {
+            "x": 10,
+            "y": 58
+          },
+          "duration_sec": 1.6,
+          "notes": "Long recovery across the baseline."
+        },
+        {
+          "time_sec": 8.8,
+          "type": "groundstroke_contact",
+          "actor_id": "PB",
+          "duration_sec": 0.0,
+          "notes": "PB swings: reply into the open court (to 16,25)."
+        },
+        {
+          "time_sec": 9.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.9,
+          "notes": "Freeze as PB's reply leaves the racket toward the open court; PA still far from it. No point outcome."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.7,
+          "end_sec": 8.8,
+          "type": "ball_path_white_arc",
+          "text_en": "",
+          "target": "PA->(82,74)"
+        },
+        {
+          "start_sec": 8.8,
+          "end_sec": 15.0,
+          "type": "ghost_arrow_dashed_red",
+          "text_en": "OPEN COURT",
+          "target": "PB->(16,25)"
+        },
+        {
+          "start_sec": 9.3,
+          "end_sec": 15.0,
+          "type": "distance_bar_red",
+          "text_en": "LONG WAY BACK",
+          "target": "PA->(14,30)"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 15.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · DOWN THE LINE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 15.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Down the line: over the higher part of the net, with less court. And now he has a long way back.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 8.88,
+          "text": "Down the line:"
+        },
+        {
+          "start_sec": 8.88,
+          "end_sec": 11.22,
+          "text": "over the higher part of the net,"
+        },
+        {
+          "start_sec": 11.22,
+          "end_sec": 12.57,
+          "text": "with less court."
+        },
+        {
+          "start_sec": 12.57,
+          "end_sec": 14.85,
+          "text": "And now he has a long way back."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.7,
+          "desc": "racket hit"
+        },
+        {
+          "time_sec": 8.8,
+          "desc": "racket hit"
+        },
+        {
+          "time_sec": 9.1,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same ball",
+      "start_sec": 15.0,
+      "end_sec": 17.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "PA": {
+            "x": 8,
+            "y": 82
+          },
+          "PB": {
+            "x": 90,
+            "y": 45
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 10,
+          "y": 84,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 58
+          },
+          "PB": {
+            "x": 86,
+            "y": 72
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 82,
+          "y": 74,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME BALL",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.15,
+          "end_sec": 16.85,
+          "text": "Same ball."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 15.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Cross-court",
+      "start_sec": 17.0,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 8,
+            "y": 82
+          },
+          "PB": {
+            "x": 90,
+            "y": 45
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 10,
+          "y": 84,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 17.2,
+          "type": "groundstroke",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 84
+          },
+          "to": {
+            "x": 84,
+            "y": 26
+          },
+          "duration_sec": 1.2,
+          "notes": "Deep cross-court forehand; crosses the net near the centre."
+        },
+        {
+          "time_sec": 17.3,
+          "type": "move_to_ball",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 45
+          },
+          "to": {
+            "x": 88,
+            "y": 28
+          },
+          "duration_sec": 1.1,
+          "notes": "PB has to move wide himself."
+        },
+        {
+          "time_sec": 17.4,
+          "type": "recovery_shuffle",
+          "actor_id": "PA",
+          "from": {
+            "x": 8,
+            "y": 82
+          },
+          "to": {
+            "x": 10,
+            "y": 62
+          },
+          "duration_sec": 1.0,
+          "notes": "Short recovery to a spot slightly right of centre (bisecting PB's angles)."
+        },
+        {
+          "time_sec": 18.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.9,
+          "notes": "Freeze with PA already set and PB still reaching the ball. No point outcome."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.2,
+          "end_sec": 18.4,
+          "type": "ball_path_white_arc",
+          "text_en": "",
+          "target": "PA->(84,26)"
+        },
+        {
+          "start_sec": 18.4,
+          "end_sec": 24.5,
+          "type": "distance_bar_green",
+          "text_en": "SHORT WAY BACK",
+          "target": "PA (8,82)->(10,62)"
+        },
+        {
+          "start_sec": 18.6,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "BACK IN THE POINT",
+          "target": "PA"
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · CROSS-COURT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Cross-court: over the lowest part of the net, with more court. And a much shorter way back.",
+      "caption_cues_en": [
+        {
+          "start_sec": 17.15,
+          "end_sec": 18.31,
+          "text": "Cross-court:"
+        },
+        {
+          "start_sec": 18.31,
+          "end_sec": 20.75,
+          "text": "over the lowest part of the net,"
+        },
+        {
+          "start_sec": 20.75,
+          "end_sec": 22.16,
+          "text": "with more court."
+        },
+        {
+          "start_sec": 22.16,
+          "end_sec": 24.35,
+          "text": "And a much shorter way back."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.2,
+          "desc": "racket hit"
+        },
+        {
+          "time_sec": 18.6,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: lower net, longer court",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 9.2,
+            "y": 70.0
+          },
+          "PB": {
+            "x": 88.73,
+            "y": 34.18
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 59.33,
+          "y": 45.33,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.0
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 5.5,
+          "notes": "Net heights labelled; diagonal vs straight length compared."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "net_height_label",
+          "text_en": "0.914 m CENTRE",
+          "target": "net centre (50,50)"
+        },
+        {
+          "start_sec": 25.1,
+          "end_sec": 30.5,
+          "type": "net_height_label",
+          "text_en": "1.07 m AT THE POST",
+          "target": "net post (50,22.5)"
+        },
+        {
+          "start_sec": 25.9,
+          "end_sec": 30.5,
+          "type": "length_compare_bars",
+          "text_en": "DIAGONAL LONGER",
+          "target": "court"
+        },
+        {
+          "start_sec": 26.7,
+          "end_sec": 30.5,
+          "type": "source_chip_small",
+          "text_en": "ITF Rules of Tennis",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Cross-court gives you a lower net, a longer court, and less ground to recover. That's time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 26.69,
+          "text": "Cross-court gives you a lower net,"
+        },
+        {
+          "start_sec": 26.69,
+          "end_sec": 27.76,
+          "text": "a longer court,"
+        },
+        {
+          "start_sec": 27.76,
+          "end_sec": 29.44,
+          "text": "and less ground to recover."
+        },
+        {
+          "start_sec": 29.44,
+          "end_sec": 30.35,
+          "text": "That's time."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "High behind player A's baseline, ~8 m behind and 9 m up, looking toward +x; whole court in frame",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 62
+          },
+          "PB": {
+            "x": 88,
+            "y": 28
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 84,
+          "y": 26,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "CROSS-COURT BUYS TIME",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Under pressure: cross-court",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "In control: change direction",
+          "target": "screen"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "When would you change direction?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CROSS-COURT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Under pressure, go cross-court. When would you change direction?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.97,
+          "text": "Under pressure, go cross-court."
+        },
+        {
+          "start_sec": 32.97,
+          "end_sec": 35.35,
+          "text": "When would you change direction?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 85
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3 shot crosses the net near the singles stick; S5 shot crosses near the centre strap",
+    "Recovery distance visibly longer in S3 than in S5",
+    "Point outcome never shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": null,
+    "ball_position": {
+      "x": 10,
+      "y": 84,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a window around a full tennis court",
+    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
+    "size_m": {
+      "x": 30.77,
+      "y": 14.97
+    },
+    "court": "singles 23.77 x 8.23 m (ITF)"
+  }
+}

@@ -1,0 +1,1502 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP009",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Pressing Triggers: the Back Pass",
+  "title_es": "Señales de presión: el pase atrás",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 36.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Our team (pressing, out of possession)",
+      "name_es": "Nuestro equipo (presionando, sin balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "B",
+      "name_en": "Opponent (in possession, building up)",
+      "name_es": "Rival (con balón, saliendo desde atrás)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Our striker (THE PRESSER)",
+      "role_es": "Nuestro delantero (EL QUE PRESIONA)",
+      "initial_position": {
+        "x": 76,
+        "y": 48
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Our attacking midfielder",
+      "role_es": "Nuestro mediapunta",
+      "initial_position": {
+        "x": 70,
+        "y": 54
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Our right winger",
+      "role_es": "Nuestro extremo derecho",
+      "initial_position": {
+        "x": 72,
+        "y": 80
+      }
+    },
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Our left winger",
+      "role_es": "Nuestro extremo izquierdo",
+      "initial_position": {
+        "x": 72,
+        "y": 20
+      }
+    },
+    {
+      "id": "B1",
+      "team": "B",
+      "role_en": "Their goalkeeper",
+      "role_es": "Su arquero",
+      "initial_position": {
+        "x": 96,
+        "y": 50
+      }
+    },
+    {
+      "id": "B4",
+      "team": "B",
+      "role_en": "Their centre-back (ON THE BALL)",
+      "role_es": "Su central (CON BALÓN)",
+      "initial_position": {
+        "x": 86,
+        "y": 38
+      }
+    },
+    {
+      "id": "B5",
+      "team": "B",
+      "role_en": "Their other centre-back",
+      "role_es": "Su otro central",
+      "initial_position": {
+        "x": 86,
+        "y": 62
+      }
+    },
+    {
+      "id": "B6",
+      "team": "B",
+      "role_en": "Their holding midfielder",
+      "role_es": "Su volante de contención",
+      "initial_position": {
+        "x": 74,
+        "y": 50
+      }
+    },
+    {
+      "id": "B2",
+      "team": "B",
+      "role_en": "Their full-back",
+      "role_es": "Su lateral",
+      "initial_position": {
+        "x": 78,
+        "y": 12
+      }
+    },
+    {
+      "id": "B3",
+      "team": "B",
+      "role_en": "Their full-back",
+      "role_es": "Su lateral",
+      "initial_position": {
+        "x": 78,
+        "y": 88
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "B4",
+    "position": {
+      "x": 85.4,
+      "y": 38,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: the hardest worker",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 76,
+            "y": 48
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B4",
+        "ball_position": {
+          "x": 85.4,
+          "y": 38,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A9",
+          "duration_sec": 3.3,
+          "notes": "Sweat/energy icon over A9 (stylised)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "ALL THAT RUNNING?",
+          "target": "A9",
+          "text_es": "¿TANTO CORRER?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY NOTHING?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ NADA?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "He runs the most. Why does he win nothing?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.54,
+          "text": "He runs the most."
+        },
+        {
+          "start_sec": 1.54,
+          "end_sec": 3.35,
+          "text": "Why does he win nothing?"
+        }
+      ],
+      "voiceover_es": "Es el que más corre. ¿Por qué no recupera nada?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.58,
+          "text": "Es el que más corre."
+        },
+        {
+          "start_sec": 1.58,
+          "end_sec": 3.35,
+          "text": "¿Por qué no recupera nada?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: they build from the back",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 76,
+            "y": 48
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B4",
+        "ball_position": {
+          "x": 86,
+          "y": 38,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "B4",
+          "duration_sec": 3.5,
+          "notes": "Orange ring under B4 (ball)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "YOUR STRIKER",
+          "target": "A9",
+          "text_es": "TU DELANTERO"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "BALL",
+          "target": "B4",
+          "text_es": "BALÓN"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "They're building from the back. Your striker has to press.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.63,
+          "text": "They're building from the back."
+        },
+        {
+          "start_sec": 5.63,
+          "end_sec": 7.35,
+          "text": "Your striker has to press."
+        }
+      ],
+      "voiceover_es": "Salen jugando desde atrás. Tu delantero tiene que presionar.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.32,
+          "text": "Salen jugando desde atrás."
+        },
+        {
+          "start_sec": 5.32,
+          "end_sec": 7.35,
+          "text": "Tu delantero tiene que presionar."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Presses with no trigger",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 76,
+            "y": 48
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B4",
+        "ball_position": {
+          "x": 86,
+          "y": 38,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.8,
+          "type": "sprint_press",
+          "actor_id": "A9",
+          "from": {
+            "x": 76,
+            "y": 48
+          },
+          "to": {
+            "x": 83.5,
+            "y": 40.5
+          },
+          "duration_sec": 1.1,
+          "notes": "Straight sprint at B4, who has time and a free teammate."
+        },
+        {
+          "time_sec": 8.4,
+          "type": "pass_ground",
+          "actor_id": "B4",
+          "target_id": "B5",
+          "from": {
+            "x": 86,
+            "y": 38
+          },
+          "to": {
+            "x": 86,
+            "y": 62
+          },
+          "duration_sec": 0.9,
+          "notes": "Calm square pass to B5."
+        },
+        {
+          "time_sec": 9.4,
+          "type": "carry",
+          "actor_id": "B5",
+          "from": {
+            "x": 86,
+            "y": 62
+          },
+          "to": {
+            "x": 80,
+            "y": 64
+          },
+          "duration_sec": 1.0,
+          "notes": "B5 steps in with the ball, unpressed."
+        },
+        {
+          "time_sec": 10.5,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.0,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.8,
+          "end_sec": 14.5,
+          "type": "run_line_dashed_red",
+          "text_en": "",
+          "target": "A9 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 8.4,
+          "end_sec": 9.3,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "B4->B5",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.5,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "BEATEN BY ONE PASS",
+          "target": "A9",
+          "text_es": "SUPERADO CON UN PASE"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · NO TRIGGER",
+          "target": "screen",
+          "text_es": "A · SIN SEÑAL"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "He presses with no trigger. The centre-back just passes around him. The press is broken.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.78,
+          "text": "He presses with no trigger."
+        },
+        {
+          "start_sec": 9.78,
+          "end_sec": 12.68,
+          "text": "The centre-back just passes around him."
+        },
+        {
+          "start_sec": 12.68,
+          "end_sec": 14.35,
+          "text": "The press is broken."
+        }
+      ],
+      "voiceover_es": "Presiona sin señal. El central lo supera con un pase. La presión ya se rompió.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.43,
+          "text": "Presiona sin señal."
+        },
+        {
+          "start_sec": 9.43,
+          "end_sec": 12.21,
+          "text": "El central lo supera con un pase."
+        },
+        {
+          "start_sec": 12.21,
+          "end_sec": 14.35,
+          "text": "La presión ya se rompió."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.4,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 10.5,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A9": {
+            "x": 76,
+            "y": 48
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B4",
+        "ball_position": {
+          "x": 85.4,
+          "y": 38,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 83.5,
+            "y": 40.5
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 80,
+            "y": 64
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B5",
+        "ball_position": {
+          "x": 80,
+          "y": 64,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Waits for the back pass",
+      "start_sec": 16.5,
+      "end_sec": 25.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 76,
+            "y": 48
+          },
+          "A10": {
+            "x": 70,
+            "y": 54
+          },
+          "A7": {
+            "x": 72,
+            "y": 80
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B4",
+        "ball_position": {
+          "x": 85.4,
+          "y": 38,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "hold_cover_position",
+          "actor_id": "A9",
+          "from": {
+            "x": 76,
+            "y": 48
+          },
+          "to": {
+            "x": 78,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": "A9 holds between B4 and B5, ready."
+        },
+        {
+          "time_sec": 17.5,
+          "type": "curved_press",
+          "actor_id": "A9",
+          "from": {
+            "x": 78,
+            "y": 50
+          },
+          "to": {
+            "x": 91,
+            "y": 56
+          },
+          "duration_sec": 1.6,
+          "notes": "Sprint starts with the pass; curved path (via 86,55) that shadows B5."
+        },
+        {
+          "time_sec": 17.5,
+          "type": "pass_ground",
+          "actor_id": "B4",
+          "target_id": "B1",
+          "from": {
+            "x": 86,
+            "y": 38
+          },
+          "to": {
+            "x": 96,
+            "y": 50
+          },
+          "duration_sec": 1.2,
+          "notes": "Back pass to the goalkeeper: THE TRIGGER."
+        },
+        {
+          "time_sec": 17.6,
+          "type": "jump_to_fullback_lane",
+          "actor_id": "A7",
+          "from": {
+            "x": 72,
+            "y": 80
+          },
+          "to": {
+            "x": 80,
+            "y": 66
+          },
+          "duration_sec": 1.6,
+          "notes": "A7 pushes up toward B5 and B3."
+        },
+        {
+          "time_sec": 17.6,
+          "type": "mark_pivot",
+          "actor_id": "A10",
+          "from": {
+            "x": 70,
+            "y": 54
+          },
+          "to": {
+            "x": 75,
+            "y": 51
+          },
+          "duration_sec": 1.0,
+          "notes": "A10 steps onto B6."
+        },
+        {
+          "time_sec": 19.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "Freeze as the keeper takes his first touch with A9 arriving. No outcome."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.5,
+          "end_sec": 18.7,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "B4->B1",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 18.4,
+          "type": "trigger_flash_chip",
+          "text_en": "TRIGGER!",
+          "target": "B1",
+          "text_es": "¡SEÑAL!"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 25.0,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "A9 curved path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.5,
+          "end_sec": 25.0,
+          "type": "cover_shadow_grey",
+          "text_en": "",
+          "target": "behind A9 toward B5",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 25.0,
+          "type": "label_chip_green_check",
+          "text_en": "PRESS ON",
+          "target": "A9",
+          "text_es": "PRESIÓN"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · TRIGGER",
+          "target": "screen",
+          "text_es": "B · LA SEÑAL"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "Now he waits. Back pass to the keeper: that's the trigger. He sprints while the ball travels and curves his run.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 17.78,
+          "text": "Now he waits."
+        },
+        {
+          "start_sec": 17.78,
+          "end_sec": 19.56,
+          "text": "Back pass to the keeper:"
+        },
+        {
+          "start_sec": 19.56,
+          "end_sec": 21.05,
+          "text": "that's the trigger."
+        },
+        {
+          "start_sec": 21.05,
+          "end_sec": 22.89,
+          "text": "He sprints while the ball"
+        },
+        {
+          "start_sec": 22.89,
+          "end_sec": 24.85,
+          "text": "travels and curves his run."
+        }
+      ],
+      "voiceover_es": "Ahora espera. Pase atrás al arquero: esa es la señal. Sale mientras viaja el balón y curva su carrera.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 17.87,
+          "text": "Ahora espera."
+        },
+        {
+          "start_sec": 17.87,
+          "end_sec": 19.66,
+          "text": "Pase atrás al arquero:"
+        },
+        {
+          "start_sec": 19.66,
+          "end_sec": 21.07,
+          "text": "esa es la señal."
+        },
+        {
+          "start_sec": 21.07,
+          "end_sec": 22.86,
+          "text": "Sale mientras viaja el"
+        },
+        {
+          "start_sec": 22.86,
+          "end_sec": 24.85,
+          "text": "balón y curva su carrera."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.5,
+          "desc": "pass kick + short alert tick"
+        },
+        {
+          "time_sec": 19.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: travel time = sprint time",
+      "start_sec": 25.0,
+      "end_sec": 31.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 87.75,
+            "y": 54.5
+          },
+          "A10": {
+            "x": 75,
+            "y": 51
+          },
+          "A7": {
+            "x": 77.5,
+            "y": 70.38
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B1",
+        "ball_position": {
+          "x": 96,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.7
+      },
+      "events": [
+        {
+          "time_sec": 25.2,
+          "type": "highlight",
+          "actor_id": "A9",
+          "duration_sec": 5.5,
+          "notes": "Stopwatch icon between B4 and B1; grey shadow covers the B1->B5 lane."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 25.2,
+          "end_sec": 31.0,
+          "type": "stopwatch_icon",
+          "text_en": "BALL TRAVELS = YOU RUN",
+          "target": "B4->B1",
+          "text_es": "VIAJA EL BALÓN = CORRES"
+        },
+        {
+          "start_sec": 26.2,
+          "end_sec": 31.0,
+          "type": "cover_shadow_grey",
+          "text_en": "",
+          "target": "A9->B5 lane",
+          "text_es": ""
+        },
+        {
+          "start_sec": 27.4,
+          "end_sec": 31.0,
+          "type": "label_chip_orange",
+          "text_en": "LANE BLOCKED",
+          "target": "B5",
+          "text_es": "LÍNEA TAPADA"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "The ball's travel time is your sprint time. The curve takes away the easy pass back.",
+      "caption_cues_en": [
+        {
+          "start_sec": 25.15,
+          "end_sec": 26.75,
+          "text": "The ball's travel time"
+        },
+        {
+          "start_sec": 26.75,
+          "end_sec": 28.23,
+          "text": "is your sprint time."
+        },
+        {
+          "start_sec": 28.23,
+          "end_sec": 30.85,
+          "text": "The curve takes away the easy pass back."
+        }
+      ],
+      "voiceover_es": "El tiempo que viaja el balón es tu tiempo para correr. La curva le quita el pase fácil.",
+      "caption_cues_es": [
+        {
+          "start_sec": 25.15,
+          "end_sec": 27.03,
+          "text": "El tiempo que viaja el balón"
+        },
+        {
+          "start_sec": 27.03,
+          "end_sec": 28.75,
+          "text": "es tu tiempo para correr."
+        },
+        {
+          "start_sec": 28.75,
+          "end_sec": 30.85,
+          "text": "La curva le quita el pase fácil."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 25.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 31.0,
+      "end_sec": 36.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR striker, ~24 m behind target, 22 m high, looking toward +x (their goal); frame x 66-100",
+        "target": {
+          "x": 82,
+          "y": 50
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A9": {
+            "x": 91,
+            "y": 56
+          },
+          "A10": {
+            "x": 75,
+            "y": 51
+          },
+          "A7": {
+            "x": 80,
+            "y": 66
+          },
+          "A11": {
+            "x": 72,
+            "y": 20
+          },
+          "B1": {
+            "x": 96,
+            "y": 50
+          },
+          "B4": {
+            "x": 86,
+            "y": 38
+          },
+          "B5": {
+            "x": 86,
+            "y": 62
+          },
+          "B6": {
+            "x": 74,
+            "y": 50
+          },
+          "B2": {
+            "x": 78,
+            "y": 12
+          },
+          "B3": {
+            "x": 78,
+            "y": 88
+          }
+        },
+        "ball_holder": "B1",
+        "ball_position": {
+          "x": 96,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 25.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 31.1,
+          "end_sec": 36.5,
+          "type": "title_card",
+          "text_en": "PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "SEÑAL DE PRESIÓN"
+        },
+        {
+          "start_sec": 31.5,
+          "end_sec": 36.5,
+          "type": "rule_line_1",
+          "text_en": "Wait for the trigger",
+          "target": "screen",
+          "text_es": "Espera la señal"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 36.5,
+          "type": "rule_line_2",
+          "text_en": "Sprint while the ball travels",
+          "target": "screen",
+          "text_es": "Corre mientras viaja el balón"
+        },
+        {
+          "start_sec": 34.3,
+          "end_sec": 36.5,
+          "type": "cta_chip",
+          "text_en": "What's your team's pressing trigger?",
+          "target": "screen",
+          "text_es": "¿Cuál es la señal de presión de tu equipo?"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · PRESSING TRIGGER",
+          "target": "screen",
+          "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
+        }
+      ],
+      "voiceover_en": "Don't press on hope. Press on a trigger. What's your team's trigger?",
+      "caption_cues_en": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 32.76,
+          "text": "Don't press on hope."
+        },
+        {
+          "start_sec": 32.76,
+          "end_sec": 34.31,
+          "text": "Press on a trigger."
+        },
+        {
+          "start_sec": 34.31,
+          "end_sec": 36.35,
+          "text": "What's your team's trigger?"
+        }
+      ],
+      "voiceover_es": "No presiones por ilusión. Presiona con una señal. ¿Cuál es la de tu equipo?",
+      "caption_cues_es": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 32.92,
+          "text": "No presiones por ilusión."
+        },
+        {
+          "start_sec": 32.92,
+          "end_sec": 34.58,
+          "text": "Presiona con una señal."
+        },
+        {
+          "start_sec": 34.58,
+          "end_sec": 36.35,
+          "text": "¿Cuál es la de tu equipo?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [
+        {
+          "term": "trigger",
+          "note": "TRI-ger"
+        }
+      ],
+      "word_count": {
+        "en": 85,
+        "es": 87
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: A9 presses B4 with no trigger and B4 passes square to B5",
+    "S5: A9 starts his sprint exactly when B4 plays back to B1 (master 18.0 s)",
+    "A9's run curves to block the B1->B4 lane",
+    "No recovery or goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "B4",
+    "ball_position": {
+      "x": 85.4,
+      "y": 38,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

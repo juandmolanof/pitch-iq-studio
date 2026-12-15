@@ -1,0 +1,379 @@
+{
+  "week_id": "2026-W52",
+  "timezone": "America/Bogota",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP007",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "movement off the ball",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-21",
+      "title_en": "The Blind-Side Run",
+      "hook_en": "The defender sees him. How does he get in behind?",
+      "learning_objective_en": "Start the run from the defender's blind side before attacking the space behind",
+      "title_es": "El desmarque por el lado ciego",
+      "hook_es": "El central lo ve. ¿Cómo se mete a la espalda?",
+      "learning_objective_es": "Arrancar el desmarque desde el lado ciego del defensor antes de atacar su espalda",
+      "problem": "The striker runs in front of the centre-back, inside his field of vision, and the defender simply goes with him.",
+      "solution": "Drift first to the side of the defender away from the ball (his blind side), then run off his shoulder into the space behind.",
+      "key_takeaway": "Get out of his sight first, then run in behind.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "Where would you start your run?",
+      "cta_es": "¿Desde dónde arrancarías tu desmarque?",
+      "sources": [
+        {
+          "title": "Elite Soccer Coaching — Blind side runs",
+          "url": "https://elitesoccercoaching.net/attacking/blind-side-runs2/",
+          "accessed_on": "2026-12-15",
+          "note": "Blind-side runs to break the last line in the final third."
+        },
+        {
+          "title": "Sport Session Planner — Blind run in the attacking 3rd",
+          "url": "https://www.sportsessionplanner.com/s/OeGU/Blind-run-in-the-attacking-3rd.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Pull away to the defender's blind side while the ball is travelling, then run."
+        }
+      ],
+      "score": 4.4,
+      "performance_hypothesis": "Does a vision-cone graphic on the defender raise saves versus EP001-EP003 (which had no vision graphic)?",
+      "risk_notes": "Offside: the striker must be level with or behind the second-last defender at the pass. Never show a goal.",
+      "production_notes": "One master animation; see episodes/EP007/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP008",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "receiving / technique in context",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-23",
+      "title_en": "Receive on the Half-Turn",
+      "hook_en": "Same pass. Why can only one play forward?",
+      "learning_objective_en": "Open the body side-on before the ball arrives and receive on the back foot",
+      "title_es": "Recibe perfilado",
+      "hook_es": "Mismo pase. ¿Por qué solo uno juega hacia adelante?",
+      "learning_objective_es": "Perfilarse antes de que llegue el balón y recibir con el pie lejano",
+      "problem": "The midfielder receives square to his own goal (closed body); when pressure arrives the only safe pass is backwards.",
+      "solution": "Open the body side-on before the pass arrives and take the first touch with the back (far) foot, so the forward pass is already in view.",
+      "key_takeaway": "Open your body before the ball arrives; receive on the back foot.",
+      "visual_format": "comparison A/B",
+      "target_duration_sec": 36,
+      "cta_en": "Which foot do you receive with?",
+      "cta_es": "¿Con qué pie recibes tú?",
+      "sources": [
+        {
+          "title": "The Mastermind Site — The importance of receiving the ball on the half-turn",
+          "url": "https://themastermindsite.com/2018/10/14/the-importance-of-receiving-the-ball-on-the-half-turn/",
+          "accessed_on": "2026-12-15",
+          "note": "Open body position to receive with either foot and see both sides."
+        },
+        {
+          "title": "Sport Session Planner — Receiving on the Half-Turn",
+          "url": "https://www.sportsessionplanner.com/s/UONV/Receiving-on-the-Half-Turn.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Purpose: body opened up to the most options."
+        },
+        {
+          "title": "Inter CTFC — Receiving on the back foot",
+          "url": "https://www.interctfc.com/receiving-on-back-foot",
+          "accessed_on": "2026-12-15",
+          "note": "Back-foot receiving as a key midfield skill."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Series test: does a follow-up to EP003 (scanning) keep returning viewers? Compare saves with EP003.",
+      "risk_notes": "Do not present 'always receive on the back foot' as absolute: it depends on pressure and space. Same defender movement in A and B.",
+      "production_notes": "One master animation; see episodes/EP008/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP009",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "pressing / out of possession",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2026-12-25",
+      "title_en": "Pressing Triggers: the Back Pass",
+      "hook_en": "He runs the most. Why does he win nothing?",
+      "learning_objective_en": "Press on a trigger (the back pass) instead of chasing, and curve the run to cut the return pass",
+      "title_es": "Señales de presión: el pase atrás",
+      "hook_es": "Es el que más corre. ¿Por qué no recupera nada?",
+      "learning_objective_es": "Presionar con una señal (el pase atrás) en vez de perseguir, y curvar la carrera para cortar el pase de vuelta",
+      "problem": "The striker sprints at a centre-back who has time and a free teammate; one square pass beats him and the press is broken.",
+      "solution": "Wait in a covering position; when the ball is played back to the goalkeeper, sprint while the ball travels and curve the run to cut off the return pass.",
+      "key_takeaway": "Wait for the trigger; sprint while the ball travels.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "What's your team's pressing trigger?",
+      "cta_es": "¿Cuál es la señal de presión de tu equipo?",
+      "sources": [
+        {
+          "title": "The Coaching Manual — How to coach pressing without just shouting 'press'",
+          "url": "https://www.thecoachingmanual.com/blog/how-to-coach-pressing-without-just-shouting-press",
+          "accessed_on": "2026-12-15",
+          "note": "Definition of a pressing trigger (poor touch, pass toward the touchline, etc.)."
+        },
+        {
+          "title": "Sportplan — Pressing triggers: winning the ball back higher up",
+          "url": "https://www.sportplan.net/drills/Football/trends/pressing-triggers-winning-ball-back-2025-01.jsp",
+          "accessed_on": "2026-12-15",
+          "note": "A poor touch or back pass buys the presser a second."
+        },
+        {
+          "title": "Sport Session Planner — Pressing triggers & possession",
+          "url": "https://www.sportsessionplanner.com/s/iZDOh/Pressing-Triggers-&-Possession..html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Academy session listing triggers: poor touch, sideline, back pass."
+        }
+      ],
+      "score": 4.35,
+      "performance_hypothesis": "Defensive topic test: does an out-of-possession episode get comparable saves to the attacking ones?",
+      "risk_notes": "Do not claim the press always wins the ball: freeze before the goalkeeper's decision. Publishing on 25 Dec: Juan may prefer to move it.",
+      "production_notes": "One master animation; see episodes/EP009/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP010",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "team defense",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2026-12-22",
+      "title_en": "Help the Helper: Who Covers the Corner?",
+      "hook_en": "Great help defense. So why is the corner wide open?",
+      "learning_objective_en": "When a teammate helps on a drive, rotate to cover the player he left (help the helper)",
+      "problem": "The weak-side low man helps on a baseline drive and nobody rotates behind him, so the kick-out to the weak-side corner is open.",
+      "solution": "As the low man helps, the weak-side wing defender sinks to the corner (help the helper); the pass that remains is the longer one to the wing.",
+      "key_takeaway": "When your teammate helps, you help the helper.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "Who should cover the corner here?",
+      "sources": [
+        {
+          "title": "Level Up Basket — Low-man and tag rotations in basketball defense",
+          "url": "https://www.levelupbasket.com/blog/basketball-low-man-tag-rotation-explained",
+          "accessed_on": "2026-12-15",
+          "note": "Low helper tags; a second helper covers the corner (help the helper)."
+        },
+        {
+          "title": "THINK. Basketball — Help defense explained",
+          "url": "https://think.basketball/help-defense-explained/",
+          "accessed_on": "2026-12-15",
+          "note": "Over-helping leaves the corner three; help, then get back."
+        }
+      ],
+      "score": 4.4,
+      "performance_hypothesis": "Follow-up to EP004 (pick-and-roll): does a defensive rotation keep the same audience?",
+      "risk_notes": "Rotations vary by coaching system (sink-and-fill, X-out). Present it as one common rule, not the only one. No shot results shown.",
+      "production_notes": "One master animation; see episodes/EP010/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP011",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "shot selection",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-24",
+      "title_en": "Tennis: Why Cross-Court Buys Time",
+      "hook_en": "Pulled wide. Why is down the line the risky choice?",
+      "learning_objective_en": "Under pressure from a wide ball, choose cross-court to gain margin and recovery time",
+      "problem": "Pulled wide, the player goes down the line: higher net, shorter court, and a long way back to cover the open court.",
+      "solution": "Go cross-court: the net is lower in the middle, the diagonal is longer, and the recovery to the middle is shorter.",
+      "key_takeaway": "Under pressure, cross-court buys time; change direction when you're in control.",
+      "visual_format": "comparison A/B",
+      "target_duration_sec": 36,
+      "cta_en": "When would you change direction?",
+      "sources": [
+        {
+          "title": "ITF — Rules of Tennis 2026 (Rule 1, The Court)",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "accessed_on": "2026-12-15",
+          "note": "Net 0.914 m at the centre, 1.07 m at the posts; singles court 23.77 x 8.23 m."
+        },
+        {
+          "title": "Talking Tennis — How to practice consistent cross-court rallying",
+          "url": "https://talkingtennis.net/blog-posts/how-to-practice-consistent-cross-court-rallying",
+          "accessed_on": "2026-12-15",
+          "note": "Cross-court as the base rally pattern."
+        },
+        {
+          "title": "Essential Tennis — Direction change and recovery (social post)",
+          "url": "https://www.facebook.com/essentialtennis/posts/change-direction-down-the-line-out-of-a-cross-court-rally-and-you-have-justcreat/1733875102115807/",
+          "accessed_on": "2026-12-15",
+          "note": "Recovery after changing direction down the line."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "First tennis episode: does a geometry-based explanation (with real ITF measurements) hold retention?",
+      "risk_notes": "Down the line is not 'wrong': it is a good shot from a balanced position. The lesson is about shots from a stretched position.",
+      "production_notes": "One master animation; see episodes/EP011/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP012",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offensive concept",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-26",
+      "title_en": "The Screen Pass: Why the Line Lets Them In",
+      "hook_en": "Why would a line let the pass rush through?",
+      "learning_objective_en": "Recognise a screen pass: blockers let the rush in, then release in front of a short catch",
+      "problem": "An aggressive pass rush gets to the quarterback before deep routes open.",
+      "solution": "Screen: the line blocks briefly, lets the rushers run past, then releases in front of the running back for a short pass behind them.",
+      "key_takeaway": "A screen uses the rush against itself: let them in, then block in front of the ball.",
+      "visual_format": "pause and predict",
+      "target_duration_sec": 34,
+      "cta_en": "Mistake or plan: did you call it?",
+      "sources": [
+        {
+          "title": "Wikipedia — Screen pass",
+          "url": "https://en.wikipedia.org/wiki/Screen_pass",
+          "accessed_on": "2026-12-15",
+          "note": "Line protects 1-2 s, releases; receiver sets up behind the released linemen; risks."
+        },
+        {
+          "title": "ESPN — Football 101: The screen package (Bob Davie)",
+          "url": "https://www.espn.com/ncf/columns/davie/1433797.html",
+          "accessed_on": "2026-12-15",
+          "note": "Screen package as a tool against aggressive defenses."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Pause-and-predict test: does the 'mistake or plan?' freeze raise comments versus the A/B format?",
+      "risk_notes": "Linemen stay within 1 yd of the line of scrimmage until the catch behind the line (ineligible-downfield rules differ by level). No tackle or touchdown shown.",
+      "production_notes": "One master animation; see episodes/EP012/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "Switch of Play: Overload to Isolate",
+      "title_es": "Cambio de frente: cargar para aislar",
+      "note": "Reserve; scheduled for W53 if not used. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "rugby_union",
+      "title_en": "Rugby: Draw and Pass (2v1)",
+      "note": "Reserve; scheduled for 2027-W01 if not used. No ID."
+    }
+  ],
+  "candidates": [
+    {
+      "idea": "Blind-side run",
+      "sport": "football",
+      "weighted_score": 4.4,
+      "decision": "selected"
+    },
+    {
+      "idea": "Receive on the half-turn",
+      "sport": "football",
+      "weighted_score": 4.3,
+      "decision": "selected"
+    },
+    {
+      "idea": "Pressing trigger: back pass",
+      "sport": "football",
+      "weighted_score": 4.35,
+      "decision": "selected"
+    },
+    {
+      "idea": "Help the helper",
+      "sport": "basketball",
+      "weighted_score": 4.4,
+      "decision": "selected"
+    },
+    {
+      "idea": "Cross-court buys time",
+      "sport": "tennis",
+      "weighted_score": 4.2,
+      "decision": "selected"
+    },
+    {
+      "idea": "Screen pass",
+      "sport": "american_football",
+      "weighted_score": 4.3,
+      "decision": "selected"
+    },
+    {
+      "idea": "Switch of play",
+      "sport": "football",
+      "weighted_score": 4.2,
+      "decision": "reserve"
+    },
+    {
+      "idea": "Draw and pass 2v1",
+      "sport": "rugby_union",
+      "weighted_score": 4.1,
+      "decision": "reserve"
+    }
+  ],
+  "weekly_experiment": "One variable per concept: vision-cone graphic (EP007), series follow-up (EP008), out-of-possession topic (EP009), defensive rotation follow-up (EP010), first tennis/geometry (EP011), pause-and-predict format (EP012). Review 24 h and 7 d by channel, language and platform.",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval.",
+    "Holiday week: 24, 25 and 26 Dec publication slots may underperform or be moved by Juan; dates kept on the usual Mon-Sat pattern."
+  ]
+}

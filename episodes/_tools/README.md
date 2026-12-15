@@ -18,3 +18,14 @@ These checks are structural and physical sanity checks. They do not replace Juan
 - `docslib.build_docs` writes one `script_<LANG>.md` per required locale plus `storyboard.md`.
 
 Weekly flow: Thursday Codex calendar → Friday Claude packages (this folder) → Saturday Antigravity → Sunday Juan review.
+
+## epkit (from W52)
+
+From W52 every episode is one spec in `specs/epNNN.py` (play, narration, research, publishing and social copy) built by `epkit.py`:
+
+```
+python3 episodes/_tools/build_week.py 2026-W52            # all 6 packages + calendar + registry rows + episodes/_social/copies-redes_<week>.md
+python3 episodes/_tools/build_week.py 2026-W52 EP007      # one episode only
+```
+
+`specs/weeks.py` holds the week config (dates, reserves, experiment, blockers). The kit tracks positions so every move starts where the actor is, lands passes where the receiver is at arrival, splits captions from the narration, adds brand/section chips and runs `pitchlib.check` + the repo validator. W52 to 2027-W06 were planned by Claude at Juan's request (2026-12-15) because no Codex calendar existed; Codex review is pending.

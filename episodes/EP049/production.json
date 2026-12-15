@@ -1,0 +1,1627 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP049",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Low Block: Slide Together",
+  "title_es": "Bloque bajo: muévanse juntos",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Their midfielder (ON THE BALL)",
+      "role_es": "Su volante (CON BALÓN)",
+      "initial_position": {
+        "x": 62,
+        "y": 50
+      }
+    },
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Their right-back (far side)",
+      "role_es": "Su lateral derecho (lado lejano)",
+      "initial_position": {
+        "x": 70,
+        "y": 88
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Their midfielder (THE RUNNER)",
+      "role_es": "Su volante (EL QUE ENTRA)",
+      "initial_position": {
+        "x": 74,
+        "y": 66
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Their striker",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 82,
+        "y": 50
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Our left-back",
+      "role_es": "Nuestro lateral izquierdo",
+      "initial_position": {
+        "x": 86,
+        "y": 25
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 86,
+        "y": 42
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 86,
+        "y": 58
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Our right-back",
+      "role_es": "Nuestro lateral derecho",
+      "initial_position": {
+        "x": 86,
+        "y": 75
+      }
+    },
+    {
+      "id": "D11",
+      "team": "D",
+      "role_en": "Our wide midfielder",
+      "role_es": "Nuestro volante por fuera",
+      "initial_position": {
+        "x": 76,
+        "y": 28
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Our midfielder",
+      "role_es": "Nuestro volante",
+      "initial_position": {
+        "x": 76,
+        "y": 44
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Our midfielder",
+      "role_es": "Nuestro volante",
+      "initial_position": {
+        "x": 76,
+        "y": 58
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Our wide midfielder",
+      "role_es": "Nuestro volante por fuera",
+      "initial_position": {
+        "x": 76,
+        "y": 72
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A6",
+    "position": {
+      "x": 62.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: still a gap",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 74,
+            "y": 66
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 86,
+            "y": 75
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 76,
+            "y": 72
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D5",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "count_chip_orange",
+          "text_en": "8 BACK",
+          "target": "screen",
+          "text_es": "8 ATRÁS"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "HOW?",
+          "target": "screen",
+          "text_es": "¿CÓMO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Eight defenders in the box. And still a gap.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.07,
+          "text": "Eight defenders in the box."
+        },
+        {
+          "start_sec": 2.07,
+          "end_sec": 3.35,
+          "text": "And still a gap."
+        }
+      ],
+      "voiceover_es": "Ocho defensores atrás. Y aun así un hueco.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.84,
+          "text": "Ocho defensores atrás."
+        },
+        {
+          "start_sec": 1.84,
+          "end_sec": 3.35,
+          "text": "Y aun así un hueco."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the block",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 74,
+            "y": 66
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 86,
+            "y": 75
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 76,
+            "y": 72
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A2",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "distance_lines_white",
+          "text_en": "",
+          "target": "D3-D4-D5-D2, D11-D6-D8-D7",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Your block is compact. Now they switch the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.17,
+          "text": "Your block is compact."
+        },
+        {
+          "start_sec": 5.17,
+          "end_sec": 6.85,
+          "text": "Now they switch the ball."
+        }
+      ],
+      "voiceover_es": "Tu bloque está compacto. Ahora cambian de frente.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.25,
+          "text": "Tu bloque está compacto."
+        },
+        {
+          "start_sec": 5.25,
+          "end_sec": 6.85,
+          "text": "Ahora cambian de frente."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Only some move",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 74,
+            "y": 66
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 86,
+            "y": 75
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 76,
+            "y": 72
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.4,
+          "type": "switch_pass",
+          "actor_id": "A6",
+          "target_id": "A2",
+          "from": {
+            "x": 62,
+            "y": 50
+          },
+          "to": {
+            "x": 70,
+            "y": 88
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.6,
+          "type": "go_to_ball",
+          "actor_id": "D2",
+          "from": {
+            "x": 86,
+            "y": 75
+          },
+          "to": {
+            "x": 84,
+            "y": 84
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.6,
+          "type": "go_to_ball",
+          "actor_id": "D7",
+          "from": {
+            "x": 76,
+            "y": 72
+          },
+          "to": {
+            "x": 75,
+            "y": 82
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.8,
+          "type": "run_into_gap",
+          "actor_id": "A8",
+          "from": {
+            "x": 74,
+            "y": 66
+          },
+          "to": {
+            "x": 84,
+            "y": 72
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.8,
+          "type": "pass_ground",
+          "actor_id": "A2",
+          "target_id": "A8",
+          "from": {
+            "x": 70,
+            "y": 88
+          },
+          "to": {
+            "x": 84,
+            "y": 72
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.5,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.5,
+          "notes": "A8 receives in the gap."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.4,
+          "end_sec": 8.6,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A6->A2",
+          "text_es": ""
+        },
+        {
+          "start_sec": 8.6,
+          "end_sec": 14.0,
+          "type": "gap_bracket_red",
+          "text_en": "GAP",
+          "target": "D5-D2",
+          "text_es": "HUECO"
+        },
+        {
+          "start_sec": 9.5,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "IN BEHIND",
+          "target": "A8",
+          "text_es": "SE METIÓ"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · SOME MOVE",
+          "target": "screen",
+          "text_es": "A · SOLO ALGUNOS"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Only the nearest players move. The gap opens beside the centre-back, and a runner gets in.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.43,
+          "text": "Only the nearest players move."
+        },
+        {
+          "start_sec": 9.43,
+          "end_sec": 12.15,
+          "text": "The gap opens beside the centre-back,"
+        },
+        {
+          "start_sec": 12.15,
+          "end_sec": 13.85,
+          "text": "and a runner gets in."
+        }
+      ],
+      "voiceover_es": "Solo se mueven los más cercanos. Se abre el hueco junto al central, y alguien se mete.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.65,
+          "text": "Solo se mueven los más cercanos."
+        },
+        {
+          "start_sec": 9.65,
+          "end_sec": 12.28,
+          "text": "Se abre el hueco junto al central,"
+        },
+        {
+          "start_sec": 12.28,
+          "end_sec": 13.85,
+          "text": "y alguien se mete."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.4,
+          "desc": "long pass"
+        },
+        {
+          "time_sec": 8.8,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.5,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 74,
+            "y": 66
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 86,
+            "y": 75
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 76,
+            "y": 72
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 84,
+            "y": 72
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 84,
+            "y": 84
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 75,
+            "y": 82
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 84,
+          "y": 72,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Slide together",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 74,
+            "y": 66
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 25
+          },
+          "D4": {
+            "x": 86,
+            "y": 42
+          },
+          "D5": {
+            "x": 86,
+            "y": 58
+          },
+          "D2": {
+            "x": 86,
+            "y": 75
+          },
+          "D11": {
+            "x": 76,
+            "y": 28
+          },
+          "D6": {
+            "x": 76,
+            "y": 44
+          },
+          "D8": {
+            "x": 76,
+            "y": 58
+          },
+          "D7": {
+            "x": 76,
+            "y": 72
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D3",
+          "from": {
+            "x": 86,
+            "y": 25
+          },
+          "to": {
+            "x": 86,
+            "y": 35
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D4",
+          "from": {
+            "x": 86,
+            "y": 42
+          },
+          "to": {
+            "x": 86,
+            "y": 50
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D5",
+          "from": {
+            "x": 86,
+            "y": 58
+          },
+          "to": {
+            "x": 86,
+            "y": 64
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D2",
+          "from": {
+            "x": 86,
+            "y": 75
+          },
+          "to": {
+            "x": 85,
+            "y": 82
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D11",
+          "from": {
+            "x": 76,
+            "y": 28
+          },
+          "to": {
+            "x": 76,
+            "y": 38
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D6",
+          "from": {
+            "x": 76,
+            "y": 44
+          },
+          "to": {
+            "x": 76,
+            "y": 54
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D8",
+          "from": {
+            "x": 76,
+            "y": 58
+          },
+          "to": {
+            "x": 76,
+            "y": 66
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "slide",
+          "actor_id": "D7",
+          "from": {
+            "x": 76,
+            "y": 72
+          },
+          "to": {
+            "x": 75,
+            "y": 80
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "switch_pass",
+          "actor_id": "A6",
+          "target_id": "A2",
+          "from": {
+            "x": 62,
+            "y": 50
+          },
+          "to": {
+            "x": 70,
+            "y": 88
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.8,
+          "type": "look_for_gap",
+          "actor_id": "A8",
+          "from": {
+            "x": 74,
+            "y": 66
+          },
+          "to": {
+            "x": 80,
+            "y": 70
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.3,
+          "notes": "No gap; A2 has no forward pass."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.4,
+          "end_sec": 17.6,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A6->A2",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.6,
+          "end_sec": 23.5,
+          "type": "distance_lines_green",
+          "text_en": "SAME DISTANCES",
+          "target": "block",
+          "text_es": "MISMAS DISTANCIAS"
+        },
+        {
+          "start_sec": 18.2,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "NO GAP",
+          "target": "D5",
+          "text_es": "SIN HUECO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · TOGETHER",
+          "target": "screen",
+          "text_es": "B · JUNTOS"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Now the whole block slides with the ball. Same distances, and the runner finds no space.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 19.4,
+          "text": "Now the whole block slides with the ball."
+        },
+        {
+          "start_sec": 19.4,
+          "end_sec": 20.85,
+          "text": "Same distances,"
+        },
+        {
+          "start_sec": 20.85,
+          "end_sec": 23.35,
+          "text": "and the runner finds no space."
+        }
+      ],
+      "voiceover_es": "Ahora todo el bloque se desliza con el balón. Mismas distancias, y el que entra no encuentra espacio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 17.86,
+          "text": "Ahora todo el bloque se"
+        },
+        {
+          "start_sec": 17.86,
+          "end_sec": 19.45,
+          "text": "desliza con el balón."
+        },
+        {
+          "start_sec": 19.45,
+          "end_sec": 21.4,
+          "text": "Mismas distancias, y el que"
+        },
+        {
+          "start_sec": 21.4,
+          "end_sec": 23.35,
+          "text": "entra no encuentra espacio."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.4,
+          "desc": "long pass"
+        },
+        {
+          "time_sec": 18.2,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: one unit",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 78.0,
+            "y": 68.67
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 35
+          },
+          "D4": {
+            "x": 86,
+            "y": 50
+          },
+          "D5": {
+            "x": 86,
+            "y": 64
+          },
+          "D2": {
+            "x": 85,
+            "y": 82
+          },
+          "D11": {
+            "x": 76,
+            "y": 38
+          },
+          "D6": {
+            "x": 76,
+            "y": 54
+          },
+          "D8": {
+            "x": 76,
+            "y": 66
+          },
+          "D7": {
+            "x": 75,
+            "y": 80
+          }
+        },
+        "ball_holder": "A2",
+        "ball_position": {
+          "x": 70,
+          "y": 88,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.6,
+        "ghost_of_master_time_sec": 8.6,
+        "ghost_positions": {
+          "D5": {
+            "x": 86,
+            "y": 58
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D5",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "distance_lines_green",
+          "text_en": "ONE UNIT",
+          "target": "block",
+          "text_es": "UN SOLO BLOQUE"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE RULE",
+          "target": "screen",
+          "text_es": "LA REGLA"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Ball moves, everyone moves. The block is only as strong as its biggest gap.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.72,
+          "text": "Ball moves, everyone moves."
+        },
+        {
+          "start_sec": 25.72,
+          "end_sec": 27.35,
+          "text": "The block is only as"
+        },
+        {
+          "start_sec": 27.35,
+          "end_sec": 29.35,
+          "text": "strong as its biggest gap."
+        }
+      ],
+      "voiceover_es": "Se mueve el balón, nos movemos todos. El bloque vale lo que su hueco más grande.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 26.34,
+          "text": "Se mueve el balón, nos movemos todos."
+        },
+        {
+          "start_sec": 26.34,
+          "end_sec": 29.35,
+          "text": "El bloque vale lo que su hueco más grande."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~30 m behind target, 30 m high, looking toward +x; the whole block in frame",
+        "target": {
+          "x": 80,
+          "y": 52
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 62,
+            "y": 50
+          },
+          "A2": {
+            "x": 70,
+            "y": 88
+          },
+          "A8": {
+            "x": 80,
+            "y": 70
+          },
+          "A9": {
+            "x": 82,
+            "y": 50
+          },
+          "D3": {
+            "x": 86,
+            "y": 35
+          },
+          "D4": {
+            "x": 86,
+            "y": 50
+          },
+          "D5": {
+            "x": 86,
+            "y": 64
+          },
+          "D2": {
+            "x": 85,
+            "y": 82
+          },
+          "D11": {
+            "x": 76,
+            "y": 38
+          },
+          "D6": {
+            "x": 76,
+            "y": 54
+          },
+          "D8": {
+            "x": 76,
+            "y": 66
+          },
+          "D7": {
+            "x": 75,
+            "y": 80
+          }
+        },
+        "ball_holder": "A2",
+        "ball_position": {
+          "x": 70,
+          "y": 88,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "LOW BLOCK",
+          "target": "screen",
+          "text_es": "BLOQUE BAJO"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Slide toward the ball together",
+          "target": "screen",
+          "text_es": "Deslícense juntos hacia el balón"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Keep the same distances",
+          "target": "screen",
+          "text_es": "Mantengan las distancias"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Does your team slide together?",
+          "target": "screen",
+          "text_es": "¿Tu equipo se mueve junto?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · LOW BLOCK",
+          "target": "screen",
+          "text_es": "PITCH IQ · BLOQUE BAJO"
+        }
+      ],
+      "voiceover_en": "Ball moves, everyone moves. Does your team slide together?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.9,
+          "text": "Ball moves, everyone moves."
+        },
+        {
+          "start_sec": 31.9,
+          "end_sec": 34.35,
+          "text": "Does your team slide together?"
+        }
+      ],
+      "voiceover_es": "Se mueve el balón, nos movemos todos. ¿Tu equipo bascula junto?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.38,
+          "text": "Se mueve el balón, nos movemos todos."
+        },
+        {
+          "start_sec": 32.38,
+          "end_sec": 34.35,
+          "text": "¿Tu equipo bascula junto?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 75,
+        "es": 80
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same switch pass in A and B",
+    "S3: A8 onside at the pass",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A6",
+    "ball_position": {
+      "x": 62.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "week_id": "2027-W06",
+  "timezone": "America/Bogota",
+  "start_date": "2027-02-08",
+  "end_date": "2027-02-14",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP049",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "defending / block",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-08",
+      "title_en": "Low Block: Slide Together",
+      "hook_en": "Eight defenders in the box. And still a gap. How?",
+      "learning_objective_en": "In a low block, slide the whole unit toward the ball side so the distances between players stay short",
+      "title_es": "Bloque bajo: muévanse juntos",
+      "hook_es": "Ocho defensores atrás. Y aun así un hueco. ¿Cómo?",
+      "learning_objective_es": "En un bloque bajo, deslizar todo el bloque hacia el lado del balón para mantener cortas las distancias",
+      "problem": "The ball is switched and only the nearest defenders move; the distance between full-back and centre-back opens and a runner gets in.",
+      "solution": "When the ball travels, the whole block slides together toward the ball; the gaps stay small and the runner finds no space.",
+      "key_takeaway": "When the ball moves, everyone moves: same distances, no gaps.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Does your team slide together?",
+      "cta_es": "¿Tu equipo se mueve junto?",
+      "sources": [
+        {
+          "title": "Sport Session Planner — DP1 Low-block protection",
+          "url": "https://www.sportsessionplanner.com/s/cshFi/SSE---Tactical-Session---DP1-Low-Block-Protection.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Stay compact and narrow; move as a unit."
+        },
+        {
+          "title": "Coaches' Voice — The low block: football tactics explained",
+          "url": "https://learning.coachesvoice.com/cv/low-block-football-tactics-explained-simeone-dyche-mourinho/",
+          "accessed_on": "2026-12-15",
+          "note": "Keep distances within and between lines to a minimum."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Defending as a team: does a 'still a gap?' hook work for a block concept with many players?",
+      "risk_notes": "Show only the shift, no goal. The block is a generic 4-4; no real teams.",
+      "production_notes": "One master animation; see episodes/EP049/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP050",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "build-up / decision making",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-10",
+      "title_en": "Nobody Pressing You? Carry It",
+      "hook_en": "Space in front, no pressure. And he passes it sideways. Why?",
+      "learning_objective_en": "When unpressured with space ahead, carry the ball forward until a defender steps out, then pass to the player he left",
+      "title_es": "¿Nadie te presiona? Conduce",
+      "hook_es": "Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?",
+      "learning_objective_es": "Si nadie te presiona y hay espacio, conducir hacia adelante hasta que un defensor salga, y pasar al jugador que dejó libre",
+      "problem": "The centre-back has space and no pressure but passes sideways straight away; nothing is gained and the press shifts across.",
+      "solution": "He carries the ball into the space; when a midfielder steps out to stop him, he passes to the teammate that midfielder just left.",
+      "key_takeaway": "Carry until someone comes; then pass to the one he left.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Pass early or carry until someone comes?",
+      "cta_es": "¿Pasas rápido o conduces hasta que alguien salga?",
+      "sources": [
+        {
+          "title": "r/bootroom — When to dribble and when to pass",
+          "url": "https://www.reddit.com/r/bootroom/comments/6ybiwr/when_to_dribble_and_when_to_pass_how_to_not_feel/",
+          "accessed_on": "2026-12-15",
+          "note": "Dribble into space until someone pressures you, then pick a pass (community advice)."
+        },
+        {
+          "title": "Instagram reel — Dribbling into space explained",
+          "url": "https://www.instagram.com/reel/DY2ITxJCebh/?hl=en",
+          "accessed_on": "2026-12-15",
+          "note": "Carrying into space to draw an opponent."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Decision lesson for defenders on the ball: does 'why pass sideways?' resonate with centre-backs?",
+      "risk_notes": "Carrying is right only with space and no pressure; the VO says so. No turnover or goal shown.",
+      "production_notes": "One master animation; see episodes/EP050/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP051",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "goalkeeping / defending",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-12",
+      "title_en": "High Line? Your Keeper Starts High",
+      "hook_en": "Great high line. One ball over the top and it's over. Whose job was it?",
+      "learning_objective_en": "With a high defensive line, the goalkeeper starts high to defend the space behind it",
+      "title_es": "¿Línea alta? Tu arquero arranca adelantado",
+      "hook_es": "Gran línea alta. Un balón a la espalda y se acabó. ¿De quién era?",
+      "learning_objective_es": "Con la línea defensiva alta, el arquero se adelanta para defender el espacio a la espalda",
+      "problem": "The back line is high but the goalkeeper stays on his goal line; a ball over the top leaves the striker alone with a huge space.",
+      "solution": "The goalkeeper starts high, near the edge of his box, reads the pass early and gets to the ball first, clearing it with his feet.",
+      "key_takeaway": "A high line needs a high keeper; someone has to own the space behind.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Goalkeepers: on your line or off it?",
+      "cta_es": "Arqueros: ¿en la línea o adelantados?",
+      "sources": [
+        {
+          "title": "Elite GK Academy — What is a sweeper keeper?",
+          "url": "https://elitegkacademy.com/what-is-a-sweeper-keeper/",
+          "accessed_on": "2026-12-15",
+          "note": "Aggressive start position to defend the space behind a high line."
+        },
+        {
+          "title": "Sparkle Soccer Academy — Sweeper keeper explained simply",
+          "url": "https://www.sparklesocceracademy.com/sweeper-keeper-explained/",
+          "accessed_on": "2026-12-15",
+          "note": "Starts high, reads the pass early, gets there first."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Goalkeeper-specific topic: do goalkeepers save and share a role-specific episode more?",
+      "risk_notes": "Outside his area the goalkeeper can't handle the ball: he clears with his feet. No goal shown.",
+      "production_notes": "One master animation; see episodes/EP051/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP052",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "offense / transition",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-02-09",
+      "title_en": "Fast Break: Fill the Lanes",
+      "hook_en": "Three on two, and they still can't score. Why?",
+      "learning_objective_en": "On a fast break, wings sprint the wide lanes and the ball stays in the middle, so two defenders can't cover three",
+      "problem": "Everyone runs down the middle near the ball; two defenders can stop three players bunched together.",
+      "solution": "The wings sprint wide in the side lanes and the ball handler stays in the middle; one defender must stop the ball and the other can't cover both wings.",
+      "key_takeaway": "On the break, run wide: make two defenders guard three lanes.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "On the break: do you run wide or follow the ball?",
+      "sources": [
+        {
+          "title": "Breakthrough Basketball — Fastbreak lanes",
+          "url": "https://www.breakthroughbasketball.com/playcreator/view.asp?ID=43&type=play",
+          "accessed_on": "2026-12-15",
+          "note": "Fill your lane, sprint."
+        },
+        {
+          "title": "Elite Hoops — Youth three-lane break",
+          "url": "https://elitehoopsapp.com/plays/transition/transition-youth-three-lane-break",
+          "accessed_on": "2026-12-15",
+          "note": "Fill a lane, run it wide, don't cut to the middle until the free-throw line."
+        }
+      ],
+      "score": 4.15,
+      "performance_hypothesis": "Full-court view (new adapter): does a wider camera keep clarity on a phone?",
+      "risk_notes": "Freeze on the catch before the layup; no score shown.",
+      "production_notes": "One master animation; see episodes/EP052/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP053",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "defense vs play-action",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-11",
+      "title_en": "The Bootleg: Why the End Must Stay Outside",
+      "hook_en": "He chased the running back. The quarterback had the ball.",
+      "learning_objective_en": "Show why the backside defensive end must keep contain (outside position) against play-action bootlegs",
+      "problem": "The backside defensive end crashes inside to chase the run fake; the quarterback keeps the ball and runs outside with nobody there.",
+      "solution": "The end squeezes down but keeps outside leverage; when the quarterback bootlegs, he runs straight into him.",
+      "key_takeaway": "Backside end: squeeze, but never give up the outside.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Defensive ends: crash or keep contain?",
+      "sources": [
+        {
+          "title": "The Key Play — Bread and butter: the bootleg",
+          "url": "https://www.thekeyplay.com/content/2013/may/14/bread-and-butter-bootleg",
+          "accessed_on": "2026-12-15",
+          "note": "The QB must get outside the contain rush of the defensive end."
+        },
+        {
+          "title": "CoachYouths — Cutback control",
+          "url": "https://www.footballplaybookdesigner.com/library/article/cutback-control",
+          "accessed_on": "2026-12-15",
+          "note": "Maintain outside leverage and close outside-in."
+        }
+      ],
+      "score": 4.1,
+      "performance_hypothesis": "Defensive-assignment episode: does a 'he chased the wrong player' hook work for casual fans?",
+      "risk_notes": "No sack, hit or touchdown shown; freeze on the confrontation. Linemen stay behind the line of scrimmage.",
+      "production_notes": "One master animation; see episodes/EP053/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP054",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "singles patterns",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-13",
+      "title_en": "Serve +1: Plan Your Next Shot",
+      "hook_en": "Great serve. And then he hits it right back to him. Why?",
+      "learning_objective_en": "Use the serve to open the court and plan the first shot after it (the +1) into the open space",
+      "problem": "After a wide serve pulls the returner out of court, the server hits his next shot back to where the returner already is.",
+      "solution": "Plan the +1 before serving: wide serve, then the first groundstroke into the open court, away from the returner.",
+      "key_takeaway": "The serve opens the court; the +1 goes where he isn't.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Do you plan your next shot before you serve?",
+      "sources": [
+        {
+          "title": "Targetbound Sports — Unlock the serve +1 advantage",
+          "url": "https://targetboundsports.com/en/unlock-the-serve-1-advantage-research-insights",
+          "accessed_on": "2026-12-15",
+          "note": "Use the serve to set up an aggressive follow-up shot."
+        },
+        {
+          "title": "Brain Game Tennis — The serve plus one",
+          "url": "https://braingametennis.com/courses/the-serve-plus-one/",
+          "accessed_on": "2026-12-15",
+          "note": "Serve plus one forehand as a key first-four-shots pattern."
+        }
+      ],
+      "score": 4.1,
+      "performance_hypothesis": "Pattern-planning lesson: does 'plan your next shot' work as a series format for tennis?",
+      "risk_notes": "No point outcome shown; freeze as the opponent stretches. No statistics on screen.",
+      "production_notes": "One master animation; see episodes/EP054/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "Third-Man Run, Part 2: The Lay-off",
+      "title_es": "Tercer hombre, parte 2: la descarga",
+      "note": "Idea only; needs Juan's OK because EP001 is his finished episode. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "volleyball",
+      "title_en": "Volleyball: Read the Setter",
+      "note": "Reserve idea for 2027-W07. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: block-wide shift graphic (EP049), decision lesson for centre-backs (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

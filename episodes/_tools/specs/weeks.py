@@ -60,3 +60,10 @@ WEEKS["2027-W05"] = dict(start="2027-02-01", episodes=["EP043", "EP044", "EP045"
            {"channel_id": "multisport-en", "sport": "tennis", "title_en": "Tennis: Serve +1", "note": "Reserve; scheduled for 2027-W06. No ID."}],
   experiment="One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), rule quote on screen (EP047), team-chat shareable lesson (EP048).",
   blockers=COMMON_BLOCKERS)
+
+WEEKS["2027-W06"] = dict(start="2027-02-08", episodes=["EP049", "EP050", "EP051", "EP052", "EP053", "EP054"],
+  summary="Fútbol: el bloque bajo que bascula junto, conducir cuando nadie presiona y el arquero adelantado detrás de una línea alta. SPORT IQ: llenar los carriles en el contraataque de básquet, la contención contra el bootleg y el patrón saque +1 en tenis.",
+  backups=[{"channel_id": "football", "title_en": "Third-Man Run, Part 2: The Lay-off", "title_es": "Tercer hombre, parte 2: la descarga", "note": "Idea only; needs Juan's OK because EP001 is his finished episode. No ID."},
+           {"channel_id": "multisport-en", "sport": "volleyball", "title_en": "Volleyball: Read the Setter", "note": "Reserve idea for 2027-W07. No ID."}],
+  experiment="One variable per concept: block-wide shift graphic (EP049), decision lesson for centre-backs (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
+  blockers=COMMON_BLOCKERS)

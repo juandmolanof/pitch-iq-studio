@@ -1,0 +1,1777 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP053",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "The Bootleg: Why the End Must Stay Outside",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "american_football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Quarterback (under center)",
+      "initial_position": {
+        "x": 27,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Running back (THE FAKE)",
+      "initial_position": {
+        "x": 22,
+        "y": 50
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Left tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 42
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Left guard",
+      "initial_position": {
+        "x": 29,
+        "y": 46
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Center",
+      "initial_position": {
+        "x": 29,
+        "y": 50
+      }
+    },
+    {
+      "id": "O6",
+      "team": "O",
+      "role_en": "Right guard",
+      "initial_position": {
+        "x": 29,
+        "y": 54
+      }
+    },
+    {
+      "id": "O7",
+      "team": "O",
+      "role_en": "Right tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 58
+      }
+    },
+    {
+      "id": "O8",
+      "team": "O",
+      "role_en": "Wide receiver left",
+      "initial_position": {
+        "x": 30,
+        "y": 10
+      }
+    },
+    {
+      "id": "O9",
+      "team": "O",
+      "role_en": "Wide receiver right",
+      "initial_position": {
+        "x": 30,
+        "y": 90
+      }
+    },
+    {
+      "id": "O10",
+      "team": "O",
+      "role_en": "Slot right",
+      "initial_position": {
+        "x": 29.5,
+        "y": 76
+      }
+    },
+    {
+      "id": "O11",
+      "team": "O",
+      "role_en": "Tight end right (drag route)",
+      "initial_position": {
+        "x": 29,
+        "y": 62
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Backside defensive end (CONTAIN)",
+      "initial_position": {
+        "x": 31.5,
+        "y": 36
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 46
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 54
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 63
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Linebacker",
+      "initial_position": {
+        "x": 39,
+        "y": 44
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Linebacker",
+      "initial_position": {
+        "x": 39,
+        "y": 58
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Cornerback left",
+      "initial_position": {
+        "x": 36,
+        "y": 10
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Cornerback right",
+      "initial_position": {
+        "x": 36,
+        "y": 90
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Safety",
+      "initial_position": {
+        "x": 52,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O5",
+    "position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: wrong guy",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 27,
+            "y": 50
+          },
+          "O2": {
+            "x": 22,
+            "y": 50
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29,
+            "y": 62
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 36
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHO HAS IT?",
+          "target": "D1"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WRONG GUY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He chased the running back. The quarterback had the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.7,
+          "text": "He chased the running back."
+        },
+        {
+          "start_sec": 1.7,
+          "end_sec": 3.35,
+          "text": "The quarterback had the ball."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "stadium ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: his job",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 27,
+            "y": 50
+          },
+          "O2": {
+            "x": 22,
+            "y": 50
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29,
+            "y": 62
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 36
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "CONTAIN",
+          "target": "D1"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "zone_shade_orange_light",
+          "text_en": "OUTSIDE",
+          "target": "polygon:(26,20)(34,20)(34,36)(26,36)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "This end has one job on this side: keep the outside.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.68,
+          "text": "This end has one job on this side:"
+        },
+        {
+          "start_sec": 5.68,
+          "end_sec": 6.85,
+          "text": "keep the outside."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Crashes inside",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 27,
+            "y": 50
+          },
+          "O2": {
+            "x": 22,
+            "y": 50
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29,
+            "y": 62
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 36
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 27,
+            "y": 50
+          },
+          "duration_sec": 0.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "run_fake_right",
+          "actor_id": "O2",
+          "from": {
+            "x": 22,
+            "y": 50
+          },
+          "to": {
+            "x": 27,
+            "y": 58
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "crash_down",
+          "actor_id": "D1",
+          "from": {
+            "x": 31.5,
+            "y": 36
+          },
+          "to": {
+            "x": 30,
+            "y": 50
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "drag",
+          "actor_id": "O11",
+          "from": {
+            "x": 29,
+            "y": 62
+          },
+          "to": {
+            "x": 33,
+            "y": 32
+          },
+          "duration_sec": 1.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.4,
+          "type": "fake_handoff",
+          "actor_id": "O1",
+          "from": {
+            "x": 27,
+            "y": 50
+          },
+          "to": {
+            "x": 26,
+            "y": 52
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.9,
+          "type": "bootleg_left",
+          "actor_id": "O1",
+          "from": {
+            "x": 26,
+            "y": 52
+          },
+          "to": {
+            "x": 24,
+            "y": 30
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.2,
+          "type": "turn_late",
+          "actor_id": "D1",
+          "from": {
+            "x": 30,
+            "y": 50
+          },
+          "to": {
+            "x": 28,
+            "y": 42
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "QB outside, edge empty."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.3,
+          "end_sec": 8.1,
+          "type": "arrow_orange",
+          "text_en": "",
+          "target": "D1 -> inside"
+        },
+        {
+          "start_sec": 9.2,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "EDGE OPEN",
+          "target": "O1"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · CRASH",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He crashes inside on the run fake. The quarterback keeps it and runs outside. Nobody's there.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.61,
+          "text": "He crashes inside on the run fake."
+        },
+        {
+          "start_sec": 9.61,
+          "end_sec": 12.56,
+          "text": "The quarterback keeps it and runs outside."
+        },
+        {
+          "start_sec": 12.56,
+          "end_sec": 13.85,
+          "text": "Nobody's there."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.2,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 9.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 27,
+            "y": 50
+          },
+          "O2": {
+            "x": 22,
+            "y": 50
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29,
+            "y": 62
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 36
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 24,
+            "y": 30
+          },
+          "O2": {
+            "x": 27,
+            "y": 58
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 33,
+            "y": 32
+          },
+          "D1": {
+            "x": 28,
+            "y": 42
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 24,
+          "y": 30,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Keep contain",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 27,
+            "y": 50
+          },
+          "O2": {
+            "x": 22,
+            "y": 50
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29,
+            "y": 62
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 36
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.2,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 27,
+            "y": 50
+          },
+          "duration_sec": 0.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.3,
+          "type": "run_fake_right",
+          "actor_id": "O2",
+          "from": {
+            "x": 22,
+            "y": 50
+          },
+          "to": {
+            "x": 27,
+            "y": 58
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.3,
+          "type": "squeeze_keep_contain",
+          "actor_id": "D1",
+          "from": {
+            "x": 31.5,
+            "y": 36
+          },
+          "to": {
+            "x": 28,
+            "y": 40
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.3,
+          "type": "drag",
+          "actor_id": "O11",
+          "from": {
+            "x": 29,
+            "y": 62
+          },
+          "to": {
+            "x": 33,
+            "y": 32
+          },
+          "duration_sec": 1.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "fake_handoff",
+          "actor_id": "O1",
+          "from": {
+            "x": 27,
+            "y": 50
+          },
+          "to": {
+            "x": 26,
+            "y": 52
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.9,
+          "type": "bootleg_left",
+          "actor_id": "O1",
+          "from": {
+            "x": 26,
+            "y": 52
+          },
+          "to": {
+            "x": 25,
+            "y": 38
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.1,
+          "type": "contain",
+          "actor_id": "D1",
+          "from": {
+            "x": 28,
+            "y": 40
+          },
+          "to": {
+            "x": 25.5,
+            "y": 35.5
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "QB meets D1; no contact shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.3,
+          "end_sec": 17.1,
+          "type": "arrow_orange",
+          "text_en": "",
+          "target": "D1 squeeze"
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "CONTAINED",
+          "target": "D1"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · CONTAIN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he squeezes, but stays outside. The quarterback rolls out, straight into him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 19.19,
+          "text": "Now he squeezes, but stays outside."
+        },
+        {
+          "start_sec": 19.19,
+          "end_sec": 21.57,
+          "text": "The quarterback rolls out,"
+        },
+        {
+          "start_sec": 21.57,
+          "end_sec": 23.35,
+          "text": "straight into him."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.2,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 17.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: someone owns the edge",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 25.12,
+            "y": 39.75
+          },
+          "O2": {
+            "x": 27,
+            "y": 58
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 32.06,
+            "y": 39.06
+          },
+          "D1": {
+            "x": 25.5,
+            "y": 35.5
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 25.12,
+          "y": 39.75,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 17.6,
+        "ghost_of_master_time_sec": 8.6,
+        "ghost_positions": {
+          "D1": {
+            "x": 28.67,
+            "y": 44.67
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "zone_shade_orange",
+          "text_en": "HIS EDGE",
+          "target": "polygon:(22,28)(32,28)(32,40)(22,40)"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The fake pulls everyone inside. One player has to own the edge. That's him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.97,
+          "text": "The fake pulls everyone inside."
+        },
+        {
+          "start_sec": 25.97,
+          "end_sec": 28.29,
+          "text": "One player has to own the edge."
+        },
+        {
+          "start_sec": 28.29,
+          "end_sec": 29.35,
+          "text": "That's him."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, left side emphasised",
+        "target": {
+          "x": 30,
+          "y": 44
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 25,
+            "y": 38
+          },
+          "O2": {
+            "x": 27,
+            "y": 58
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 33,
+            "y": 32
+          },
+          "D1": {
+            "x": 25.5,
+            "y": 35.5
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 46
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 54
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 63
+          },
+          "D5": {
+            "x": 39,
+            "y": 44
+          },
+          "D6": {
+            "x": 39,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 25,
+          "y": 38,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "KEEP CONTAIN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Squeeze the run",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Never give up the outside",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Defensive ends: crash or keep contain?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BOOTLEG",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Squeeze, but never give up the outside. Crash or contain?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.76,
+          "text": "Squeeze, but never give up the outside."
+        },
+        {
+          "start_sec": 32.76,
+          "end_sec": 34.35,
+          "text": "Crash or contain?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 76
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "gridiron adapter from EP005 (turf, yard lines, hashes, LOS line)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig with helmets/pads in generic colours",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same snap and fake in A and B",
+    "No sack or hit shown",
+    "Linemen behind the line",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O5",
+    "ball_position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a 50-yard window of the field",
+    "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+    "size_m": {
+      "x": 45.72,
+      "y": 48.77
+    },
+    "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
+  }
+}

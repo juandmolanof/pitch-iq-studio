@@ -26,7 +26,7 @@ BALL_TYPES = {"pass_ground", "pass_lofted", "switch_pass", "through_pass", "cros
               "snap", "throw", "pitch", "screen_pass", "punt",
               "serve", "groundstroke", "approach_shot", "volley", "passing_shot", "return",
               "bump_pass", "set", "spike", "tip", "dig", "free_ball",
-              "spin_pass", "offload", "grubber_kick", "chip_kick", "box_kick"}
+              "spin_pass", "offload", "grubber_kick", "chip_kick", "box_kick", "dispossessed", "deflection_ball"}
 pitchlib.BALL_EVENTS |= BALL_TYPES
 pitchlib.MOVE_EXEMPT |= BALL_TYPES | {"interception", "tackle", "block_contact", "catch", "pit_stop", "tyre_change", "scan_head_turn",
                                       "split_step", "contest", "box_out_contact", "dummy_pass", "sell_fake", "point_spot"}

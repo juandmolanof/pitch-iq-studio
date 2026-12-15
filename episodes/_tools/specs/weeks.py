@@ -25,3 +25,10 @@ WEEKS["2026-W53"] = dict(start="2026-12-28", episodes=["EP013", "EP014", "EP015"
            {"channel_id": "multisport-en", "sport": "tennis", "title_en": "Tennis: The Split Step", "note": "Reserve; scheduled for 2027-W01. No ID."}],
   experiment="One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), rule-change explainer (EP016), defensive read in volleyball (EP017), offensive answer to denial (EP018).",
   blockers=COMMON_BLOCKERS + ["Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan."])
+
+WEEKS["2027-W01"] = dict(start="2027-01-04", episodes=["EP019", "EP020", "EP021", "EP022", "EP023", "EP024"],
+  summary="Primera semana del año. Fútbol: recibir entre líneas, saque de meta usando la Regla 16 y la pared. SPORT IQ: primer episodio de rugby (fijar y pasar 2v1), la RPO en fútbol americano y el split step en tenis.",
+  backups=[{"channel_id": "football", "title_en": "Timing the Run: Stay Onside", "title_es": "El tiempo del desmarque: no quedes en fuera de juego", "note": "Reserve; scheduled for 2027-W02. No ID."},
+           {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: The Closeout", "note": "Reserve; scheduled for 2027-W02. No ID."}],
+  experiment="One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), first rugby episode (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).",
+  blockers=COMMON_BLOCKERS)

@@ -1,0 +1,1460 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP019",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Receive Between the Lines",
+  "title_es": "Recibe entre líneas",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Centre-back (ON THE BALL)",
+      "role_es": "Central (CON BALÓN)",
+      "initial_position": {
+        "x": 40,
+        "y": 60
+      }
+    },
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 40,
+        "y": 38
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder",
+      "role_es": "Volante de contención",
+      "initial_position": {
+        "x": 47,
+        "y": 48
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder (THE RECEIVER)",
+      "role_es": "Mediapunta (EL QUE RECIBE)",
+      "initial_position": {
+        "x": 55,
+        "y": 52
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 80,
+        "y": 52
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Right winger",
+      "role_es": "Extremo derecho",
+      "initial_position": {
+        "x": 70,
+        "y": 88
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Midfielder (left of gap)",
+      "role_es": "Volante (izquierda del hueco)",
+      "initial_position": {
+        "x": 58,
+        "y": 42
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder (right of gap)",
+      "role_es": "Volante (derecha del hueco)",
+      "initial_position": {
+        "x": 58,
+        "y": 60
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Wide midfielder",
+      "role_es": "Volante por fuera",
+      "initial_position": {
+        "x": 56,
+        "y": 78
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 74,
+        "y": 44
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 74,
+        "y": 58
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A5",
+    "position": {
+      "x": 40.6,
+      "y": 60,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: coming closer",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 55,
+            "y": 52
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 40.6,
+          "y": 60,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A10",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "HELPING?",
+          "target": "A10",
+          "text_es": "¿AYUDA?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY NOT?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ NO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "He comes closer to help. Why does that help nobody?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.7,
+          "text": "He comes closer to help."
+        },
+        {
+          "start_sec": 1.7,
+          "end_sec": 3.35,
+          "text": "Why does that help nobody?"
+        }
+      ],
+      "voiceover_es": "Se acerca para ayudar. ¿Por qué no ayuda a nadie?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.64,
+          "text": "Se acerca para ayudar."
+        },
+        {
+          "start_sec": 1.64,
+          "end_sec": 3.35,
+          "text": "¿Por qué no ayuda a nadie?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: two lines",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 55,
+            "y": 52
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 40,
+          "y": 60,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A10",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "line_band_orange",
+          "text_en": "MIDFIELD LINE",
+          "target": "D6-D8-D7",
+          "text_es": "LÍNEA DE MEDIOS"
+        },
+        {
+          "start_sec": 4.5,
+          "end_sec": 7.5,
+          "type": "line_band_orange",
+          "text_en": "DEFENSIVE LINE",
+          "target": "D4-D5",
+          "text_es": "LÍNEA DEFENSIVA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "Their midfield is one line. Their defence is another.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.56,
+          "text": "Their midfield is one line."
+        },
+        {
+          "start_sec": 5.56,
+          "end_sec": 7.35,
+          "text": "Their defence is another."
+        }
+      ],
+      "voiceover_es": "Su medio es una línea. Su defensa es otra.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.6,
+          "text": "Su medio es una línea."
+        },
+        {
+          "start_sec": 5.6,
+          "end_sec": 7.35,
+          "text": "Su defensa es otra."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Comes short",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 55,
+            "y": 52
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 40,
+          "y": 60,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "come_short",
+          "actor_id": "A10",
+          "from": {
+            "x": 55,
+            "y": 52
+          },
+          "to": {
+            "x": 49,
+            "y": 55
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.8,
+          "type": "follow_tight",
+          "actor_id": "D8",
+          "from": {
+            "x": 58,
+            "y": 60
+          },
+          "to": {
+            "x": 53,
+            "y": 56
+          },
+          "duration_sec": 0.9,
+          "notes": "D8 follows him, stays touch-tight."
+        },
+        {
+          "time_sec": 8.7,
+          "type": "pass_ground",
+          "actor_id": "A5",
+          "target_id": "A10",
+          "from": {
+            "x": 40,
+            "y": 60
+          },
+          "to": {
+            "x": 49,
+            "y": 55
+          },
+          "duration_sec": 0.7,
+          "notes": "Short pass in front of the midfield line."
+        },
+        {
+          "time_sec": 9.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.7,
+          "end_sec": 9.4,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A5->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.7,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NO LINE BROKEN",
+          "target": "A10",
+          "text_es": "NINGUNA LÍNEA ROTA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · COMES SHORT",
+          "target": "screen",
+          "text_es": "A · VIENE CORTO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "He drops in front of their midfield. He gets it, but he's marked and facing his own goal. No line broken.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.88,
+          "text": "He drops in front of their midfield."
+        },
+        {
+          "start_sec": 9.88,
+          "end_sec": 11.63,
+          "text": "He gets it, but he's marked"
+        },
+        {
+          "start_sec": 11.63,
+          "end_sec": 13.23,
+          "text": "and facing his own goal."
+        },
+        {
+          "start_sec": 13.23,
+          "end_sec": 14.35,
+          "text": "No line broken."
+        }
+      ],
+      "voiceover_es": "Baja por delante de su medio. La recibe, pero marcado y de espaldas. Ninguna línea rota.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.9,
+          "text": "Baja por delante de su medio."
+        },
+        {
+          "start_sec": 9.9,
+          "end_sec": 12.73,
+          "text": "La recibe, pero marcado y de espaldas."
+        },
+        {
+          "start_sec": 12.73,
+          "end_sec": 14.35,
+          "text": "Ninguna línea rota."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.7,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 9.7,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 55,
+            "y": 52
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 40.6,
+          "y": 60,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 49,
+            "y": 55
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 53,
+            "y": 56
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 49,
+          "y": 55,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Finds the pocket",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 55,
+            "y": 52
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 74,
+            "y": 58
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 40.6,
+          "y": 60,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.6,
+          "type": "move_into_pocket",
+          "actor_id": "A10",
+          "from": {
+            "x": 55,
+            "y": 52
+          },
+          "to": {
+            "x": 65,
+            "y": 50
+          },
+          "duration_sec": 1.4,
+          "notes": "Behind D6/D8, in front of D4/D5; D6 and D8 are watching the ball."
+        },
+        {
+          "time_sec": 18.1,
+          "type": "through_pass",
+          "actor_id": "A5",
+          "target_id": "A10",
+          "from": {
+            "x": 40,
+            "y": 60
+          },
+          "to": {
+            "x": 65,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": "Pass through the gap between D6 and D8."
+        },
+        {
+          "time_sec": 18.5,
+          "type": "step_late",
+          "actor_id": "D5",
+          "from": {
+            "x": 74,
+            "y": 58
+          },
+          "to": {
+            "x": 71,
+            "y": 55
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 19.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.2,
+          "notes": "Freeze on A10's half-turned reception."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.7,
+          "end_sec": 24.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "THE POCKET",
+          "target": "polygon:(60,44)(70,44)(70,58)(60,58)",
+          "text_es": "EL HUECO"
+        },
+        {
+          "start_sec": 18.1,
+          "end_sec": 19.1,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A5->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "LINE BROKEN",
+          "target": "A10",
+          "text_es": "LÍNEA ROTA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · THE POCKET",
+          "target": "screen",
+          "text_es": "B · EL HUECO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "Now he moves up, behind their midfield and in front of their defence. One pass through the gap breaks the line.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 19.32,
+          "text": "Now he moves up, behind their midfield"
+        },
+        {
+          "start_sec": 19.32,
+          "end_sec": 21.5,
+          "text": "and in front of their defence."
+        },
+        {
+          "start_sec": 21.5,
+          "end_sec": 24.35,
+          "text": "One pass through the gap breaks the line."
+        }
+      ],
+      "voiceover_es": "Ahora sube, detrás de su medio y delante de su defensa. Un pase por el hueco rompe la línea.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.79,
+          "text": "Ahora sube, detrás de su"
+        },
+        {
+          "start_sec": 18.79,
+          "end_sec": 21.36,
+          "text": "medio y delante de su defensa."
+        },
+        {
+          "start_sec": 21.36,
+          "end_sec": 24.35,
+          "text": "Un pase por el hueco rompe la línea."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.1,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 19.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: behind them, they can't see you",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 65,
+            "y": 50
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 71.75,
+            "y": 55.75
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 65,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 19.1,
+        "ghost_of_master_time_sec": 9.7,
+        "ghost_positions": {
+          "A10": {
+            "x": 49,
+            "y": 55
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 5.5,
+          "notes": "D6, D7, D8 dimmed: out of the play."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "count_chip_orange",
+          "text_en": "3 OUT OF THE PLAY",
+          "target": "D6, D7, D8",
+          "text_es": "3 FUERA DE LA JUGADA"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "Behind their midfield, they can't see you. And one pass leaves three of them out of the play.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.16,
+          "text": "Behind their midfield, they can't see you."
+        },
+        {
+          "start_sec": 27.16,
+          "end_sec": 28.78,
+          "text": "And one pass leaves three"
+        },
+        {
+          "start_sec": 28.78,
+          "end_sec": 30.35,
+          "text": "of them out of the play."
+        }
+      ],
+      "voiceover_es": "Detrás de su medio no te ven. Y un pase deja a tres de ellos fuera de la jugada.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 26.73,
+          "text": "Detrás de su medio no te ven."
+        },
+        {
+          "start_sec": 26.73,
+          "end_sec": 28.51,
+          "text": "Y un pase deja a tres de"
+        },
+        {
+          "start_sec": 28.51,
+          "end_sec": 30.35,
+          "text": "ellos fuera de la jugada."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A's centre-backs, ~26 m behind target, 26 m high, looking toward +x; frame x 34-82",
+        "target": {
+          "x": 58,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A5": {
+            "x": 40,
+            "y": 60
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A6": {
+            "x": 47,
+            "y": 48
+          },
+          "A10": {
+            "x": 65,
+            "y": 50
+          },
+          "A9": {
+            "x": 80,
+            "y": 52
+          },
+          "A7": {
+            "x": 70,
+            "y": 88
+          },
+          "D6": {
+            "x": 58,
+            "y": 42
+          },
+          "D8": {
+            "x": 58,
+            "y": 60
+          },
+          "D7": {
+            "x": 56,
+            "y": 78
+          },
+          "D4": {
+            "x": 74,
+            "y": 44
+          },
+          "D5": {
+            "x": 71,
+            "y": 55
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 65,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "ENTRE LÍNEAS"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Don't come short in front",
+          "target": "screen",
+          "text_es": "No vengas corto por delante"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "Find the gap behind their midfield",
+          "target": "screen",
+          "text_es": "Busca el hueco detrás de su medio"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Where would you ask for the ball?",
+          "target": "screen",
+          "text_es": "¿Dónde pedirías el balón?"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · BETWEEN THE LINES",
+          "target": "screen",
+          "text_es": "PITCH IQ · ENTRE LÍNEAS"
+        }
+      ],
+      "voiceover_en": "Don't come short. Find the gap. Where would you ask for it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.09,
+          "text": "Don't come short."
+        },
+        {
+          "start_sec": 32.09,
+          "end_sec": 33.28,
+          "text": "Find the gap."
+        },
+        {
+          "start_sec": 33.28,
+          "end_sec": 35.35,
+          "text": "Where would you ask for it?"
+        }
+      ],
+      "voiceover_es": "No vengas corto. Busca el hueco. ¿Dónde la pedirías?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.17,
+          "text": "No vengas corto."
+        },
+        {
+          "start_sec": 32.17,
+          "end_sec": 33.62,
+          "text": "Busca el hueco."
+        },
+        {
+          "start_sec": 33.62,
+          "end_sec": 35.35,
+          "text": "¿Dónde la pedirías?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 93,
+        "es": 84
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5 pass passes between D6 and D8 (gap) and reaches A10 in front of D4/D5",
+    "S3 pass does not cross the midfield line",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A5",
+    "ball_position": {
+      "x": 40.6,
+      "y": 60,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

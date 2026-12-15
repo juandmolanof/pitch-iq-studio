@@ -1,0 +1,1300 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP021",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "The Wall Pass",
+  "title_es": "La pared",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Central midfielder (ON THE BALL)",
+      "role_es": "Interior (CON BALÓN)",
+      "initial_position": {
+        "x": 60,
+        "y": 50
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker (THE WALL)",
+      "role_es": "Delantero (LA PARED)",
+      "initial_position": {
+        "x": 70,
+        "y": 60
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder",
+      "role_es": "Mediapunta",
+      "initial_position": {
+        "x": 66,
+        "y": 34
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Midfielder facing A8",
+      "role_es": "Volante frente a A8",
+      "initial_position": {
+        "x": 68,
+        "y": 50
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 74,
+        "y": 64
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 82,
+        "y": 44
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 82,
+        "y": 58
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A8",
+    "position": {
+      "x": 60.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: two passes",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 60,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 60.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "HOW?",
+          "target": "D6",
+          "text_es": "¿CÓMO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "TWO PASSES",
+          "target": "screen",
+          "text_es": "DOS PASES"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "One defender. Two passes. He's out of the game.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.12,
+          "text": "One defender."
+        },
+        {
+          "start_sec": 1.12,
+          "end_sec": 1.98,
+          "text": "Two passes."
+        },
+        {
+          "start_sec": 1.98,
+          "end_sec": 3.35,
+          "text": "He's out of the game."
+        }
+      ],
+      "voiceover_es": "Un defensor. Dos pases. Queda fuera de la jugada.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.04,
+          "text": "Un defensor."
+        },
+        {
+          "start_sec": 1.04,
+          "end_sec": 1.83,
+          "text": "Dos pases."
+        },
+        {
+          "start_sec": 1.83,
+          "end_sec": 3.35,
+          "text": "Queda fuera de la jugada."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: one defender in the way",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 60,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 60,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A9",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "DEFENDER",
+          "target": "D6",
+          "text_es": "DEFENSOR"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "TEAMMATE",
+          "target": "A9",
+          "text_es": "COMPAÑERO"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "One defender in the way. A teammate right beside him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.15,
+          "text": "One defender in the way."
+        },
+        {
+          "start_sec": 5.15,
+          "end_sec": 6.85,
+          "text": "A teammate right beside him."
+        }
+      ],
+      "voiceover_es": "Un defensor en el camino. Un compañero justo a su lado.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.15,
+          "text": "Un defensor en el camino."
+        },
+        {
+          "start_sec": 5.15,
+          "end_sec": 6.85,
+          "text": "Un compañero justo a su lado."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Tries alone",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 60,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 60,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "dribble_at",
+          "actor_id": "A8",
+          "from": {
+            "x": 60,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.3,
+          "type": "dispossessed",
+          "actor_id": "A8",
+          "target_id": "D6",
+          "from": {
+            "x": 66,
+            "y": 50
+          },
+          "to": {
+            "x": 68,
+            "y": 50
+          },
+          "duration_sec": 0.2,
+          "notes": "D6 pokes the ball away cleanly (no foul)."
+        },
+        {
+          "time_sec": 8.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.7,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "ALONE = EASY",
+          "target": "D6",
+          "text_es": "SOLO = FÁCIL"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · ALONE",
+          "target": "screen",
+          "text_es": "A · SOLO"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "He tries to beat him alone. The defender just waits, and wins it.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.84,
+          "text": "He tries to beat him alone."
+        },
+        {
+          "start_sec": 9.84,
+          "end_sec": 13.35,
+          "text": "The defender just waits, and wins it."
+        }
+      ],
+      "voiceover_es": "Intenta superarlo solo. El defensor solo espera, y se la roba.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.61,
+          "text": "Intenta superarlo solo."
+        },
+        {
+          "start_sec": 9.61,
+          "end_sec": 13.35,
+          "text": "El defensor solo espera, y se la roba."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.3,
+          "desc": "poke tackle"
+        },
+        {
+          "time_sec": 8.7,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A8": {
+            "x": 60,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 60.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 66,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "D6",
+        "ball_position": {
+          "x": 68,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Draw, pass, run",
+      "start_sec": 15.5,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 60,
+            "y": 50
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 68,
+            "y": 50
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 60.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "dribble_at",
+          "actor_id": "A8",
+          "from": {
+            "x": 60,
+            "y": 50
+          },
+          "to": {
+            "x": 64.5,
+            "y": 51
+          },
+          "duration_sec": 0.8,
+          "notes": "Draws D6."
+        },
+        {
+          "time_sec": 15.7,
+          "type": "step_to_ball",
+          "actor_id": "D6",
+          "from": {
+            "x": 68,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 51
+          },
+          "duration_sec": 0.6,
+          "notes": "D6 commits."
+        },
+        {
+          "time_sec": 16.3,
+          "type": "pass_ground",
+          "actor_id": "A8",
+          "target_id": "A9",
+          "from": {
+            "x": 64.5,
+            "y": 51
+          },
+          "to": {
+            "x": 70,
+            "y": 60
+          },
+          "duration_sec": 0.4,
+          "notes": "Pass into A9's feet."
+        },
+        {
+          "time_sec": 16.4,
+          "type": "run_past",
+          "actor_id": "A8",
+          "from": {
+            "x": 64.5,
+            "y": 51
+          },
+          "to": {
+            "x": 76,
+            "y": 52
+          },
+          "duration_sec": 1.6,
+          "notes": "Sprints past D6's shoulder."
+        },
+        {
+          "time_sec": 16.8,
+          "type": "wall_pass_return",
+          "actor_id": "A9",
+          "target_id": "A8",
+          "from": {
+            "x": 70,
+            "y": 60
+          },
+          "to": {
+            "x": 71.69,
+            "y": 51.62
+          },
+          "duration_sec": 0.6,
+          "notes": "First-time return into A8's path."
+        },
+        {
+          "time_sec": 17.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.9,
+          "notes": "Freeze as A8 collects behind D6."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.3,
+          "end_sec": 16.7,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A8->A9",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.4,
+          "end_sec": 23.5,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "A8 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.8,
+          "end_sec": 17.4,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A9->A8",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.6,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "OUT OF THE GAME",
+          "target": "D6",
+          "text_es": "FUERA DE LA JUGADA"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · ONE-TWO",
+          "target": "screen",
+          "text_es": "B · PARED"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "Now he draws the defender, plays it into his teammate, and runs past. One touch back, and the defender is out of the game.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.37,
+          "text": "Now he draws the defender,"
+        },
+        {
+          "start_sec": 17.37,
+          "end_sec": 19.95,
+          "text": "plays it into his teammate, and runs past."
+        },
+        {
+          "start_sec": 19.95,
+          "end_sec": 21.08,
+          "text": "One touch back,"
+        },
+        {
+          "start_sec": 21.08,
+          "end_sec": 23.35,
+          "text": "and the defender is out of the game."
+        }
+      ],
+      "voiceover_es": "Ahora atrae al defensor, se la da al compañero y lo pasa corriendo. Devolución de primera, y el defensor queda fuera.",
+      "caption_cues_es": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.83,
+          "text": "Ahora atrae al defensor, se la da"
+        },
+        {
+          "start_sec": 17.83,
+          "end_sec": 20.01,
+          "text": "al compañero y lo pasa corriendo."
+        },
+        {
+          "start_sec": 20.01,
+          "end_sec": 21.57,
+          "text": "Devolución de primera,"
+        },
+        {
+          "start_sec": 21.57,
+          "end_sec": 23.35,
+          "text": "y el defensor queda fuera."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.3,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 16.8,
+          "desc": "one-touch pass"
+        },
+        {
+          "time_sec": 17.6,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: ball or runner",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 65.22,
+            "y": 51.06
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 66,
+            "y": 51
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 67.25,
+          "y": 55.5,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.5
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 5.5,
+          "notes": "Two arrows from D6: to the ball (A9) and to the runner (A8)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "split_arrows_orange",
+          "text_en": "BALL OR RUNNER?",
+          "target": "D6",
+          "text_es": "¿BALÓN O CORREDOR?"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "The defender can follow the ball or the runner. Not both.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.91,
+          "text": "The defender can follow"
+        },
+        {
+          "start_sec": 25.91,
+          "end_sec": 28.17,
+          "text": "the ball or the runner."
+        },
+        {
+          "start_sec": 28.17,
+          "end_sec": 29.35,
+          "text": "Not both."
+        }
+      ],
+      "voiceover_es": "El defensor puede seguir el balón o al que corre. No las dos cosas.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.71,
+          "text": "El defensor puede seguir"
+        },
+        {
+          "start_sec": 25.71,
+          "end_sec": 27.77,
+          "text": "el balón o al que corre."
+        },
+        {
+          "start_sec": 27.77,
+          "end_sec": 29.35,
+          "text": "No las dos cosas."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above A8, ~20 m behind target, 18 m high, looking toward +x; frame x 54-90",
+        "target": {
+          "x": 68,
+          "y": 52
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 76,
+            "y": 52
+          },
+          "A9": {
+            "x": 70,
+            "y": 60
+          },
+          "A10": {
+            "x": 66,
+            "y": 34
+          },
+          "D6": {
+            "x": 66,
+            "y": 51
+          },
+          "D8": {
+            "x": 74,
+            "y": 64
+          },
+          "D4": {
+            "x": 82,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 58
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 76,
+          "y": 52,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "THE WALL PASS",
+          "target": "screen",
+          "text_es": "LA PARED"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Draw the defender first",
+          "target": "screen",
+          "text_es": "Primero atrae al defensor"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Pass, then run past him",
+          "target": "screen",
+          "text_es": "Pasa y pásalo corriendo"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Who's your go-to wall pass partner?",
+          "target": "screen",
+          "text_es": "¿Con quién tiras más paredes?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · WALL PASS",
+          "target": "screen",
+          "text_es": "PITCH IQ · LA PARED"
+        }
+      ],
+      "voiceover_en": "Draw him, pass, run past. Who's your wall pass partner?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.86,
+          "text": "Draw him, pass, run past."
+        },
+        {
+          "start_sec": 31.86,
+          "end_sec": 34.35,
+          "text": "Who's your wall pass partner?"
+        }
+      ],
+      "voiceover_es": "Atráelo, pasa y pásalo. ¿Con quién tiras paredes?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.92,
+          "text": "Atráelo, pasa y pásalo."
+        },
+        {
+          "start_sec": 31.92,
+          "end_sec": 34.35,
+          "text": "¿Con quién tiras paredes?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 79,
+        "es": 76
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: pass to A9 only after D6 commits (steps toward A8)",
+    "A9 returns first time",
+    "A8 onside (behind D4/D5)",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A8",
+    "ball_position": {
+      "x": 60.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

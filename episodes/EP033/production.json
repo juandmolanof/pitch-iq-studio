@@ -1,0 +1,1282 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP033",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Cover Your Teammate: The Second Defender",
+  "title_es": "Cubre a tu compañero: el segundo defensor",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Their attacking midfielder (ON THE BALL)",
+      "role_es": "Su mediapunta (CON BALÓN)",
+      "initial_position": {
+        "x": 62,
+        "y": 50
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Their striker",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 82,
+        "y": 62
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Their midfielder",
+      "role_es": "Su volante",
+      "initial_position": {
+        "x": 58,
+        "y": 70
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Our midfielder (THE PRESSER)",
+      "role_es": "Nuestro volante (EL QUE PRESIONA)",
+      "initial_position": {
+        "x": 66,
+        "y": 50
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Our midfielder (YOU: THE COVER)",
+      "role_es": "Nuestro volante (TÚ: LA COBERTURA)",
+      "initial_position": {
+        "x": 66,
+        "y": 60
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 84,
+        "y": 50
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 84,
+        "y": 64
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A10",
+    "position": {
+      "x": 62.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: two beaten",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 50
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D8",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "YOU",
+          "target": "D8",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "HOW?",
+          "target": "screen",
+          "text_es": "¿CÓMO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "One dribble beats two defenders. How is that possible?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.02,
+          "text": "One dribble beats two defenders."
+        },
+        {
+          "start_sec": 2.02,
+          "end_sec": 3.35,
+          "text": "How is that possible?"
+        }
+      ],
+      "voiceover_es": "Un regate supera a dos defensores. ¿Cómo es posible?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.18,
+          "text": "Un regate supera a dos defensores."
+        },
+        {
+          "start_sec": 2.18,
+          "end_sec": 3.35,
+          "text": "¿Cómo es posible?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: presser and cover",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 50
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D8",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "PRESSER",
+          "target": "D6",
+          "text_es": "PRESIONA"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "YOU",
+          "target": "D8",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "Your teammate presses the ball. Where do you stand?",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.86,
+          "text": "Your teammate presses the ball."
+        },
+        {
+          "start_sec": 5.86,
+          "end_sec": 7.35,
+          "text": "Where do you stand?"
+        }
+      ],
+      "voiceover_es": "Tu compañero presiona el balón. ¿Dónde te pones tú?",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.86,
+          "text": "Tu compañero presiona el balón."
+        },
+        {
+          "start_sec": 5.86,
+          "end_sec": 7.35,
+          "text": "¿Dónde te pones tú?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Level",
+      "start_sec": 7.5,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 50
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "press",
+          "actor_id": "D6",
+          "from": {
+            "x": 66,
+            "y": 50
+          },
+          "to": {
+            "x": 64,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "beat_presser",
+          "actor_id": "A10",
+          "from": {
+            "x": 62,
+            "y": 50
+          },
+          "to": {
+            "x": 73,
+            "y": 45
+          },
+          "duration_sec": 1.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.3,
+          "type": "turn",
+          "actor_id": "D6",
+          "from": {
+            "x": 64,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 47
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.3,
+          "notes": "A10 past both, open space ahead."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "level_line_red",
+          "text_en": "LEVEL",
+          "target": "D6-D8",
+          "text_es": "EN LÍNEA"
+        },
+        {
+          "start_sec": 9.7,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "BOTH BEATEN",
+          "target": "D8",
+          "text_es": "LOS DOS SUPERADOS"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · LEVEL",
+          "target": "screen",
+          "text_es": "A · EN LÍNEA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "You stand level with him. One dribble past him, and you're both beaten.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.86,
+          "text": "You stand level with him."
+        },
+        {
+          "start_sec": 9.86,
+          "end_sec": 11.78,
+          "text": "One dribble past him,"
+        },
+        {
+          "start_sec": 11.78,
+          "end_sec": 13.85,
+          "text": "and you're both beaten."
+        }
+      ],
+      "voiceover_es": "Te pones en línea con él. Un regate y quedan los dos superados.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.25,
+          "text": "Te pones en línea con él."
+        },
+        {
+          "start_sec": 10.25,
+          "end_sec": 13.85,
+          "text": "Un regate y quedan los dos superados."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.1,
+          "desc": "touch"
+        },
+        {
+          "time_sec": 9.7,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 50
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 73,
+            "y": 45
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 47
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 73,
+          "y": 45,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Behind, at an angle",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 50
+          },
+          "D8": {
+            "x": 66,
+            "y": 60
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "cover_angle",
+          "actor_id": "D8",
+          "from": {
+            "x": 66,
+            "y": 60
+          },
+          "to": {
+            "x": 72,
+            "y": 55
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "press",
+          "actor_id": "D6",
+          "from": {
+            "x": 66,
+            "y": 50
+          },
+          "to": {
+            "x": 64,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.0,
+          "type": "beat_presser",
+          "actor_id": "A10",
+          "from": {
+            "x": 62,
+            "y": 50
+          },
+          "to": {
+            "x": 70,
+            "y": 47
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.2,
+          "type": "turn",
+          "actor_id": "D6",
+          "from": {
+            "x": 64,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 47
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "engage",
+          "actor_id": "D8",
+          "from": {
+            "x": 72,
+            "y": 55
+          },
+          "to": {
+            "x": 73,
+            "y": 48
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "D8 engages A10, no foul."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "cover_angle_green",
+          "text_en": "COVER",
+          "target": "D6-D8",
+          "text_es": "COBERTURA"
+        },
+        {
+          "start_sec": 18.3,
+          "end_sec": 24.0,
+          "type": "label_chip_green_check",
+          "text_en": "ALREADY THERE",
+          "target": "D8",
+          "text_es": "YA ESTÁS AHÍ"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · COVER",
+          "target": "screen",
+          "text_es": "B · COBERTURA"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "Now you drop behind him, at an angle. He gets beaten, but you're already there.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 19.83,
+          "text": "Now you drop behind him, at an angle."
+        },
+        {
+          "start_sec": 19.83,
+          "end_sec": 23.85,
+          "text": "He gets beaten, but you're already there."
+        }
+      ],
+      "voiceover_es": "Ahora te pones detrás de él, en ángulo. Lo superan, pero tú ya estás ahí.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 20.27,
+          "text": "Ahora te pones detrás de él, en ángulo."
+        },
+        {
+          "start_sec": 20.27,
+          "end_sec": 23.85,
+          "text": "Lo superan, pero tú ya estás ahí."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.0,
+          "desc": "touch"
+        },
+        {
+          "time_sec": 18.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: behind, at an angle",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 64,
+            "y": 50
+          },
+          "D8": {
+            "x": 72,
+            "y": 55
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.8,
+        "ghost_of_master_time_sec": 8.3,
+        "ghost_positions": {
+          "D8": {
+            "x": 66,
+            "y": 60
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "D8",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 30.0,
+          "type": "cover_angle_green",
+          "text_en": "BEHIND · ANGLE",
+          "target": "D6-D8",
+          "text_es": "DETRÁS · ÁNGULO"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE RULE",
+          "target": "screen",
+          "text_es": "LA REGLA"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "Behind, at an angle, never level. And with cover, your teammate can press harder.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 26.44,
+          "text": "Behind, at an angle, never level."
+        },
+        {
+          "start_sec": 26.44,
+          "end_sec": 27.67,
+          "text": "And with cover,"
+        },
+        {
+          "start_sec": 27.67,
+          "end_sec": 29.85,
+          "text": "your teammate can press harder."
+        }
+      ],
+      "voiceover_es": "Detrás, en ángulo, nunca en línea. Y con cobertura, tu compañero puede presionar más fuerte.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 26.26,
+          "text": "Detrás, en ángulo, nunca en línea."
+        },
+        {
+          "start_sec": 26.26,
+          "end_sec": 28.11,
+          "text": "Y con cobertura, tu compañero"
+        },
+        {
+          "start_sec": 28.11,
+          "end_sec": 29.85,
+          "text": "puede presionar más fuerte."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attacking team, ~22 m behind target, 20 m high, looking toward +x",
+        "target": {
+          "x": 70,
+          "y": 55
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 70,
+            "y": 47
+          },
+          "A9": {
+            "x": 82,
+            "y": 62
+          },
+          "A8": {
+            "x": 58,
+            "y": 70
+          },
+          "D6": {
+            "x": 66,
+            "y": 47
+          },
+          "D8": {
+            "x": 73,
+            "y": 48
+          },
+          "D4": {
+            "x": 84,
+            "y": 50
+          },
+          "D5": {
+            "x": 84,
+            "y": 64
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 70,
+          "y": 47,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.1,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "THE SECOND DEFENDER",
+          "target": "screen",
+          "text_es": "EL SEGUNDO DEFENSOR"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Behind your teammate",
+          "target": "screen",
+          "text_es": "Detrás de tu compañero"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "At an angle, never level",
+          "target": "screen",
+          "text_es": "En ángulo, nunca en línea"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Do you stand level or behind your teammate?",
+          "target": "screen",
+          "text_es": "¿Te pones en línea o detrás de tu compañero?"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COVER",
+          "target": "screen",
+          "text_es": "PITCH IQ · COBERTURA"
+        }
+      ],
+      "voiceover_en": "Behind, at an angle, never level. Where do you stand?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 33.01,
+          "text": "Behind, at an angle, never level."
+        },
+        {
+          "start_sec": 33.01,
+          "end_sec": 34.85,
+          "text": "Where do you stand?"
+        }
+      ],
+      "voiceover_es": "Detrás, en ángulo, nunca en línea. ¿Dónde te pones?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 33.18,
+          "text": "Detrás, en ángulo, nunca en línea."
+        },
+        {
+          "start_sec": 33.18,
+          "end_sec": 34.85,
+          "text": "¿Dónde te pones?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 72,
+        "es": 72
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: D8 level with D6",
+    "S5: D8 goal-side and behind D6",
+    "No foul shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A10",
+    "ball_position": {
+      "x": 62.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

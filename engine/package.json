@@ -1,0 +1,17 @@
+{
+  "name": "pitch-iq-studio-engine",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Modular multi-sport 3D tactical video production engine for PITCH IQ Studio (v3 three-channel contract).",
+  "scripts": {
+    "audio": "node scripts/generate-audio.mjs",
+    "render": "node scripts/render-episode.mjs",
+    "produce": "node scripts/produce-week.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.0.4",
+    "playwright-core": "^1.50.0",
+    "three": "^0.172.0"
+  }
+}

@@ -1,2 +1,74 @@
-# Animation engine — not implemented yet
-Antigravity owns this folder. Inspect original reference, establish stack based on available hardware, build a small reproducible prototype for EP001, document setup, dependencies, render commands, tests and asset licenses. Keep code reusable and language-neutral; add localization and audio as separate tracks. Do not claim a finished engine or production until actually tested.
+# PITCH IQ Studio — Modular Multi-Sport 3D Engine (v3)
+
+Data-driven, deterministic 3D tactical animation & video production engine built with **Three.js + Headless Chromium (Playwright) + FFmpeg**, natively compliant with `config/production.schema.v3.json`, `config/channels.v3.json`, and `config/render-manifest.schema.v3.json`.
+
+Produces **9 weekly exports** across **3 independent channels** directly from Claude's `episodes/EPxxx/production.json` contracts without rewriting scene code per episode:
+- **Football (`football-en`, `football-es`)**: shared visual master + localized `EN` and `ES` videos, SRTs, and thumbnails.
+- **Multisport (`multisport-en`)**: `EN`-only videos, SRTs, and thumbnails with independent channel branding (`SPORT IQ`).
+
+---
+
+## Architecture
+
+```text
+engine/
+  package.json
+  README.md
+  src/
+    index.html                         # Fixed 1080x1920 film viewport, channel HUD, F1 timing panel, thumbnail mode
+    engine-core.js                     # Shared deterministic Three.js core (ACESFilmic, sRGB, 3-point lighting, window.renderFrame)
+    core/
+      math.js                          # Clamping, easings, seeded PRNG, coordinate parsing
+      timeline-compiler.js             # Universal v3 compiler: scene initial_state, events, ball physics, rewind, head-scan, F1 loop
+      tactical-overlays-3d.js          # Dashed/solid arrows, pulsing ground zones, 60° vision cone sweep, LOS bar
+      actors.js                        # Multi-sport 3D athletes (football, basketball, gridiron helmets/pads) + 3D open-wheel F1 cars
+      ball.js                          # Sport-specific equipment (football, basketball w/ dribble, prolate gridiron ball, none for F1)
+      hud.js                           # Channel-configurable branding, 3D-tracked chips, rule cards, F1 timing tower, safe-zone captions
+    sports/
+      registry.js                      # Sport adapter router (9 sports registered)
+      football.js                      # 105×68m mowed grass pitch, goals + net physics, stadium stands, trees, skyline
+      basketball.js                    # NBA hardwood half-court, paint, 3-pt arc, 3D backboard/rim/net, indoor arena stands
+      american-football.js             # 50-yd NFL turf window, 5-yd stripes, hashes, yard numbers, LOS, All-22 End-Zone camera
+      formula-1.js                     # Top-55% 3D schematic asphalt circuit + kerbs + pit lane/box + bottom-45% timing panel
+      scaffolds.js                     # Pluggable adapter scaffolds: tennis, ice_hockey, baseball, rugby, volleyball
+  scripts/
+    generate-audio.mjs                 # Locale-aware voice synthesis + original procedural sport SFX + loudnorm (-16 LUFS) + .srt export
+    render-episode.mjs                 # Deterministic Chromium -> FFmpeg (strict TV-range yuv420p H.264 + 48kHz AAC) renderer
+    produce-week.mjs                   # Batch orchestrator + ffprobe/SHA-256 verification + manifest & qa_report generator
+```
+
+---
+
+## Setup & Commands
+
+```bash
+cd engine
+npm install
+```
+
+### Produce a full week (e.g. W51: `EP002–EP006`)
+```bash
+# DRAFT previews (default until script is SCRIPT_APPROVED and commercial voice licenses are configured)
+node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --version v01
+
+# QA sheets + thumbnails + audio only (fast review pass before MP4 encoding)
+node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --version v01 --skip-mp4
+
+# Final release (ONLY after Juan approves scripts via pipeline.py approve and commercial voices are active)
+node engine/scripts/produce-week.mjs --eps EP002 --version v01 --final
+```
+
+### Single-episode granular commands
+```bash
+node engine/scripts/generate-audio.mjs --ep EP004 --version v01
+node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01 --qa
+node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01 --thumb
+node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01
+```
+
+---
+
+## Verification & Governance Rules
+- Always run `python3 scripts/pipeline.py validate` and `python3 -m unittest discover -s tests` before pushing.
+- Never write `manifest.json` without `--final` + Juan's `approvals.json` + commercial voice licensing; draft runs emit `manifest_DRAFT.json` and `_DRAFT` media files.
+- Never commit binary `.mp4` or intermediate audio files (protected by `.gitignore`); commit code, `qa_report.md`, `*.srt`, and docs via Pull Requests.

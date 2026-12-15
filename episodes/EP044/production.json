@@ -1,0 +1,1262 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP044",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Get Out of His Shadow: Support Angles",
+  "title_es": "Sal de su sombra: ángulos de apoyo",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder (ON THE BALL)",
+      "role_es": "Volante de contención (CON BALÓN)",
+      "initial_position": {
+        "x": 40,
+        "y": 50
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Central midfielder (THE SUPPORT)",
+      "role_es": "Interior (EL APOYO)",
+      "initial_position": {
+        "x": 55,
+        "y": 50
+      }
+    },
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 30,
+        "y": 36
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder",
+      "role_es": "Mediapunta",
+      "initial_position": {
+        "x": 66,
+        "y": 40
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Pressing forward",
+      "role_es": "Delantero que presiona",
+      "initial_position": {
+        "x": 46,
+        "y": 50
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 60,
+        "y": 64
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 62,
+        "y": 42
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A6",
+    "position": {
+      "x": 40.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: open but no ball",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 46,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 40.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A8",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "OPEN?",
+          "target": "A8",
+          "text_es": "¿SOLO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "He's open. So why can't he get the ball?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.15,
+          "text": "He's open."
+        },
+        {
+          "start_sec": 1.15,
+          "end_sec": 3.35,
+          "text": "So why can't he get the ball?"
+        }
+      ],
+      "voiceover_es": "Está solo. ¿Por qué no le llega el balón?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.13,
+          "text": "Está solo."
+        },
+        {
+          "start_sec": 1.13,
+          "end_sec": 3.35,
+          "text": "¿Por qué no le llega el balón?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the shadow",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 46,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D9",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "cover_shadow_cone",
+          "text_en": "SHADOW",
+          "target": "D9 -> +x",
+          "text_es": "SOMBRA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "He's standing right behind the defender. In his shadow.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 6.23,
+          "text": "He's standing right behind the defender."
+        },
+        {
+          "start_sec": 6.23,
+          "end_sec": 7.35,
+          "text": "In his shadow."
+        }
+      ],
+      "voiceover_es": "Está justo detrás del defensor. En su sombra.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 6.09,
+          "text": "Está justo detrás del defensor."
+        },
+        {
+          "start_sec": 6.09,
+          "end_sec": 7.35,
+          "text": "En su sombra."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · In the shadow",
+      "start_sec": 7.5,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 46,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "press",
+          "actor_id": "D9",
+          "from": {
+            "x": 46,
+            "y": 50
+          },
+          "to": {
+            "x": 44,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "pass_ground",
+          "actor_id": "A6",
+          "target_id": "D9",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 44,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": "Blocked by D9."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.5,
+          "notes": "Interception."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "cover_shadow_cone",
+          "text_en": "",
+          "target": "D9 -> +x",
+          "text_es": ""
+        },
+        {
+          "start_sec": 8.5,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "BLOCKED",
+          "target": "D9",
+          "text_es": "TAPADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · SHADOW",
+          "target": "screen",
+          "text_es": "A · SOMBRA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "He asks for it from there. The defender's body is in the way, and the pass is cut out.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.6,
+          "text": "He asks for it from there."
+        },
+        {
+          "start_sec": 9.6,
+          "end_sec": 12.03,
+          "text": "The defender's body is in the way,"
+        },
+        {
+          "start_sec": 12.03,
+          "end_sec": 13.85,
+          "text": "and the pass is cut out."
+        }
+      ],
+      "voiceover_es": "La pide desde ahí. El cuerpo del defensor tapa el pase, y se lo cortan.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.36,
+          "text": "La pide desde ahí."
+        },
+        {
+          "start_sec": 9.36,
+          "end_sec": 11.71,
+          "text": "El cuerpo del defensor tapa"
+        },
+        {
+          "start_sec": 11.71,
+          "end_sec": 13.85,
+          "text": "el pase, y se lo cortan."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.1,
+          "desc": "pass + block thud"
+        },
+        {
+          "time_sec": 8.5,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 46,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 40.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 44,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "D9",
+        "ball_position": {
+          "x": 44,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Two steps out",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 55,
+            "y": 50
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 46,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 40.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "step_out_of_shadow",
+          "actor_id": "A8",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 54,
+            "y": 60
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "press",
+          "actor_id": "D9",
+          "from": {
+            "x": 46,
+            "y": 50
+          },
+          "to": {
+            "x": 44,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.0,
+          "type": "pass_ground",
+          "actor_id": "A6",
+          "target_id": "A8",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 54,
+            "y": 60
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "A8 receives facing forward."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "cover_shadow_cone",
+          "text_en": "",
+          "target": "D9 -> +x",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 17.7,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A6->A8",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 23.5,
+          "type": "triangle_lines_green",
+          "text_en": "TRIANGLE",
+          "target": "A4-A6-A8",
+          "text_es": "TRIÁNGULO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · STEP OUT",
+          "target": "screen",
+          "text_es": "B · SAL"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "Now he takes two steps sideways. Out of the shadow, a clear lane, and a triangle with the passer.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.57,
+          "text": "Now he takes two steps sideways."
+        },
+        {
+          "start_sec": 18.57,
+          "end_sec": 20.99,
+          "text": "Out of the shadow, a clear lane,"
+        },
+        {
+          "start_sec": 20.99,
+          "end_sec": 23.35,
+          "text": "and a triangle with the passer."
+        }
+      ],
+      "voiceover_es": "Ahora da dos pasos al costado. Fuera de la sombra, línea limpia, y un triángulo con el que la tiene.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.38,
+          "text": "Ahora da dos pasos al costado."
+        },
+        {
+          "start_sec": 18.38,
+          "end_sec": 20.8,
+          "text": "Fuera de la sombra, línea limpia,"
+        },
+        {
+          "start_sec": 20.8,
+          "end_sec": 23.35,
+          "text": "y un triángulo con el que la tiene."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.0,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 17.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: free isn't enough",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 54,
+            "y": 60
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 44,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 40.0,
+          "y": 50.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.0,
+        "ghost_of_master_time_sec": 8.1,
+        "ghost_positions": {
+          "A8": {
+            "x": 55,
+            "y": 50
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "A8",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "cover_shadow_cone",
+          "text_en": "SHADOW",
+          "target": "D9 -> +x",
+          "text_es": "SOMBRA"
+        },
+        {
+          "start_sec": 24.7,
+          "end_sec": 29.5,
+          "type": "lane_green",
+          "text_en": "CLEAR LANE",
+          "target": "A6->A8",
+          "text_es": "LÍNEA LIMPIA"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "Free isn't enough. If you're in his shadow, the ball can't reach you.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.26,
+          "text": "Free isn't enough."
+        },
+        {
+          "start_sec": 25.26,
+          "end_sec": 27.27,
+          "text": "If you're in his shadow,"
+        },
+        {
+          "start_sec": 27.27,
+          "end_sec": 29.35,
+          "text": "the ball can't reach you."
+        }
+      ],
+      "voiceover_es": "Estar solo no basta. Si estás en su sombra, el balón no te llega.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.48,
+          "text": "Estar solo no basta."
+        },
+        {
+          "start_sec": 25.48,
+          "end_sec": 27.45,
+          "text": "Si estás en su sombra,"
+        },
+        {
+          "start_sec": 27.45,
+          "end_sec": 29.35,
+          "text": "el balón no te llega."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the team in possession, ~22 m behind target, 22 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A6": {
+            "x": 40,
+            "y": 50
+          },
+          "A8": {
+            "x": 54,
+            "y": 60
+          },
+          "A4": {
+            "x": 30,
+            "y": 36
+          },
+          "A10": {
+            "x": 66,
+            "y": 40
+          },
+          "D9": {
+            "x": 44,
+            "y": 50
+          },
+          "D8": {
+            "x": 60,
+            "y": 64
+          },
+          "D6": {
+            "x": 62,
+            "y": 42
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 54,
+          "y": 60,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "ÁNGULOS DE APOYO"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Not behind the defender",
+          "target": "screen",
+          "text_es": "No detrás del defensor"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Two steps out: a triangle",
+          "target": "screen",
+          "text_es": "Dos pasos al costado: triángulo"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Do you check your angle before asking for it?",
+          "target": "screen",
+          "text_es": "¿Miras tu ángulo antes de pedirla?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SUPPORT ANGLES",
+          "target": "screen",
+          "text_es": "PITCH IQ · APOYOS"
+        }
+      ],
+      "voiceover_en": "Step out of his shadow. Do you check your angle first?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.75,
+          "text": "Step out of his shadow."
+        },
+        {
+          "start_sec": 31.75,
+          "end_sec": 34.35,
+          "text": "Do you check your angle first?"
+        }
+      ],
+      "voiceover_es": "Sal de su sombra. ¿Miras tu ángulo antes?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.73,
+          "text": "Sal de su sombra."
+        },
+        {
+          "start_sec": 31.73,
+          "end_sec": 34.35,
+          "text": "¿Miras tu ángulo antes?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 82,
+        "es": 76
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: A8 inside the shadow cone",
+    "S5: A8 clearly outside the cone",
+    "Triangle visible in S5",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A6",
+    "ball_position": {
+      "x": 40.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

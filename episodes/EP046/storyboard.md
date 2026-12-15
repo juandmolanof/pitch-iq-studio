@@ -1,0 +1,185 @@
+# EP046 — Box Out: Find Him Before the Ball · storyboard.md
+
+One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
+
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524
+
+```json
+{
+ "units": "normalized 0-100 over a HALF court",
+ "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+ "size_m": {
+  "x": 14.33,
+  "y": 15.24
+ },
+ "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+ "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+}
+```
+
+## Teams and actors (initial position)
+
+| ID | Team | ROLE EN | x | y |
+|---|---|---|---|---|
+| O1 | O | Shooter | 62 | 50 |
+| O4 | O | Forward (crashes the glass) | 77.5 | 31 |
+| O2 | O | Wing | 64 | 85 |
+| X1 | X | Guards O1 | 66 | 50 |
+| X4 | X | Guards O4 (YOU) | 80 | 34 |
+| X2 | X | Guards O2 | 68 | 80 |
+
+Teams: O = Offense (#2F6BFF); X = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O1", "ball_position": {"x": 62.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
+
+## S1 · Hook: loses the rebound · 00.00–03.50 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, slow push-in 5%.
+
+**Initial state (key actors):** ball holder O1; X4 (80,34); O4 (77.5,31); ball {'x': 62.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 00.20 | highlight | X4 | — | — | 3.3 |  |
+
+**Overlays:**
+- label_chip_question (X4, 00.60–03.50) → EN: **WHY?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** He's taller, he jumps higher. And loses the rebound.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s gym ambience; 3.2 s short riser 0.3 s
+
+## S2 · Setup: shot coming · 03.50–07.00 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, static.
+
+**Initial state (key actors):** ball holder O1; X4 (80,34); O4 (77.5,31); ball {'x': 62, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | O4 | — | — | 3.0 |  |
+
+**Overlays:**
+- label_chip_white (X4, 03.50–07.00) → EN: **YOU**
+- label_chip_orange_ring (O4, 04.10–07.00) → EN: **HIS MAN**
+- section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** The shot goes up. His man is right behind him.  
+
+**Transition:** cut.  **Audio/SFX:** —
+
+## S3 · A · Watches the ball · 07.00–13.50 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, static.
+
+**Initial state (key actors):** ball holder O1; X4 (80,34); O4 (77.5,31); ball {'x': 62, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 07.40 | jump_shot | O1 | — | (62,50) → (88.8,50) | 0.9 |  |
+| 07.60 | watch_ball | X4 | — | (80,34) → (84,40) | 0.6 |  |
+| 07.60 | crash_glass | O4 | — | (77.5,31) → (86,44) | 0.8 |  |
+| 08.30 | rim_miss | None | O4 | (88.8,50) → (86,44) | 0.5 |  |
+| 08.90 | freeze_frame | None | — | — | 4.6 | O4 has the rebound. |
+
+**Overlays:**
+- shot_arc_white (O1->rim, 07.40–08.30)
+- red_x_icon_and_ring (O4, 08.90–13.50) → EN: **THEIR BALL**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · WATCHES**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** He turns to watch the ball. His man runs right past him and takes the rebound.  
+
+**Transition:** rewind_effect.  **Audio/SFX:** 7.4 s shot release; 8.3 s rim clang; 8.9 s freeze click + short negative tone
+
+## S4 · Reset: same start · 13.50–15.50 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, ease back to the setup framing.
+
+**Initial state (key actors):** ball holder O4; X4 (84,40); O4 (86,44); ball {'x': 86, 'y': 44, 'z_m': 1.0}
+
+**Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+
+**Overlays:**
+- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** Same start.  
+
+**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
+
+## S5 · B · Find, hit, hold · 15.50–23.00 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, static.
+
+**Initial state (key actors):** ball holder O1; X4 (80,34); O4 (77.5,31); ball {'x': 62.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 15.90 | jump_shot | O1 | — | (62,50) → (88.8,50) | 0.9 |  |
+| 16.00 | find_man | X4 | — | (80,34) → (79,32.5) | 0.3 |  |
+| 16.30 | held_out | O4 | — | (77.5,31) → (77,31) | 0.4 |  |
+| 16.30 | box_out_contact | X4 | — | — | 0.8 | Legal back contact. |
+| 16.80 | rim_miss | None | X4 | (88.8,50) → (83,40) | 0.7 |  |
+| 17.10 | go_get_it | X4 | — | (79,32.5) → (83,40) | 0.4 |  |
+| 17.60 | freeze_frame | None | — | — | 5.4 | X4 secures the rebound. |
+
+**Overlays:**
+- shot_arc_white (O1->rim, 15.90–16.80)
+- contact_icon (X4-O4, 16.30–17.10) → EN: **HOLD**
+- label_chip_green_check (X4, 17.60–23.00) → EN: **OUR BALL**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · BOX OUT**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** Now he finds his man first, puts his back into him and holds him out. Then he goes and gets it.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.9 s shot release; 16.3 s body contact thud; 16.8 s rim clang; 17.6 s freeze click
+
+## S6 · Why: the man before the ball · 23.00–29.00 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder None; X4 (79,32.5); O4 (77,31); ball {'x': 85.82, 'y': 50.0, 'z_m': 0.11}. Freeze of master time 16.7 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | X4 | — | — | 5.5 |  |
+
+**Overlays:**
+- three_step_panel (screen, 23.20–29.00) → EN: **FIND · HIT · HOLD**
+- section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** Height doesn't matter if he gets there first. Find, hit, hold, then the ball.  
+
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.00–34.00 s
+
+**Camera:** overhead_tilted, target (80,40), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder X4; X4 (83,40); O4 (77,31); ball {'x': 83, 'y': 40, 'z_m': 1.0}. Freeze of master time 23.0 s.
+
+**Overlays:**
+- title_card (screen, 29.10–34.00) → EN: **BOX OUT**
+- rule_line_1 (screen, 29.50–34.00) → EN: **Find your man first**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Hold him, then go get it**
+- cta_chip (screen, 31.80–34.00) → EN: **Do you find your man or chase the ball?**
+- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · BOX OUT**
+
+**VO EN:** Find, hit, hold, then the ball. Your man or the ball?  
+
+**Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
+
+## Risks per scene
+
+- **S4:** Must end in the exact S2 state.

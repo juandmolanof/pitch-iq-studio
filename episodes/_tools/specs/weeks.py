@@ -53,3 +53,10 @@ WEEKS["2027-W04"] = dict(start="2027-01-25", episodes=["EP037", "EP038", "EP039"
            {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: Box Out", "note": "Reserve; scheduled for 2027-W05. No ID."}],
   experiment="One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), number-free strategy bars (EP041), kicking as attack (EP042).",
   blockers=COMMON_BLOCKERS)
+
+WEEKS["2027-W05"] = dict(start="2027-02-01", episodes=["EP043", "EP044", "EP045", "EP046", "EP047", "EP048"],
+  summary="Fútbol: abrir la carrera en el contraataque, salir de la sombra del defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, defender por dentro en F1 y la cobertura del atacante en vóley.",
+  backups=[{"channel_id": "football", "title_en": "Low Block: Shift as One", "title_es": "Bloque bajo: muévanse juntos", "note": "Reserve; scheduled for 2027-W06. No ID."},
+           {"channel_id": "multisport-en", "sport": "tennis", "title_en": "Tennis: Serve +1", "note": "Reserve; scheduled for 2027-W06. No ID."}],
+  experiment="One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), rule quote on screen (EP047), team-chat shareable lesson (EP048).",
+  blockers=COMMON_BLOCKERS)

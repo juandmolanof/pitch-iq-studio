@@ -1,0 +1,931 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP047",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "F1: Why Defenders Cover the Inside",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "formula_1",
+  "visual_format": "comparison A/B",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)",
+  "teams": [
+    {
+      "id": "TA",
+      "name_en": "Car A team (generic)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "TB",
+      "name_en": "Car B team (generic)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "CA",
+      "team": "TA",
+      "role_en": "Car A: defending (blue)",
+      "initial_position": {
+        "x": 40,
+        "y": 36
+      }
+    },
+    {
+      "id": "CB",
+      "team": "TB",
+      "role_en": "Car B: attacking (orange)",
+      "initial_position": {
+        "x": 30,
+        "y": 36
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: off the line",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 40,
+            "y": 36
+          },
+          "CB": {
+            "x": 30,
+            "y": 36
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "ON PURPOSE?",
+          "target": "CA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He leaves the racing line on purpose. Why?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 3.35,
+          "text": "He leaves the racing line on purpose. Why?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "minimal electronic pulse"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: right-hand corner",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 40,
+            "y": 36
+          },
+          "CB": {
+            "x": 30,
+            "y": 36
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "CB",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.9,
+          "end_sec": 7.0,
+          "type": "corner_inside_marker",
+          "text_en": "INSIDE",
+          "target": "(84,48)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A right-hand corner. The car behind is close.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.14,
+          "text": "A right-hand corner."
+        },
+        {
+          "start_sec": 5.14,
+          "end_sec": 6.85,
+          "text": "The car behind is close."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Racing line",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 40,
+            "y": 36
+          },
+          "CB": {
+            "x": 30,
+            "y": 36
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "racing_line",
+          "actor_id": "CA",
+          "from": {
+            "x": 40,
+            "y": 36
+          },
+          "to": {
+            "x": 72,
+            "y": 36
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "slipstream",
+          "actor_id": "CB",
+          "from": {
+            "x": 30,
+            "y": 36
+          },
+          "to": {
+            "x": 66,
+            "y": 36
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.2,
+          "type": "dive_inside",
+          "actor_id": "CB",
+          "from": {
+            "x": 66,
+            "y": 36
+          },
+          "to": {
+            "x": 76,
+            "y": 46
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.8,
+          "type": "turn_in",
+          "actor_id": "CA",
+          "from": {
+            "x": 72,
+            "y": 36
+          },
+          "to": {
+            "x": 84,
+            "y": 46
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.0,
+          "type": "apex_inside",
+          "actor_id": "CB",
+          "from": {
+            "x": 76,
+            "y": 46
+          },
+          "to": {
+            "x": 86,
+            "y": 56
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.3,
+          "notes": "CB ahead at the apex."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.2,
+          "end_sec": 14.0,
+          "type": "racing_line_red",
+          "text_en": "",
+          "target": "CB path"
+        },
+        {
+          "start_sec": 9.7,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "PASSED",
+          "target": "CA"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · RACING LINE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He stays on the racing line. The car behind dives up the inside under braking.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.57,
+          "text": "He stays on the racing line."
+        },
+        {
+          "start_sec": 9.57,
+          "end_sec": 11.64,
+          "text": "The car behind dives up"
+        },
+        {
+          "start_sec": 11.64,
+          "end_sec": 13.85,
+          "text": "the inside under braking."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.2,
+          "desc": "engine downshift"
+        },
+        {
+          "time_sec": 9.7,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "CA": {
+            "x": 40,
+            "y": 36
+          },
+          "CB": {
+            "x": 30,
+            "y": 36
+          }
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 84,
+            "y": 46
+          },
+          "CB": {
+            "x": 86,
+            "y": 56
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · One move inside",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 40,
+            "y": 36
+          },
+          "CB": {
+            "x": 30,
+            "y": 36
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.2,
+          "type": "one_move_to_inside",
+          "actor_id": "CA",
+          "from": {
+            "x": 40,
+            "y": 36
+          },
+          "to": {
+            "x": 60,
+            "y": 45
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "slipstream",
+          "actor_id": "CB",
+          "from": {
+            "x": 30,
+            "y": 36
+          },
+          "to": {
+            "x": 66,
+            "y": 36
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.2,
+          "type": "brake_on_inside",
+          "actor_id": "CA",
+          "from": {
+            "x": 60,
+            "y": 45
+          },
+          "to": {
+            "x": 80,
+            "y": 46
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.2,
+          "type": "go_outside",
+          "actor_id": "CB",
+          "from": {
+            "x": 66,
+            "y": 36
+          },
+          "to": {
+            "x": 80,
+            "y": 34
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.0,
+          "type": "apex",
+          "actor_id": "CA",
+          "from": {
+            "x": 80,
+            "y": 46
+          },
+          "to": {
+            "x": 86,
+            "y": 54
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.0,
+          "type": "long_way_round",
+          "actor_id": "CB",
+          "from": {
+            "x": 80,
+            "y": 34
+          },
+          "to": {
+            "x": 92,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "CA still ahead."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.2,
+          "end_sec": 17.2,
+          "type": "move_chip_white",
+          "text_en": "ONE MOVE",
+          "target": "CA"
+        },
+        {
+          "start_sec": 17.2,
+          "end_sec": 23.5,
+          "type": "racing_line_orange",
+          "text_en": "LONG WAY",
+          "target": "CB path"
+        },
+        {
+          "start_sec": 18.7,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "STILL AHEAD",
+          "target": "CA"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · COVER",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he makes one move to the inside before braking. The attacker has to go round the outside, and stays behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 17.79,
+          "text": "Now he makes one move to"
+        },
+        {
+          "start_sec": 17.79,
+          "end_sec": 19.54,
+          "text": "the inside before braking."
+        },
+        {
+          "start_sec": 19.54,
+          "end_sec": 21.39,
+          "text": "The attacker has to go round"
+        },
+        {
+          "start_sec": 21.39,
+          "end_sec": 23.35,
+          "text": "the outside, and stays behind."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.2,
+          "desc": "engine downshift"
+        },
+        {
+          "time_sec": 18.7,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the long way round",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 86,
+            "y": 54
+          },
+          "CB": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "freeze_of_master_time_sec": 18.6,
+        "ghost_of_master_time_sec": 9.6,
+        "ghost_positions": {
+          "CB": {
+            "x": 86,
+            "y": 56
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "racing_line_orange",
+          "text_en": "LONGER",
+          "target": "CB path"
+        },
+        {
+          "start_sec": 25.1,
+          "end_sec": 29.5,
+          "type": "source_chip_small",
+          "text_en": "F1 Driving Standards",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The outside is longer. He gives up some exit speed, but keeps the place. And only one move.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.07,
+          "text": "The outside is longer."
+        },
+        {
+          "start_sec": 25.07,
+          "end_sec": 26.8,
+          "text": "He gives up some exit speed,"
+        },
+        {
+          "start_sec": 26.8,
+          "end_sec": 28.12,
+          "text": "but keeps the place."
+        },
+        {
+          "start_sec": 28.12,
+          "end_sec": 29.35,
+          "text": "And only one move."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + music ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic of a straight into a right-hand corner",
+        "target": {
+          "x": 60,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 86,
+            "y": 54
+          },
+          "CB": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "DEFENDING",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "One move, before braking",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Make him go the long way",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Cover the inside or keep the racing line?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 DEFENDING",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Cover the inside with one move. Inside or racing line?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.33,
+          "text": "Cover the inside with one move."
+        },
+        {
+          "start_sec": 32.33,
+          "end_sec": 34.35,
+          "text": "Inside or racing line?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 82
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "F1 schematic adapter from EP006: track polyline, pit lane, two generic open-wheel cars (top-down)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "CA makes a single change of direction in S5",
+    "No numbers on screen",
+    "No real branding",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
+    "x": "0 = left edge of the map, 100 = right edge",
+    "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+  }
+}

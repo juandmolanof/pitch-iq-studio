@@ -1,0 +1,2329 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP002",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Overlap vs. Underlap",
+  "title_es": "Desdoblamiento exterior vs. interior",
+  "status": "SCRIPT_READY",
+  "version": "v02",
+  "sport": "football",
+  "visual_format": "comparison A/B",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29, y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A1",
+      "team": "A",
+      "role_en": "Goalkeeper",
+      "role_es": "Arquero",
+      "initial_position": {
+        "x": 8,
+        "y": 50
+      }
+    },
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 40,
+        "y": 38
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 40,
+        "y": 62
+      }
+    },
+    {
+      "id": "A3",
+      "team": "A",
+      "role_en": "Left-back",
+      "role_es": "Lateral izquierdo",
+      "initial_position": {
+        "x": 58,
+        "y": 14
+      }
+    },
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Right-back (THE RUNNER)",
+      "role_es": "Lateral derecho (EL QUE SE DESDOBLA)",
+      "initial_position": {
+        "x": 60,
+        "y": 88
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder",
+      "role_es": "Mediocampista de contención",
+      "initial_position": {
+        "x": 52,
+        "y": 50
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Right central midfielder",
+      "role_es": "Mediocampista interior derecho",
+      "initial_position": {
+        "x": 66,
+        "y": 66
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Left central midfielder",
+      "role_es": "Mediocampista interior izquierdo",
+      "initial_position": {
+        "x": 68,
+        "y": 38
+      }
+    },
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Left winger",
+      "role_es": "Extremo izquierdo",
+      "initial_position": {
+        "x": 78,
+        "y": 16
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker",
+      "role_es": "Delantero centro",
+      "initial_position": {
+        "x": 81.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Right winger (ON THE BALL)",
+      "role_es": "Extremo derecho (CON BALÓN)",
+      "initial_position": {
+        "x": 70,
+        "y": 84
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Goalkeeper",
+      "role_es": "Arquero",
+      "initial_position": {
+        "x": 98,
+        "y": 50
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Full-back (far side)",
+      "role_es": "Lateral (lado lejano)",
+      "initial_position": {
+        "x": 82,
+        "y": 26
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 83,
+        "y": 44
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Centre-back (near side)",
+      "role_es": "Central (lado cercano)",
+      "initial_position": {
+        "x": 82,
+        "y": 62
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Full-back marking A7 (THE KEY DEFENDER)",
+      "role_es": "Lateral que marca a A7 (EL DEFENSOR CLAVE)",
+      "initial_position": {
+        "x": 76,
+        "y": 85
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Central midfielder",
+      "role_es": "Mediocampista central",
+      "initial_position": {
+        "x": 68,
+        "y": 42
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Central midfielder",
+      "role_es": "Mediocampista central",
+      "initial_position": {
+        "x": 68,
+        "y": 58
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Winger tracking A2 (late)",
+      "role_es": "Extremo que sigue a A2 (tarde)",
+      "initial_position": {
+        "x": 60,
+        "y": 79
+      }
+    },
+    {
+      "id": "D11",
+      "team": "D",
+      "role_en": "Winger",
+      "role_es": "Extremo",
+      "initial_position": {
+        "x": 62,
+        "y": 24
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Forward",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 52,
+        "y": 40
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Forward",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 52,
+        "y": 58
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A7",
+    "position": {
+      "x": 70.6,
+      "y": 84.0,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: one runner, two possible runs",
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 60,
+            "y": 88
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 70,
+            "y": 84
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 62
+          },
+          "D3": {
+            "x": 76,
+            "y": 85
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 60,
+            "y": 79
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 70.6,
+          "y": 84.0,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.0,
+          "type": "idle",
+          "actor_id": "A7",
+          "duration_sec": 0.0,
+          "notes": "Freeze-like idle: A7 on the ball, D3 goal-side. A2 jogging on the spot."
+        },
+        {
+          "time_sec": 0.4,
+          "type": "highlight",
+          "actor_id": "A2",
+          "duration_sec": 2.6,
+          "notes": "Two ghost arrows from A2: OUTSIDE A7 (to 82,93) and INSIDE A7 (to 83,75). Both pulse."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.4,
+          "end_sec": 3.0,
+          "type": "ghost_arrow_dashed_white",
+          "text_en": "",
+          "text_es": "",
+          "target": "A2->(82,93)"
+        },
+        {
+          "start_sec": 0.4,
+          "end_sec": 3.0,
+          "type": "ghost_arrow_dashed_white",
+          "text_en": "",
+          "text_es": "",
+          "target": "A2->(83,75)"
+        },
+        {
+          "start_sec": 0.8,
+          "end_sec": 3.0,
+          "type": "label_chip_question",
+          "text_en": "OUTSIDE OR INSIDE?",
+          "text_es": "¿POR FUERA O POR DENTRO?",
+          "target": "A2"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "OVER OR UNDER?",
+          "text_es": "¿POR FUERA O POR DENTRO?",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Outside or inside? Which run changes his choice?",
+      "voiceover_es": "¿Por fuera o por dentro? ¿Cuál cambia su decisión?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 1.3,
+          "text": "Outside or inside?"
+        },
+        {
+          "start_sec": 1.3,
+          "end_sec": 2.9,
+          "text": "Which run changes his choice?"
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 1.4,
+          "text": "¿Por fuera o por dentro?"
+        },
+        {
+          "start_sec": 1.4,
+          "end_sec": 2.9,
+          "text": "¿Cuál cambia su decisión?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 2.7,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: winger on the ball, watch their full-back",
+      "start_sec": 3.0,
+      "end_sec": 6.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 60,
+            "y": 88
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 70,
+            "y": 84
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 62
+          },
+          "D3": {
+            "x": 76,
+            "y": 85
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 60,
+            "y": 79
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 70.6,
+          "y": 84.0,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.0,
+          "type": "idle",
+          "actor_id": "A7",
+          "duration_sec": 0.0,
+          "notes": "A7 shields, faces D3. Ball at A7's feet."
+        },
+        {
+          "time_sec": 3.2,
+          "type": "highlight",
+          "actor_id": "D3",
+          "duration_sec": 2.8,
+          "notes": "Orange ring under D3."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.0,
+          "end_sec": 6.0,
+          "type": "label_chip_white",
+          "text_en": "YOUR WINGER",
+          "text_es": "TU EXTREMO",
+          "target": "A7"
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 6.0,
+          "type": "label_chip_white",
+          "text_en": "YOUR FULL-BACK",
+          "text_es": "TU LATERAL",
+          "target": "A2"
+        },
+        {
+          "start_sec": 3.6,
+          "end_sec": 6.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "THEIR FULL-BACK",
+          "text_es": "SU LATERAL",
+          "target": "D3"
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 6.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "text_es": "EL PUNTO DE PARTIDA",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 6.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Your winger has the ball. Watch their full-back.",
+      "voiceover_es": "Balón para tu extremo. Mira a su lateral.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.1,
+          "end_sec": 4.4,
+          "text": "Your winger has the ball."
+        },
+        {
+          "start_sec": 4.4,
+          "end_sec": 5.9,
+          "text": "Watch their full-back."
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 3.1,
+          "end_sec": 4.5,
+          "text": "Balón para tu extremo."
+        },
+        {
+          "start_sec": 4.5,
+          "end_sec": 5.9,
+          "text": "Mira a su lateral."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Overlap: full-back drawn inside, run around",
+      "start_sec": 6.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "follow ball, 0.2 s lag; ease to frame box edge by 10.0 s"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 60,
+            "y": 88
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 70,
+            "y": 84
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 62
+          },
+          "D3": {
+            "x": 76,
+            "y": 85
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 60,
+            "y": 79
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 70.6,
+          "y": 84.0,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 6.2,
+          "type": "carry_inside",
+          "actor_id": "A7",
+          "from": {
+            "x": 70,
+            "y": 84
+          },
+          "to": {
+            "x": 75,
+            "y": 76
+          },
+          "duration_sec": 1.4,
+          "notes": "A7 dribbles diagonally inside. Ball at feet."
+        },
+        {
+          "time_sec": 6.3,
+          "type": "follow_inside",
+          "actor_id": "D3",
+          "from": {
+            "x": 76,
+            "y": 85
+          },
+          "to": {
+            "x": 79,
+            "y": 77
+          },
+          "duration_sec": 1.4,
+          "notes": "D3 follows A7 inside, shoulder to shoulder. This empties the touchline lane."
+        },
+        {
+          "time_sec": 6.0,
+          "type": "overlap_run",
+          "actor_id": "A2",
+          "from": {
+            "x": 60,
+            "y": 88
+          },
+          "to": {
+            "x": 82,
+            "y": 93
+          },
+          "duration_sec": 2.8,
+          "notes": "Curved run OUTSIDE A7 (via 70,92), starts as A7 shapes to cut inside. ~8.3 m/s. At the pass (7.8 s) A2 is at x~74.1, behind the ball (x=75) -> onside."
+        },
+        {
+          "time_sec": 6.4,
+          "type": "track_late",
+          "actor_id": "D7",
+          "from": {
+            "x": 60,
+            "y": 79
+          },
+          "to": {
+            "x": 70,
+            "y": 88
+          },
+          "duration_sec": 2.0,
+          "notes": "D7 tracks A2 but starts late; finishes ~5 m behind."
+        },
+        {
+          "time_sec": 6.5,
+          "type": "shift",
+          "actor_id": "D5",
+          "from": {
+            "x": 82,
+            "y": 62
+          },
+          "to": {
+            "x": 83,
+            "y": 68
+          },
+          "duration_sec": 1.5,
+          "notes": "D5 slides across but stays inside to protect the box."
+        },
+        {
+          "time_sec": 7.8,
+          "type": "through_pass",
+          "actor_id": "A7",
+          "target_id": "A2",
+          "from": {
+            "x": 75,
+            "y": 76
+          },
+          "to": {
+            "x": 82,
+            "y": 93
+          },
+          "duration_sec": 1.0,
+          "notes": "Pass into A2's path along the touchline lane. Arrives 8.8 s."
+        },
+        {
+          "time_sec": 8.8,
+          "type": "receive",
+          "actor_id": "A2",
+          "from": {
+            "x": 82,
+            "y": 93
+          },
+          "to": {
+            "x": 82,
+            "y": 93
+          },
+          "duration_sec": 0.0,
+          "notes": "A2 receives on the run. New ball holder: A2."
+        },
+        {
+          "time_sec": 8.9,
+          "type": "carry",
+          "actor_id": "A2",
+          "from": {
+            "x": 82,
+            "y": 93
+          },
+          "to": {
+            "x": 88,
+            "y": 90
+          },
+          "duration_sec": 1.2,
+          "notes": "A2 carries toward the byline."
+        },
+        {
+          "time_sec": 8.9,
+          "type": "recover",
+          "actor_id": "D3",
+          "from": {
+            "x": 79,
+            "y": 77
+          },
+          "to": {
+            "x": 85,
+            "y": 86
+          },
+          "duration_sec": 1.6,
+          "notes": "D3 turns and chases. Late."
+        },
+        {
+          "time_sec": 9.0,
+          "type": "near_post_run",
+          "actor_id": "A9",
+          "from": {
+            "x": 81.5,
+            "y": 50
+          },
+          "to": {
+            "x": 92,
+            "y": 55
+          },
+          "duration_sec": 2.0,
+          "notes": "A9 attacks the near post. At the cross (10.2 s) A9 x~87.8 is behind the ball (x=88) -> onside."
+        },
+        {
+          "time_sec": 9.0,
+          "type": "track",
+          "actor_id": "D4",
+          "from": {
+            "x": 83,
+            "y": 44
+          },
+          "to": {
+            "x": 92,
+            "y": 52
+          },
+          "duration_sec": 2.0,
+          "notes": "D4 tracks A9 goal-side."
+        },
+        {
+          "time_sec": 10.2,
+          "type": "cross_ground",
+          "actor_id": "A2",
+          "target_id": "A9",
+          "from": {
+            "x": 88,
+            "y": 90
+          },
+          "to": {
+            "x": 92.5,
+            "y": 55.5
+          },
+          "duration_sec": 1.1,
+          "notes": "Low cross toward near post. Freeze at 11.3 s BEFORE any outcome."
+        },
+        {
+          "time_sec": 11.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 2.7,
+          "notes": "Hold the frame 11.3-14.0 s. No goal shown: the lesson is the space, not the finish."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 6.2,
+          "end_sec": 14.0,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "text_es": "",
+          "target": "A2 path"
+        },
+        {
+          "start_sec": 6.4,
+          "end_sec": 8.0,
+          "type": "follow_arrow_orange",
+          "text_en": "",
+          "text_es": "",
+          "target": "D3 path"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE OUTSIDE",
+          "text_es": "ESPACIO AFUERA",
+          "target": "polygon:(74,88)(90,88)(90,99)(74,99)"
+        },
+        {
+          "start_sec": 7.8,
+          "end_sec": 8.8,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "text_es": "",
+          "target": "A7->A2"
+        },
+        {
+          "start_sec": 11.3,
+          "end_sec": 14.0,
+          "type": "label_chip_green_check",
+          "text_en": "OVERLAP",
+          "text_es": "DESDOBLAMIENTO EXTERIOR",
+          "target": "A2"
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · OVERLAP",
+          "text_es": "A · POR FUERA",
+          "target": "screen"
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He follows the winger inside. So the space is outside. Go around him: that's the overlap.",
+      "voiceover_es": "Lo sigue hacia adentro. Entonces el espacio está afuera. Pasa por fuera: eso es el desdoblamiento exterior.",
+      "caption_cues_en": [
+        {
+          "start_sec": 6.3,
+          "end_sec": 8.0,
+          "text": "He follows the winger inside."
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 9.8,
+          "text": "So the space is outside."
+        },
+        {
+          "start_sec": 9.8,
+          "end_sec": 11.4,
+          "text": "Go around him:"
+        },
+        {
+          "start_sec": 11.4,
+          "end_sec": 13.6,
+          "text": "that's the overlap."
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 6.3,
+          "end_sec": 7.9,
+          "text": "Lo sigue hacia adentro."
+        },
+        {
+          "start_sec": 7.9,
+          "end_sec": 9.8,
+          "text": "Entonces el espacio está afuera."
+        },
+        {
+          "start_sec": 9.8,
+          "end_sec": 11.3,
+          "text": "Pasa por fuera:"
+        },
+        {
+          "start_sec": 11.3,
+          "end_sec": 13.8,
+          "text": "eso es el desdoblamiento exterior."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.8,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 10.2,
+          "desc": "cross strike"
+        },
+        {
+          "time_sec": 11.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to S2 framing"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 88,
+            "y": 90
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 92,
+            "y": 55
+          },
+          "A7": {
+            "x": 75,
+            "y": 76
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 92,
+            "y": 52
+          },
+          "D5": {
+            "x": 83,
+            "y": 68
+          },
+          "D3": {
+            "x": 85,
+            "y": 86
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 70,
+            "y": 88
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A2",
+        "ball_position": {
+          "x": 92.5,
+          "y": 55.5,
+          "z_m": 0.11
+        },
+        "note": "Frozen end of version A; ball frozen near A9 at (92.5,55.5)."
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse all motion of S3 (13.99 -> 6.0 s master time) at ~4x with rewind treatment (desaturate 40%, chevrons). Ends EXACTLY at restore_state_at_end."
+        }
+      ],
+      "restore_state_at_end": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 60,
+            "y": 88
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 70,
+            "y": 84
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 62
+          },
+          "D3": {
+            "x": 76,
+            "y": 85
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 60,
+            "y": 79
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 70.6,
+          "y": 84.0,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 6.0
+      },
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "text_es": "MISMO INICIO",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "text_es": "MISMO INICIO",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.2,
+          "end_sec": 15.6,
+          "text": "Same start."
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 14.2,
+          "end_sec": 15.6,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Underlap: full-back pulled wide, run through the gap",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "follow ball, 0.2 s lag; ease toward box by 19.5 s"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 60,
+            "y": 88
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 70,
+            "y": 84
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82,
+            "y": 62
+          },
+          "D3": {
+            "x": 76,
+            "y": 85
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 60,
+            "y": 79
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 70.6,
+          "y": 84.0,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.2,
+          "type": "carry_wide",
+          "actor_id": "A7",
+          "from": {
+            "x": 70,
+            "y": 84
+          },
+          "to": {
+            "x": 74,
+            "y": 90
+          },
+          "duration_sec": 1.2,
+          "notes": "A7 carries toward the touchline, inviting D3 out."
+        },
+        {
+          "time_sec": 16.2,
+          "type": "press_wide",
+          "actor_id": "D3",
+          "from": {
+            "x": 76,
+            "y": 85
+          },
+          "to": {
+            "x": 78,
+            "y": 90
+          },
+          "duration_sec": 1.2,
+          "notes": "D3 goes wide with A7. The channel between D3 and D5 opens (~19 m)."
+        },
+        {
+          "time_sec": 16.2,
+          "type": "underlap_run",
+          "actor_id": "A2",
+          "from": {
+            "x": 60,
+            "y": 88
+          },
+          "to": {
+            "x": 83,
+            "y": 75
+          },
+          "duration_sec": 3.2,
+          "notes": "Diagonal run INSIDE A7, into the channel. ~8 m/s. At the pass (18.0 s) A2 is at x~72.9, behind the ball (x=74) -> onside."
+        },
+        {
+          "time_sec": 16.4,
+          "type": "track_late",
+          "actor_id": "D7",
+          "from": {
+            "x": 60,
+            "y": 79
+          },
+          "to": {
+            "x": 76,
+            "y": 80
+          },
+          "duration_sec": 2.4,
+          "notes": "D7 chases from behind; cannot catch up."
+        },
+        {
+          "time_sec": 17.0,
+          "type": "hesitate_shift",
+          "actor_id": "D5",
+          "from": {
+            "x": 82,
+            "y": 62
+          },
+          "to": {
+            "x": 83,
+            "y": 68
+          },
+          "duration_sec": 1.6,
+          "notes": "D5 hesitates between A9 and the runner; arrives late."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "through_pass",
+          "actor_id": "A7",
+          "target_id": "A2",
+          "from": {
+            "x": 74,
+            "y": 90
+          },
+          "to": {
+            "x": 83,
+            "y": 75
+          },
+          "duration_sec": 1.4,
+          "notes": "Weighted pass into the channel. Arrives 19.4 s."
+        },
+        {
+          "time_sec": 19.4,
+          "type": "receive",
+          "actor_id": "A2",
+          "from": {
+            "x": 83,
+            "y": 75
+          },
+          "to": {
+            "x": 83,
+            "y": 75
+          },
+          "duration_sec": 0.0,
+          "notes": "A2 receives in the channel. New ball holder: A2."
+        },
+        {
+          "time_sec": 19.5,
+          "type": "carry",
+          "actor_id": "A2",
+          "from": {
+            "x": 83,
+            "y": 75
+          },
+          "to": {
+            "x": 89,
+            "y": 70
+          },
+          "duration_sec": 1.0,
+          "notes": "A2 drives into the box."
+        },
+        {
+          "time_sec": 19.5,
+          "type": "close_down",
+          "actor_id": "D5",
+          "from": {
+            "x": 83,
+            "y": 68
+          },
+          "to": {
+            "x": 88,
+            "y": 67
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.6,
+          "type": "late_run_edge_of_box",
+          "actor_id": "A8",
+          "from": {
+            "x": 66,
+            "y": 66
+          },
+          "to": {
+            "x": 83,
+            "y": 58
+          },
+          "duration_sec": 2.4,
+          "notes": "A8 arrives at the edge of the box for the cutback."
+        },
+        {
+          "time_sec": 20.6,
+          "type": "cutback",
+          "actor_id": "A2",
+          "target_id": "A8",
+          "from": {
+            "x": 89,
+            "y": 70
+          },
+          "to": {
+            "x": 83,
+            "y": 58
+          },
+          "duration_sec": 0.6,
+          "notes": "Cutback. Freeze at 21.2 s BEFORE any outcome."
+        },
+        {
+          "time_sec": 21.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 2.8,
+          "notes": "Hold the frame 21.2-24.0 s. No goal shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.2,
+          "end_sec": 24.0,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "text_es": "",
+          "target": "A2 path"
+        },
+        {
+          "start_sec": 16.2,
+          "end_sec": 17.6,
+          "type": "follow_arrow_orange",
+          "text_en": "",
+          "text_es": "",
+          "target": "D3 path"
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 24.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "GAP INSIDE",
+          "text_es": "HUECO ADENTRO",
+          "target": "polygon:(78,68)(90,68)(90,84)(78,84)"
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 19.4,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "text_es": "",
+          "target": "A7->A2"
+        },
+        {
+          "start_sec": 21.2,
+          "end_sec": 24.0,
+          "type": "label_chip_green_check",
+          "text_en": "UNDERLAP",
+          "text_es": "DESDOBLAMIENTO INTERIOR",
+          "target": "A2"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · UNDERLAP",
+          "text_es": "B · POR DENTRO",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now their full-back goes wide with the winger. The gap opens inside. Run through it: that's the underlap.",
+      "voiceover_es": "Ahora su lateral sale a cerrar al extremo. Queda un hueco por dentro. Atácalo: eso es el desdoblamiento interior.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.1,
+          "end_sec": 18.2,
+          "text": "Now their full-back goes wide"
+        },
+        {
+          "start_sec": 18.2,
+          "end_sec": 19.3,
+          "text": "with the winger."
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 20.9,
+          "text": "The gap opens inside."
+        },
+        {
+          "start_sec": 20.9,
+          "end_sec": 22.1,
+          "text": "Run through it:"
+        },
+        {
+          "start_sec": 22.1,
+          "end_sec": 23.8,
+          "text": "that's the underlap."
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 16.1,
+          "end_sec": 18.3,
+          "text": "Ahora su lateral sale a cerrar"
+        },
+        {
+          "start_sec": 18.3,
+          "end_sec": 19.3,
+          "text": "al extremo."
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 20.9,
+          "text": "Queda un hueco por dentro."
+        },
+        {
+          "start_sec": 20.9,
+          "end_sec": 21.8,
+          "text": "Atácalo:"
+        },
+        {
+          "start_sec": 21.8,
+          "end_sec": 23.9,
+          "text": "eso es el desdoblamiento interior."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.0,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 20.6,
+          "desc": "cutback kick"
+        },
+        {
+          "time_sec": 21.2,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: their full-back shows you the door",
+      "start_sec": 24.0,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 76,
+          "y": 84
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit right"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 72.94,
+            "y": 80.69
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 74,
+            "y": 90
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82.62,
+            "y": 65.75
+          },
+          "D3": {
+            "x": 78,
+            "y": 90
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 70.67,
+            "y": 79.67
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 74.6,
+          "y": 90.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.0,
+        "ghost_of_version_A_at_master_time_sec": 7.8,
+        "ghost_positions": {
+          "A7": {
+            "x": 75,
+            "y": 76
+          },
+          "D3": {
+            "x": 79,
+            "y": 77
+          },
+          "A2": {
+            "x": 74.14,
+            "y": 91.21
+          }
+        },
+        "note": "Static freeze of version B at the pass instant. Version A positions of A7, D3, A2 shown as 35% opacity ghosts."
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "D3",
+          "duration_sec": 2.0,
+          "notes": "Ghost D3 (inside, from A) and real D3 (wide, from B) both ringed in orange."
+        },
+        {
+          "time_sec": 25.4,
+          "type": "highlight",
+          "actor_id": "A2",
+          "duration_sec": 4.0,
+          "notes": "Ghost green arrow OUTSIDE (A) and solid green arrow INSIDE (B). A doorway icon appears where D3 is NOT."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 29.5,
+          "type": "ghost_label_chip",
+          "text_en": "INSIDE → GO AROUND",
+          "text_es": "ADENTRO → POR FUERA",
+          "target": "ghost D3"
+        },
+        {
+          "start_sec": 24.6,
+          "end_sec": 29.5,
+          "type": "label_chip_orange",
+          "text_en": "WIDE → GO THROUGH",
+          "text_es": "AFUERA → POR DENTRO",
+          "target": "D3"
+        },
+        {
+          "start_sec": 25.4,
+          "end_sec": 29.5,
+          "type": "door_icon_green",
+          "text_en": "",
+          "text_es": "",
+          "target": "space not covered by D3"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "text_es": "POR QUÉ",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You don't pick the run first. Their full-back shows you the door.",
+      "voiceover_es": "No eliges el desmarque antes. Su lateral te muestra la puerta.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 26.0,
+          "text": "You don't pick the run first."
+        },
+        {
+          "start_sec": 26.0,
+          "end_sec": 28.6,
+          "text": "Their full-back shows you the door."
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 26.0,
+          "text": "No eliges el desmarque antes."
+        },
+        {
+          "start_sec": 26.0,
+          "end_sec": 28.6,
+          "text": "Su lateral te muestra la puerta."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A, ~28 m behind target, 24 m high, looking toward +x; frame the right flank",
+        "target": {
+          "x": 74,
+          "y": 80
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 8,
+            "y": 50
+          },
+          "A4": {
+            "x": 40,
+            "y": 38
+          },
+          "A5": {
+            "x": 40,
+            "y": 62
+          },
+          "A3": {
+            "x": 58,
+            "y": 14
+          },
+          "A2": {
+            "x": 72.94,
+            "y": 80.69
+          },
+          "A6": {
+            "x": 52,
+            "y": 50
+          },
+          "A8": {
+            "x": 66,
+            "y": 66
+          },
+          "A10": {
+            "x": 68,
+            "y": 38
+          },
+          "A11": {
+            "x": 78,
+            "y": 16
+          },
+          "A9": {
+            "x": 81.5,
+            "y": 50
+          },
+          "A7": {
+            "x": 74,
+            "y": 90
+          },
+          "D1": {
+            "x": 98,
+            "y": 50
+          },
+          "D2": {
+            "x": 82,
+            "y": 26
+          },
+          "D4": {
+            "x": 83,
+            "y": 44
+          },
+          "D5": {
+            "x": 82.62,
+            "y": 65.75
+          },
+          "D3": {
+            "x": 78,
+            "y": 90
+          },
+          "D6": {
+            "x": 68,
+            "y": 42
+          },
+          "D8": {
+            "x": 68,
+            "y": 58
+          },
+          "D7": {
+            "x": 70.67,
+            "y": 79.67
+          },
+          "D11": {
+            "x": 62,
+            "y": 24
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 58
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 74.6,
+          "y": 90.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "OVERLAP vs UNDERLAP",
+          "text_es": "POR FUERA vs POR DENTRO",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Defender inside → go around",
+          "text_es": "Defensor adentro → por fuera",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "Defender wide → go through",
+          "text_es": "Defensor afuera → por dentro",
+          "target": "screen"
+        },
+        {
+          "start_sec": 33.0,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Which lane would you choose here?",
+          "text_es": "¿Qué espacio elegirías aquí?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "text_es": "PRINCIPIO CLAVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · OVERLAP vs UNDERLAP",
+          "text_es": "PITCH IQ · POR FUERA vs POR DENTRO",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Space outside? Go around. Gap inside? Go through. Which lane would you choose?",
+      "voiceover_es": "¿Espacio afuera? Por fuera. ¿Hueco adentro? Por dentro. ¿Qué espacio elegirías?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 31.0,
+          "text": "Space outside? Go around."
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 32.4,
+          "text": "Gap inside? Go through."
+        },
+        {
+          "start_sec": 32.4,
+          "end_sec": 34.6,
+          "text": "Which lane would you choose?"
+        }
+      ],
+      "caption_cues_es": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 31.0,
+          "text": "¿Espacio afuera? Por fuera."
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 32.4,
+          "text": "¿Hueco adentro? Por dentro."
+        },
+        {
+          "start_sec": 32.4,
+          "end_sec": 34.8,
+          "text": "¿Qué espacio elegirías?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line (30.0, 30.8)"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [
+        {
+          "term": "underlap",
+          "note": "UN-der-lap"
+        },
+        {
+          "term": "desdoblamiento",
+          "note": "des-do-bla-MIEN-to"
+        }
+      ],
+      "word_count": {
+        "en": 77,
+        "es": 77
+      }
+    },
+    "music": {
+      "suggestion": "light pulse; same 4-bar loop under A and B so the comparison feels equal; drop under S6",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "ghost (35% opacity) player material for S6",
+      "status": "to be built (original)"
+    },
+    {
+      "name": "door icon (S6)",
+      "status": "to be drawn (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club crests",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md",
+    "S3 and S5 start from IDENTICAL state (S2 initial); S4 rewind ends exactly on restore_state_at_end",
+    "A2 behind the ball at each pass instant (7.8 s and 18.0 s) -> onside; A9 not beyond second-last defender before the cross",
+    "No goal is shown in either version; freeze happens before any outcome",
+    "Overlap path passes OUTSIDE A7 (y > A7's y); underlap path passes INSIDE A7 (y < A7's y)",
+    "S6 ghosts (version A) clearly distinguished from real players (35% opacity, no shadow)",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A7",
+    "ball_position": {
+      "x": 70.6,
+      "y": 84.0,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29, y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

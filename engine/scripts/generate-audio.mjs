@@ -135,15 +135,15 @@ async function synthesizeLocale(production, locale) {
   const langDir = path.join(AUDIO_DIR, L);
   fs.mkdirSync(langDir, { recursive: true });
 
-  // Expressive Argentine football coach cadence by default for future football-es episodes
-  // (override anytime via TTS_VOICE_ES / TTS_RATE_ES / TTS_PITCH_ES; existing W51 videos stay untouched)
+  // Approved Spanish voice profile for future football-es episodes: Gonzalo Enérgico
+  // (es-CO-GonzaloNeural, rate +11%, pitch +4Hz; existing W51 videos stay untouched)
   const voiceId = l === 'es'
-    ? (process.env.TTS_VOICE_ES || 'es-AR-TomasNeural')
+    ? (process.env.TTS_VOICE_ES || 'es-CO-GonzaloNeural')
     : (production.sport === 'football'
       ? (process.env.TTS_VOICE_EN_FB || 'en-GB-RyanNeural')
       : (process.env.TTS_VOICE_EN_MS || 'en-US-GuyNeural'));
-  const rate = l === 'es' ? (process.env.TTS_RATE_ES || '+10%') : '+5%';
-  const pitch = l === 'es' ? (process.env.TTS_PITCH_ES || '+3Hz') : '+0Hz';
+  const rate = l === 'es' ? (process.env.TTS_RATE_ES || '+11%') : '+5%';
+  const pitch = l === 'es' ? (process.env.TTS_PITCH_ES || '+4Hz') : '+0Hz';
 
   async function synthWithRetry(outDir, rawText) {
     // Sanitize special unicode punctuation that can close Edge TTS WS prematurely
@@ -256,7 +256,7 @@ async function synthesizeLocale(production, locale) {
     inputs.push('-i', vc.wavPath);
     const delayMs = Math.round(vc.start * 1000);
     filterParts.push(
-      `[${idx}:a]highpass=f=85,equalizer=f=220:t=q:w=1.2:g=1.8,equalizer=f=3400:t=q:w=1.5:g=1.6,acompressor=threshold=-18dB:ratio=3:attack=8:release=100,volume=1.18,adelay=${delayMs}|${delayMs}[v${idx}]`
+      `[${idx}:a]highpass=f=85,equalizer=f=220:t=q:w=1.2:g=2.2,equalizer=f=3600:t=q:w=1.5:g=2.2,acompressor=threshold=-18dB:ratio=3:attack=8:release=100,volume=1.18,adelay=${delayMs}|${delayMs}[v${idx}]`
     );
     mixLabels.push(`[v${idx}]`);
     idx++;

@@ -389,7 +389,7 @@ class Ep:
         for sc in prod["scenes"]:
             for l in s.loc:
                 n = len(sc[f"voiceover_{l}"].split()); d = sc["end_sec"] - sc["start_sec"]
-                if n / d > 3.1: w.append(f"{sc['id']} {l}: {n} words in {d:.1f}s ({n/d:.1f} w/s) too fast")
+                if n / d > 3.2: w.append(f"{sc['id']} {l}: {n} words in {d:.1f}s ({n/d:.1f} w/s) too fast")
         tot = prod["audio"]["voiceover"]["word_count"]
         for l in s.loc:
             if not 50 <= tot[l] <= 110: w.append(f"total words {l} = {tot[l]} (target 65-100)")

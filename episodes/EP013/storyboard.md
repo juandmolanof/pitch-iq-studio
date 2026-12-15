@@ -1,0 +1,208 @@
+# EP013 — Switch of Play: Overload to Isolate / Cambio de frente: cargar para aislar · storyboard.md
+
+One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
+
+**Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
+
+```json
+{
+ "units": "normalized 0-100",
+ "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+ "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+ "origin": "corner of team A goal line and left touchline",
+ "pitch_size_m": {
+  "length": 105,
+  "width": 68
+ },
+ "conversion": "x_m = x*1.05, y_m = y*0.68",
+ "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+ "z": "ball height z_m; ground ball z_m = 0.11"
+}
+```
+
+## Teams and actors (initial position)
+
+| ID | Team | ROLE EN | ROLE ES | x | y |
+|---|---|---|---|---|---|
+| A8 | A | Left central midfielder (ON THE BALL) | Interior izquierdo (CON BALÓN) | 62 | 30 |
+| A11 | A | Left winger | Extremo izquierdo | 76 | 12 |
+| A3 | A | Left-back | Lateral izquierdo | 66 | 8 |
+| A10 | A | Attacking midfielder | Mediapunta | 72 | 34 |
+| A9 | A | Striker | Delantero | 80 | 46 |
+| A6 | A | Holding midfielder (THE SWITCHER) | Volante de contención (EL DEL CAMBIO) | 55 | 50 |
+| A7 | A | Right winger (ISOLATED) | Extremo derecho (AISLADO) | 78 | 92 |
+| A2 | A | Right-back | Lateral derecho | 60 | 80 |
+| D3 | D | Full-back on A11 | Lateral sobre A11 | 78 | 16 |
+| D7 | D | Winger tracking A3 | Extremo que sigue a A3 | 68 | 16 |
+| D6 | D | Midfielder | Volante | 66 | 34 |
+| D8 | D | Midfielder | Volante | 70 | 44 |
+| D4 | D | Centre-back | Central | 82 | 32 |
+| D5 | D | Centre-back | Central | 82 | 46 |
+| D11 | D | Forward pressing A8 | Delantero que presiona a A8 | 58 | 36 |
+| D2 | D | Far full-back on A7 (ALONE) | Lateral lejano sobre A7 (SOLO) | 79 | 84 |
+| D1 | D | Goalkeeper | Arquero | 97 | 50 |
+
+Teams: A = Attacking team (in possession) (#2F6BFF); D = Defending team (#FF7A1A)
+Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 0.11}, "positions": "players[].initial_position"}
+
+## S1 · Hook: crowd on one side · 00.00–03.50 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, slow push-in 3%.
+
+**Initial state (key actors):** ball holder A8; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 62, 'y': 30, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 00.20 | highlight | A7 | — | — | 3.3 | Green ring pulses on the isolated A7. |
+
+**Overlays:**
+- label_chip_question (A7, 00.60–03.50) → EN: **FAR AWAY?** · ES: **¿LEJOS?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHERE'S THE SPACE?** · ES: **¿DÓNDE ESTÁ EL ESPACIO?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** Five players near the ball. The best option is far away.  
+**VO ES:** Cinco jugadores junto al balón. La mejor opción está lejos.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s low stadium ambience bed; 3.2 s short riser 0.3 s
+
+## S2 · Setup: left side overloaded · 03.50–07.50 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, static.
+
+**Initial state (key actors):** ball holder A8; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 62, 'y': 30, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | A8 | — | — | 3.5 |  |
+
+**Overlays:**
+- ground_zone_orange_translucent (polygon:(56,4)(84,4)(84,48)(56,48), 03.80–07.50) → EN: **CROWDED** · ES: **CARGADO**
+- ground_zone_green_translucent (polygon:(66,70)(92,70)(92,99)(66,99), 04.70–07.50) → EN: **FREE SIDE** · ES: **LADO LIBRE**
+- section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
+- brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** Your team is crowding the left. Their defence followed.  
+**VO ES:** Tu equipo carga la izquierda. Su defensa los siguió.  
+
+**Transition:** cut.  **Audio/SFX:** —
+
+## S3 · A · Forces it on the crowded side · 07.50–14.50 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, static.
+
+**Initial state (key actors):** ball holder A8; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 62, 'y': 30, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 07.80 | step_in_lane | D3 | — | (78,16) → (74,15) | 0.6 | D3 reads the pass and steps in. |
+| 07.80 | close_down | D11 | — | (58,36) → (60,33) | 0.6 |  |
+| 08.10 | pass_ground | A8 | D3 | (62,30) → (74,15) | 0.8 | Forced pass toward A11 in traffic: intercepted by D3. |
+| 08.90 | interception | D3 | — | — | 0.0 | New ball holder: D3. |
+| 09.10 | freeze_frame | None | — | — | 5.4 | Hold the frame. No outcome is shown. |
+
+**Overlays:**
+- pass_line_solid_white (A8->A11 (cut by D3), 08.10–08.90)
+- red_x_icon_and_ring (D3, 09.10–14.50) → EN: **TOO CROWDED** · ES: **DEMASIADA GENTE**
+- section_chip_top_left_2 (screen, 07.50–14.50) → EN: **A · FORCE IT** · ES: **A · INSISTIR**
+- brand_chip_top_left (screen, 07.50–14.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** He keeps forcing it on the crowded side. Too many defenders there. Ball lost.  
+**VO ES:** Insiste por el lado cargado. Ahí hay demasiados rivales. Balón perdido.  
+
+**Transition:** rewind_effect.  **Audio/SFX:** 8.1 s pass kick; 8.9 s interception thud; 9.1 s freeze click + short negative tone
+
+## S4 · Reset: same start · 14.50–16.50 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, ease back to the setup framing.
+
+**Initial state (key actors):** ball holder D3; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (74,15); ball {'x': 74, 'y': 15, 'z_m': 0.11}
+
+**Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 14.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+
+**Overlays:**
+- rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START** · ES: **MISMO INICIO**
+- section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET** · ES: **MISMO INICIO**
+- brand_chip_top_left (screen, 14.50–16.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** Same start.  
+**VO ES:** Mismo inicio.  
+
+**Transition:** cut.  **Audio/SFX:** 14.5 s rewind whoosh (original/licensed)
+
+## S5 · B · Back, then switch · 16.50–25.00 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, wide follow of the ball, 0.3 s lag.
+
+**Initial state (key actors):** ball holder A8; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 62, 'y': 30, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 16.80 | close_down | D11 | — | (58,36) → (60,33) | 0.6 |  |
+| 16.90 | pass_ground | A8 | A6 | (62,30) → (55,50) | 0.8 | Back into the middle. |
+| 17.90 | switch_pass | A6 | A7 | (55,50) → (78,92) | 1.6 | Long diagonal switch, ~37 m, lofted (z up to ~6 m). |
+| 18.10 | slide_late | D5 | — | (82,46) → (83,56) | 1.6 |  |
+| 18.10 | slide_late | D8 | — | (70,44) → (70,54) | 1.6 |  |
+| 18.50 | set_1v1 | D2 | — | (79,84) → (80,86) | 1.0 | D2 alone against A7. |
+| 19.70 | freeze_frame | None | — | — | 5.3 | Freeze on A7's first touch: 1v1 with space. No outcome. |
+
+**Overlays:**
+- pass_line_solid_white (A8->A6, 16.90–17.70)
+- pass_arc_white (A6->A7, 17.90–19.50)
+- label_chip_green_check (A7, 19.70–25.00) → EN: **1 v 1 + SPACE** · ES: **1 v 1 + ESPACIO**
+- section_chip_top_left_2 (screen, 16.50–25.00) → EN: **B · SWITCH** · ES: **B · CAMBIO**
+- brand_chip_top_left (screen, 16.50–25.00) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** Now the crowd stays on one side, and the ball goes to the other. Your winger is one against one, with space.  
+**VO ES:** Ahora la gente se queda en un lado y el balón va al otro. Tu extremo queda uno contra uno, con espacio.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 16.9 s pass kick; 17.9 s long pass strike; 19.7 s freeze click
+
+## S6 · Why: the crowd is bait · 25.00–31.00 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder None; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 55.0, 'y': 50.0, 'z_m': 0.11}. Freeze of master time 17.9 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 25.20 | highlight | A6 | — | — | 5.5 | Counters appear over each side. |
+
+**Overlays:**
+- count_chip_orange (left side, 25.20–31.00) → EN: **5 v 4** · ES: **5 v 4**
+- count_chip_green (A7 vs D2, 26.20–31.00) → EN: **1 v 1** · ES: **1 v 1**
+- pass_arc_white_dashed (A6->A7, 27.00–31.00)
+- section_chip_top_left_2 (screen, 25.00–31.00) → EN: **WHY** · ES: **POR QUÉ**
+- brand_chip_top_left (screen, 25.00–31.00) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** The crowd isn't there to finish the move. It's there to pull them over.  
+**VO ES:** La acumulación no está para terminar la jugada. Está para arrastrarlos.  
+
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 25.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 31.00–36.00 s
+
+**Camera:** tactical_high, target (70,50), FOV 64°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder A7; A8 (62,30); A6 (55,50); A7 (78,92); D2 (80,86); D3 (78,16); ball {'x': 78, 'y': 92, 'z_m': 0.11}. Freeze of master time 25.0 s.
+
+**Overlays:**
+- title_card (screen, 31.10–36.00) → EN: **OVERLOAD TO ISOLATE** · ES: **CARGAR PARA AISLAR**
+- rule_line_1 (screen, 31.50–36.00) → EN: **Overload one side** · ES: **Carga un lado**
+- rule_line_2 (screen, 32.30–36.00) → EN: **Then switch to the free side** · ES: **Luego cambia al lado libre**
+- cta_chip (screen, 33.80–36.00) → EN: **Would you switch it or keep it?** · ES: **¿Cambiarías de frente o insistirías?**
+- section_chip_top_left_2 (screen, 31.00–36.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 31.00–36.00) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+
+**VO EN:** Overload one side, finish on the other. Would you switch it?  
+**VO ES:** Carga un lado y termina en el otro. ¿Cambiarías de frente?  
+
+**Transition:** end.  **Audio/SFX:** 31.5 s soft UI tick per rule line
+
+## Risks per scene
+
+- **S4:** Must end in the exact S2 state.
+- **S5:** The switch must arrive before D5/D8 finish sliding (master ~22.9 s).

@@ -1,0 +1,890 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP016",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "F1 2026: Why the Attack Starts a Lap Earlier",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "formula_1",
+  "visual_format": "comparison A/B",
+  "duration_sec": 36.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)",
+  "teams": [
+    {
+      "id": "TA",
+      "name_en": "Car A team (generic)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "TB",
+      "name_en": "Car B team (generic)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "CA",
+      "team": "TA",
+      "role_en": "Car A: the chasing car (blue)",
+      "initial_position": {
+        "x": 18,
+        "y": 70
+      }
+    },
+    {
+      "id": "CB",
+      "team": "TB",
+      "role_en": "Car B: the car ahead (orange)",
+      "initial_position": {
+        "x": 26,
+        "y": 70
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: no DRS",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 18,
+            "y": 70
+          },
+          "CB": {
+            "x": 26,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.4,
+          "end_sec": 3.5,
+          "type": "crossed_icon",
+          "text_en": "DRS",
+          "target": "screen"
+        },
+        {
+          "start_sec": 1.0,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "ATTACK HOW?",
+          "target": "CA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "NO DRS?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "No DRS anymore. So how does the car behind attack?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.25,
+          "text": "No DRS anymore."
+        },
+        {
+          "start_sec": 1.25,
+          "end_sec": 3.35,
+          "text": "So how does the car behind attack?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "minimal electronic pulse"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the detection point",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 18,
+            "y": 70
+          },
+          "CB": {
+            "x": 26,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "detection_line_marker",
+          "text_en": "DETECTION POINT",
+          "target": "x 30 line"
+        },
+        {
+          "start_sec": 4.7,
+          "end_sec": 7.5,
+          "type": "gap_chip",
+          "text_en": "GAP: ? s",
+          "target": "CA-CB"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Car A chases car B. Watch the line before the straight.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.05,
+          "text": "Car A chases car B."
+        },
+        {
+          "start_sec": 5.05,
+          "end_sec": 7.35,
+          "text": "Watch the line before the straight."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · More than one second",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 18,
+            "y": 70
+          },
+          "CB": {
+            "x": 26,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 26,
+            "y": 70
+          },
+          "to": {
+            "x": 78,
+            "y": 70
+          },
+          "duration_sec": 3.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.7,
+          "type": "drive",
+          "actor_id": "CA",
+          "from": {
+            "x": 18,
+            "y": 70
+          },
+          "to": {
+            "x": 64,
+            "y": 70
+          },
+          "duration_sec": 3.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 10.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.6,
+          "notes": "Freeze on the straight, gap unchanged."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.5,
+          "end_sec": 14.5,
+          "type": "gap_chip_red",
+          "text_en": "GAP 1.2 s · ILLUSTRATIVE",
+          "target": "CA-CB at detection"
+        },
+        {
+          "start_sec": 10.9,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NO OVERTAKE MODE",
+          "target": "CA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · TOO FAR",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He crosses the line more than a second behind. No extra energy next lap. He's stuck.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.56,
+          "text": "He crosses the line more"
+        },
+        {
+          "start_sec": 9.56,
+          "end_sec": 11.28,
+          "text": "than a second behind."
+        },
+        {
+          "start_sec": 11.28,
+          "end_sec": 13.26,
+          "text": "No extra energy next lap."
+        },
+        {
+          "start_sec": 13.26,
+          "end_sec": 14.35,
+          "text": "He's stuck."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.5,
+          "desc": "timing beep (low)"
+        },
+        {
+          "time_sec": 10.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same chase",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "CA": {
+            "x": 18,
+            "y": 70
+          },
+          "CB": {
+            "x": 26,
+            "y": 70
+          }
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 64,
+            "y": 70
+          },
+          "CB": {
+            "x": 78,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME CHASE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same chase.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same chase."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Within one second",
+      "start_sec": 16.5,
+      "end_sec": 25.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 18,
+            "y": 70
+          },
+          "CB": {
+            "x": 26,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "drive",
+          "actor_id": "CB",
+          "from": {
+            "x": 26,
+            "y": 70
+          },
+          "to": {
+            "x": 78,
+            "y": 70
+          },
+          "duration_sec": 3.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.7,
+          "type": "drive_push",
+          "actor_id": "CA",
+          "from": {
+            "x": 18,
+            "y": 70
+          },
+          "to": {
+            "x": 72,
+            "y": 70
+          },
+          "duration_sec": 3.0,
+          "notes": "Better exit from the final corners; closes the gap before the line."
+        },
+        {
+          "time_sec": 20.1,
+          "type": "drive_next_lap",
+          "actor_id": "CB",
+          "from": {
+            "x": 78,
+            "y": 70
+          },
+          "to": {
+            "x": 90,
+            "y": 70
+          },
+          "duration_sec": 1.6,
+          "notes": "NEXT LAP (schematic jump shown with a chip)."
+        },
+        {
+          "time_sec": 20.1,
+          "type": "attack_with_overtake_mode",
+          "actor_id": "CA",
+          "from": {
+            "x": 72,
+            "y": 70
+          },
+          "to": {
+            "x": 90,
+            "y": 64
+          },
+          "duration_sec": 1.6,
+          "notes": "Pulls alongside."
+        },
+        {
+          "time_sec": 21.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.1,
+          "notes": "Freeze side by side. Overtake not completed."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.5,
+          "end_sec": 25.0,
+          "type": "gap_chip_green",
+          "text_en": "GAP 0.9 s · ILLUSTRATIVE",
+          "target": "CA-CB at detection"
+        },
+        {
+          "start_sec": 19.9,
+          "end_sec": 25.0,
+          "type": "next_lap_chip",
+          "text_en": "NEXT LAP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 20.1,
+          "end_sec": 25.0,
+          "type": "energy_glow_blue",
+          "text_en": "OVERTAKE MODE",
+          "target": "CA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · WITHIN 1 s",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he pushes through the last corners and crosses within one second. Next lap: extra electrical energy. Now he can attack.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.63,
+          "text": "Now he pushes through the last"
+        },
+        {
+          "start_sec": 18.63,
+          "end_sec": 21.05,
+          "text": "corners and crosses within one second."
+        },
+        {
+          "start_sec": 21.05,
+          "end_sec": 21.88,
+          "text": "Next lap:"
+        },
+        {
+          "start_sec": 21.88,
+          "end_sec": 23.53,
+          "text": "extra electrical energy."
+        },
+        {
+          "start_sec": 23.53,
+          "end_sec": 24.85,
+          "text": "Now he can attack."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.5,
+          "desc": "timing beep (high)"
+        },
+        {
+          "time_sec": 20.1,
+          "desc": "electric whine rising"
+        },
+        {
+          "time_sec": 21.9,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: earned a lap earlier",
+      "start_sec": 25.0,
+      "end_sec": 31.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 32.4,
+            "y": 70.0
+          },
+          "CB": {
+            "x": 39.87,
+            "y": 70.0
+          }
+        },
+        "freeze_of_master_time_sec": 17.5
+      },
+      "events": [
+        {
+          "time_sec": 25.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 5.5,
+          "notes": "Detection line pulses."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 25.2,
+          "end_sec": 31.0,
+          "type": "detection_line_marker",
+          "text_en": "WITHIN 1 s HERE",
+          "target": "x 30 line"
+        },
+        {
+          "start_sec": 26.4,
+          "end_sec": 31.0,
+          "type": "info_chip",
+          "text_en": "= EXTRA ENERGY NEXT LAP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 27.4,
+          "end_sec": 31.0,
+          "type": "source_chip_small",
+          "text_en": "Source: F1 2026 beginner's guide",
+          "target": "screen"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The pass is earned a lap earlier, at one point on the track. The fight starts before the straight.",
+      "caption_cues_en": [
+        {
+          "start_sec": 25.15,
+          "end_sec": 27.1,
+          "text": "The pass is earned a lap earlier,"
+        },
+        {
+          "start_sec": 27.1,
+          "end_sec": 28.7,
+          "text": "at one point on the track."
+        },
+        {
+          "start_sec": 28.7,
+          "end_sec": 30.85,
+          "text": "The fight starts before the straight."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 25.0,
+          "desc": "freeze click + music ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 31.0,
+      "end_sec": 36.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; timing panel below",
+        "target": {
+          "x": 50,
+          "y": 55
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 90,
+            "y": 64
+          },
+          "CB": {
+            "x": 90,
+            "y": 70
+          }
+        },
+        "freeze_of_master_time_sec": 25.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 31.1,
+          "end_sec": 36.0,
+          "type": "title_card",
+          "text_en": "OVERTAKE MODE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.5,
+          "end_sec": 36.0,
+          "type": "rule_line_1",
+          "text_en": "Within 1 s at the detection point",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 36.0,
+          "type": "rule_line_2",
+          "text_en": "Extra energy for the next lap",
+          "target": "screen"
+        },
+        {
+          "start_sec": 33.8,
+          "end_sec": 36.0,
+          "type": "cta_chip",
+          "text_en": "Where would you attack: the straight or the braking zone?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 OVERTAKE MODE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Within one second at the line, attack next lap. Where would you attack?",
+      "caption_cues_en": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 33.09,
+          "text": "Within one second at the line,"
+        },
+        {
+          "start_sec": 33.09,
+          "end_sec": 34.28,
+          "text": "attack next lap."
+        },
+        {
+          "start_sec": 34.28,
+          "end_sec": 35.85,
+          "text": "Where would you attack?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 92
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "F1 schematic adapter from EP006: track polyline, pit lane, two generic open-wheel cars (top-down)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Gap chips show ILLUSTRATIVE",
+    "S3: CA crosses the detection line > 1 s behind; S5: < 1 s",
+    "Overtake not completed on screen",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "Every number on screen carries the visible ILLUSTRATIVE tag (Juan's rule for simulated data)"
+  ],
+  "initial_state": {
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
+    "x": "0 = left edge of the map, 100 = right edge",
+    "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+  }
+}

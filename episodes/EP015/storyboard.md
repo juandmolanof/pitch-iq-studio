@@ -1,0 +1,202 @@
+# EP015 — Counter-Press: The Seconds After Losing It / Presión tras pérdida · storyboard.md
+
+One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
+
+**Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
+
+```json
+{
+ "units": "normalized 0-100",
+ "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+ "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+ "origin": "corner of team A goal line and left touchline",
+ "pitch_size_m": {
+  "length": 105,
+  "width": 68
+ },
+ "conversion": "x_m = x*1.05, y_m = y*0.68",
+ "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+ "z": "ball height z_m; ground ball z_m = 0.11"
+}
+```
+
+## Teams and actors (initial position)
+
+| ID | Team | ROLE EN | ROLE ES | x | y |
+|---|---|---|---|---|---|
+| A10 | A | Our attacking midfielder (lost the ball) | Nuestro mediapunta (perdió el balón) | 71 | 50 |
+| A8 | A | Our central midfielder | Nuestro interior | 64 | 60 |
+| A9 | A | Our striker | Nuestro delantero | 76 | 45 |
+| A6 | A | Our holding midfielder | Nuestro volante de contención | 58 | 46 |
+| A11 | A | Our left winger | Nuestro extremo izquierdo | 72 | 28 |
+| B6 | B | Their midfielder (JUST WON IT) | Su volante (ACABA DE RECUPERAR) | 68 | 47 |
+| B9 | B | Their striker (wants it forward) | Su delantero (lo pide adelante) | 50 | 52 |
+| B8 | B | Their midfielder | Su volante | 66 | 62 |
+| B4 | B | Their centre-back | Su central | 80 | 40 |
+| B7 | B | Their winger | Su extremo | 54 | 82 |
+
+Teams: A = Our team (just lost the ball) (#2F6BFF); B = Opponent (just won the ball) (#FF7A1A)
+Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 0.11}, "positions": "players[].initial_position"}
+
+## S1 · Hook: just lost it · 00.00–03.50 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, slow push-in 5%.
+
+**Initial state (key actors):** ball holder B6; A10 (71,50); A8 (64,60); A9 (76,45); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 00.20 | highlight | B6 | — | — | 3.3 |  |
+
+**Overlays:**
+- stopwatch_icon (B6, 00.60–03.50)
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **BALL LOST** · ES: **BALÓN PERDIDO**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** You lose the ball. The next seconds decide everything.  
+**VO ES:** Pierdes el balón. Los segundos siguientes lo deciden todo.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s low stadium ambience bed; 3.2 s short riser 0.3 s
+
+## S2 · Setup: they just won it · 03.50–07.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, static.
+
+**Initial state (key actors):** ball holder B6; A10 (71,50); A8 (64,60); A9 (76,45); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | B9 | — | — | 3.0 |  |
+
+**Overlays:**
+- label_chip_orange_ring (B6, 03.50–07.00) → EN: **JUST WON IT** · ES: **RECUPERÓ**
+- label_chip_orange (B9, 04.10–07.00) → EN: **WANTS IT** · ES: **LO PIDE**
+- section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** They just won it in midfield. Their striker wants it forward.  
+**VO ES:** Acaban de recuperar en el medio. Su delantero lo pide adelante.  
+
+**Transition:** cut.  **Audio/SFX:** —
+
+## S3 · A · Jog back · 07.00–14.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, static.
+
+**Initial state (key actors):** ball holder B6; A10 (71,50); A8 (64,60); A9 (76,45); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 07.20 | jog_back | A10 | — | (71,50) → (64,50) | 1.6 |  |
+| 07.20 | jog_back | A8 | — | (64,60) → (57,58) | 1.6 |  |
+| 07.20 | jog_back | A9 | — | (76,45) → (70,47) | 1.6 |  |
+| 07.30 | turn_with_ball | B6 | — | (68,47) → (66,48) | 0.8 | B6 turns to face forward. |
+| 08.30 | receive_on_the_move | B9 | — | (50,52) → (46,54) | 1.2 |  |
+| 08.30 | pass_ground | B6 | B9 | (66,48) → (46.67,53.67) | 1.0 | Forward pass to B9. |
+| 09.60 | freeze_frame | None | — | — | 4.4 | Hold the frame. No outcome is shown. |
+
+**Overlays:**
+- run_line_dashed_red (A10, A8, A9 back, 07.20–14.00)
+- pass_line_solid_white (B6->B9, 08.30–09.30)
+- red_x_icon_and_ring (B9, 09.60–14.00) → EN: **COUNTER-ATTACK** · ES: **CONTRAGOLPE**
+- section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · JOG BACK** · ES: **A · REPLIEGUE LENTO**
+- brand_chip_top_left (screen, 07.00–14.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** They turn and jog back. He has time to turn, and the counter-attack is on.  
+**VO ES:** Se giran y trotan hacia atrás. Él tiene tiempo para girar, y llega el contragolpe.  
+
+**Transition:** rewind_effect.  **Audio/SFX:** 8.3 s pass kick; 9.6 s freeze click + short negative tone
+
+## S4 · Reset: same start · 14.00–16.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, ease back to the setup framing.
+
+**Initial state (key actors):** ball holder B9; A10 (64,50); A8 (57,58); A9 (70,47); B6 (66,48); B9 (46,54); ball {'x': 46, 'y': 54, 'z_m': 0.11}
+
+**Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 14.00 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+
+**Overlays:**
+- rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
+- brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** Same start.  
+**VO ES:** Mismo inicio.  
+
+**Transition:** cut.  **Audio/SFX:** 14.0 s rewind whoosh (original/licensed)
+
+## S5 · B · Press at once · 16.00–24.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, static.
+
+**Initial state (key actors):** ball holder B6; A10 (71,50); A8 (64,60); A9 (76,45); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 16.00 | counter_press | A10 | — | (71,50) → (69,46) | 0.6 | Presses B6 immediately from the front. |
+| 16.00 | close_forward_lane | A8 | — | (64,60) → (66,51) | 0.9 | Blocks the inside pass. |
+| 16.00 | press_from_behind | A9 | — | (76,45) → (70,44) | 0.7 |  |
+| 16.20 | step_to_striker | A6 | — | (58,46) → (54,51) | 1.0 | A6 tightens on B9. |
+| 17.20 | pass_ground | B6 | A8 | (68,47) → (66,51) | 0.4 | B6's escape pass toward B8 is cut out by A8. |
+| 17.60 | interception | A8 | — | — | 0.0 | Ball won back (simulated example). |
+| 17.80 | freeze_frame | None | — | — | 6.2 | Freeze on the regain. |
+
+**Overlays:**
+- press_arrows_blue (A10, A8, A9 -> B6, 16.00–24.00)
+- ground_zone_blue_ring (around B6, 16.60–24.00)
+- label_chip_green_check (A8, 17.80–24.00) → EN: **WON BACK** · ES: **RECUPERADA**
+- section_chip_top_left_2 (screen, 16.00–24.00) → EN: **B · PRESS NOW** · ES: **B · PRESIÓN YA**
+- brand_chip_top_left (screen, 16.00–24.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** Now the closest players press at once. They surround the ball and close the forward pass.  
+**VO ES:** Ahora los más cercanos presionan ya. Rodean el balón y cierran el pase adelante.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 17.2 s pass kick; 17.6 s interception thud; 17.8 s freeze click
+
+## S6 · Why: they're not organised yet · 24.00–30.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder B6; A10 (69,46); A8 (66,51); A9 (70,44); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}. Freeze of master time 17.0 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 24.20 | highlight | B6 | — | — | 5.5 | Orange players shown scattered; blue triangle around the ball. |
+
+**Overlays:**
+- label_chip_orange (B9, 24.20–30.00) → EN: **NOT ORGANISED** · ES: **DESORDENADOS**
+- triangle_outline_blue (A10,A8,A9, 25.20–30.00)
+- section_chip_top_left_2 (screen, 24.00–30.00) → EN: **WHY** · ES: **POR QUÉ**
+- brand_chip_top_left (screen, 24.00–30.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** Right after winning it, they're not organised yet. That's your best moment to win it back.  
+**VO ES:** Justo después de recuperar, todavía no están ordenados. Es tu mejor momento para recuperarlo.  
+
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 30.00–35.00 s
+
+**Camera:** tactical_high, target (64,52), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder A8; A10 (69,46); A8 (66,51); A9 (70,44); B6 (68,47); B9 (50,52); ball {'x': 66, 'y': 51, 'z_m': 0.11}. Freeze of master time 24.0 s.
+
+**Overlays:**
+- title_card (screen, 30.10–35.00) → EN: **COUNTER-PRESS** · ES: **PRESIÓN TRAS PÉRDIDA**
+- rule_line_1 (screen, 30.50–35.00) → EN: **Lose it? Press at once** · ES: **¿La pierdes? Presiona ya**
+- rule_line_2 (screen, 31.30–35.00) → EN: **Close the forward pass** · ES: **Cierra el pase adelante**
+- cta_chip (screen, 32.80–35.00) → EN: **Does your team counter-press or drop?** · ES: **¿Tu equipo presiona tras pérdida o repliega?**
+- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.00–35.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+
+**VO EN:** Lose it, press at once. Does your team counter-press or drop?  
+**VO ES:** ¿La pierdes? Presiona ya. ¿Tu equipo presiona o repliega?  
+
+**Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
+
+## Risks per scene
+
+- **S4:** Must end in the exact lost-ball state.

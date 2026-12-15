@@ -18,3 +18,10 @@ WEEKS["2026-W52"] = dict(start="2026-12-21", episodes=["EP007", "EP008", "EP009"
               {"idea": "Draw and pass 2v1", "sport": "rugby_union", "weighted_score": 4.1, "decision": "reserve"}],
   experiment="One variable per concept: vision-cone graphic (EP007), series follow-up (EP008), out-of-possession topic (EP009), defensive rotation follow-up (EP010), first tennis/geometry (EP011), pause-and-predict format (EP012). Review 24 h and 7 d by channel, language and platform.",
   blockers=COMMON_BLOCKERS + ["Holiday week: 24, 25 and 26 Dec publication slots may underperform or be moved by Juan; dates kept on the usual Mon-Sat pattern."])
+
+WEEKS["2026-W53"] = dict(start="2026-12-28", episodes=["EP013", "EP014", "EP015", "EP016", "EP017", "EP018"],
+  summary="Semana de fin de año. Fútbol: cambio de frente (carga para aislar), defensa del uno contra uno y presión tras pérdida. SPORT IQ: el Overtake Mode de la F1 2026, la defensa de vóley que lee el bloqueo y el corte por la puerta de atrás en baloncesto.",
+  backups=[{"channel_id": "football", "title_en": "The Wall Pass (One-Two)", "title_es": "La pared", "note": "Reserve; scheduled for 2027-W01. No ID."},
+           {"channel_id": "multisport-en", "sport": "tennis", "title_en": "Tennis: The Split Step", "note": "Reserve; scheduled for 2027-W01. No ID."}],
+  experiment="One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), rule-change explainer (EP016), defensive read in volleyball (EP017), offensive answer to denial (EP018).",
+  blockers=COMMON_BLOCKERS + ["Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan."])

@@ -1,0 +1,188 @@
+# EP040 — Drive and Kick: Spacing Makes It Work · storyboard.md
+
+One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
+
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524
+
+```json
+{
+ "units": "normalized 0-100 over a HALF court",
+ "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+ "size_m": {
+  "x": 14.33,
+  "y": 15.24
+ },
+ "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+ "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+}
+```
+
+## Teams and actors (initial position)
+
+| ID | Team | ROLE EN | x | y |
+|---|---|---|---|---|
+| O1 | O | Ball handler (THE DRIVER) | 55 | 50 |
+| O3 | O | Shooter | 82 | 30 |
+| O2 | O | Wing | 62 | 85 |
+| O5 | O | Big man | 84 | 66 |
+| X1 | X | Guards O1 | 60 | 50 |
+| X3 | X | Guards O3 (THE HELPER) | 79 | 34 |
+| X2 | X | Guards O2 | 66 | 80 |
+| X5 | X | Guards O5 | 86 | 62 |
+
+Teams: O = Offense (#2F6BFF); X = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O1", "ball_position": {"x": 55.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
+
+## S1 · Hook: one open, one not · 00.00–03.50 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, slow push-in 5%.
+
+**Initial state (key actors):** ball holder O1; O1 (55,50); O3 (82,30); X3 (79,34); ball {'x': 55.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 00.20 | highlight | O3 | — | — | 3.3 |  |
+
+**Overlays:**
+- label_chip_question (O3, 00.60–03.50) → EN: **OPEN?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** Same drive, same pass. One shot is open, one isn't.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s gym ambience; 3.2 s short riser 0.3 s
+
+## S2 · Setup: the drive is coming · 03.50–07.00 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, static.
+
+**Initial state (key actors):** ball holder O1; O1 (55,50); O3 (82,30); X3 (79,34); ball {'x': 55, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | O3 | — | — | 3.0 |  |
+
+**Overlays:**
+- label_chip_white (O3, 03.50–07.00) → EN: **SHOOTER**
+- label_chip_orange_ring (X3, 04.10–07.00) → EN: **HELPER**
+- section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** Your teammate is about to drive. Where do you stand?  
+
+**Transition:** cut.  **Audio/SFX:** —
+
+## S3 · A · Too close · 07.00–14.00 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, static.
+
+**Initial state (key actors):** ball holder O1; O1 (55,50); O3 (82,30); X3 (79,34); ball {'x': 55, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 07.40 | drive | O1 | — | (55,50) → (76,44) | 1.0 |  |
+| 07.40 | trail | X1 | — | (60,50) → (72,46) | 1.0 |  |
+| 07.90 | help | X3 | — | (79,34) → (78,41) | 0.4 |  |
+| 08.40 | chest_pass | O1 | O3 | (76,44) → (82,30) | 0.4 |  |
+| 08.50 | recover | X3 | — | (78,41) → (81,32) | 0.4 |  |
+| 08.90 | freeze_frame | None | — | — | 5.1 | Catch contested. |
+
+**Overlays:**
+- pass_line_solid_white (O1->O3, 08.40–08.80)
+- red_x_icon_and_ring (O3, 08.90–14.00) → EN: **CONTESTED**
+- section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · TOO CLOSE**
+- brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** He stands near the paint. His defender helps, then recovers in one step.  
+
+**Transition:** rewind_effect.  **Audio/SFX:** 8.4 s pass; 8.9 s freeze click + short negative tone
+
+## S4 · Reset: same start · 14.00–16.00 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, ease back to the setup framing.
+
+**Initial state (key actors):** ball holder O3; O1 (76,44); O3 (82,30); X3 (81,32); ball {'x': 82, 'y': 30, 'z_m': 1.0}
+
+**Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 14.00 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+
+**Overlays:**
+- rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
+- brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** Same start.  
+
+**Transition:** cut.  **Audio/SFX:** 14.0 s rewind whoosh (original/licensed)
+
+## S5 · B · In the corner · 16.00–23.50 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, static.
+
+**Initial state (key actors):** ball holder O1; O1 (55,50); O3 (82,30); X3 (79,34); ball {'x': 55.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 16.00 | space_to_corner | O3 | — | (82,30) → (90,6) | 0.8 |  |
+| 16.00 | follow_partially | X3 | — | (79,34) → (84,16) | 0.8 |  |
+| 16.40 | drive | O1 | — | (55,50) → (76,44) | 1.0 |  |
+| 16.40 | trail | X1 | — | (60,50) → (72,46) | 1.0 |  |
+| 17.00 | help | X3 | — | (84,16) → (78,40) | 0.6 |  |
+| 17.50 | chest_pass | O1 | O3 | (76,44) → (90,6) | 0.5 |  |
+| 17.70 | recover_late | X3 | — | (78,40) → (86,14) | 0.6 |  |
+| 18.00 | freeze_frame | None | — | — | 5.5 | Catch: X3 still far. |
+
+**Overlays:**
+- pass_line_solid_white (O1->O3, 17.50–18.00)
+- distance_ring_green (O3, 18.00–23.50) → EN: **OPEN**
+- section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · GET WIDE**
+- brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** Now he spaces to the corner. His defender helps, and the kick-out leaves him too far away.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 17.5 s pass; 18.0 s freeze click
+
+## S6 · Why: distance · 23.50–29.50 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder O3; O1 (76,44); O3 (90,6); X3 (82.0,27.0); ball {'x': 90, 'y': 6, 'z_m': 1.0}. Freeze of master time 18.0 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.70 | highlight | X3 | — | — | 5.5 |  |
+
+**Overlays:**
+- distance_bar_green (X3->O3, 23.70–29.50) → EN: **TOO FAR**
+- section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
+- brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** The farther you are, the longer his recovery. Spacing turns his help into your open shot.  
+
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.50–34.50 s
+
+**Camera:** overhead_tilted, target (76,38), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder O3; O1 (76,44); O3 (90,6); X3 (86,14); ball {'x': 90, 'y': 6, 'z_m': 1.0}. Freeze of master time 23.5 s.
+
+**Overlays:**
+- title_card (screen, 29.60–34.50) → EN: **DRIVE AND KICK**
+- rule_line_1 (screen, 30.00–34.50) → EN: **Space to the corner**
+- rule_line_2 (screen, 30.80–34.50) → EN: **Make the help travel**
+- cta_chip (screen, 32.30–34.50) → EN: **Where do you stand when a teammate drives?**
+- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · DRIVE & KICK**
+
+**VO EN:** When a teammate drives, get wide. Where do you stand?  
+
+**Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
+
+## Risks per scene
+
+- **S4:** Must end in the exact S2 state.

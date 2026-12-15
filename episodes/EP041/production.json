@@ -1,0 +1,929 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP041",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "F1: Why Everyone Pits Under the Safety Car",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "formula_1",
+  "visual_format": "comparison A/B",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)",
+  "teams": [
+    {
+      "id": "TA",
+      "name_en": "Car A team (generic)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "TB",
+      "name_en": "Car B team (generic)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "CA",
+      "team": "TA",
+      "role_en": "Car A: the car that pits (blue)",
+      "initial_position": {
+        "x": 25,
+        "y": 70
+      }
+    },
+    {
+      "id": "CB",
+      "team": "TB",
+      "role_en": "Car B: stays out (orange)",
+      "initial_position": {
+        "x": 15,
+        "y": 70
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: everyone pits",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 25,
+            "y": 70
+          },
+          "CB": {
+            "x": 15,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "flag_chip_yellow",
+          "text_en": "SAFETY CAR",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Safety car out. Why does everyone dive into the pits?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.2,
+          "text": "Safety car out."
+        },
+        {
+          "start_sec": 1.2,
+          "end_sec": 3.35,
+          "text": "Why does everyone dive into the pits?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "minimal electronic pulse"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: pit lane",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 25,
+            "y": 70
+          },
+          "CB": {
+            "x": 15,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "pit_lane_highlight",
+          "text_en": "PIT LANE",
+          "target": "y 80"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The pit lane has a speed limit. Stops cost time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.66,
+          "text": "The pit lane has a speed limit."
+        },
+        {
+          "start_sec": 5.66,
+          "end_sec": 6.85,
+          "text": "Stops cost time."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Green flag",
+      "start_sec": 7.0,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 25,
+            "y": 70
+          },
+          "CB": {
+            "x": 15,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "pit_entry",
+          "actor_id": "CA",
+          "from": {
+            "x": 25,
+            "y": 70
+          },
+          "to": {
+            "x": 30,
+            "y": 80
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "race_speed",
+          "actor_id": "CB",
+          "from": {
+            "x": 15,
+            "y": 70
+          },
+          "to": {
+            "x": 95,
+            "y": 70
+          },
+          "duration_sec": 3.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.6,
+          "type": "pit_lane_limit",
+          "actor_id": "CA",
+          "from": {
+            "x": 30,
+            "y": 80
+          },
+          "to": {
+            "x": 50,
+            "y": 80
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.8,
+          "type": "pit_stop",
+          "actor_id": "CA",
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.4,
+          "type": "pit_lane_limit",
+          "actor_id": "CA",
+          "from": {
+            "x": 50,
+            "y": 80
+          },
+          "to": {
+            "x": 75,
+            "y": 80
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 10.8,
+          "type": "pit_exit",
+          "actor_id": "CA",
+          "from": {
+            "x": 75,
+            "y": 80
+          },
+          "to": {
+            "x": 80,
+            "y": 70
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 11.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.2,
+          "notes": "CA rejoins far behind CB."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.2,
+          "end_sec": 14.5,
+          "type": "time_lost_bar_red",
+          "text_en": "TIME LOST · ILLUSTRATIVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 11.3,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "FAR BEHIND",
+          "target": "CA"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · GREEN FLAG",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Under green flag, he crawls down the pit lane while his rival races. He rejoins far behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.71,
+          "text": "Under green flag, he crawls down"
+        },
+        {
+          "start_sec": 9.71,
+          "end_sec": 12.47,
+          "text": "the pit lane while his rival races."
+        },
+        {
+          "start_sec": 12.47,
+          "end_sec": 14.35,
+          "text": "He rejoins far behind."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.8,
+          "desc": "air guns"
+        },
+        {
+          "time_sec": 11.3,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "CA": {
+            "x": 25,
+            "y": 70
+          },
+          "CB": {
+            "x": 15,
+            "y": 70
+          }
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 80,
+            "y": 70
+          },
+          "CB": {
+            "x": 95,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Safety car",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 25,
+            "y": 70
+          },
+          "CB": {
+            "x": 15,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "pit_entry",
+          "actor_id": "CA",
+          "from": {
+            "x": 25,
+            "y": 70
+          },
+          "to": {
+            "x": 30,
+            "y": 80
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.7,
+          "type": "safety_car_speed",
+          "actor_id": "CB",
+          "from": {
+            "x": 15,
+            "y": 70
+          },
+          "to": {
+            "x": 72,
+            "y": 70
+          },
+          "duration_sec": 4.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.1,
+          "type": "pit_lane_limit",
+          "actor_id": "CA",
+          "from": {
+            "x": 30,
+            "y": 80
+          },
+          "to": {
+            "x": 50,
+            "y": 80
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.3,
+          "type": "pit_stop",
+          "actor_id": "CA",
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.9,
+          "type": "pit_lane_limit",
+          "actor_id": "CA",
+          "from": {
+            "x": 50,
+            "y": 80
+          },
+          "to": {
+            "x": 75,
+            "y": 80
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 20.3,
+          "type": "pit_exit",
+          "actor_id": "CA",
+          "from": {
+            "x": 75,
+            "y": 80
+          },
+          "to": {
+            "x": 80,
+            "y": 70
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 20.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.7,
+          "notes": "CA rejoins just ahead of CB (illustrative case)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "flag_chip_yellow",
+          "text_en": "SAFETY CAR",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.7,
+          "end_sec": 24.5,
+          "type": "time_lost_bar_green",
+          "text_en": "TIME LOST · ILLUSTRATIVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 20.8,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "STILL AHEAD",
+          "target": "CA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · SAFETY CAR",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Under the safety car, everyone else is slow too. Same stop, much less lost, and here he rejoins ahead.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.34,
+          "text": "Under the safety car,"
+        },
+        {
+          "start_sec": 18.34,
+          "end_sec": 20.34,
+          "text": "everyone else is slow too."
+        },
+        {
+          "start_sec": 20.34,
+          "end_sec": 22.34,
+          "text": "Same stop, much less lost,"
+        },
+        {
+          "start_sec": 22.34,
+          "end_sec": 24.35,
+          "text": "and here he rejoins ahead."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.3,
+          "desc": "air guns"
+        },
+        {
+          "time_sec": 20.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: relative time",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 80,
+            "y": 70
+          },
+          "CB": {
+            "x": 72,
+            "y": 70
+          }
+        },
+        "freeze_of_master_time_sec": 20.7,
+        "ghost_of_master_time_sec": 11.2,
+        "ghost_positions": {
+          "CB": {
+            "x": 95,
+            "y": 70
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "CB",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "two_bars_compare",
+          "text_en": "GREEN vs SAFETY CAR · ILLUSTRATIVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The stop takes the same time. What changes is how far everyone else goes meanwhile.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 26.67,
+          "text": "The stop takes the same time."
+        },
+        {
+          "start_sec": 26.67,
+          "end_sec": 28.34,
+          "text": "What changes is how far"
+        },
+        {
+          "start_sec": 28.34,
+          "end_sec": 30.35,
+          "text": "everyone else goes meanwhile."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + music ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic: main straight and pit lane; time-lost bar below",
+        "target": {
+          "x": 50,
+          "y": 70
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 80,
+            "y": 70
+          },
+          "CB": {
+            "x": 72,
+            "y": 70
+          }
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "SAFETY CAR STOP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Same time in the pit lane",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "Rivals slow = smaller loss",
+          "target": "screen"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Pit or stay out: what would you call?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 SAFETY CAR",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A stop costs less when everyone else is slow. Pit or stay out?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.34,
+          "text": "A stop costs less when"
+        },
+        {
+          "start_sec": 32.34,
+          "end_sec": 34.03,
+          "text": "everyone else is slow."
+        },
+        {
+          "start_sec": 34.03,
+          "end_sec": 35.35,
+          "text": "Pit or stay out?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 86
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "F1 schematic adapter from EP006: track polyline, pit lane, two generic open-wheel cars (top-down)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Time-lost bars carry the ILLUSTRATIVE tag",
+    "Pit lane sequence identical in A and B",
+    "No real teams or circuit",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "Every number on screen carries the visible ILLUSTRATIVE tag (Juan's rule for simulated data)"
+  ],
+  "initial_state": {
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
+    "x": "0 = left edge of the map, 100 = right edge",
+    "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+  }
+}

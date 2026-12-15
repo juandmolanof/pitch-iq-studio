@@ -46,3 +46,10 @@ WEEKS["2027-W03"] = dict(start="2027-01-18", episodes=["EP031", "EP032", "EP033"
            {"channel_id": "multisport-en", "sport": "formula_1", "title_en": "F1: Why Pit Under the Safety Car", "note": "Reserve; scheduled for 2027-W04. No ID."}],
   experiment="One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), off-the-ball hero hook (EP035), zone shading (EP036).",
   blockers=COMMON_BLOCKERS)
+
+WEEKS["2027-W04"] = dict(start="2027-01-25", episodes=["EP037", "EP038", "EP039", "EP040", "EP041", "EP042"],
+  summary="Fútbol: el pase atrás desde la línea de fondo, el córner en corto y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, la parada en boxes con safety car en F1 y el grubber contra una defensa que sube en rugby.",
+  backups=[{"channel_id": "football", "title_en": "Counterattack: Run Wide", "title_es": "Contraataque: abre la carrera", "note": "Reserve; scheduled for 2027-W05. No ID."},
+           {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: Box Out", "note": "Reserve; scheduled for 2027-W05. No ID."}],
+  experiment="One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), number-free strategy bars (EP041), kicking as attack (EP042).",
+  blockers=COMMON_BLOCKERS)

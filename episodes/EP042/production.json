@@ -1,0 +1,1214 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP042",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Rugby: Kick Behind a Rushing Line",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "rugby_union",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50 m window of a rugby union pitch; x: 0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56; y: 0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Fly-half (ON THE BALL)",
+      "initial_position": {
+        "x": 60,
+        "y": 45
+      }
+    },
+    {
+      "id": "A12",
+      "team": "A",
+      "role_en": "Inside centre",
+      "initial_position": {
+        "x": 57,
+        "y": 55
+      }
+    },
+    {
+      "id": "A13",
+      "team": "A",
+      "role_en": "Outside centre (THE CHASER)",
+      "initial_position": {
+        "x": 54,
+        "y": 65
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Rushing defender",
+      "initial_position": {
+        "x": 68,
+        "y": 44
+      }
+    },
+    {
+      "id": "D12",
+      "team": "D",
+      "role_en": "Rushing defender",
+      "initial_position": {
+        "x": 68,
+        "y": 55
+      }
+    },
+    {
+      "id": "D13",
+      "team": "D",
+      "role_en": "Rushing defender",
+      "initial_position": {
+        "x": 68,
+        "y": 66
+      }
+    },
+    {
+      "id": "D15",
+      "team": "D",
+      "role_en": "Fullback (deep)",
+      "initial_position": {
+        "x": 92,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A10",
+    "position": {
+      "x": 60.6,
+      "y": 45.5,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: why kick?",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 68,
+            "y": 44
+          },
+          "D12": {
+            "x": 68,
+            "y": 55
+          },
+          "D13": {
+            "x": 68,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 60.6,
+          "y": 45.5,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D12",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "line_band_orange",
+          "text_en": "FLAT LINE",
+          "target": "D10-D12-D13"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY KICK?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The defence rushes up flat. Why kick instead of pass?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.8,
+          "text": "The defence rushes up flat."
+        },
+        {
+          "start_sec": 1.8,
+          "end_sec": 3.35,
+          "text": "Why kick instead of pass?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "stadium ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the rush",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 68,
+            "y": 44
+          },
+          "D12": {
+            "x": 68,
+            "y": 55
+          },
+          "D13": {
+            "x": 68,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 60,
+          "y": 45,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D15",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_orange",
+          "text_en": "RUSH",
+          "target": "D12"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "ONE DEEP",
+          "target": "D15"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Their line rushes up together. One man stays deep.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.54,
+          "text": "Their line rushes up together."
+        },
+        {
+          "start_sec": 5.54,
+          "end_sec": 6.85,
+          "text": "One man stays deep."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Pass into the rush",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 68,
+            "y": 44
+          },
+          "D12": {
+            "x": 68,
+            "y": 55
+          },
+          "D13": {
+            "x": 68,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 60,
+          "y": 45,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "rush",
+          "actor_id": "D10",
+          "from": {
+            "x": 68,
+            "y": 44
+          },
+          "to": {
+            "x": 63,
+            "y": 44
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "rush",
+          "actor_id": "D12",
+          "from": {
+            "x": 68,
+            "y": 55
+          },
+          "to": {
+            "x": 62,
+            "y": 55
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "rush",
+          "actor_id": "D13",
+          "from": {
+            "x": 68,
+            "y": 66
+          },
+          "to": {
+            "x": 63,
+            "y": 66
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.4,
+          "type": "spin_pass",
+          "actor_id": "A10",
+          "target_id": "A12",
+          "from": {
+            "x": 60,
+            "y": 45
+          },
+          "to": {
+            "x": 57,
+            "y": 55
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.8,
+          "type": "close",
+          "actor_id": "D12",
+          "from": {
+            "x": 62,
+            "y": 55
+          },
+          "to": {
+            "x": 60,
+            "y": 55
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.3,
+          "notes": "Freeze before the tackle, behind the gain line."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "gain_line_white",
+          "text_en": "GAIN LINE",
+          "target": "x 60"
+        },
+        {
+          "start_sec": 8.2,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "STOPPED",
+          "target": "A12"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · PASS",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 8.82,
+          "text": "He passes along the line."
+        },
+        {
+          "start_sec": 8.82,
+          "end_sec": 11.3,
+          "text": "The rush arrives first, and the receiver"
+        },
+        {
+          "start_sec": 11.3,
+          "end_sec": 13.35,
+          "text": "is stopped behind the gain line."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.4,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 8.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 68,
+            "y": 44
+          },
+          "D12": {
+            "x": 68,
+            "y": 55
+          },
+          "D13": {
+            "x": 68,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 60.6,
+          "y": 45.5,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 63,
+            "y": 44
+          },
+          "D12": {
+            "x": 60,
+            "y": 55
+          },
+          "D13": {
+            "x": 63,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A12",
+        "ball_position": {
+          "x": 57,
+          "y": 55,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Grubber",
+      "start_sec": 15.5,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 54,
+            "y": 65
+          },
+          "D10": {
+            "x": 68,
+            "y": 44
+          },
+          "D12": {
+            "x": 68,
+            "y": 55
+          },
+          "D13": {
+            "x": 68,
+            "y": 66
+          },
+          "D15": {
+            "x": 92,
+            "y": 50
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 60.6,
+          "y": 45.5,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "rush",
+          "actor_id": "D10",
+          "from": {
+            "x": 68,
+            "y": 44
+          },
+          "to": {
+            "x": 63,
+            "y": 44
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "rush",
+          "actor_id": "D12",
+          "from": {
+            "x": 68,
+            "y": 55
+          },
+          "to": {
+            "x": 63,
+            "y": 55
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "rush",
+          "actor_id": "D13",
+          "from": {
+            "x": 68,
+            "y": 66
+          },
+          "to": {
+            "x": 63,
+            "y": 66
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "chase_kick",
+          "actor_id": "A13",
+          "from": {
+            "x": 54,
+            "y": 65
+          },
+          "to": {
+            "x": 79,
+            "y": 52
+          },
+          "duration_sec": 1.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "come_up",
+          "actor_id": "D15",
+          "from": {
+            "x": 92,
+            "y": 50
+          },
+          "to": {
+            "x": 86,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "grubber_kick",
+          "actor_id": "A10",
+          "target_id": "A13",
+          "from": {
+            "x": 60,
+            "y": 45
+          },
+          "to": {
+            "x": 79,
+            "y": 52
+          },
+          "duration_sec": 1.7,
+          "notes": "Low kick between D10 and D12; A13 is behind A10 at the kick."
+        },
+        {
+          "time_sec": 16.4,
+          "type": "turn",
+          "actor_id": "D12",
+          "from": {
+            "x": 63,
+            "y": 55
+          },
+          "to": {
+            "x": 66,
+            "y": 54
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "A13 gathers, no try."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.0,
+          "end_sec": 17.7,
+          "type": "kick_path_white",
+          "text_en": "",
+          "target": "A10->A13"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE BEHIND",
+          "target": "polygon:(68,40)(84,40)(84,62)(68,62)"
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "BEHIND THEM",
+          "target": "A13"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · GRUBBER",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 18.8,
+          "text": "Now he rolls a grubber through the gap."
+        },
+        {
+          "start_sec": 18.8,
+          "end_sec": 20.9,
+          "text": "His chaser runs onto it,"
+        },
+        {
+          "start_sec": 20.9,
+          "end_sec": 23.35,
+          "text": "and the rushers have to turn."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.0,
+          "desc": "grubber kick"
+        },
+        {
+          "time_sec": 17.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the rush can't turn",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 59.88,
+            "y": 61.94
+          },
+          "D10": {
+            "x": 63,
+            "y": 44
+          },
+          "D12": {
+            "x": 63,
+            "y": 55
+          },
+          "D13": {
+            "x": 63,
+            "y": 66
+          },
+          "D15": {
+            "x": 90.5,
+            "y": 50.0
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 64.47,
+          "y": 46.65,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.4
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D12",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE BEHIND",
+          "target": "polygon:(68,40)(84,40)(84,62)(68,62)"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The faster they rush up, the bigger the space behind them, and the harder it is to turn.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.29,
+          "text": "The faster they rush up,"
+        },
+        {
+          "start_sec": 25.29,
+          "end_sec": 26.71,
+          "text": "the bigger the space"
+        },
+        {
+          "start_sec": 26.71,
+          "end_sec": 29.35,
+          "text": "behind them, and the harder it is to turn."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "target": {
+          "x": 72,
+          "y": 52
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 60,
+            "y": 45
+          },
+          "A12": {
+            "x": 57,
+            "y": 55
+          },
+          "A13": {
+            "x": 79,
+            "y": 52
+          },
+          "D10": {
+            "x": 63,
+            "y": 44
+          },
+          "D12": {
+            "x": 66,
+            "y": 54
+          },
+          "D13": {
+            "x": 63,
+            "y": 66
+          },
+          "D15": {
+            "x": 86,
+            "y": 50
+          }
+        },
+        "ball_holder": "A13",
+        "ball_position": {
+          "x": 79,
+          "y": 52,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "THE GRUBBER",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Flat, rushing line?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "The space is behind it",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Pass or kick: what's your call against a rush?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GRUBBER KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "If they rush up flat, kick behind them. Pass or kick?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.95,
+          "text": "If they rush up flat, kick behind them."
+        },
+        {
+          "start_sec": 32.95,
+          "end_sec": 34.35,
+          "text": "Pass or kick?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 87
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "rugby union pitch adapter (try line, 22, 10 m dashes, 5 m and 15 m dashes)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: carry in two hands, pass, dummy, tackle, kick",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "A13 behind A10 at the kick",
+    "No try or tackle impact shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A10",
+    "ball_position": {
+      "x": 60.6,
+      "y": 45.5,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a 50 m window of a rugby union pitch",
+    "x": "0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56",
+    "y": "0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+    "size_m": {
+      "x": 50,
+      "y": 70
+    }
+  }
+}

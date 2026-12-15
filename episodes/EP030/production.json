@@ -1,0 +1,1150 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP030",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Serve the Seam, Not the Passer",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "volleyball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around an 18 x 9 m indoor court; x: 0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6; y: 0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6",
+  "teams": [
+    {
+      "id": "PA",
+      "name_en": "Player A / our side (blue)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "PB",
+      "name_en": "Player B / opponent (orange)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "S",
+      "team": "PA",
+      "role_en": "Our server",
+      "initial_position": {
+        "x": 5,
+        "y": 70
+      }
+    },
+    {
+      "id": "ST",
+      "team": "PB",
+      "role_en": "Opponent setter",
+      "initial_position": {
+        "x": 54,
+        "y": 62
+      }
+    },
+    {
+      "id": "R1",
+      "team": "PB",
+      "role_en": "Opponent passer (left)",
+      "initial_position": {
+        "x": 76,
+        "y": 25
+      }
+    },
+    {
+      "id": "L",
+      "team": "PB",
+      "role_en": "Opponent best passer (middle)",
+      "initial_position": {
+        "x": 77,
+        "y": 46
+      }
+    },
+    {
+      "id": "R2",
+      "team": "PB",
+      "role_en": "Opponent passer (right)",
+      "initial_position": {
+        "x": 76,
+        "y": 70
+      }
+    },
+    {
+      "id": "F1",
+      "team": "PA",
+      "role_en": "Our front-row player",
+      "initial_position": {
+        "x": 44,
+        "y": 30
+      }
+    },
+    {
+      "id": "F2",
+      "team": "PA",
+      "role_en": "Our front-row player",
+      "initial_position": {
+        "x": 44,
+        "y": 55
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "S",
+    "position": {
+      "x": 5.5,
+      "y": 70,
+      "z_m": 2.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: same serve",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "S",
+        "ball_position": {
+          "x": 5.5,
+          "y": 70,
+          "z_m": 2.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "S",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHY?",
+          "target": "S"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same serve, same speed. One gets a perfect pass.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.72,
+          "text": "Same serve, same speed."
+        },
+        {
+          "start_sec": 1.72,
+          "end_sec": 3.35,
+          "text": "One gets a perfect pass."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: three passers",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "S",
+        "ball_position": {
+          "x": 5,
+          "y": 70,
+          "z_m": 2.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "L",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "BEST PASSER",
+          "target": "L"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "seam_markers_white",
+          "text_en": "SEAMS",
+          "target": "L-R1, L-R2"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Three passers. The best one is in the middle.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.79,
+          "text": "Three passers."
+        },
+        {
+          "start_sec": 4.79,
+          "end_sec": 6.85,
+          "text": "The best one is in the middle."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · At the passer",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "S",
+        "ball_position": {
+          "x": 5,
+          "y": 70,
+          "z_m": 2.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.3,
+          "type": "serve",
+          "actor_id": "S",
+          "target_id": "L",
+          "from": {
+            "x": 5,
+            "y": 70
+          },
+          "to": {
+            "x": 77,
+            "y": 46
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.6,
+          "type": "bump_pass",
+          "actor_id": "L",
+          "target_id": "ST",
+          "from": {
+            "x": 77,
+            "y": 46
+          },
+          "to": {
+            "x": 54,
+            "y": 62
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.9,
+          "notes": "Freeze: setter in perfect position."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.3,
+          "end_sec": 8.5,
+          "type": "serve_arc_white",
+          "text_en": "",
+          "target": "S->L"
+        },
+        {
+          "start_sec": 9.6,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "PERFECT PASS",
+          "target": "ST"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · AT HER",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You serve straight at her. She doesn't even move, and the pass is perfect.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.35,
+          "text": "You serve straight at her."
+        },
+        {
+          "start_sec": 9.35,
+          "end_sec": 11.28,
+          "text": "She doesn't even move,"
+        },
+        {
+          "start_sec": 11.28,
+          "end_sec": 13.35,
+          "text": "and the pass is perfect."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.3,
+          "desc": "serve hit"
+        },
+        {
+          "time_sec": 8.5,
+          "desc": "forearm pass"
+        },
+        {
+          "time_sec": 9.6,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "S",
+        "ball_position": {
+          "x": 5.5,
+          "y": 70,
+          "z_m": 2.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "ST",
+        "ball_position": {
+          "x": 54,
+          "y": 62,
+          "z_m": 2.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · The seam",
+      "start_sec": 15.5,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 77,
+            "y": 46
+          },
+          "R2": {
+            "x": 76,
+            "y": 70
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": "S",
+        "ball_position": {
+          "x": 5.5,
+          "y": 70,
+          "z_m": 2.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.8,
+          "type": "serve",
+          "actor_id": "S",
+          "target_id": "R2",
+          "from": {
+            "x": 5,
+            "y": 70
+          },
+          "to": {
+            "x": 79,
+            "y": 61
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "hesitate",
+          "actor_id": "L",
+          "from": {
+            "x": 77,
+            "y": 46
+          },
+          "to": {
+            "x": 79,
+            "y": 55
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "hesitate",
+          "actor_id": "R2",
+          "from": {
+            "x": 76,
+            "y": 70
+          },
+          "to": {
+            "x": 79,
+            "y": 61
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.1,
+          "type": "bump_pass",
+          "actor_id": "R2",
+          "from": {
+            "x": 79,
+            "y": 61
+          },
+          "to": {
+            "x": 66,
+            "y": 26
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
+          "type": "chase_pass",
+          "actor_id": "ST",
+          "from": {
+            "x": 54,
+            "y": 62
+          },
+          "to": {
+            "x": 60,
+            "y": 34
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "Freeze: pass far from the net, setter chasing."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "target_zone_green",
+          "text_en": "SEAM",
+          "target": "(80,58)"
+        },
+        {
+          "start_sec": 16.4,
+          "end_sec": 17.0,
+          "type": "speech_icon",
+          "text_en": "WHOSE?",
+          "target": "L, R2"
+        },
+        {
+          "start_sec": 18.1,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "OFF TARGET",
+          "target": "ST"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · THE SEAM",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now aim at the seam. Two passers have to decide whose ball it is, and the pass often goes off target.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.29,
+          "text": "Now aim at the seam."
+        },
+        {
+          "start_sec": 17.29,
+          "end_sec": 18.87,
+          "text": "Two passers have to"
+        },
+        {
+          "start_sec": 18.87,
+          "end_sec": 20.76,
+          "text": "decide whose ball it is,"
+        },
+        {
+          "start_sec": 20.76,
+          "end_sec": 23.35,
+          "text": "and the pass often goes off target."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 15.8,
+          "desc": "serve hit"
+        },
+        {
+          "time_sec": 17.0,
+          "desc": "awkward forearm pass"
+        },
+        {
+          "time_sec": 18.1,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: two players, one decision",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 54,
+            "y": 62
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 78.0,
+            "y": 50.5
+          },
+          "R2": {
+            "x": 77.5,
+            "y": 65.5
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 60.5,
+          "y": 63.25,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.7
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "L",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "split_arrows_orange",
+          "text_en": "WHOSE BALL?",
+          "target": "L, R2"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "At the seam, two passers have to decide in a split second. That doubt costs the pass.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.63,
+          "text": "At the seam, two passers have"
+        },
+        {
+          "start_sec": 25.63,
+          "end_sec": 27.55,
+          "text": "to decide in a split second."
+        },
+        {
+          "start_sec": 27.55,
+          "end_sec": 29.35,
+          "text": "That doubt costs the pass."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "behind_endline_high",
+        "position_desc": "Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team",
+        "target": {
+          "x": 55,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "S": {
+            "x": 5,
+            "y": 70
+          },
+          "ST": {
+            "x": 60,
+            "y": 34
+          },
+          "R1": {
+            "x": 76,
+            "y": 25
+          },
+          "L": {
+            "x": 79,
+            "y": 55
+          },
+          "R2": {
+            "x": 79,
+            "y": 61
+          },
+          "F1": {
+            "x": 44,
+            "y": 30
+          },
+          "F2": {
+            "x": 44,
+            "y": 55
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 66,
+          "y": 26,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "SERVE THE SEAM",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Not at the passer",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Between two passers",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Where do you aim your serve?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SERVE THE SEAM",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Serve the seam, make two passers decide. Where do you aim?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.78,
+          "text": "Serve the seam, make two passers decide."
+        },
+        {
+          "start_sec": 32.78,
+          "end_sec": 34.35,
+          "text": "Where do you aim?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 83
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "indoor volleyball court adapter (net 2.43 m, antennae, attack lines)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: pass, set, approach, spike, block, tip, dig",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Serve crosses the net in both branches",
+    "S5: pass lands far from the setter",
+    "No point shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "S",
+    "ball_position": {
+      "x": 5.5,
+      "y": 70,
+      "z_m": 2.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a window around an 18 x 9 m indoor court",
+    "x": "0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6",
+    "y": "0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6",
+    "size_m": {
+      "x": 22.0,
+      "y": 13.0
+    }
+  }
+}

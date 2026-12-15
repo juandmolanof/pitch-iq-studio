@@ -1,0 +1,848 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP029",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Why F1 Drivers Turn In Late",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "formula_1",
+  "visual_format": "comparison A/B",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)",
+  "teams": [
+    {
+      "id": "TA",
+      "name_en": "Car A team (generic)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "TB",
+      "name_en": "Car B team (generic)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "CA",
+      "team": "TA",
+      "role_en": "The car",
+      "initial_position": {
+        "x": 20,
+        "y": 80
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: slower in, faster out",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 20,
+            "y": 80
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "SLOWER = FASTER?",
+          "target": "CA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "HOW?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He's slower into the corner. And faster down the straight.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.73,
+          "text": "He's slower into the corner."
+        },
+        {
+          "start_sec": 1.73,
+          "end_sec": 3.35,
+          "text": "And faster down the straight."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "minimal electronic pulse"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: corner, then straight",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 20,
+            "y": 80
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.9,
+          "end_sec": 7.5,
+          "type": "track_highlight",
+          "text_en": "LONG STRAIGHT",
+          "target": "y 25, x 25-95"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A right-hand corner, then the longest straight on the lap.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.04,
+          "text": "A right-hand corner,"
+        },
+        {
+          "start_sec": 5.04,
+          "end_sec": 7.35,
+          "text": "then the longest straight on the lap."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Early apex",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 20,
+            "y": 80
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "brake",
+          "actor_id": "CA",
+          "from": {
+            "x": 20,
+            "y": 80
+          },
+          "to": {
+            "x": 20,
+            "y": 52
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "early_apex",
+          "actor_id": "CA",
+          "from": {
+            "x": 20,
+            "y": 52
+          },
+          "to": {
+            "x": 24,
+            "y": 34
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.1,
+          "type": "run_wide_lift",
+          "actor_id": "CA",
+          "from": {
+            "x": 24,
+            "y": 34
+          },
+          "to": {
+            "x": 34,
+            "y": 17
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.8,
+          "type": "straight_late_power",
+          "actor_id": "CA",
+          "from": {
+            "x": 34,
+            "y": 17
+          },
+          "to": {
+            "x": 66,
+            "y": 20
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 11.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.3,
+          "notes": "Freeze on the straight."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.5,
+          "end_sec": 14.5,
+          "type": "racing_line_red",
+          "text_en": "",
+          "target": "CA path"
+        },
+        {
+          "start_sec": 9.1,
+          "end_sec": 10.5,
+          "type": "throttle_chip_red",
+          "text_en": "LIFT",
+          "target": "CA"
+        },
+        {
+          "start_sec": 11.2,
+          "end_sec": 14.5,
+          "type": "position_marker_red",
+          "text_en": "HERE",
+          "target": "CA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · EARLY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Early turn-in, early apex. He runs wide on the exit and has to wait for full power.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.82,
+          "text": "Early turn-in, early apex."
+        },
+        {
+          "start_sec": 9.82,
+          "end_sec": 12.12,
+          "text": "He runs wide on the exit and"
+        },
+        {
+          "start_sec": 12.12,
+          "end_sec": 14.35,
+          "text": "has to wait for full power."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.7,
+          "desc": "engine downshift"
+        },
+        {
+          "time_sec": 9.1,
+          "desc": "engine lift"
+        },
+        {
+          "time_sec": 11.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "CA": {
+            "x": 20,
+            "y": 80
+          }
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 66,
+            "y": 20
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Late apex",
+      "start_sec": 16.5,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 20,
+            "y": 80
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "brake_straight",
+          "actor_id": "CA",
+          "from": {
+            "x": 20,
+            "y": 80
+          },
+          "to": {
+            "x": 19,
+            "y": 44
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.6,
+          "type": "late_apex",
+          "actor_id": "CA",
+          "from": {
+            "x": 19,
+            "y": 44
+          },
+          "to": {
+            "x": 26,
+            "y": 30
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.2,
+          "type": "exit_full_power",
+          "actor_id": "CA",
+          "from": {
+            "x": 26,
+            "y": 30
+          },
+          "to": {
+            "x": 36,
+            "y": 26
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.7,
+          "type": "straight_full_power",
+          "actor_id": "CA",
+          "from": {
+            "x": 36,
+            "y": 26
+          },
+          "to": {
+            "x": 80,
+            "y": 25
+          },
+          "duration_sec": 1.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 20.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.8,
+          "notes": "Freeze on the straight, further ahead than in A."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.6,
+          "end_sec": 24.0,
+          "type": "racing_line_green",
+          "text_en": "",
+          "target": "CA path"
+        },
+        {
+          "start_sec": 18.2,
+          "end_sec": 20.0,
+          "type": "throttle_chip_green",
+          "text_en": "FULL POWER",
+          "target": "CA"
+        },
+        {
+          "start_sec": 20.2,
+          "end_sec": 24.0,
+          "type": "position_marker_green",
+          "text_en": "FURTHER",
+          "target": "CA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · LATE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he brakes straight, turns in later, and clips a late apex. Straighter exit, full power sooner.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.48,
+          "text": "Now he brakes straight,"
+        },
+        {
+          "start_sec": 18.48,
+          "end_sec": 21.26,
+          "text": "turns in later, and clips a late apex."
+        },
+        {
+          "start_sec": 21.26,
+          "end_sec": 23.85,
+          "text": "Straighter exit, full power sooner."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.7,
+          "desc": "engine downshift"
+        },
+        {
+          "time_sec": 18.2,
+          "desc": "engine full throttle"
+        },
+        {
+          "time_sec": 20.2,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the exit wins the straight",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 80,
+            "y": 25
+          }
+        },
+        "freeze_of_master_time_sec": 20.2,
+        "ghost_of_master_time_sec": 11.2,
+        "ghost_positions": {
+          "CA": {
+            "x": 66.0,
+            "y": 20.0
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "CA",
+          "duration_sec": 5.5,
+          "notes": "Ghost of A behind the real car."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 30.0,
+          "type": "gap_bracket_green",
+          "text_en": "SAME TIME, FURTHER AHEAD",
+          "target": "ghost CA - CA"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A better exit gains speed all the way down the straight. That's why the exit matters more.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 26.03,
+          "text": "A better exit gains speed all"
+        },
+        {
+          "start_sec": 26.03,
+          "end_sec": 27.75,
+          "text": "the way down the straight."
+        },
+        {
+          "start_sec": 27.75,
+          "end_sec": 29.85,
+          "text": "That's why the exit matters more."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + music ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "schematic_topdown",
+        "position_desc": "Top-down schematic map in the top 55% of the frame; throttle bar below",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 0,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "CA": {
+            "x": 80,
+            "y": 25
+          }
+        },
+        "freeze_of_master_time_sec": 24.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.1,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "THE LATE APEX",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Brake straight, turn in later",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "Straighter exit, full power sooner",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Early apex or late apex: which corner on your track?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · F1 LATE APEX",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Before a straight, the exit matters most. Early or late apex?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 33.22,
+          "text": "Before a straight, the exit matters most."
+        },
+        {
+          "start_sec": 33.22,
+          "end_sec": 34.85,
+          "text": "Early or late apex?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 84
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "F1 schematic adapter from EP006: track polyline, pit lane, two generic open-wheel cars (top-down)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same time window in A and B; B ends further down the straight",
+    "No numbers on screen",
+    "No real circuit or branding",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
+    "x": "0 = left edge of the map, 100 = right edge",
+    "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+  }
+}

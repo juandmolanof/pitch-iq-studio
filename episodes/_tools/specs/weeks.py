@@ -32,3 +32,10 @@ WEEKS["2027-W01"] = dict(start="2027-01-04", episodes=["EP019", "EP020", "EP021"
            {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: The Closeout", "note": "Reserve; scheduled for 2027-W02. No ID."}],
   experiment="One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), first rugby episode (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).",
   blockers=COMMON_BLOCKERS)
+
+WEEKS["2027-W02"] = dict(start="2027-01-11", episodes=["EP025", "EP026", "EP027", "EP028", "EP029", "EP030"],
+  summary="Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), cuándo subir o retroceder la línea y la amplitud del extremo. SPORT IQ: closeout en básquet, vértice tardío en F1 y saque a la costura en vóley.",
+  backups=[{"channel_id": "football", "title_en": "The False Nine Drop", "title_es": "El falso nueve", "note": "Reserve; scheduled for 2027-W03. No ID."},
+           {"channel_id": "multisport-en", "sport": "rugby_union", "title_en": "Rugby: The Decoy Runner", "note": "Reserve; scheduled for 2027-W03. No ID."}],
+  experiment="One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), number-free ghost comparison (EP029), target-zone graphic (EP030).",
+  blockers=COMMON_BLOCKERS)

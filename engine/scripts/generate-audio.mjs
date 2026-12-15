@@ -135,13 +135,15 @@ async function synthesizeLocale(production, locale) {
   const langDir = path.join(AUDIO_DIR, L);
   fs.mkdirSync(langDir, { recursive: true });
 
-  // Neutral Latin American Spanish for football-es; crisp international English for football-en / multisport-en
+  // Expressive Argentine football coach cadence by default for future football-es episodes
+  // (override anytime via TTS_VOICE_ES / TTS_RATE_ES / TTS_PITCH_ES; existing W51 videos stay untouched)
   const voiceId = l === 'es'
-    ? (process.env.TTS_VOICE_ES || 'es-CO-GonzaloNeural')
+    ? (process.env.TTS_VOICE_ES || 'es-AR-TomasNeural')
     : (production.sport === 'football'
       ? (process.env.TTS_VOICE_EN_FB || 'en-GB-RyanNeural')
       : (process.env.TTS_VOICE_EN_MS || 'en-US-GuyNeural'));
-  const rate = '+5%';
+  const rate = l === 'es' ? (process.env.TTS_RATE_ES || '+10%') : '+5%';
+  const pitch = l === 'es' ? (process.env.TTS_PITCH_ES || '+3Hz') : '+0Hz';
 
   async function synthWithRetry(outDir, rawText) {
     // Sanitize special unicode punctuation that can close Edge TTS WS prematurely
@@ -155,7 +157,7 @@ async function synthesizeLocale(production, locale) {
       try {
         const tts = new MsEdgeTTS();
         await tts.setMetadata(voiceId, OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3);
-        const res = await tts.toFile(outDir, cleanText, { rate });
+        const res = await tts.toFile(outDir, cleanText, { rate, pitch });
         return res.audioFilePath;
       } catch (err) {
         if (attempt === 3) throw err;

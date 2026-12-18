@@ -1,0 +1,1094 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP052",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Fast Break: Fill the Lanes",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over the FULL court; x: 0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense; landmarks: half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim; conversion: x_m = x*0.2865, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler (middle lane)",
+      "initial_position": {
+        "x": 40,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing (left lane)",
+      "initial_position": {
+        "x": 38,
+        "y": 40
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Wing (right lane)",
+      "initial_position": {
+        "x": 38,
+        "y": 60
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "Defender (stops the ball)",
+      "initial_position": {
+        "x": 70,
+        "y": 45
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Defender (last back)",
+      "initial_position": {
+        "x": 78,
+        "y": 55
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 40.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: 3 on 2",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 40
+          },
+          "O3": {
+            "x": 38,
+            "y": 60
+          },
+          "X1": {
+            "x": 70,
+            "y": 45
+          },
+          "X2": {
+            "x": 78,
+            "y": 55
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "count_chip_white",
+          "text_en": "3 v 2",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Three on two, and they still can't score. Why?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.79,
+          "text": "Three on two, and they still can't score."
+        },
+        {
+          "start_sec": 2.79,
+          "end_sec": 3.35,
+          "text": "Why?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: three lanes",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 40
+          },
+          "O3": {
+            "x": 38,
+            "y": 60
+          },
+          "X1": {
+            "x": 70,
+            "y": 45
+          },
+          "X2": {
+            "x": 78,
+            "y": 55
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "O1",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "three_lanes_white",
+          "text_en": "LEFT · MIDDLE · RIGHT",
+          "target": "court"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Three lanes: left, middle, right.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.96,
+          "text": "Three lanes:"
+        },
+        {
+          "start_sec": 4.96,
+          "end_sec": 6.85,
+          "text": "left, middle, right."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · All in the middle",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 40
+          },
+          "O3": {
+            "x": 38,
+            "y": 60
+          },
+          "X1": {
+            "x": 70,
+            "y": 45
+          },
+          "X2": {
+            "x": 78,
+            "y": 55
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "dribble_push",
+          "actor_id": "O1",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "run_near_ball",
+          "actor_id": "O2",
+          "from": {
+            "x": 38,
+            "y": 40
+          },
+          "to": {
+            "x": 70,
+            "y": 44
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "run_near_ball",
+          "actor_id": "O3",
+          "from": {
+            "x": 38,
+            "y": 60
+          },
+          "to": {
+            "x": 70,
+            "y": 56
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "stop_ball",
+          "actor_id": "X1",
+          "from": {
+            "x": 70,
+            "y": 45
+          },
+          "to": {
+            "x": 76,
+            "y": 47
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "stay_middle",
+          "actor_id": "X2",
+          "from": {
+            "x": 78,
+            "y": 55
+          },
+          "to": {
+            "x": 80,
+            "y": 53
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.7,
+          "notes": "Three attackers in one lane."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.8,
+          "end_sec": 13.5,
+          "type": "ground_zone_red_translucent",
+          "text_en": "ONE LANE",
+          "target": "polygon:(64,40)(82,40)(82,60)(64,60)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · BUNCHED",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Everyone runs close to the ball. Two defenders can stop all three.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.21,
+          "text": "Everyone runs close to the ball."
+        },
+        {
+          "start_sec": 10.21,
+          "end_sec": 13.35,
+          "text": "Two defenders can stop all three."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.8,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 40
+          },
+          "O3": {
+            "x": 38,
+            "y": 60
+          },
+          "X1": {
+            "x": 70,
+            "y": 45
+          },
+          "X2": {
+            "x": 78,
+            "y": 55
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 66,
+            "y": 50
+          },
+          "O2": {
+            "x": 70,
+            "y": 44
+          },
+          "O3": {
+            "x": 70,
+            "y": 56
+          },
+          "X1": {
+            "x": 76,
+            "y": 47
+          },
+          "X2": {
+            "x": 80,
+            "y": 53
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 66,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Fill the lanes",
+      "start_sec": 15.5,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 40
+          },
+          "O3": {
+            "x": 38,
+            "y": 60
+          },
+          "X1": {
+            "x": 70,
+            "y": 45
+          },
+          "X2": {
+            "x": 78,
+            "y": 55
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "dribble_push_middle",
+          "actor_id": "O1",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 68,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "sprint_wide_lane",
+          "actor_id": "O2",
+          "from": {
+            "x": 38,
+            "y": 40
+          },
+          "to": {
+            "x": 78,
+            "y": 12
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "sprint_wide_lane",
+          "actor_id": "O3",
+          "from": {
+            "x": 38,
+            "y": 60
+          },
+          "to": {
+            "x": 78,
+            "y": 88
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.9,
+          "type": "stop_ball",
+          "actor_id": "X1",
+          "from": {
+            "x": 70,
+            "y": 45
+          },
+          "to": {
+            "x": 74,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.9,
+          "type": "guess_left",
+          "actor_id": "X2",
+          "from": {
+            "x": 78,
+            "y": 55
+          },
+          "to": {
+            "x": 84,
+            "y": 40
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.2,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 68,
+            "y": 50
+          },
+          "to": {
+            "x": 78,
+            "y": 88
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.2,
+          "notes": "O3 catches with a clear lane to the rim."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "three_lanes_white",
+          "text_en": "",
+          "target": "court"
+        },
+        {
+          "start_sec": 17.2,
+          "end_sec": 17.7,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O3"
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 23.0,
+          "type": "label_chip_green_check",
+          "text_en": "OPEN LANE",
+          "target": "O3"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · RUN WIDE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now the wings sprint wide. One defender has to stop the ball, and the other can't guard both wings.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.65,
+          "text": "Now the wings sprint wide."
+        },
+        {
+          "start_sec": 17.65,
+          "end_sec": 20.15,
+          "text": "One defender has to stop the ball,"
+        },
+        {
+          "start_sec": 20.15,
+          "end_sec": 22.85,
+          "text": "and the other can't guard both wings."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.2,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 17.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: two can't guard three lanes",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 68,
+            "y": 50
+          },
+          "O2": {
+            "x": 78,
+            "y": 12
+          },
+          "O3": {
+            "x": 78,
+            "y": 88
+          },
+          "X1": {
+            "x": 74,
+            "y": 50
+          },
+          "X2": {
+            "x": 84,
+            "y": 40
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 68.0,
+          "y": 50.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.2
+      },
+      "events": [
+        {
+          "time_sec": 23.2,
+          "type": "highlight",
+          "actor_id": "X2",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.2,
+          "end_sec": 29.0,
+          "type": "split_arrows_orange",
+          "text_en": "LEFT OR RIGHT?",
+          "target": "X2"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Two defenders can't guard three lanes. Make them choose, and pass to the one they didn't.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.15,
+          "end_sec": 25.54,
+          "text": "Two defenders can't guard three lanes."
+        },
+        {
+          "start_sec": 25.54,
+          "end_sec": 26.79,
+          "text": "Make them choose,"
+        },
+        {
+          "start_sec": 26.79,
+          "end_sec": 28.85,
+          "text": "and pass to the one they didn't."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.0,
+      "end_sec": 34.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 62,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 68,
+            "y": 50
+          },
+          "O2": {
+            "x": 78,
+            "y": 12
+          },
+          "O3": {
+            "x": 78,
+            "y": 88
+          },
+          "X1": {
+            "x": 74,
+            "y": 50
+          },
+          "X2": {
+            "x": 84,
+            "y": 40
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 78,
+          "y": 88,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.1,
+          "end_sec": 34.0,
+          "type": "title_card",
+          "text_en": "FILL THE LANES",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.0,
+          "type": "rule_line_1",
+          "text_en": "Wings sprint wide",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 34.0,
+          "type": "rule_line_2",
+          "text_en": "Ball stays in the middle",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "On the break: do you run wide or follow the ball?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FAST BREAK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "On the break, run wide. Run wide or follow the ball?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.15,
+          "end_sec": 31.31,
+          "text": "On the break, run wide."
+        },
+        {
+          "start_sec": 31.31,
+          "end_sec": 33.85,
+          "text": "Run wide or follow the ball?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 74
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball FULL-court adapter (extend EP004 half court)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: sprint, dribble, outlet pass, layup",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same start in A and B",
+    "S5: X2 cannot cover both wings at the pass",
+    "No score shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 40.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over the FULL court",
+    "x": "0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense",
+    "size_m": {
+      "x": 28.65,
+      "y": 15.24
+    },
+    "landmarks": "half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim",
+    "conversion": "x_m = x*0.2865, y_m = y*0.1524"
+  }
+}

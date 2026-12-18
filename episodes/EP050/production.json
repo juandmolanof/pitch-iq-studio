@@ -1,0 +1,1275 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP050",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Nobody Pressing You? Carry It",
+  "title_es": "¿Nadie te presiona? Conduce",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Centre-back (ON THE BALL)",
+      "role_es": "Central (CON BALÓN)",
+      "initial_position": {
+        "x": 30,
+        "y": 40
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 30,
+        "y": 62
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder",
+      "role_es": "Volante de contención",
+      "initial_position": {
+        "x": 40,
+        "y": 54
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Central midfielder",
+      "role_es": "Interior",
+      "initial_position": {
+        "x": 52,
+        "y": 34
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Forward",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 48,
+        "y": 52
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Midfielder on A6",
+      "role_es": "Volante sobre A6",
+      "initial_position": {
+        "x": 44,
+        "y": 56
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder on A8",
+      "role_es": "Volante sobre A8",
+      "initial_position": {
+        "x": 56,
+        "y": 38
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A4",
+    "position": {
+      "x": 30.6,
+      "y": 40,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: sideways",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A4",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "ground_zone_neutral",
+          "text_en": "SPACE",
+          "target": "polygon:(32,30)(46,30)(46,46)(32,46)",
+          "text_es": "ESPACIO"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "Space in front, no pressure. And he passes sideways.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.88,
+          "text": "Space in front, no pressure."
+        },
+        {
+          "start_sec": 1.88,
+          "end_sec": 3.35,
+          "text": "And he passes sideways."
+        }
+      ],
+      "voiceover_es": "Espacio adelante, sin presión. Y la pasa al costado.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.98,
+          "text": "Espacio adelante, sin presión."
+        },
+        {
+          "start_sec": 1.98,
+          "end_sec": 3.35,
+          "text": "Y la pasa al costado."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: free ball",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A4",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.9,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "NO PRESSURE",
+          "target": "A4",
+          "text_es": "SIN PRESIÓN"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "Nobody is pressing him. There's space ahead.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.34,
+          "text": "Nobody is pressing him."
+        },
+        {
+          "start_sec": 5.34,
+          "end_sec": 6.85,
+          "text": "There's space ahead."
+        }
+      ],
+      "voiceover_es": "Nadie lo presiona. Hay espacio adelante.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.16,
+          "text": "Nadie lo presiona."
+        },
+        {
+          "start_sec": 5.16,
+          "end_sec": 6.85,
+          "text": "Hay espacio adelante."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Pass sideways",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.6,
+          "type": "shift_and_press",
+          "actor_id": "D9",
+          "from": {
+            "x": 48,
+            "y": 52
+          },
+          "to": {
+            "x": 38,
+            "y": 58
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.6,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A5",
+          "from": {
+            "x": 30,
+            "y": 40
+          },
+          "to": {
+            "x": 30,
+            "y": 62
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.5,
+          "notes": "A5 pressed, no progress."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.6,
+          "end_sec": 8.4,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A4->A5",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NOTHING GAINED",
+          "target": "A5",
+          "text_es": "NADA GANADO"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · SIDEWAYS",
+          "target": "screen",
+          "text_es": "A · AL COSTADO"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "He passes it sideways straight away. Nothing gained, and their forward just shifts across.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.61,
+          "text": "He passes it sideways straight away."
+        },
+        {
+          "start_sec": 9.61,
+          "end_sec": 11.42,
+          "text": "Nothing gained, and their"
+        },
+        {
+          "start_sec": 11.42,
+          "end_sec": 13.35,
+          "text": "forward just shifts across."
+        }
+      ],
+      "voiceover_es": "La pasa al costado enseguida. No gana nada, y su delantero solo se acomoda.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.53,
+          "text": "La pasa al costado enseguida."
+        },
+        {
+          "start_sec": 9.53,
+          "end_sec": 10.82,
+          "text": "No gana nada,"
+        },
+        {
+          "start_sec": 10.82,
+          "end_sec": 13.35,
+          "text": "y su delantero solo se acomoda."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.6,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.0,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 38,
+            "y": 58
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A5",
+        "ball_position": {
+          "x": 30,
+          "y": 62,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Carry it",
+      "start_sec": 15.5,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 52,
+            "y": 34
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 56,
+            "y": 38
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.7,
+          "type": "carry_into_space",
+          "actor_id": "A4",
+          "from": {
+            "x": 30,
+            "y": 40
+          },
+          "to": {
+            "x": 42,
+            "y": 38
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "step_out",
+          "actor_id": "D8",
+          "from": {
+            "x": 56,
+            "y": 38
+          },
+          "to": {
+            "x": 48,
+            "y": 39
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.5,
+          "type": "move_away",
+          "actor_id": "A8",
+          "from": {
+            "x": 52,
+            "y": 34
+          },
+          "to": {
+            "x": 55,
+            "y": 30
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A8",
+          "from": {
+            "x": 42,
+            "y": 38
+          },
+          "to": {
+            "x": 55,
+            "y": 30
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "A8 free, facing forward."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.7,
+          "end_sec": 17.3,
+          "type": "run_line_dashed_blue",
+          "text_en": "CARRY",
+          "target": "A4 path",
+          "text_es": "CONDUCE"
+        },
+        {
+          "start_sec": 17.4,
+          "end_sec": 18.0,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A4->A8",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.1,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "THE ONE HE LEFT",
+          "target": "A8",
+          "text_es": "EL QUE DEJÓ"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · CARRY",
+          "target": "screen",
+          "text_es": "B · CONDUCE"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "Now he carries it into the space. A midfielder steps out to stop him, so he passes to the player that midfielder left.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.81,
+          "text": "Now he carries it into the space."
+        },
+        {
+          "start_sec": 17.81,
+          "end_sec": 20.08,
+          "text": "A midfielder steps out to stop him,"
+        },
+        {
+          "start_sec": 20.08,
+          "end_sec": 21.85,
+          "text": "so he passes to the player"
+        },
+        {
+          "start_sec": 21.85,
+          "end_sec": 23.35,
+          "text": "that midfielder left."
+        }
+      ],
+      "voiceover_es": "Ahora conduce hacia el espacio. Un volante sale a frenarlo, y pasa al jugador que ese volante dejó.",
+      "caption_cues_es": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 18.13,
+          "text": "Ahora conduce hacia el espacio."
+        },
+        {
+          "start_sec": 18.13,
+          "end_sec": 20.34,
+          "text": "Un volante sale a frenarlo,"
+        },
+        {
+          "start_sec": 20.34,
+          "end_sec": 23.35,
+          "text": "y pasa al jugador que ese volante dejó."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.4,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 18.1,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: someone has to come",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 40.5,
+            "y": 38.25
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 54.25,
+            "y": 31.0
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 48.67,
+            "y": 38.92
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 40.5,
+          "y": 38.25,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.1
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D8",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "arrow_orange",
+          "text_en": "STEPS OUT",
+          "target": "D8",
+          "text_es": "SALE"
+        },
+        {
+          "start_sec": 24.7,
+          "end_sec": 29.5,
+          "type": "label_chip_white",
+          "text_en": "FREE",
+          "target": "A8",
+          "text_es": "LIBRE"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "If you carry it, someone has to come. Whoever comes leaves a teammate free.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 26.5,
+          "text": "If you carry it, someone has to come."
+        },
+        {
+          "start_sec": 26.5,
+          "end_sec": 29.35,
+          "text": "Whoever comes leaves a teammate free."
+        }
+      ],
+      "voiceover_es": "Si conduces, alguien tiene que salir. El que sale deja libre a un compañero.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 26.47,
+          "text": "Si conduces, alguien tiene que salir."
+        },
+        {
+          "start_sec": 26.47,
+          "end_sec": 29.35,
+          "text": "El que sale deja libre a un compañero."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "target": {
+          "x": 42,
+          "y": 44
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 42,
+            "y": 38
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 40,
+            "y": 54
+          },
+          "A8": {
+            "x": 55,
+            "y": 30
+          },
+          "D9": {
+            "x": 48,
+            "y": 52
+          },
+          "D10": {
+            "x": 44,
+            "y": 56
+          },
+          "D8": {
+            "x": 48,
+            "y": 39
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 55,
+          "y": 30,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "CARRY IT",
+          "target": "screen",
+          "text_es": "CONDUCE"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "No pressure? Carry it",
+          "target": "screen",
+          "text_es": "¿Sin presión? Conduce"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Pass to the one he left",
+          "target": "screen",
+          "text_es": "Pasa al que dejó libre"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Pass early or carry until someone comes?",
+          "target": "screen",
+          "text_es": "¿Pasas rápido o conduces hasta que alguien salga?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · CARRY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONDUCCIÓN"
+        }
+      ],
+      "voiceover_en": "Carry until someone comes, then pass to the one he left. Your call?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.46,
+          "text": "Carry until someone comes,"
+        },
+        {
+          "start_sec": 31.46,
+          "end_sec": 33.44,
+          "text": "then pass to the one he left."
+        },
+        {
+          "start_sec": 33.44,
+          "end_sec": 34.35,
+          "text": "Your call?"
+        }
+      ],
+      "voiceover_es": "Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 31.49,
+          "text": "Conduce hasta que alguien"
+        },
+        {
+          "start_sec": 31.49,
+          "end_sec": 33.33,
+          "text": "salga y pasa al que dejó."
+        },
+        {
+          "start_sec": 33.33,
+          "end_sec": 34.35,
+          "text": "¿Qué haces?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 82,
+        "es": 75
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: D8 visibly leaves A8 to step out",
+    "Pass lane to A8 clear of D8",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A4",
+    "ball_position": {
+      "x": 30.6,
+      "y": 40,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

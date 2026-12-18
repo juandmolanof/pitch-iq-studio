@@ -1,0 +1,1246 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP039",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Recovery Run: Run to Your Goal, Not the Ball",
+  "title_es": "Repliegue: corre a tu arco, no al balón",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Their winger (ON THE BALL)",
+      "role_es": "Su extremo (CON BALÓN)",
+      "initial_position": {
+        "x": 62,
+        "y": 20
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Their striker",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 78,
+        "y": 48
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Our right-back (YOU)",
+      "role_es": "Nuestro lateral derecho (TÚ)",
+      "initial_position": {
+        "x": 60,
+        "y": 30
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 86,
+        "y": 45
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Our centre-back",
+      "role_es": "Nuestro central",
+      "initial_position": {
+        "x": 86,
+        "y": 56
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Our goalkeeper",
+      "role_es": "Nuestro arquero",
+      "initial_position": {
+        "x": 99,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A11",
+    "position": {
+      "x": 62.6,
+      "y": 20,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: doesn't help",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 62,
+            "y": 20
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 60,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 62.6,
+          "y": 20,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D2",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "YOU",
+          "target": "D2",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "He sprints his hardest. And it doesn't help.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.84,
+          "text": "He sprints his hardest."
+        },
+        {
+          "start_sec": 1.84,
+          "end_sec": 3.35,
+          "text": "And it doesn't help."
+        }
+      ],
+      "voiceover_es": "Corre con todo. Y no sirve de nada.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.61,
+          "text": "Corre con todo."
+        },
+        {
+          "start_sec": 1.61,
+          "end_sec": 3.35,
+          "text": "Y no sirve de nada."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: you just lost it",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 62,
+            "y": 20
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 60,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 62,
+          "y": 20,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A11",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "goal_line_marker",
+          "text_en": "YOUR GOAL",
+          "target": "(100,50)",
+          "text_es": "TU ARCO"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "You just lost the ball. Their winger is away.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.31,
+          "text": "You just lost the ball."
+        },
+        {
+          "start_sec": 5.31,
+          "end_sec": 6.85,
+          "text": "Their winger is away."
+        }
+      ],
+      "voiceover_es": "Acabas de perder el balón. Su extremo arranca.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.45,
+          "text": "Acabas de perder el balón."
+        },
+        {
+          "start_sec": 5.45,
+          "end_sec": 6.85,
+          "text": "Su extremo arranca."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Chase the ball",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 62,
+            "y": 20
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 60,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 62,
+          "y": 20,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "dribble",
+          "actor_id": "A11",
+          "from": {
+            "x": 62,
+            "y": 20
+          },
+          "to": {
+            "x": 74,
+            "y": 24
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "chase_ball",
+          "actor_id": "D2",
+          "from": {
+            "x": 60,
+            "y": 30
+          },
+          "to": {
+            "x": 71,
+            "y": 23
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.6,
+          "type": "cut_inside",
+          "actor_id": "A11",
+          "from": {
+            "x": 74,
+            "y": 24
+          },
+          "to": {
+            "x": 80,
+            "y": 36
+          },
+          "duration_sec": 1.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.8,
+          "type": "chase_ball",
+          "actor_id": "D2",
+          "from": {
+            "x": 71,
+            "y": 23
+          },
+          "to": {
+            "x": 75,
+            "y": 30
+          },
+          "duration_sec": 1.1,
+          "notes": ""
+        },
+        {
+          "time_sec": 10.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.0,
+          "notes": "A11 free inside, D2 behind."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.2,
+          "end_sec": 8.8,
+          "type": "run_line_dashed_red",
+          "text_en": "",
+          "target": "D2 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.0,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "STILL BEHIND",
+          "target": "D2",
+          "text_es": "SIGUES DETRÁS"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · CHASE",
+          "target": "screen",
+          "text_es": "A · PERSEGUIR"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "You chase the ball from behind. He just cuts inside, and you never get in front.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.73,
+          "text": "You chase the ball from behind."
+        },
+        {
+          "start_sec": 9.73,
+          "end_sec": 11.54,
+          "text": "He just cuts inside,"
+        },
+        {
+          "start_sec": 11.54,
+          "end_sec": 13.85,
+          "text": "and you never get in front."
+        }
+      ],
+      "voiceover_es": "Persigues el balón por detrás. Él se mete hacia adentro, y nunca llegas por delante.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.56,
+          "text": "Persigues el balón por detrás."
+        },
+        {
+          "start_sec": 9.56,
+          "end_sec": 11.64,
+          "text": "Él se mete hacia adentro,"
+        },
+        {
+          "start_sec": 11.64,
+          "end_sec": 13.85,
+          "text": "y nunca llegas por delante."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 10.0,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A11": {
+            "x": 62,
+            "y": 20
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 60,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 62.6,
+          "y": 20,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 80,
+            "y": 36
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 75,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 80,
+          "y": 36,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Run to your goal",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 62,
+            "y": 20
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 60,
+            "y": 30
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 62.6,
+          "y": 20,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "dribble",
+          "actor_id": "A11",
+          "from": {
+            "x": 62,
+            "y": 20
+          },
+          "to": {
+            "x": 74,
+            "y": 24
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "recovery_run_to_goal",
+          "actor_id": "D2",
+          "from": {
+            "x": 60,
+            "y": 30
+          },
+          "to": {
+            "x": 76,
+            "y": 32
+          },
+          "duration_sec": 1.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.6,
+          "type": "slow_down",
+          "actor_id": "A11",
+          "from": {
+            "x": 74,
+            "y": 24
+          },
+          "to": {
+            "x": 76,
+            "y": 26
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.1,
+          "type": "engage",
+          "actor_id": "D2",
+          "from": {
+            "x": 76,
+            "y": 32
+          },
+          "to": {
+            "x": 77.5,
+            "y": 29
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "D2 goal-side, facing A11."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.2,
+          "end_sec": 18.1,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "D2 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.2,
+          "end_sec": 23.5,
+          "type": "goal_line_dotted",
+          "text_en": "",
+          "target": "D2->(100,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.7,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "GOAL-SIDE",
+          "target": "D2",
+          "text_es": "ENTRE BALÓN Y ARCO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · RECOVER",
+          "target": "screen",
+          "text_es": "B · REPLIEGA"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "Now you sprint toward your own goal. You get goal-side, then slow down and face him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 19.17,
+          "text": "Now you sprint toward your own goal."
+        },
+        {
+          "start_sec": 19.17,
+          "end_sec": 20.9,
+          "text": "You get goal-side,"
+        },
+        {
+          "start_sec": 20.9,
+          "end_sec": 23.35,
+          "text": "then slow down and face him."
+        }
+      ],
+      "voiceover_es": "Ahora corres hacia tu propio arco. Te pones entre él y el arco, y después frenas y lo encaras.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.77,
+          "text": "Ahora corres hacia tu propio arco."
+        },
+        {
+          "start_sec": 18.77,
+          "end_sec": 21.0,
+          "text": "Te pones entre él y el arco,"
+        },
+        {
+          "start_sec": 21.0,
+          "end_sec": 23.35,
+          "text": "y después frenas y lo encaras."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.7,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: goal first",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 76,
+            "y": 26
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 77.2,
+            "y": 29.6
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 76,
+          "y": 26,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.5,
+        "ghost_of_master_time_sec": 9.5,
+        "ghost_positions": {
+          "D2": {
+            "x": 73.55,
+            "y": 27.45
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D2",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "goal_line_dotted",
+          "text_en": "GOAL FIRST",
+          "target": "D2->(100,50)",
+          "text_es": "PRIMERO EL ARCO"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE RULE",
+          "target": "screen",
+          "text_es": "LA REGLA"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "Goal first, then ball. From goal-side, you can stop him. From behind, you can't.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.31,
+          "text": "Goal first, then ball."
+        },
+        {
+          "start_sec": 25.31,
+          "end_sec": 27.63,
+          "text": "From goal-side, you can stop him."
+        },
+        {
+          "start_sec": 27.63,
+          "end_sec": 29.35,
+          "text": "From behind, you can't."
+        }
+      ],
+      "voiceover_es": "Primero el arco, después el balón. Desde adelante puedes frenarlo. Desde atrás, no.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.95,
+          "text": "Primero el arco, después el balón."
+        },
+        {
+          "start_sec": 25.95,
+          "end_sec": 28.08,
+          "text": "Desde adelante puedes frenarlo."
+        },
+        {
+          "start_sec": 28.08,
+          "end_sec": 29.35,
+          "text": "Desde atrás, no."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High, behind and to the side of the play, ~26 m from target, 24 m high, looking toward +x (defenders' goal)",
+        "target": {
+          "x": 74,
+          "y": 32
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A11": {
+            "x": 76,
+            "y": 26
+          },
+          "A9": {
+            "x": 78,
+            "y": 48
+          },
+          "D2": {
+            "x": 77.5,
+            "y": 29
+          },
+          "D4": {
+            "x": 86,
+            "y": 45
+          },
+          "D5": {
+            "x": 86,
+            "y": 56
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        },
+        "ball_holder": "A11",
+        "ball_position": {
+          "x": 76,
+          "y": 26,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "RECOVERY RUN",
+          "target": "screen",
+          "text_es": "REPLIEGUE"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Sprint toward your goal",
+          "target": "screen",
+          "text_es": "Corre hacia tu arco"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Get goal-side, then engage",
+          "target": "screen",
+          "text_es": "Ponte delante, después encara"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "When you lose it: chase the ball or run to your goal?",
+          "target": "screen",
+          "text_es": "Cuando la pierdes: ¿persigues el balón o corres a tu arco?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · RECOVERY RUN",
+          "target": "screen",
+          "text_es": "PITCH IQ · REPLIEGUE"
+        }
+      ],
+      "voiceover_en": "Recover to your goal, then to the ball. Chase or recover?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.76,
+          "text": "Recover to your goal, then to the ball."
+        },
+        {
+          "start_sec": 32.76,
+          "end_sec": 34.35,
+          "text": "Chase or recover?"
+        }
+      ],
+      "voiceover_es": "Repliega a tu arco, después al balón. ¿Persigues o repliegas?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.46,
+          "text": "Repliega a tu arco, después al balón."
+        },
+        {
+          "start_sec": 32.46,
+          "end_sec": 34.35,
+          "text": "¿Persigues o repliegas?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 76,
+        "es": 75
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: D2 between A11 and goal at the freeze",
+    "No tackle or foul shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A11",
+    "ball_position": {
+      "x": 62.6,
+      "y": 20,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

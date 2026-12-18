@@ -1,0 +1,1265 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP040",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Drive and Kick: Spacing Makes It Work",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler (THE DRIVER)",
+      "initial_position": {
+        "x": 55,
+        "y": 50
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Shooter",
+      "initial_position": {
+        "x": 82,
+        "y": 30
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing",
+      "initial_position": {
+        "x": 62,
+        "y": 85
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Big man",
+      "initial_position": {
+        "x": 84,
+        "y": 66
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "Guards O1",
+      "initial_position": {
+        "x": 60,
+        "y": 50
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Guards O3 (THE HELPER)",
+      "initial_position": {
+        "x": 79,
+        "y": 34
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Guards O2",
+      "initial_position": {
+        "x": 66,
+        "y": 80
+      }
+    },
+    {
+      "id": "X5",
+      "team": "X",
+      "role_en": "Guards O5",
+      "initial_position": {
+        "x": 86,
+        "y": 62
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 55.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: one open, one not",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 79,
+            "y": 34
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O3",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "OPEN?",
+          "target": "O3"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same drive, same pass. One shot is open, one isn't.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.6,
+          "text": "Same drive, same pass."
+        },
+        {
+          "start_sec": 1.6,
+          "end_sec": 3.35,
+          "text": "One shot is open, one isn't."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the drive is coming",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 79,
+            "y": 34
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "O3",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "SHOOTER",
+          "target": "O3"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "HELPER",
+          "target": "X3"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Your teammate is about to drive. Where do you stand?",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.58,
+          "text": "Your teammate is about to drive."
+        },
+        {
+          "start_sec": 5.58,
+          "end_sec": 6.85,
+          "text": "Where do you stand?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Too close",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 79,
+            "y": 34
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.4,
+          "type": "drive",
+          "actor_id": "O1",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 76,
+            "y": 44
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.4,
+          "type": "trail",
+          "actor_id": "X1",
+          "from": {
+            "x": 60,
+            "y": 50
+          },
+          "to": {
+            "x": 72,
+            "y": 46
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.9,
+          "type": "help",
+          "actor_id": "X3",
+          "from": {
+            "x": 79,
+            "y": 34
+          },
+          "to": {
+            "x": 78,
+            "y": 41
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.4,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 76,
+            "y": 44
+          },
+          "to": {
+            "x": 82,
+            "y": 30
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "recover",
+          "actor_id": "X3",
+          "from": {
+            "x": 78,
+            "y": 41
+          },
+          "to": {
+            "x": 81,
+            "y": 32
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.1,
+          "notes": "Catch contested."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.4,
+          "end_sec": 8.8,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O3"
+        },
+        {
+          "start_sec": 8.9,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "CONTESTED",
+          "target": "O3"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · TOO CLOSE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He stands near the paint. His defender helps, then recovers in one step.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.51,
+          "text": "He stands near the paint."
+        },
+        {
+          "start_sec": 9.51,
+          "end_sec": 11.41,
+          "text": "His defender helps,"
+        },
+        {
+          "start_sec": 11.41,
+          "end_sec": 13.85,
+          "text": "then recovers in one step."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.4,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 8.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 79,
+            "y": 34
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 76,
+            "y": 44
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 72,
+            "y": 46
+          },
+          "X3": {
+            "x": 81,
+            "y": 32
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 82,
+          "y": 30,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · In the corner",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 79,
+            "y": 34
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "space_to_corner",
+          "actor_id": "O3",
+          "from": {
+            "x": 82,
+            "y": 30
+          },
+          "to": {
+            "x": 90,
+            "y": 6
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "follow_partially",
+          "actor_id": "X3",
+          "from": {
+            "x": 79,
+            "y": 34
+          },
+          "to": {
+            "x": 84,
+            "y": 16
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "drive",
+          "actor_id": "O1",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 76,
+            "y": 44
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "trail",
+          "actor_id": "X1",
+          "from": {
+            "x": 60,
+            "y": 50
+          },
+          "to": {
+            "x": 72,
+            "y": 46
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.0,
+          "type": "help",
+          "actor_id": "X3",
+          "from": {
+            "x": 84,
+            "y": 16
+          },
+          "to": {
+            "x": 78,
+            "y": 40
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.5,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 76,
+            "y": 44
+          },
+          "to": {
+            "x": 90,
+            "y": 6
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.7,
+          "type": "recover_late",
+          "actor_id": "X3",
+          "from": {
+            "x": 78,
+            "y": 40
+          },
+          "to": {
+            "x": 86,
+            "y": 14
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.5,
+          "notes": "Catch: X3 still far."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.5,
+          "end_sec": 18.0,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O3"
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 23.5,
+          "type": "distance_ring_green",
+          "text_en": "OPEN",
+          "target": "O3"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · GET WIDE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he spaces to the corner. His defender helps, and the kick-out leaves him too far away.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.46,
+          "text": "Now he spaces to the corner."
+        },
+        {
+          "start_sec": 18.46,
+          "end_sec": 20.16,
+          "text": "His defender helps,"
+        },
+        {
+          "start_sec": 20.16,
+          "end_sec": 23.35,
+          "text": "and the kick-out leaves him too far away."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.5,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 18.0,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: distance",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 76,
+            "y": 44
+          },
+          "O3": {
+            "x": 90,
+            "y": 6
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 72,
+            "y": 46
+          },
+          "X3": {
+            "x": 82.0,
+            "y": 27.0
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 90,
+          "y": 6,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 18.0,
+        "ghost_of_master_time_sec": 8.9,
+        "ghost_positions": {
+          "O3": {
+            "x": 82,
+            "y": 30
+          },
+          "X3": {
+            "x": 81,
+            "y": 32
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "X3",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "distance_bar_green",
+          "text_en": "TOO FAR",
+          "target": "X3->O3"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The farther you are, the longer his recovery. Spacing turns his help into your open shot.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.0,
+          "text": "The farther you are,"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 26.55,
+          "text": "the longer his recovery."
+        },
+        {
+          "start_sec": 26.55,
+          "end_sec": 28.0,
+          "text": "Spacing turns his help"
+        },
+        {
+          "start_sec": 28.0,
+          "end_sec": 29.35,
+          "text": "into your open shot."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~10 m high, framing the lane and the left corner",
+        "target": {
+          "x": 76,
+          "y": 38
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 76,
+            "y": 44
+          },
+          "O3": {
+            "x": 90,
+            "y": 6
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 66
+          },
+          "X1": {
+            "x": 72,
+            "y": 46
+          },
+          "X3": {
+            "x": 86,
+            "y": 14
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 62
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 90,
+          "y": 6,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "DRIVE AND KICK",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Space to the corner",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Make the help travel",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Where do you stand when a teammate drives?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · DRIVE & KICK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "When a teammate drives, get wide. Where do you stand?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 32.51,
+          "text": "When a teammate drives, get wide."
+        },
+        {
+          "start_sec": 32.51,
+          "end_sec": 34.35,
+          "text": "Where do you stand?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 78
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball half-court adapter (floor, lines, hoop) from EP004",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: dribble, pass, catch, closeout, box-out stance",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same drive path in A and B",
+    "S5: X3 clearly farther from O3 at the catch",
+    "No shot result shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 55.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a HALF court",
+    "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+    "size_m": {
+      "x": 14.33,
+      "y": 15.24
+    },
+    "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+    "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+  }
+}

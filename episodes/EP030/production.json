@@ -1,0 +1,956 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP030",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Run Around It: The Inside-Out Forehand",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "tennis",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
+  "teams": [
+    {
+      "id": "PA",
+      "name_en": "Player A / our side (blue)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "PB",
+      "name_en": "Player B / opponent (orange)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "PA",
+      "team": "PA",
+      "role_en": "Our player (right-handed)",
+      "initial_position": {
+        "x": 10,
+        "y": 50
+      }
+    },
+    {
+      "id": "PB",
+      "team": "PB",
+      "role_en": "Opponent (right-handed)",
+      "initial_position": {
+        "x": 90,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "PB",
+    "position": {
+      "x": 89.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: why run around?",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 50
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 89.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHY?",
+          "target": "PA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Why do pros run all the way around their backhand?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.67,
+          "text": "Why do pros run all the"
+        },
+        {
+          "start_sec": 1.67,
+          "end_sec": 3.35,
+          "text": "way around their backhand?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "court ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: a slow ball",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 50
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 90,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.0,
+          "type": "label_chip_white",
+          "text_en": "TIME",
+          "target": "PA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A slow ball to your backhand side. You have time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.78,
+          "text": "A slow ball to your backhand side."
+        },
+        {
+          "start_sec": 5.78,
+          "end_sec": 6.85,
+          "text": "You have time."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Backhand cross",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 50
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 90,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.3,
+          "type": "groundstroke",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 50
+          },
+          "to": {
+            "x": 14,
+            "y": 38
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.4,
+          "type": "set_up_backhand",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 50
+          },
+          "to": {
+            "x": 12,
+            "y": 42
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "groundstroke",
+          "actor_id": "PA",
+          "from": {
+            "x": 14,
+            "y": 38
+          },
+          "to": {
+            "x": 84,
+            "y": 30
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.6,
+          "type": "step_in_forehand",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 50
+          },
+          "to": {
+            "x": 86,
+            "y": 32
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.4,
+          "notes": "PB set on his forehand."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.5,
+          "end_sec": 9.5,
+          "type": "shot_line_white",
+          "text_en": "",
+          "target": "PA->(84,30)"
+        },
+        {
+          "start_sec": 9.6,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "HIS FOREHAND",
+          "target": "PB"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · BACKHAND",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You hit a safe backhand cross-court. Straight into his forehand, and now he attacks.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.96,
+          "text": "You hit a safe backhand cross-court."
+        },
+        {
+          "start_sec": 9.96,
+          "end_sec": 12.17,
+          "text": "Straight into his forehand,"
+        },
+        {
+          "start_sec": 12.17,
+          "end_sec": 13.85,
+          "text": "and now he attacks."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 8.5,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 9.6,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 50
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 89.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 42
+          },
+          "PB": {
+            "x": 86,
+            "y": 32
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 84,
+          "y": 30,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Run around it",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 10,
+            "y": 50
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 89.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.3,
+          "type": "run_around",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 50
+          },
+          "to": {
+            "x": 12,
+            "y": 31
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.3,
+          "type": "groundstroke",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 50
+          },
+          "to": {
+            "x": 14,
+            "y": 38
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.5,
+          "type": "groundstroke",
+          "actor_id": "PA",
+          "from": {
+            "x": 14,
+            "y": 38
+          },
+          "to": {
+            "x": 84,
+            "y": 72
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.6,
+          "type": "stretch_backhand",
+          "actor_id": "PB",
+          "from": {
+            "x": 90,
+            "y": 50
+          },
+          "to": {
+            "x": 86,
+            "y": 68
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.9,
+          "notes": "PB stretched on his backhand."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.3,
+          "end_sec": 17.3,
+          "type": "run_line_dashed_blue",
+          "text_en": "RUN AROUND",
+          "target": "PA path"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 18.5,
+          "type": "shot_line_white",
+          "text_en": "",
+          "target": "PA->(84,72)"
+        },
+        {
+          "start_sec": 18.6,
+          "end_sec": 23.5,
+          "type": "label_chip_green_check",
+          "text_en": "HIS BACKHAND",
+          "target": "PB"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · INSIDE-OUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now you run around it and hit your forehand inside-out, into his backhand corner. Only when you have time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 17.68,
+          "text": "Now you run around it"
+        },
+        {
+          "start_sec": 17.68,
+          "end_sec": 19.21,
+          "text": "and hit your forehand"
+        },
+        {
+          "start_sec": 19.21,
+          "end_sec": 21.65,
+          "text": "inside-out, into his backhand corner."
+        },
+        {
+          "start_sec": 21.65,
+          "end_sec": 23.35,
+          "text": "Only when you have time."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 17.5,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 18.6,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: your best shot to his weaker side",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 31
+          },
+          "PB": {
+            "x": 90,
+            "y": 50
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 14.0,
+          "y": 38.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.5
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "ground_zone_red_translucent",
+          "text_en": "OPEN",
+          "target": "polygon:(11,55)(30,55)(30,78)(11,78)"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Your best shot to his weaker side. The price: your forehand side opens.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 26.27,
+          "text": "Your best shot to his weaker side."
+        },
+        {
+          "start_sec": 26.27,
+          "end_sec": 27.32,
+          "text": "The price:"
+        },
+        {
+          "start_sec": 27.32,
+          "end_sec": 29.35,
+          "text": "your forehand side opens."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
+        "target": {
+          "x": 50,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 31
+          },
+          "PB": {
+            "x": 86,
+            "y": 68
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 84,
+          "y": 72,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "INSIDE-OUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Only with time",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Forehand to his backhand",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "Do you run around your backhand?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · INSIDE-OUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Time on the ball? Forehand to his backhand. Do you run around it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 30.98,
+          "text": "Time on the ball?"
+        },
+        {
+          "start_sec": 30.98,
+          "end_sec": 32.78,
+          "text": "Forehand to his backhand."
+        },
+        {
+          "start_sec": 32.78,
+          "end_sec": 34.35,
+          "text": "Do you run around it?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 81
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same incoming ball in A and B",
+    "PA's body clearly left of the ball in B",
+    "No point outcome shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "PB",
+    "ball_position": {
+      "x": 89.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a window around a full tennis court",
+    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
+    "size_m": {
+      "x": 30.77,
+      "y": 14.97
+    },
+    "court": "singles 23.77 x 8.23 m (ITF)"
+  }
+}

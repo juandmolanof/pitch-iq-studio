@@ -1,0 +1,1573 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP008",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Receive on the Half-Turn",
+  "title_es": "Recibe perfilado",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "comparison A/B",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Centre-back (ON THE BALL)",
+      "role_es": "Central (CON BALÓN)",
+      "initial_position": {
+        "x": 30,
+        "y": 40
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 30,
+        "y": 62
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder (THE RECEIVER)",
+      "role_es": "Volante de contención (EL QUE RECIBE)",
+      "initial_position": {
+        "x": 42,
+        "y": 50
+      }
+    },
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Right central midfielder",
+      "role_es": "Interior derecho",
+      "initial_position": {
+        "x": 52,
+        "y": 74
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder between the lines",
+      "role_es": "Mediapunta entre líneas",
+      "initial_position": {
+        "x": 58,
+        "y": 62
+      }
+    },
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Right-back",
+      "role_es": "Lateral derecho",
+      "initial_position": {
+        "x": 40,
+        "y": 90
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder pressing from behind (THE PRESSURE)",
+      "role_es": "Volante que presiona por la espalda (LA PRESIÓN)",
+      "initial_position": {
+        "x": 50,
+        "y": 56
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 48,
+        "y": 36
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Striker",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 38,
+        "y": 44
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Holding midfielder",
+      "role_es": "Volante de contención",
+      "initial_position": {
+        "x": 63,
+        "y": 50
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Winger",
+      "role_es": "Extremo",
+      "initial_position": {
+        "x": 48,
+        "y": 82
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 70,
+        "y": 56
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A4",
+    "position": {
+      "x": 30.6,
+      "y": 40,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: same pass, two outcomes",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 50,
+            "y": 56
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A6",
+          "duration_sec": 3.3,
+          "notes": "Split-screen feel: A6 pulsing."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "FORWARD?",
+          "target": "A6",
+          "text_es": "¿ADELANTE?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "SAME PASS?",
+          "target": "screen",
+          "text_es": "¿MISMO PASE?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Same pass. Why can only one play forward?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.13,
+          "text": "Same pass."
+        },
+        {
+          "start_sec": 1.13,
+          "end_sec": 3.35,
+          "text": "Why can only one play forward?"
+        }
+      ],
+      "voiceover_es": "Mismo pase. ¿Por qué solo uno juega hacia adelante?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.03,
+          "text": "Mismo pase."
+        },
+        {
+          "start_sec": 1.03,
+          "end_sec": 3.35,
+          "text": "¿Por qué solo uno juega hacia adelante?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: pass into midfield, pressure behind",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 50,
+            "y": 56
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D8",
+          "duration_sec": 3.5,
+          "notes": "Orange ring under D8."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "YOUR MIDFIELDER",
+          "target": "A6",
+          "text_es": "TU VOLANTE"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "PRESSURE",
+          "target": "D8",
+          "text_es": "PRESIÓN"
+        },
+        {
+          "start_sec": 4.7,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "FREE BETWEEN LINES",
+          "target": "A10",
+          "text_es": "LIBRE ENTRE LÍNEAS"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Your centre-back plays into midfield. Pressure comes from behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.74,
+          "text": "Your centre-back plays into midfield."
+        },
+        {
+          "start_sec": 5.74,
+          "end_sec": 7.35,
+          "text": "Pressure comes from behind."
+        }
+      ],
+      "voiceover_es": "Tu central juega al medio. La presión llega por la espalda.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.34,
+          "text": "Tu central juega al medio."
+        },
+        {
+          "start_sec": 5.34,
+          "end_sec": 7.35,
+          "text": "La presión llega por la espalda."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Closed body: only backwards",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 50,
+            "y": 56
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.9,
+          "type": "press_from_behind",
+          "actor_id": "D8",
+          "from": {
+            "x": 50,
+            "y": 56
+          },
+          "to": {
+            "x": 45,
+            "y": 53
+          },
+          "duration_sec": 1.3,
+          "notes": "Identical in A and B: D8 closes A6 from behind."
+        },
+        {
+          "time_sec": 7.9,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A6",
+          "from": {
+            "x": 30,
+            "y": 40
+          },
+          "to": {
+            "x": 42,
+            "y": 50
+          },
+          "duration_sec": 0.8,
+          "notes": "A4 -> A6. A6 faces A4 (square to own goal)."
+        },
+        {
+          "time_sec": 8.7,
+          "type": "first_touch",
+          "actor_id": "A6",
+          "duration_sec": 0.0,
+          "notes": "Touch stops the ball under him, still facing his own goal."
+        },
+        {
+          "time_sec": 9.3,
+          "type": "pass_ground",
+          "actor_id": "A6",
+          "target_id": "A4",
+          "from": {
+            "x": 42,
+            "y": 50
+          },
+          "to": {
+            "x": 30,
+            "y": 40
+          },
+          "duration_sec": 0.8,
+          "notes": "Forced back pass to A4."
+        },
+        {
+          "time_sec": 10.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.4,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.7,
+          "end_sec": 14.5,
+          "type": "vision_wedge_red",
+          "text_en": "",
+          "target": "A6 facing -x",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.3,
+          "end_sec": 10.1,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A6->A4",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.1,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "BACK AGAIN",
+          "target": "A6",
+          "text_es": "OTRA VEZ ATRÁS"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · CLOSED",
+          "target": "screen",
+          "text_es": "A · CERRADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Closed body. He receives facing his own goal. Pressure arrives, and the only pass is backwards.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 8.69,
+          "text": "Closed body."
+        },
+        {
+          "start_sec": 8.69,
+          "end_sec": 10.88,
+          "text": "He receives facing his own goal."
+        },
+        {
+          "start_sec": 10.88,
+          "end_sec": 12.21,
+          "text": "Pressure arrives,"
+        },
+        {
+          "start_sec": 12.21,
+          "end_sec": 14.35,
+          "text": "and the only pass is backwards."
+        }
+      ],
+      "voiceover_es": "Cuerpo cerrado. Recibe mirando su propio arco. Llega la presión y el único pase es hacia atrás.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 8.86,
+          "text": "Cuerpo cerrado."
+        },
+        {
+          "start_sec": 8.86,
+          "end_sec": 10.94,
+          "text": "Recibe mirando su propio arco."
+        },
+        {
+          "start_sec": 10.94,
+          "end_sec": 12.5,
+          "text": "Llega la presión y el"
+        },
+        {
+          "start_sec": 12.5,
+          "end_sec": 14.35,
+          "text": "único pase es hacia atrás."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.9,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 9.3,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 10.1,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 50,
+            "y": 56
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 45,
+            "y": 53
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Side-on: forward pass in view",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 50
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 50,
+            "y": 56
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 30.6,
+          "y": 40,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.5,
+          "type": "open_body_adjust",
+          "actor_id": "A6",
+          "from": {
+            "x": 42,
+            "y": 50
+          },
+          "to": {
+            "x": 42,
+            "y": 52.5
+          },
+          "duration_sec": 0.5,
+          "notes": "Two small steps: side-on, chest toward the right touchline, before the pass."
+        },
+        {
+          "time_sec": 16.9,
+          "type": "press_from_behind",
+          "actor_id": "D8",
+          "from": {
+            "x": 50,
+            "y": 56
+          },
+          "to": {
+            "x": 45,
+            "y": 53
+          },
+          "duration_sec": 1.3,
+          "notes": "Identical in A and B: D8 closes A6 from behind."
+        },
+        {
+          "time_sec": 16.9,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A6",
+          "from": {
+            "x": 30,
+            "y": 40
+          },
+          "to": {
+            "x": 42,
+            "y": 52.5
+          },
+          "duration_sec": 0.8,
+          "notes": "Same pass as S3."
+        },
+        {
+          "time_sec": 17.7,
+          "type": "receive_open_body",
+          "actor_id": "A6",
+          "duration_sec": 0.0,
+          "notes": "Back-foot (right foot) touch, ball moves forward."
+        },
+        {
+          "time_sec": 18.1,
+          "type": "pass_ground",
+          "actor_id": "A6",
+          "target_id": "A10",
+          "from": {
+            "x": 42,
+            "y": 52.5
+          },
+          "to": {
+            "x": 58,
+            "y": 62
+          },
+          "duration_sec": 0.8,
+          "notes": "Forward pass between the lines before D8 arrives."
+        },
+        {
+          "time_sec": 19.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "Freeze as A10 receives. No outcome after."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.7,
+          "end_sec": 24.5,
+          "type": "vision_wedge_green",
+          "text_en": "",
+          "target": "A6 side-on",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.1,
+          "end_sec": 18.9,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A6->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.1,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "FORWARD",
+          "target": "A10",
+          "text_es": "ADELANTE"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · OPEN",
+          "target": "screen",
+          "text_es": "B · PERFILADO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Now he opens his body before the ball arrives. Back-foot touch, and the forward pass is already in front of him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.21,
+          "text": "Now he opens his body"
+        },
+        {
+          "start_sec": 18.21,
+          "end_sec": 19.95,
+          "text": "before the ball arrives."
+        },
+        {
+          "start_sec": 19.95,
+          "end_sec": 22.15,
+          "text": "Back-foot touch, and the forward"
+        },
+        {
+          "start_sec": 22.15,
+          "end_sec": 24.35,
+          "text": "pass is already in front of him."
+        }
+      ],
+      "voiceover_es": "Ahora abre el cuerpo antes de que llegue el balón. Controla con el pie lejano y ya tiene el pase adelante.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.59,
+          "text": "Ahora abre el cuerpo antes"
+        },
+        {
+          "start_sec": 18.59,
+          "end_sec": 20.35,
+          "text": "de que llegue el balón."
+        },
+        {
+          "start_sec": 20.35,
+          "end_sec": 22.29,
+          "text": "Controla con el pie lejano"
+        },
+        {
+          "start_sec": 22.29,
+          "end_sec": 24.35,
+          "text": "y ya tiene el pase adelante."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.9,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 18.1,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 19.1,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: side-on sees both",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 52.5
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 46.92,
+            "y": 54.15
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A6",
+        "ball_position": {
+          "x": 42,
+          "y": 52.5,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.7,
+        "ghost_of_master_time_sec": 8.7,
+        "ghost_positions": {
+          "A6": {
+            "x": 42,
+            "y": 50
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "A6",
+          "duration_sec": 5.0,
+          "notes": "Green wedge covers A10 and D8. Ghost of closed A6 (from S3) faces the other way."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "vision_wedge_green",
+          "text_en": "",
+          "target": "A6",
+          "text_es": ""
+        },
+        {
+          "start_sec": 25.3,
+          "end_sec": 30.5,
+          "type": "label_chip_orange",
+          "text_en": "PRESSURE IN VIEW",
+          "target": "D8",
+          "text_es": "VE LA PRESIÓN"
+        },
+        {
+          "start_sec": 26.1,
+          "end_sec": 30.5,
+          "type": "label_chip_green",
+          "text_en": "PASS IN VIEW",
+          "target": "A10",
+          "text_es": "VE EL PASE"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Side-on, he sees both things: the pressure and the pass forward.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.31,
+          "text": "Side-on, he sees both things:"
+        },
+        {
+          "start_sec": 27.31,
+          "end_sec": 30.35,
+          "text": "the pressure and the pass forward."
+        }
+      ],
+      "voiceover_es": "Perfilado ve las dos cosas: la presión y el pase adelante.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.38,
+          "text": "Perfilado ve las dos cosas:"
+        },
+        {
+          "start_sec": 27.38,
+          "end_sec": 30.35,
+          "text": "la presión y el pase adelante."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above team A's centre-backs, ~24 m behind target, 22 m high, looking toward +x; frame x 26-66",
+        "target": {
+          "x": 46,
+          "y": 54
+        },
+        "fov_deg_vertical": 56,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 30,
+            "y": 40
+          },
+          "A5": {
+            "x": 30,
+            "y": 62
+          },
+          "A6": {
+            "x": 42,
+            "y": 52.5
+          },
+          "A8": {
+            "x": 52,
+            "y": 74
+          },
+          "A10": {
+            "x": 58,
+            "y": 62
+          },
+          "A2": {
+            "x": 40,
+            "y": 90
+          },
+          "D8": {
+            "x": 45,
+            "y": 53
+          },
+          "D10": {
+            "x": 48,
+            "y": 36
+          },
+          "D9": {
+            "x": 38,
+            "y": 44
+          },
+          "D6": {
+            "x": 63,
+            "y": 50
+          },
+          "D7": {
+            "x": 48,
+            "y": 82
+          },
+          "D4": {
+            "x": 70,
+            "y": 56
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 58,
+          "y": 62,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "RECEIVE ON THE HALF-TURN",
+          "target": "screen",
+          "text_es": "RECIBE PERFILADO"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Open your body before the ball",
+          "target": "screen",
+          "text_es": "Ábrete antes del balón"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "Receive on the back foot",
+          "target": "screen",
+          "text_es": "Recibe con el pie lejano"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Which foot do you receive with?",
+          "target": "screen",
+          "text_es": "¿Con qué pie recibes tú?"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · HALF-TURN",
+          "target": "screen",
+          "text_es": "PITCH IQ · PERFILADO"
+        }
+      ],
+      "voiceover_en": "Open before it arrives. Which foot do you receive with?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.72,
+          "text": "Open before it arrives."
+        },
+        {
+          "start_sec": 32.72,
+          "end_sec": 35.35,
+          "text": "Which foot do you receive with?"
+        }
+      ],
+      "voiceover_es": "Ábrete antes de que llegue. ¿Con qué pie recibes tú?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 33.11,
+          "text": "Ábrete antes de que llegue."
+        },
+        {
+          "start_sec": 33.11,
+          "end_sec": 35.35,
+          "text": "¿Con qué pie recibes tú?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [
+        {
+          "term": "half-turn",
+          "note": "HAF-turn"
+        }
+      ],
+      "word_count": {
+        "en": 77,
+        "es": 81
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "A6 body orientation clearly different (closed in S3, side-on in S5) before the ball arrives",
+    "D8 identical path in S3 and S5",
+    "No outcome after the forward pass",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A4",
+    "ball_position": {
+      "x": 30.6,
+      "y": 40,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

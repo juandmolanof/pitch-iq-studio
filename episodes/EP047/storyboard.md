@@ -1,0 +1,210 @@
+# EP047 — Four Verticals: Four Runners, Three Deep · storyboard.md
+
+One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
+
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
+
+```json
+{
+ "units": "normalized 0-100 over a 50-yard window of the field",
+ "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+ "size_m": {
+  "x": 45.72,
+  "y": 48.77
+ },
+ "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
+}
+```
+
+## Teams and actors (initial position)
+
+| ID | Team | ROLE EN | x | y |
+|---|---|---|---|---|
+| O1 | O | Quarterback (shotgun) | 20 | 50 |
+| O2 | O | Running back | 20 | 57 |
+| O3 | O | Left tackle | 29 | 42 |
+| O4 | O | Left guard | 29 | 46 |
+| O5 | O | Center | 29 | 50 |
+| O6 | O | Right guard | 29 | 54 |
+| O7 | O | Right tackle | 29 | 58 |
+| O8 | O | Wide receiver left | 30 | 10 |
+| O11 | O | Slot left | 29.5 | 28 |
+| O10 | O | Slot right | 29.5 | 72 |
+| O9 | O | Wide receiver right | 30 | 90 |
+| D1 | D | Defensive end | 31.5 | 40 |
+| D2 | D | Defensive tackle | 31.5 | 47 |
+| D3 | D | Defensive tackle | 31.5 | 53 |
+| D4 | D | Defensive end | 31.5 | 60 |
+| D5 | D | Linebacker (hook) | 38 | 50 |
+| D10 | D | Curl/flat left | 36 | 24 |
+| D11 | D | Curl/flat right | 36 | 76 |
+| D7 | D | Cornerback (deep third left) | 37 | 10 |
+| D8 | D | Cornerback (deep third right) | 37 | 90 |
+| D9 | D | Safety (deep middle third) | 55 | 50 |
+
+Teams: O = Offense (#2F6BFF); D = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
+
+## S1 · Hook: do the math · 00.00–03.50 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, slow push-in 5%.
+
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 00.20 | highlight | D9 | — | — | 3.3 |  |
+
+**Overlays:**
+- count_chip_white (screen, 00.60–03.50) → EN: **3 v 4**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **DO THE MATH**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Three defenders deep. Four receivers running at them.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
+
+## S2 · Setup: Cover 3 · 03.50–07.00 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, static.
+
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | D9 | — | — | 3.0 |  |
+
+**Overlays:**
+- deep_thirds_orange (x 55-80, 03.50–07.00) → EN: **THIRD · THIRD · THIRD**
+- section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Cover 3: three defenders, each guarding a deep third.  
+
+**Transition:** cut.  **Audio/SFX:** —
+
+## S3 · A · Two deep · 07.00–13.50 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, static.
+
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 07.20 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 07.30 | go_route | O8 | — | (30,10) → (60,10) | 1.8 |  |
+| 07.30 | go_route | O9 | — | (30,90) → (60,90) | 1.8 |  |
+| 07.30 | bail_deep_third | D7 | — | (37,10) → (62,12) | 1.8 |  |
+| 07.30 | bail_deep_third | D8 | — | (37,90) → (62,88) | 1.8 |  |
+| 07.30 | out_route | O11 | — | (29.5,28) → (40,18) | 1.0 |  |
+| 07.30 | out_route | O10 | — | (29.5,72) → (40,82) | 1.0 |  |
+| 07.30 | flat | D10 | — | (36,24) → (40,20) | 1.0 |  |
+| 07.30 | flat | D11 | — | (36,76) → (40,80) | 1.0 |  |
+| 07.30 | deep_middle | D9 | — | (55,50) → (58,50) | 1.2 |  |
+| 07.50 | drop | O1 | — | (20,50) → (16,50) | 0.6 |  |
+| 09.20 | freeze_frame | None | — | — | 4.3 | Every route covered. |
+
+**Overlays:**
+- red_x_icon_and_ring (screen, 09.20–13.50) → EN: **ALL COVERED**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · TWO DEEP**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Only two receivers go deep. Three defenders cover them easily.  
+
+**Transition:** rewind_effect.  **Audio/SFX:** 7.2 s snap; 9.2 s freeze click + short negative tone
+
+## S4 · Reset: same start · 13.50–15.50 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, ease back to the setup framing.
+
+**Initial state (key actors):** ball holder O1; O10 (40,82); D9 (58,50); O1 (16,50); ball {'x': 16, 'y': 50, 'z_m': 1.0}
+
+**Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+
+**Overlays:**
+- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Same start.  
+
+**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
+
+## S5 · B · Four deep · 15.50–23.00 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, static.
+
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 15.70 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 15.80 | go_route | O8 | — | (30,10) → (60,10) | 1.8 |  |
+| 15.80 | go_route | O9 | — | (30,90) → (60,90) | 1.8 |  |
+| 15.80 | bail_deep_third | D7 | — | (37,10) → (62,12) | 1.8 |  |
+| 15.80 | bail_deep_third | D8 | — | (37,90) → (62,88) | 1.8 |  |
+| 15.80 | seam | O11 | — | (29.5,28) → (62,30) | 1.9 |  |
+| 15.80 | seam | O10 | — | (29.5,72) → (62,70) | 1.9 |  |
+| 15.80 | lean_to_seam | D9 | — | (55,50) → (60,40) | 1.5 |  |
+| 15.80 | curl_drop | D10 | — | (36,24) → (42,26) | 1.0 |  |
+| 15.80 | curl_drop | D11 | — | (36,76) → (42,74) | 1.0 |  |
+| 16.00 | drop | O1 | — | (20,50) → (16,50) | 0.6 |  |
+| 17.40 | throw | O1 | O10 | (16,50) → (62,70) | 1.0 |  |
+| 18.20 | freeze_frame | None | — | — | 4.8 | Ball arriving in the right seam. |
+
+**Overlays:**
+- deep_thirds_orange (x 55-80, 16.50–23.00)
+- pass_arc_white (O1->O10, 17.40–18.40)
+- label_chip_green_check (O10, 18.20–23.00) → EN: **OPEN SEAM**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · FOUR DEEP**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Now all four go deep. The middle safety can only take one seam, so the ball goes to the other.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.7 s snap; 17.4 s throw; 18.2 s freeze click
+
+## S6 · Why: three can't cover four · 23.00–29.00 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder O1; O10 (55.16,70.42); D9 (60,40); O1 (16,50); ball {'x': 16, 'y': 50, 'z_m': 1.0}. Freeze of master time 17.3 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | D9 | — | — | 5.5 |  |
+
+**Overlays:**
+- split_arrows_orange (D9, 23.20–29.00) → EN: **ONE SEAM ONLY**
+- section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Three can't cover four. Watch the middle safety, and throw away from him.  
+
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.00–34.00 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder O10; O10 (62,70); D9 (60,40); O1 (16,50); ball {'x': 62, 'y': 70, 'z_m': 1.0}. Freeze of master time 23.0 s.
+
+**Overlays:**
+- title_card (screen, 29.10–34.00) → EN: **FOUR VERTICALS**
+- rule_line_1 (screen, 29.50–34.00) → EN: **Send four deep**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Throw away from the safety**
+- cta_chip (screen, 31.80–34.00) → EN: **Which seam would you throw?**
+- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Four deep against three. Which seam would you throw?  
+
+**Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
+
+## Risks per scene
+
+- **S4:** Must end in the exact S2 state.

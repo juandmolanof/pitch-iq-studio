@@ -1,0 +1,1388 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP035",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Beat the 2-3 Zone: Get to the Middle",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Point guard",
+      "initial_position": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing left",
+      "initial_position": {
+        "x": 66,
+        "y": 12
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Wing right",
+      "initial_position": {
+        "x": 66,
+        "y": 88
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Forward (baseline left)",
+      "initial_position": {
+        "x": 90,
+        "y": 22
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Forward (THE FLASH)",
+      "initial_position": {
+        "x": 88,
+        "y": 76
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "Zone top left",
+      "initial_position": {
+        "x": 62,
+        "y": 40
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Zone top right",
+      "initial_position": {
+        "x": 62,
+        "y": 60
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Zone baseline left",
+      "initial_position": {
+        "x": 80,
+        "y": 24
+      }
+    },
+    {
+      "id": "X4",
+      "team": "X",
+      "role_en": "Zone middle",
+      "initial_position": {
+        "x": 82,
+        "y": 50
+      }
+    },
+    {
+      "id": "X5",
+      "team": "X",
+      "role_en": "Zone baseline right",
+      "initial_position": {
+        "x": 80,
+        "y": 76
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 50.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: twenty seconds",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 50.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "THEN WHAT?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "They pass it around the zone. Then take a bad shot.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.96,
+          "text": "They pass it around the zone."
+        },
+        {
+          "start_sec": 1.96,
+          "end_sec": 3.35,
+          "text": "Then take a bad shot."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the 2-3",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 50,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "X4",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "zone_areas_orange",
+          "text_en": "2-3",
+          "target": "defense"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A 2-3 zone. Two up top, three along the baseline.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.56,
+          "text": "A 2-3 zone."
+        },
+        {
+          "start_sec": 4.56,
+          "end_sec": 6.85,
+          "text": "Two up top, three along the baseline."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Around the outside",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 50,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.3,
+          "type": "shift",
+          "actor_id": "X1",
+          "from": {
+            "x": 62,
+            "y": 40
+          },
+          "to": {
+            "x": 66,
+            "y": 22
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "shift",
+          "actor_id": "X3",
+          "from": {
+            "x": 80,
+            "y": 24
+          },
+          "to": {
+            "x": 82,
+            "y": 16
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O2",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 12
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "shift",
+          "actor_id": "X1",
+          "from": {
+            "x": 66,
+            "y": 22
+          },
+          "to": {
+            "x": 62,
+            "y": 40
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "shift",
+          "actor_id": "X3",
+          "from": {
+            "x": 82,
+            "y": 16
+          },
+          "to": {
+            "x": 80,
+            "y": 24
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "chest_pass",
+          "actor_id": "O2",
+          "target_id": "O1",
+          "from": {
+            "x": 66,
+            "y": 12
+          },
+          "to": {
+            "x": 50,
+            "y": 50
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.9,
+          "type": "shift",
+          "actor_id": "X2",
+          "from": {
+            "x": 62,
+            "y": 60
+          },
+          "to": {
+            "x": 66,
+            "y": 78
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.9,
+          "type": "shift",
+          "actor_id": "X5",
+          "from": {
+            "x": 80,
+            "y": 76
+          },
+          "to": {
+            "x": 82,
+            "y": 84
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.9,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 66,
+            "y": 88
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.4,
+          "notes": "O3 contested, nothing open."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.6,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NOTHING OPEN",
+          "target": "O3"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · OUTSIDE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "They swing it around the outside. The zone just shifts with every pass.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.34,
+          "text": "They swing it around the outside."
+        },
+        {
+          "start_sec": 10.34,
+          "end_sec": 13.85,
+          "text": "The zone just shifts with every pass."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.3,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 8.1,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 8.9,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.6,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 50.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 66,
+            "y": 78
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 82,
+            "y": 84
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 66,
+          "y": 88,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Flash the middle",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 90,
+            "y": 22
+          },
+          "O5": {
+            "x": 88,
+            "y": 76
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 82,
+            "y": 50
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 50.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.2,
+          "type": "flash_high_post",
+          "actor_id": "O5",
+          "from": {
+            "x": 88,
+            "y": 76
+          },
+          "to": {
+            "x": 62,
+            "y": 52
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.2,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "O5",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 62,
+            "y": 52
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "step_up",
+          "actor_id": "X4",
+          "from": {
+            "x": 82,
+            "y": 50
+          },
+          "to": {
+            "x": 70,
+            "y": 51
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "slide_baseline",
+          "actor_id": "O4",
+          "from": {
+            "x": 90,
+            "y": 22
+          },
+          "to": {
+            "x": 88,
+            "y": 34
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.0,
+          "type": "bounce_pass",
+          "actor_id": "O5",
+          "target_id": "O4",
+          "from": {
+            "x": 62,
+            "y": 52
+          },
+          "to": {
+            "x": 88,
+            "y": 34
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "O4 open under the rim."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.2,
+          "end_sec": 17.2,
+          "type": "run_line_dashed_blue",
+          "text_en": "FLASH",
+          "target": "O5 path"
+        },
+        {
+          "start_sec": 17.2,
+          "end_sec": 17.6,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O5"
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 18.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O5->O4"
+        },
+        {
+          "start_sec": 18.6,
+          "end_sec": 24.0,
+          "type": "label_chip_green_check",
+          "text_en": "BASELINE OPEN",
+          "target": "O4"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · THE MIDDLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now one player flashes to the free-throw line. The middle defender steps up, and the baseline opens.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 17.93,
+          "text": "Now one player flashes"
+        },
+        {
+          "start_sec": 17.93,
+          "end_sec": 19.78,
+          "text": "to the free-throw line."
+        },
+        {
+          "start_sec": 19.78,
+          "end_sec": 22.01,
+          "text": "The middle defender steps up,"
+        },
+        {
+          "start_sec": 22.01,
+          "end_sec": 23.85,
+          "text": "and the baseline opens."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.2,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 18.0,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 18.6,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the middle moves everyone",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 89.2,
+            "y": 26.8
+          },
+          "O5": {
+            "x": 62,
+            "y": 52
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 77.2,
+            "y": 50.4
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 62,
+          "y": 52,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 17.6
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "X4",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 30.0,
+          "type": "arrow_orange",
+          "text_en": "STEPS UP",
+          "target": "X4"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 30.0,
+          "type": "label_chip_white",
+          "text_en": "LEFT BEHIND",
+          "target": "O4"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A ball in the middle forces the zone to choose. Whoever steps up leaves someone behind.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 25.59,
+          "text": "A ball in the middle"
+        },
+        {
+          "start_sec": 25.59,
+          "end_sec": 27.36,
+          "text": "forces the zone to choose."
+        },
+        {
+          "start_sec": 27.36,
+          "end_sec": 29.85,
+          "text": "Whoever steps up leaves someone behind."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key, ~11 m high, whole half court in frame",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 50,
+            "y": 50
+          },
+          "O2": {
+            "x": 66,
+            "y": 12
+          },
+          "O3": {
+            "x": 66,
+            "y": 88
+          },
+          "O4": {
+            "x": 88,
+            "y": 34
+          },
+          "O5": {
+            "x": 62,
+            "y": 52
+          },
+          "X1": {
+            "x": 62,
+            "y": 40
+          },
+          "X2": {
+            "x": 62,
+            "y": 60
+          },
+          "X3": {
+            "x": 80,
+            "y": 24
+          },
+          "X4": {
+            "x": 70,
+            "y": 51
+          },
+          "X5": {
+            "x": 80,
+            "y": 76
+          }
+        },
+        "ball_holder": "O4",
+        "ball_position": {
+          "x": 88,
+          "y": 34,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 24.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.1,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "BEAT THE ZONE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Flash to the free-throw line",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "Make the middle step up",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Against a zone: swing it outside or get to the middle?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · ZONE OFFENSE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Against a zone, get the ball to the middle. Swing it or flash?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 31.42,
+          "text": "Against a zone,"
+        },
+        {
+          "start_sec": 31.42,
+          "end_sec": 33.41,
+          "text": "get the ball to the middle."
+        },
+        {
+          "start_sec": 33.41,
+          "end_sec": 34.85,
+          "text": "Swing it or flash?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 82
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball half-court adapter (floor, lines, hoop) from EP004",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: dribble, pass, catch, closeout, box-out stance",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same start in A and B",
+    "No score shown",
+    "Zone shape readable at a glance",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 50.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a HALF court",
+    "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+    "size_m": {
+      "x": 14.33,
+      "y": 15.24
+    },
+    "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+    "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+  }
+}

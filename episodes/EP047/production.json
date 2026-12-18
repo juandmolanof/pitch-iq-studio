@@ -1,0 +1,1944 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP047",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Four Verticals: Four Runners, Three Deep",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "american_football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Quarterback (shotgun)",
+      "initial_position": {
+        "x": 20,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Running back",
+      "initial_position": {
+        "x": 20,
+        "y": 57
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Left tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 42
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Left guard",
+      "initial_position": {
+        "x": 29,
+        "y": 46
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Center",
+      "initial_position": {
+        "x": 29,
+        "y": 50
+      }
+    },
+    {
+      "id": "O6",
+      "team": "O",
+      "role_en": "Right guard",
+      "initial_position": {
+        "x": 29,
+        "y": 54
+      }
+    },
+    {
+      "id": "O7",
+      "team": "O",
+      "role_en": "Right tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 58
+      }
+    },
+    {
+      "id": "O8",
+      "team": "O",
+      "role_en": "Wide receiver left",
+      "initial_position": {
+        "x": 30,
+        "y": 10
+      }
+    },
+    {
+      "id": "O11",
+      "team": "O",
+      "role_en": "Slot left",
+      "initial_position": {
+        "x": 29.5,
+        "y": 28
+      }
+    },
+    {
+      "id": "O10",
+      "team": "O",
+      "role_en": "Slot right",
+      "initial_position": {
+        "x": 29.5,
+        "y": 72
+      }
+    },
+    {
+      "id": "O9",
+      "team": "O",
+      "role_en": "Wide receiver right",
+      "initial_position": {
+        "x": 30,
+        "y": 90
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 40
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 47
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 53
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 60
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Linebacker (hook)",
+      "initial_position": {
+        "x": 38,
+        "y": 50
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Curl/flat left",
+      "initial_position": {
+        "x": 36,
+        "y": 24
+      }
+    },
+    {
+      "id": "D11",
+      "team": "D",
+      "role_en": "Curl/flat right",
+      "initial_position": {
+        "x": 36,
+        "y": 76
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Cornerback (deep third left)",
+      "initial_position": {
+        "x": 37,
+        "y": 10
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Cornerback (deep third right)",
+      "initial_position": {
+        "x": 37,
+        "y": 90
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Safety (deep middle third)",
+      "initial_position": {
+        "x": 55,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O5",
+    "position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: do the math",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 28
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 72
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 36,
+            "y": 24
+          },
+          "D11": {
+            "x": 36,
+            "y": 76
+          },
+          "D7": {
+            "x": 37,
+            "y": 10
+          },
+          "D8": {
+            "x": 37,
+            "y": 90
+          },
+          "D9": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D9",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "count_chip_white",
+          "text_en": "3 v 4",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "DO THE MATH",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Three defenders deep. Four receivers running at them.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.5,
+          "text": "Three defenders deep."
+        },
+        {
+          "start_sec": 1.5,
+          "end_sec": 3.35,
+          "text": "Four receivers running at them."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "stadium ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: Cover 3",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 28
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 72
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 36,
+            "y": 24
+          },
+          "D11": {
+            "x": 36,
+            "y": 76
+          },
+          "D7": {
+            "x": 37,
+            "y": 10
+          },
+          "D8": {
+            "x": 37,
+            "y": 90
+          },
+          "D9": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D9",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "deep_thirds_orange",
+          "text_en": "THIRD · THIRD · THIRD",
+          "target": "x 55-80"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Cover 3: three defenders, each guarding a deep third.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.3,
+          "text": "Cover 3:"
+        },
+        {
+          "start_sec": 4.3,
+          "end_sec": 5.32,
+          "text": "three defenders,"
+        },
+        {
+          "start_sec": 5.32,
+          "end_sec": 6.85,
+          "text": "each guarding a deep third."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Two deep",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 28
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 72
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 36,
+            "y": 24
+          },
+          "D11": {
+            "x": 36,
+            "y": 76
+          },
+          "D7": {
+            "x": 37,
+            "y": 10
+          },
+          "D8": {
+            "x": 37,
+            "y": 90
+          },
+          "D9": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 20,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "go_route",
+          "actor_id": "O8",
+          "from": {
+            "x": 30,
+            "y": 10
+          },
+          "to": {
+            "x": 60,
+            "y": 10
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "go_route",
+          "actor_id": "O9",
+          "from": {
+            "x": 30,
+            "y": 90
+          },
+          "to": {
+            "x": 60,
+            "y": 90
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "bail_deep_third",
+          "actor_id": "D7",
+          "from": {
+            "x": 37,
+            "y": 10
+          },
+          "to": {
+            "x": 62,
+            "y": 12
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "bail_deep_third",
+          "actor_id": "D8",
+          "from": {
+            "x": 37,
+            "y": 90
+          },
+          "to": {
+            "x": 62,
+            "y": 88
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "out_route",
+          "actor_id": "O11",
+          "from": {
+            "x": 29.5,
+            "y": 28
+          },
+          "to": {
+            "x": 40,
+            "y": 18
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "out_route",
+          "actor_id": "O10",
+          "from": {
+            "x": 29.5,
+            "y": 72
+          },
+          "to": {
+            "x": 40,
+            "y": 82
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "flat",
+          "actor_id": "D10",
+          "from": {
+            "x": 36,
+            "y": 24
+          },
+          "to": {
+            "x": 40,
+            "y": 20
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "flat",
+          "actor_id": "D11",
+          "from": {
+            "x": 36,
+            "y": 76
+          },
+          "to": {
+            "x": 40,
+            "y": 80
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "deep_middle",
+          "actor_id": "D9",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 58,
+            "y": 50
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.5,
+          "type": "drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 16,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.3,
+          "notes": "Every route covered."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.2,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "ALL COVERED",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · TWO DEEP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Only two receivers go deep. Three defenders cover them easily.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.95,
+          "text": "Only two receivers go deep."
+        },
+        {
+          "start_sec": 9.95,
+          "end_sec": 13.35,
+          "text": "Three defenders cover them easily."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.2,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 9.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 28
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 72
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 36,
+            "y": 24
+          },
+          "D11": {
+            "x": 36,
+            "y": 76
+          },
+          "D7": {
+            "x": 37,
+            "y": 10
+          },
+          "D8": {
+            "x": 37,
+            "y": 90
+          },
+          "D9": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 16,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 60,
+            "y": 10
+          },
+          "O11": {
+            "x": 40,
+            "y": 18
+          },
+          "O10": {
+            "x": 40,
+            "y": 82
+          },
+          "O9": {
+            "x": 60,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 40,
+            "y": 20
+          },
+          "D11": {
+            "x": 40,
+            "y": 80
+          },
+          "D7": {
+            "x": 62,
+            "y": 12
+          },
+          "D8": {
+            "x": 62,
+            "y": 88
+          },
+          "D9": {
+            "x": 58,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 16,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Four deep",
+      "start_sec": 15.5,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 28
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 72
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 36,
+            "y": 24
+          },
+          "D11": {
+            "x": 36,
+            "y": 76
+          },
+          "D7": {
+            "x": 37,
+            "y": 10
+          },
+          "D8": {
+            "x": 37,
+            "y": 90
+          },
+          "D9": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.7,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 20,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "go_route",
+          "actor_id": "O8",
+          "from": {
+            "x": 30,
+            "y": 10
+          },
+          "to": {
+            "x": 60,
+            "y": 10
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "go_route",
+          "actor_id": "O9",
+          "from": {
+            "x": 30,
+            "y": 90
+          },
+          "to": {
+            "x": 60,
+            "y": 90
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "bail_deep_third",
+          "actor_id": "D7",
+          "from": {
+            "x": 37,
+            "y": 10
+          },
+          "to": {
+            "x": 62,
+            "y": 12
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "bail_deep_third",
+          "actor_id": "D8",
+          "from": {
+            "x": 37,
+            "y": 90
+          },
+          "to": {
+            "x": 62,
+            "y": 88
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "seam",
+          "actor_id": "O11",
+          "from": {
+            "x": 29.5,
+            "y": 28
+          },
+          "to": {
+            "x": 62,
+            "y": 30
+          },
+          "duration_sec": 1.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "seam",
+          "actor_id": "O10",
+          "from": {
+            "x": 29.5,
+            "y": 72
+          },
+          "to": {
+            "x": 62,
+            "y": 70
+          },
+          "duration_sec": 1.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "lean_to_seam",
+          "actor_id": "D9",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 60,
+            "y": 40
+          },
+          "duration_sec": 1.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "curl_drop",
+          "actor_id": "D10",
+          "from": {
+            "x": 36,
+            "y": 24
+          },
+          "to": {
+            "x": 42,
+            "y": 26
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "curl_drop",
+          "actor_id": "D11",
+          "from": {
+            "x": 36,
+            "y": 76
+          },
+          "to": {
+            "x": 42,
+            "y": 74
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 16,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "throw",
+          "actor_id": "O1",
+          "target_id": "O10",
+          "from": {
+            "x": 16,
+            "y": 50
+          },
+          "to": {
+            "x": 62,
+            "y": 70
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Ball arriving in the right seam."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 23.0,
+          "type": "deep_thirds_orange",
+          "text_en": "",
+          "target": "x 55-80"
+        },
+        {
+          "start_sec": 17.4,
+          "end_sec": 18.4,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "O1->O10"
+        },
+        {
+          "start_sec": 18.2,
+          "end_sec": 23.0,
+          "type": "label_chip_green_check",
+          "text_en": "OPEN SEAM",
+          "target": "O10"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · FOUR DEEP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now all four go deep. The middle safety can only take one seam, so the ball goes to the other.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.42,
+          "text": "Now all four go deep."
+        },
+        {
+          "start_sec": 17.42,
+          "end_sec": 20.5,
+          "text": "The middle safety can only take one seam,"
+        },
+        {
+          "start_sec": 20.5,
+          "end_sec": 22.85,
+          "text": "so the ball goes to the other."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 15.7,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 17.4,
+          "desc": "throw"
+        },
+        {
+          "time_sec": 18.2,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: three can't cover four",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 16,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 55.0,
+            "y": 10.0
+          },
+          "O11": {
+            "x": 55.16,
+            "y": 29.58
+          },
+          "O10": {
+            "x": 55.16,
+            "y": 70.42
+          },
+          "O9": {
+            "x": 55.0,
+            "y": 90.0
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 42,
+            "y": 26
+          },
+          "D11": {
+            "x": 42,
+            "y": 74
+          },
+          "D7": {
+            "x": 57.83,
+            "y": 11.67
+          },
+          "D8": {
+            "x": 57.83,
+            "y": 88.33
+          },
+          "D9": {
+            "x": 60,
+            "y": 40
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 16,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 17.3
+      },
+      "events": [
+        {
+          "time_sec": 23.2,
+          "type": "highlight",
+          "actor_id": "D9",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.2,
+          "end_sec": 29.0,
+          "type": "split_arrows_orange",
+          "text_en": "ONE SEAM ONLY",
+          "target": "D9"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Three can't cover four. Watch the middle safety, and throw away from him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.15,
+          "end_sec": 25.01,
+          "text": "Three can't cover four."
+        },
+        {
+          "start_sec": 25.01,
+          "end_sec": 26.93,
+          "text": "Watch the middle safety,"
+        },
+        {
+          "start_sec": 26.93,
+          "end_sec": 28.85,
+          "text": "and throw away from him."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.0,
+      "end_sec": 34.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~24 m up; frame x 15-70, all four routes visible",
+        "target": {
+          "x": 45,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 16,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 57
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 60,
+            "y": 10
+          },
+          "O11": {
+            "x": 62,
+            "y": 30
+          },
+          "O10": {
+            "x": 62,
+            "y": 70
+          },
+          "O9": {
+            "x": 60,
+            "y": 90
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 50
+          },
+          "D10": {
+            "x": 42,
+            "y": 26
+          },
+          "D11": {
+            "x": 42,
+            "y": 74
+          },
+          "D7": {
+            "x": 62,
+            "y": 12
+          },
+          "D8": {
+            "x": 62,
+            "y": 88
+          },
+          "D9": {
+            "x": 60,
+            "y": 40
+          }
+        },
+        "ball_holder": "O10",
+        "ball_position": {
+          "x": 62,
+          "y": 70,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.1,
+          "end_sec": 34.0,
+          "type": "title_card",
+          "text_en": "FOUR VERTICALS",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.0,
+          "type": "rule_line_1",
+          "text_en": "Send four deep",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 34.0,
+          "type": "rule_line_2",
+          "text_en": "Throw away from the safety",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "Which seam would you throw?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · FOUR VERTS",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Four deep against three. Which seam would you throw?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.15,
+          "end_sec": 31.39,
+          "text": "Four deep against three."
+        },
+        {
+          "start_sec": 31.39,
+          "end_sec": 33.85,
+          "text": "Which seam would you throw?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 71
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "gridiron adapter from EP005 (turf, yard lines, hashes, LOS line)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig with helmets/pads in generic colours",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same snap and coverage in A and B",
+    "Ball in the air at the freeze, no catch outcome",
+    "Three deep defenders visible",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O5",
+    "ball_position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a 50-yard window of the field",
+    "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+    "size_m": {
+      "x": 45.72,
+      "y": 48.77
+    },
+    "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
+  }
+}

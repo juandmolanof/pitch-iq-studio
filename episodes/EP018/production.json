@@ -1,0 +1,1304 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP018",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Beat the Denial: the Backdoor Cut",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler at the top",
+      "initial_position": {
+        "x": 36,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Right wing (DENIED)",
+      "initial_position": {
+        "x": 60,
+        "y": 84
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Left wing (spacing)",
+      "initial_position": {
+        "x": 60,
+        "y": 16
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Left corner (spacing)",
+      "initial_position": {
+        "x": 92,
+        "y": 6
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Big at the left block",
+      "initial_position": {
+        "x": 86,
+        "y": 30
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "Guards O1",
+      "initial_position": {
+        "x": 42,
+        "y": 50
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Overplays O2 (DENIAL)",
+      "initial_position": {
+        "x": 58,
+        "y": 78
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Guards O3",
+      "initial_position": {
+        "x": 62,
+        "y": 26
+      }
+    },
+    {
+      "id": "X4",
+      "team": "X",
+      "role_en": "Guards O4",
+      "initial_position": {
+        "x": 86,
+        "y": 12
+      }
+    },
+    {
+      "id": "X5",
+      "team": "X",
+      "role_en": "Guards O5",
+      "initial_position": {
+        "x": 84,
+        "y": 38
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 36.6,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: denied",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 60,
+            "y": 84
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 58,
+            "y": 78
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36.6,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "X2",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "STOP FIGHTING?",
+          "target": "O2"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "DENIED",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He's denied every time. So stop fighting for the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.58,
+          "text": "He's denied every time."
+        },
+        {
+          "start_sec": 1.58,
+          "end_sec": 3.35,
+          "text": "So stop fighting for the ball."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the overplay",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 60,
+            "y": 84
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 58,
+            "y": 78
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "X2",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "OVERPLAY",
+          "target": "X2"
+        },
+        {
+          "start_sec": 4.5,
+          "end_sec": 7.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "EMPTY BEHIND",
+          "target": "polygon:(70,56)(92,56)(92,76)(70,76)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "His defender is in the passing lane, a hand in the way.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 6.0,
+          "text": "His defender is in the passing lane,"
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 7.35,
+          "text": "a hand in the way."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Keeps popping out",
+      "start_sec": 7.5,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 60,
+            "y": 84
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 58,
+            "y": 78
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "pop_out",
+          "actor_id": "O2",
+          "from": {
+            "x": 60,
+            "y": 84
+          },
+          "to": {
+            "x": 52,
+            "y": 92
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.7,
+          "type": "deny_stay_in_lane",
+          "actor_id": "X2",
+          "from": {
+            "x": 58,
+            "y": 78
+          },
+          "to": {
+            "x": 51,
+            "y": 86
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "chest_pass",
+          "actor_id": "O1",
+          "target_id": "X2",
+          "from": {
+            "x": 36,
+            "y": 50
+          },
+          "to": {
+            "x": 51,
+            "y": 86
+          },
+          "duration_sec": 0.5,
+          "notes": "Pass to O2 is deflected by X2."
+        },
+        {
+          "time_sec": 9.0,
+          "type": "deflection",
+          "actor_id": "X2",
+          "duration_sec": 0.0,
+          "notes": "Deflection; ball loose (no fast break shown)."
+        },
+        {
+          "time_sec": 9.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.2,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "DEFLECTED",
+          "target": "X2"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · FIGHT FOR IT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He keeps popping out further. The defender stays in the lane, and the pass gets deflected.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.7,
+          "text": "He keeps popping out further."
+        },
+        {
+          "start_sec": 9.7,
+          "end_sec": 11.86,
+          "text": "The defender stays in the lane,"
+        },
+        {
+          "start_sec": 11.86,
+          "end_sec": 13.85,
+          "text": "and the pass gets deflected."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.5,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.0,
+          "desc": "slap"
+        },
+        {
+          "time_sec": 9.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same denial",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 60,
+            "y": 84
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 58,
+            "y": 78
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36.6,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 52,
+            "y": 92
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 51,
+            "y": 86
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "X2",
+        "ball_position": {
+          "x": 51,
+          "y": 86,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME DENIAL",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same denial.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same denial."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Step out, then backdoor",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 60,
+            "y": 84
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 58,
+            "y": 78
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36.6,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "jab_step_out",
+          "actor_id": "O2",
+          "from": {
+            "x": 60,
+            "y": 84
+          },
+          "to": {
+            "x": 57,
+            "y": 88
+          },
+          "duration_sec": 0.5,
+          "notes": "Sells the pop-out."
+        },
+        {
+          "time_sec": 16.1,
+          "type": "jump_the_lane",
+          "actor_id": "X2",
+          "from": {
+            "x": 58,
+            "y": 78
+          },
+          "to": {
+            "x": 55,
+            "y": 85
+          },
+          "duration_sec": 0.5,
+          "notes": "X2 bites."
+        },
+        {
+          "time_sec": 16.7,
+          "type": "backdoor_cut",
+          "actor_id": "O2",
+          "from": {
+            "x": 57,
+            "y": 88
+          },
+          "to": {
+            "x": 84,
+            "y": 60
+          },
+          "duration_sec": 1.2,
+          "notes": "Hard cut behind X2, baseline side, to the rim."
+        },
+        {
+          "time_sec": 16.9,
+          "type": "turn_and_chase",
+          "actor_id": "X2",
+          "from": {
+            "x": 55,
+            "y": 85
+          },
+          "to": {
+            "x": 66,
+            "y": 74
+          },
+          "duration_sec": 1.0,
+          "notes": "Late."
+        },
+        {
+          "time_sec": 17.3,
+          "type": "bounce_pass",
+          "actor_id": "O1",
+          "target_id": "O2",
+          "from": {
+            "x": 36,
+            "y": 50
+          },
+          "to": {
+            "x": 84,
+            "y": 60
+          },
+          "duration_sec": 0.6,
+          "notes": "Bounce pass leading O2 to the rim."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 6.0,
+          "notes": "Freeze on the catch. No layup shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.7,
+          "end_sec": 24.0,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "O2 cut"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 17.9,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O2 bounce"
+        },
+        {
+          "start_sec": 18.0,
+          "end_sec": 24.0,
+          "type": "label_chip_green_check",
+          "text_en": "OPEN AT THE RIM",
+          "target": "O2"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · BACKDOOR",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he takes one step out. The defender jumps it, and he cuts right behind him. Bounce pass. Open at the rim.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 17.98,
+          "text": "Now he takes one step out."
+        },
+        {
+          "start_sec": 17.98,
+          "end_sec": 19.58,
+          "text": "The defender jumps it,"
+        },
+        {
+          "start_sec": 19.58,
+          "end_sec": 21.58,
+          "text": "and he cuts right behind him."
+        },
+        {
+          "start_sec": 21.58,
+          "end_sec": 22.61,
+          "text": "Bounce pass."
+        },
+        {
+          "start_sec": 22.61,
+          "end_sec": 23.85,
+          "text": "Open at the rim."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.3,
+          "desc": "bounce pass"
+        },
+        {
+          "time_sec": 18.0,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: denial leaves space behind",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 57,
+            "y": 88
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 55,
+            "y": 85
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 36,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 16.6
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "X2",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 30.0,
+          "type": "label_chip_orange",
+          "text_en": "FACING THE BALL",
+          "target": "X2"
+        },
+        {
+          "start_sec": 25.2,
+          "end_sec": 30.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE BEHIND",
+          "target": "polygon:(66,58)(90,58)(90,80)(66,80)"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The harder he denies the pass, the more space he leaves behind him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 26.78,
+          "text": "The harder he denies the pass,"
+        },
+        {
+          "start_sec": 26.78,
+          "end_sec": 29.85,
+          "text": "the more space he leaves behind him."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
+        "target": {
+          "x": 64,
+          "y": 60
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 36,
+            "y": 50
+          },
+          "O2": {
+            "x": 84,
+            "y": 60
+          },
+          "O3": {
+            "x": 60,
+            "y": 16
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O5": {
+            "x": 86,
+            "y": 30
+          },
+          "X1": {
+            "x": 42,
+            "y": 50
+          },
+          "X2": {
+            "x": 66,
+            "y": 74
+          },
+          "X3": {
+            "x": 62,
+            "y": 26
+          },
+          "X4": {
+            "x": 86,
+            "y": 12
+          },
+          "X5": {
+            "x": 84,
+            "y": 38
+          }
+        },
+        "ball_holder": "O2",
+        "ball_position": {
+          "x": 84,
+          "y": 60,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 24.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.1,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "BACKDOOR CUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Overplayed? Go backdoor",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "Step out, then cut behind",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Fight for the ball or go backdoor?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · BACKDOOR CUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Overplayed? Go backdoor. Would you fight for the ball, or go behind him?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 31.01,
+          "text": "Overplayed?"
+        },
+        {
+          "start_sec": 31.01,
+          "end_sec": 31.92,
+          "text": "Go backdoor."
+        },
+        {
+          "start_sec": 31.92,
+          "end_sec": 33.69,
+          "text": "Would you fight for the ball,"
+        },
+        {
+          "start_sec": 33.69,
+          "end_sec": 34.85,
+          "text": "or go behind him?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 88
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball half-court adapter (floor, lines, hoop) from EP004",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: dribble, pass, catch, closeout, box-out stance",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "X2 clearly between O1 and O2 (denial stance) at the start",
+    "S5 cut passes behind X2 (baseline side)",
+    "No made basket shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 36.6,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a HALF court",
+    "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+    "size_m": {
+      "x": 14.33,
+      "y": 15.24
+    },
+    "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+    "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+  }
+}

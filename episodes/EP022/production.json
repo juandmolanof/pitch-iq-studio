@@ -1,0 +1,1172 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP022",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Transition Defense: Stop the Ball First",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over the FULL court; x: 0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense; landmarks: half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim; conversion: x_m = x*0.2865, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler",
+      "initial_position": {
+        "x": 40,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing (left)",
+      "initial_position": {
+        "x": 38,
+        "y": 22
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Wing (right)",
+      "initial_position": {
+        "x": 36,
+        "y": 80
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "First defender back (YOU)",
+      "initial_position": {
+        "x": 60,
+        "y": 48
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Defender",
+      "initial_position": {
+        "x": 52,
+        "y": 30
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Defender (trailing)",
+      "initial_position": {
+        "x": 46,
+        "y": 68
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 40.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: nobody on the ball",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
+            "x": 60,
+            "y": 48
+          },
+          "X2": {
+            "x": 52,
+            "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHO'S ON THE BALL?",
+          "target": "O1"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHO?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Everyone found their man. Nobody stopped the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.78,
+          "text": "Everyone found their man."
+        },
+        {
+          "start_sec": 1.78,
+          "end_sec": 3.35,
+          "text": "Nobody stopped the ball."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: they're running",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
+            "x": 60,
+            "y": 48
+          },
+          "X2": {
+            "x": 52,
+            "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "X1",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.0,
+          "type": "arrow_blue",
+          "text_en": "PUSH",
+          "target": "O1"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You just missed. They're running the other way.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.86,
+          "text": "You just missed."
+        },
+        {
+          "start_sec": 4.86,
+          "end_sec": 6.85,
+          "text": "They're running the other way."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Find your man",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
+            "x": 60,
+            "y": 48
+          },
+          "X2": {
+            "x": 52,
+            "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "run_wide_lane",
+          "actor_id": "O2",
+          "from": {
+            "x": 38,
+            "y": 22
+          },
+          "to": {
+            "x": 78,
+            "y": 14
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "run_wide_lane",
+          "actor_id": "O3",
+          "from": {
+            "x": 36,
+            "y": 80
+          },
+          "to": {
+            "x": 76,
+            "y": 86
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.0,
+          "type": "dribble_to_rim",
+          "actor_id": "O1",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 84,
+            "y": 50
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "chase_own_man",
+          "actor_id": "X1",
+          "from": {
+            "x": 60,
+            "y": 48
+          },
+          "to": {
+            "x": 74,
+            "y": 82
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "chase_own_man",
+          "actor_id": "X2",
+          "from": {
+            "x": 52,
+            "y": 30
+          },
+          "to": {
+            "x": 72,
+            "y": 18
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "trail",
+          "actor_id": "X3",
+          "from": {
+            "x": 46,
+            "y": 68
+          },
+          "to": {
+            "x": 62,
+            "y": 60
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.6,
+          "notes": "O1 alone in the lane, before the layup."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.9,
+          "end_sec": 13.5,
+          "type": "ground_zone_red_translucent",
+          "text_en": "OPEN LANE",
+          "target": "polygon:(78,40)(94,40)(94,60)(78,60)"
+        },
+        {
+          "start_sec": 8.9,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NOBODY ON THE BALL",
+          "target": "O1"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · YOUR MAN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Everyone runs to find his own man. The ball goes straight to the rim.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.25,
+          "text": "Everyone runs to find his own man."
+        },
+        {
+          "start_sec": 10.25,
+          "end_sec": 13.35,
+          "text": "The ball goes straight to the rim."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
+            "x": 60,
+            "y": 48
+          },
+          "X2": {
+            "x": 52,
+            "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 84,
+            "y": 50
+          },
+          "O2": {
+            "x": 78,
+            "y": 14
+          },
+          "O3": {
+            "x": 76,
+            "y": 86
+          },
+          "X1": {
+            "x": 74,
+            "y": 82
+          },
+          "X2": {
+            "x": 72,
+            "y": 18
+          },
+          "X3": {
+            "x": 62,
+            "y": 60
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 84,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Stop the ball",
+      "start_sec": 15.5,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
+            "x": 60,
+            "y": 48
+          },
+          "X2": {
+            "x": 52,
+            "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 40.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "run_wide_lane",
+          "actor_id": "O2",
+          "from": {
+            "x": 38,
+            "y": 22
+          },
+          "to": {
+            "x": 78,
+            "y": 14
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "run_wide_lane",
+          "actor_id": "O3",
+          "from": {
+            "x": 36,
+            "y": 80
+          },
+          "to": {
+            "x": 76,
+            "y": 86
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "dribble_push",
+          "actor_id": "O1",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 72,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "sprint_to_paint",
+          "actor_id": "X1",
+          "from": {
+            "x": 60,
+            "y": 48
+          },
+          "to": {
+            "x": 86,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.7,
+          "type": "match_up",
+          "actor_id": "X2",
+          "from": {
+            "x": 52,
+            "y": 30
+          },
+          "to": {
+            "x": 80,
+            "y": 20
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "match_up",
+          "actor_id": "X3",
+          "from": {
+            "x": 46,
+            "y": 68
+          },
+          "to": {
+            "x": 74,
+            "y": 80
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.5,
+          "type": "step_up_stop_ball",
+          "actor_id": "X1",
+          "from": {
+            "x": 86,
+            "y": 50
+          },
+          "to": {
+            "x": 78,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "O1 stopped; everyone matched."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 23.0,
+          "type": "label_chip_green_check",
+          "text_en": "BALL STOPPED",
+          "target": "X1"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 23.0,
+          "type": "label_chip_white",
+          "text_en": "1 RIM · 2 BALL · 3 MAN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · STOP IT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now the first one back sprints to the paint, then steps up to stop the ball. The others match up.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.36,
+          "text": "Now the first one back"
+        },
+        {
+          "start_sec": 17.36,
+          "end_sec": 19.01,
+          "text": "sprints to the paint,"
+        },
+        {
+          "start_sec": 19.01,
+          "end_sec": 21.27,
+          "text": "then steps up to stop the ball."
+        },
+        {
+          "start_sec": 21.27,
+          "end_sec": 22.85,
+          "text": "The others match up."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the order",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 60.0,
+            "y": 50.0
+          },
+          "O2": {
+            "x": 60.22,
+            "y": 17.56
+          },
+          "O3": {
+            "x": 58.22,
+            "y": 83.33
+          },
+          "X1": {
+            "x": 86,
+            "y": 50
+          },
+          "X2": {
+            "x": 66.0,
+            "y": 25.0
+          },
+          "X3": {
+            "x": 58.25,
+            "y": 73.25
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 60.0,
+          "y": 50.0,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 16.5,
+        "ghost_of_master_time_sec": 8.0,
+        "ghost_positions": {
+          "X1": {
+            "x": 68.0,
+            "y": 67.43
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.2,
+          "type": "highlight",
+          "actor_id": "X1",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.2,
+          "end_sec": 29.0,
+          "type": "label_chip_white",
+          "text_en": "RIM → BALL → MAN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Your man can't score if the ball is already at the rim. Rim, ball, then your man.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.15,
+          "end_sec": 25.09,
+          "text": "Your man can't score if the"
+        },
+        {
+          "start_sec": 25.09,
+          "end_sec": 27.03,
+          "text": "ball is already at the rim."
+        },
+        {
+          "start_sec": 27.03,
+          "end_sec": 28.85,
+          "text": "Rim, ball, then your man."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.0,
+      "end_sec": 34.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
+        "target": {
+          "x": 66,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 72,
+            "y": 50
+          },
+          "O2": {
+            "x": 78,
+            "y": 14
+          },
+          "O3": {
+            "x": 76,
+            "y": 86
+          },
+          "X1": {
+            "x": 78,
+            "y": 50
+          },
+          "X2": {
+            "x": 80,
+            "y": 20
+          },
+          "X3": {
+            "x": 74,
+            "y": 80
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 72,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.1,
+          "end_sec": 34.0,
+          "type": "title_card",
+          "text_en": "GET BACK RIGHT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.0,
+          "type": "rule_line_1",
+          "text_en": "Sprint to the paint",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 34.0,
+          "type": "rule_line_2",
+          "text_en": "Stop the ball, then match up",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "Getting back on defense: find your man or stop the ball?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Rim first, ball second, your man third. Which do you do?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.15,
+          "end_sec": 32.31,
+          "text": "Rim first, ball second, your man third."
+        },
+        {
+          "start_sec": 32.31,
+          "end_sec": 33.85,
+          "text": "Which do you do?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 80
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball FULL-court adapter (extend EP004 half court)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: sprint, dribble, outlet pass, layup",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same start in A and B",
+    "No score shown",
+    "X1 reaches the paint before O1",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 40.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over the FULL court",
+    "x": "0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense",
+    "size_m": {
+      "x": 28.65,
+      "y": 15.24
+    },
+    "landmarks": "half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim",
+    "conversion": "x_m = x*0.2865, y_m = y*0.1524"
+  }
+}

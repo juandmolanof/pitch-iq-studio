@@ -1,0 +1,1268 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP014",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Defending 1v1: Don't Dive In",
+  "title_es": "Defender el uno contra uno: no te lances",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Our team (defending)",
+      "name_es": "Nuestro equipo (defendiendo)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "B",
+      "name_en": "Opponent (attacking our goal at x = 0)",
+      "name_es": "Rival (ataca nuestro arco en x = 0)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Our right-back (THE DEFENDER)",
+      "role_es": "Nuestro lateral derecho (EL QUE DEFIENDE)",
+      "initial_position": {
+        "x": 20,
+        "y": 70
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Our centre-back (COVER)",
+      "role_es": "Nuestro central (COBERTURA)",
+      "initial_position": {
+        "x": 14,
+        "y": 52
+      }
+    },
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Our other centre-back",
+      "role_es": "Nuestro otro central",
+      "initial_position": {
+        "x": 14,
+        "y": 38
+      }
+    },
+    {
+      "id": "A1",
+      "team": "A",
+      "role_en": "Our goalkeeper",
+      "role_es": "Nuestro arquero",
+      "initial_position": {
+        "x": 3,
+        "y": 50
+      }
+    },
+    {
+      "id": "B7",
+      "team": "B",
+      "role_en": "Their winger (ON THE BALL)",
+      "role_es": "Su extremo (CON BALÓN)",
+      "initial_position": {
+        "x": 30,
+        "y": 75
+      }
+    },
+    {
+      "id": "B9",
+      "team": "B",
+      "role_en": "Their striker",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 22,
+        "y": 46
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "B7",
+    "position": {
+      "x": 29.4,
+      "y": 75,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: the 1v1",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 20,
+            "y": 70
+          },
+          "A5": {
+            "x": 14,
+            "y": 52
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 30,
+            "y": 75
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 29.4,
+          "y": 75,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A2",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "DIVE IN?",
+          "target": "A2",
+          "text_es": "¿TE LANZAS?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "1 v 1",
+          "target": "screen",
+          "text_es": "1 v 1"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Want to lose a one-on-one? Dive in.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 3.35,
+          "text": "Want to lose a one-on-one? Dive in."
+        }
+      ],
+      "voiceover_es": "¿Quieres perder el uno contra uno? Lánzate.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.52,
+          "text": "¿Quieres perder el uno contra uno?"
+        },
+        {
+          "start_sec": 2.52,
+          "end_sec": 3.35,
+          "text": "Lánzate."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: winger runs at your full-back",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 20,
+            "y": 70
+          },
+          "A5": {
+            "x": 14,
+            "y": 52
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 30,
+            "y": 75
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 30,
+          "y": 75,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "B7",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "YOUR FULL-BACK",
+          "target": "A2",
+          "text_es": "TU LATERAL"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "ATTACKER",
+          "target": "B7",
+          "text_es": "ATACANTE"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Their winger runs at your full-back. Your goal is behind him.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.81,
+          "text": "Their winger runs at your full-back."
+        },
+        {
+          "start_sec": 5.81,
+          "end_sec": 7.35,
+          "text": "Your goal is behind him."
+        }
+      ],
+      "voiceover_es": "Su extremo encara a tu lateral. Tu arco está detrás.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.82,
+          "text": "Su extremo encara a tu lateral."
+        },
+        {
+          "start_sec": 5.82,
+          "end_sec": 7.35,
+          "text": "Tu arco está detrás."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Dives in",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 20,
+            "y": 70
+          },
+          "A5": {
+            "x": 14,
+            "y": 52
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 30,
+            "y": 75
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 30,
+          "y": 75,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.5,
+          "type": "close_and_lunge",
+          "actor_id": "A2",
+          "from": {
+            "x": 20,
+            "y": 70
+          },
+          "to": {
+            "x": 27,
+            "y": 74
+          },
+          "duration_sec": 0.9,
+          "notes": "Full sprint, then a lunge with the leg stretched."
+        },
+        {
+          "time_sec": 8.4,
+          "type": "tackle",
+          "actor_id": "A2",
+          "duration_sec": 0.3,
+          "notes": "Lunging tackle attempt: misses, off balance. No contact."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "knock_past_inside",
+          "actor_id": "B7",
+          "from": {
+            "x": 30,
+            "y": 75
+          },
+          "to": {
+            "x": 18,
+            "y": 64
+          },
+          "duration_sec": 1.8,
+          "notes": "B7 touches past A2's planted leg, inside toward goal."
+        },
+        {
+          "time_sec": 9.1,
+          "type": "cover_late",
+          "actor_id": "A5",
+          "from": {
+            "x": 14,
+            "y": 52
+          },
+          "to": {
+            "x": 17,
+            "y": 58
+          },
+          "duration_sec": 1.2,
+          "notes": "A5 too far to help."
+        },
+        {
+          "time_sec": 10.5,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.0,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.5,
+          "end_sec": 8.4,
+          "type": "run_line_dashed_red",
+          "text_en": "",
+          "target": "A2 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.5,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "BEATEN",
+          "target": "A2",
+          "text_es": "SUPERADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · DIVES IN",
+          "target": "screen",
+          "text_es": "A · SE LANZA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "He dives in. One touch, and the attacker is past him, heading for goal.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.04,
+          "text": "He dives in."
+        },
+        {
+          "start_sec": 9.04,
+          "end_sec": 11.58,
+          "text": "One touch, and the attacker"
+        },
+        {
+          "start_sec": 11.58,
+          "end_sec": 14.35,
+          "text": "is past him, heading for goal."
+        }
+      ],
+      "voiceover_es": "Se lanza. Un toque y el atacante lo deja atrás, rumbo al arco.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 8.94,
+          "text": "Se lanza."
+        },
+        {
+          "start_sec": 8.94,
+          "end_sec": 11.6,
+          "text": "Un toque y el atacante lo"
+        },
+        {
+          "start_sec": 11.6,
+          "end_sec": 14.35,
+          "text": "deja atrás, rumbo al arco."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.4,
+          "desc": "boot scrape"
+        },
+        {
+          "time_sec": 10.5,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A2": {
+            "x": 20,
+            "y": 70
+          },
+          "A5": {
+            "x": 14,
+            "y": 52
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 30,
+            "y": 75
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 29.4,
+          "y": 75,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 27,
+            "y": 74
+          },
+          "A5": {
+            "x": 17,
+            "y": 58
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 18,
+            "y": 64
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 18,
+          "y": 64,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Close, slow, side-on",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 20,
+            "y": 70
+          },
+          "A5": {
+            "x": 14,
+            "y": 52
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 30,
+            "y": 75
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 29.4,
+          "y": 75,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.5,
+          "type": "close_fast",
+          "actor_id": "A2",
+          "from": {
+            "x": 20,
+            "y": 70
+          },
+          "to": {
+            "x": 25.5,
+            "y": 72
+          },
+          "duration_sec": 0.7,
+          "notes": "Fast approach..."
+        },
+        {
+          "time_sec": 17.2,
+          "type": "jockey_side_on",
+          "actor_id": "A2",
+          "from": {
+            "x": 25.5,
+            "y": 72
+          },
+          "to": {
+            "x": 23,
+            "y": 82
+          },
+          "duration_sec": 1.4,
+          "notes": "...slows at ~2 m, side-on, right foot forward, blocking the inside."
+        },
+        {
+          "time_sec": 17.3,
+          "type": "cover_arrives",
+          "actor_id": "A5",
+          "from": {
+            "x": 14,
+            "y": 52
+          },
+          "to": {
+            "x": 17,
+            "y": 62
+          },
+          "duration_sec": 1.4,
+          "notes": "A5 arrives as cover."
+        },
+        {
+          "time_sec": 17.5,
+          "type": "carry_forced_wide",
+          "actor_id": "B7",
+          "from": {
+            "x": 30,
+            "y": 75
+          },
+          "to": {
+            "x": 24,
+            "y": 86
+          },
+          "duration_sec": 1.6,
+          "notes": "B7 is pushed toward the touchline."
+        },
+        {
+          "time_sec": 19.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.2,
+          "notes": "Freeze: B7 wide, A2 goal-side and inside, cover in place. No tackle shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.2,
+          "end_sec": 24.5,
+          "type": "body_shape_arrow_green",
+          "text_en": "SIDE-ON",
+          "target": "A2",
+          "text_es": "DE PERFIL"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 24.5,
+          "type": "direction_arrow_green",
+          "text_en": "",
+          "target": "B7 -> touchline",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "AWAY FROM GOAL",
+          "target": "B7",
+          "text_es": "LEJOS DEL ARCO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · PATIENCE",
+          "target": "screen",
+          "text_es": "B · PACIENCIA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Now: close fast, then slow down. Side-on, and show him the touchline. Help is coming.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 17.38,
+          "text": "Now:"
+        },
+        {
+          "start_sec": 17.38,
+          "end_sec": 19.78,
+          "text": "close fast, then slow down."
+        },
+        {
+          "start_sec": 19.78,
+          "end_sec": 22.83,
+          "text": "Side-on, and show him the touchline."
+        },
+        {
+          "start_sec": 22.83,
+          "end_sec": 24.35,
+          "text": "Help is coming."
+        }
+      ],
+      "voiceover_es": "Ahora: cierra rápido y frena. De perfil, y muéstrale la banda. La ayuda ya llega.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 17.56,
+          "text": "Ahora:"
+        },
+        {
+          "start_sec": 17.56,
+          "end_sec": 19.67,
+          "text": "cierra rápido y frena."
+        },
+        {
+          "start_sec": 19.67,
+          "end_sec": 22.54,
+          "text": "De perfil, y muéstrale la banda."
+        },
+        {
+          "start_sec": 22.54,
+          "end_sec": 24.35,
+          "text": "La ayuda ya llega."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 19.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: time for help",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 23,
+            "y": 82
+          },
+          "A5": {
+            "x": 17,
+            "y": 62
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 24,
+            "y": 86
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 24,
+          "y": 86,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 19.3,
+        "ghost_of_master_time_sec": 10.5,
+        "ghost_positions": {
+          "A2": {
+            "x": 27,
+            "y": 74
+          },
+          "B7": {
+            "x": 18,
+            "y": 64
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "A5",
+          "duration_sec": 5.5,
+          "notes": "Stopwatch icon; cover arrow A5."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "stopwatch_icon",
+          "text_en": "TIME = HELP",
+          "target": "A2",
+          "text_es": "TIEMPO = AYUDA"
+        },
+        {
+          "start_sec": 25.5,
+          "end_sec": 30.5,
+          "type": "label_chip_green",
+          "text_en": "COVER",
+          "target": "A5",
+          "text_es": "COBERTURA"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Patience wins the one-on-one. Every second you delay him, your team gets back.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 26.77,
+          "text": "Patience wins the one-on-one."
+        },
+        {
+          "start_sec": 26.77,
+          "end_sec": 28.77,
+          "text": "Every second you delay him,"
+        },
+        {
+          "start_sec": 28.77,
+          "end_sec": 30.35,
+          "text": "your team gets back."
+        }
+      ],
+      "voiceover_es": "La paciencia gana el uno contra uno. Cada segundo que lo frenas, tu equipo vuelve.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.09,
+          "text": "La paciencia gana el uno contra uno."
+        },
+        {
+          "start_sec": 27.09,
+          "end_sec": 29.01,
+          "text": "Cada segundo que lo frenas,"
+        },
+        {
+          "start_sec": 29.01,
+          "end_sec": 30.35,
+          "text": "tu equipo vuelve."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "Behind and above OUR goal line, ~20 m behind target, 18 m high, looking toward +x (from our goal outward); frame x 0-40",
+        "target": {
+          "x": 22,
+          "y": 66
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A2": {
+            "x": 23,
+            "y": 82
+          },
+          "A5": {
+            "x": 17,
+            "y": 62
+          },
+          "A4": {
+            "x": 14,
+            "y": 38
+          },
+          "A1": {
+            "x": 3,
+            "y": 50
+          },
+          "B7": {
+            "x": 24,
+            "y": 86
+          },
+          "B9": {
+            "x": 22,
+            "y": 46
+          }
+        },
+        "ball_holder": "B7",
+        "ball_position": {
+          "x": 24,
+          "y": 86,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "DEFENDING 1v1",
+          "target": "screen",
+          "text_es": "DEFENDER EL 1v1"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Close fast, then slow down",
+          "target": "screen",
+          "text_es": "Cierra rápido, luego frena"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "Side-on: show him outside",
+          "target": "screen",
+          "text_es": "De perfil: llévalo afuera"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Do you dive in or wait?",
+          "target": "screen",
+          "text_es": "¿Te lanzas o esperas?"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1v1 DEFENDING",
+          "target": "screen",
+          "text_es": "PITCH IQ · DEFENDER 1v1"
+        }
+      ],
+      "voiceover_en": "Close fast, slow down, side-on. Do you dive in or wait?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 33.28,
+          "text": "Close fast, slow down, side-on."
+        },
+        {
+          "start_sec": 33.28,
+          "end_sec": 35.35,
+          "text": "Do you dive in or wait?"
+        }
+      ],
+      "voiceover_es": "Cierra rápido, frena, de perfil. ¿Te lanzas o esperas?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 33.4,
+          "text": "Cierra rápido, frena, de perfil."
+        },
+        {
+          "start_sec": 33.4,
+          "end_sec": 35.35,
+          "text": "¿Te lanzas o esperas?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 73,
+        "es": 71
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: B7 goes past A2 on the inside (toward goal)",
+    "S5: A2 stays goal-side and inside of B7; B7 pushed toward the touchline",
+    "No foul or injury shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "B7",
+    "ball_position": {
+      "x": 29.4,
+      "y": 75,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

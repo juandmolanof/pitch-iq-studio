@@ -1,0 +1,1329 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP043",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Counterattack: Run Wide, Open the Middle",
+  "title_es": "Contraataque: abre la carrera, abre el centro",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Ball carrier",
+      "role_es": "El que lleva el balón",
+      "initial_position": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Right runner",
+      "role_es": "El que corre por la derecha",
+      "initial_position": {
+        "x": 45,
+        "y": 70
+      }
+    },
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Left runner",
+      "role_es": "El que corre por la izquierda",
+      "initial_position": {
+        "x": 45,
+        "y": 30
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 58,
+        "y": 54
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Retreating defender",
+      "role_es": "Defensor en repliegue",
+      "initial_position": {
+        "x": 75,
+        "y": 45
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Retreating defender",
+      "role_es": "Defensor en repliegue",
+      "initial_position": {
+        "x": 75,
+        "y": 58
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Chasing midfielder",
+      "role_es": "Volante que persigue",
+      "initial_position": {
+        "x": 44,
+        "y": 52
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A10",
+    "position": {
+      "x": 50.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: 4 v 2 fails",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 50,
+            "y": 50
+          },
+          "A7": {
+            "x": 45,
+            "y": 70
+          },
+          "A11": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 58,
+            "y": 54
+          },
+          "D4": {
+            "x": 75,
+            "y": 45
+          },
+          "D5": {
+            "x": 75,
+            "y": 58
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 50.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A10",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "count_chip_white",
+          "text_en": "4 v 2",
+          "target": "screen",
+          "text_es": "4 contra 2"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen",
+          "text_es": "¿POR QUÉ?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "Four attackers against two defenders. Why does it fail?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.23,
+          "text": "Four attackers against two defenders."
+        },
+        {
+          "start_sec": 2.23,
+          "end_sec": 3.35,
+          "text": "Why does it fail?"
+        }
+      ],
+      "voiceover_es": "Cuatro contra dos. ¿Por qué falla?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.86,
+          "text": "Cuatro contra dos."
+        },
+        {
+          "start_sec": 1.86,
+          "end_sec": 3.35,
+          "text": "¿Por qué falla?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the counter",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 50,
+            "y": 50
+          },
+          "A7": {
+            "x": 45,
+            "y": 70
+          },
+          "A11": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 58,
+            "y": 54
+          },
+          "D4": {
+            "x": 75,
+            "y": 45
+          },
+          "D5": {
+            "x": 75,
+            "y": 58
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 50,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D4",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.9,
+          "end_sec": 7.0,
+          "type": "arrow_orange",
+          "text_en": "RETREATING",
+          "target": "D4, D5",
+          "text_es": "EN REPLIEGUE"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "You win it back. Two defenders are retreating.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.89,
+          "text": "You win it back."
+        },
+        {
+          "start_sec": 4.89,
+          "end_sec": 6.85,
+          "text": "Two defenders are retreating."
+        }
+      ],
+      "voiceover_es": "Recuperas el balón. Dos defensores vuelven.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.13,
+          "text": "Recuperas el balón."
+        },
+        {
+          "start_sec": 5.13,
+          "end_sec": 6.85,
+          "text": "Dos defensores vuelven."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · All down the middle",
+      "start_sec": 7.0,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 50,
+            "y": 50
+          },
+          "A7": {
+            "x": 45,
+            "y": 70
+          },
+          "A11": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 58,
+            "y": 54
+          },
+          "D4": {
+            "x": 75,
+            "y": 45
+          },
+          "D5": {
+            "x": 75,
+            "y": 58
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 50,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "carry",
+          "actor_id": "A10",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 62,
+            "y": 50
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "run_straight",
+          "actor_id": "A7",
+          "from": {
+            "x": 45,
+            "y": 70
+          },
+          "to": {
+            "x": 65,
+            "y": 56
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "run_straight",
+          "actor_id": "A11",
+          "from": {
+            "x": 45,
+            "y": 30
+          },
+          "to": {
+            "x": 65,
+            "y": 44
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "run_straight",
+          "actor_id": "A9",
+          "from": {
+            "x": 58,
+            "y": 54
+          },
+          "to": {
+            "x": 68,
+            "y": 52
+          },
+          "duration_sec": 2.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "retreat_narrow",
+          "actor_id": "D4",
+          "from": {
+            "x": 75,
+            "y": 45
+          },
+          "to": {
+            "x": 72,
+            "y": 48
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "retreat_narrow",
+          "actor_id": "D5",
+          "from": {
+            "x": 75,
+            "y": 58
+          },
+          "to": {
+            "x": 72,
+            "y": 54
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.1,
+          "notes": "Four attackers in one narrow lane."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.9,
+          "end_sec": 14.0,
+          "type": "ground_zone_red_translucent",
+          "text_en": "ONE LANE",
+          "target": "polygon:(60,42)(74,42)(74,58)(60,58)",
+          "text_es": "UN CARRIL"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · MIDDLE",
+          "target": "screen",
+          "text_es": "A · CENTRO"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "Everyone sprints down the middle. Two defenders can cover all of them.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.38,
+          "text": "Everyone sprints down the middle."
+        },
+        {
+          "start_sec": 10.38,
+          "end_sec": 13.85,
+          "text": "Two defenders can cover all of them."
+        }
+      ],
+      "voiceover_es": "Todos corren por el centro. Dos defensores los tapan a todos.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.22,
+          "text": "Todos corren por el centro."
+        },
+        {
+          "start_sec": 10.22,
+          "end_sec": 13.85,
+          "text": "Dos defensores los tapan a todos."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 9.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A10": {
+            "x": 50,
+            "y": 50
+          },
+          "A7": {
+            "x": 45,
+            "y": 70
+          },
+          "A11": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 58,
+            "y": 54
+          },
+          "D4": {
+            "x": 75,
+            "y": 45
+          },
+          "D5": {
+            "x": 75,
+            "y": 58
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 50.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 62,
+            "y": 50
+          },
+          "A7": {
+            "x": 65,
+            "y": 56
+          },
+          "A11": {
+            "x": 65,
+            "y": 44
+          },
+          "A9": {
+            "x": 68,
+            "y": 52
+          },
+          "D4": {
+            "x": 72,
+            "y": 48
+          },
+          "D5": {
+            "x": 72,
+            "y": 54
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 62,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Run wide",
+      "start_sec": 16.0,
+      "end_sec": 23.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 50,
+            "y": 50
+          },
+          "A7": {
+            "x": 45,
+            "y": 70
+          },
+          "A11": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 58,
+            "y": 54
+          },
+          "D4": {
+            "x": 75,
+            "y": 45
+          },
+          "D5": {
+            "x": 75,
+            "y": 58
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 50.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "carry",
+          "actor_id": "A10",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 64,
+            "y": 50
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "run_wide",
+          "actor_id": "A7",
+          "from": {
+            "x": 45,
+            "y": 70
+          },
+          "to": {
+            "x": 66,
+            "y": 82
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "run_wide",
+          "actor_id": "A11",
+          "from": {
+            "x": 45,
+            "y": 30
+          },
+          "to": {
+            "x": 66,
+            "y": 18
+          },
+          "duration_sec": 2.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.2,
+          "type": "run",
+          "actor_id": "A9",
+          "from": {
+            "x": 58,
+            "y": 54
+          },
+          "to": {
+            "x": 70,
+            "y": 56
+          },
+          "duration_sec": 2.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.6,
+          "type": "track_wide",
+          "actor_id": "D4",
+          "from": {
+            "x": 75,
+            "y": 45
+          },
+          "to": {
+            "x": 73,
+            "y": 38
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.6,
+          "type": "track_wide",
+          "actor_id": "D5",
+          "from": {
+            "x": 75,
+            "y": 58
+          },
+          "to": {
+            "x": 73,
+            "y": 64
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.6,
+          "notes": "Central lane open for A10."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 18.9,
+          "end_sec": 23.5,
+          "type": "lane_green",
+          "text_en": "MIDDLE OPEN",
+          "target": "A10->(80,50)",
+          "text_es": "CENTRO ABIERTO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · WIDE",
+          "target": "screen",
+          "text_es": "B · ABIERTOS"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "Now the runners split wide. The defenders have to spread, and the middle opens for the ball.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.35,
+          "text": "Now the runners split wide."
+        },
+        {
+          "start_sec": 18.35,
+          "end_sec": 20.68,
+          "text": "The defenders have to spread,"
+        },
+        {
+          "start_sec": 20.68,
+          "end_sec": 23.35,
+          "text": "and the middle opens for the ball."
+        }
+      ],
+      "voiceover_es": "Ahora los de fuera abren. Los defensores se separan, y el centro se abre para el balón.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.32,
+          "text": "Ahora los de fuera abren."
+        },
+        {
+          "start_sec": 18.32,
+          "end_sec": 20.56,
+          "text": "Los defensores se separan,"
+        },
+        {
+          "start_sec": 20.56,
+          "end_sec": 23.35,
+          "text": "y el centro se abre para el balón."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 18.9,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: make them spread",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 64,
+            "y": 50
+          },
+          "A7": {
+            "x": 66,
+            "y": 82
+          },
+          "A11": {
+            "x": 66,
+            "y": 18
+          },
+          "A9": {
+            "x": 70,
+            "y": 56
+          },
+          "D4": {
+            "x": 73,
+            "y": 38
+          },
+          "D5": {
+            "x": 73,
+            "y": 64
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 64,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 18.9,
+        "ghost_of_master_time_sec": 9.9,
+        "ghost_positions": {
+          "D4": {
+            "x": 72,
+            "y": 48
+          },
+          "D5": {
+            "x": 72,
+            "y": 54
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "D4",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "gap_bracket_green",
+          "text_en": "THE GAP",
+          "target": "D4-D5",
+          "text_es": "EL HUECO"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "Two defenders can't cover the width and the middle. Make them spread, then go through.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.38,
+          "text": "Two defenders can't cover"
+        },
+        {
+          "start_sec": 25.38,
+          "end_sec": 27.11,
+          "text": "the width and the middle."
+        },
+        {
+          "start_sec": 27.11,
+          "end_sec": 29.35,
+          "text": "Make them spread, then go through."
+        }
+      ],
+      "voiceover_es": "Dos defensores no pueden cubrir las bandas y el centro. Sepáralos y pasa por el medio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 23.65,
+          "end_sec": 25.33,
+          "text": "Dos defensores no pueden"
+        },
+        {
+          "start_sec": 25.33,
+          "end_sec": 27.34,
+          "text": "cubrir las bandas y el centro."
+        },
+        {
+          "start_sec": 27.34,
+          "end_sec": 29.35,
+          "text": "Sepáralos y pasa por el medio."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.5,
+      "end_sec": 34.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind the counterattack, ~30 m behind target, 28 m high, looking toward +x; full width visible",
+        "target": {
+          "x": 64,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A10": {
+            "x": 64,
+            "y": 50
+          },
+          "A7": {
+            "x": 66,
+            "y": 82
+          },
+          "A11": {
+            "x": 66,
+            "y": 18
+          },
+          "A9": {
+            "x": 70,
+            "y": 56
+          },
+          "D4": {
+            "x": 73,
+            "y": 38
+          },
+          "D5": {
+            "x": 73,
+            "y": 64
+          },
+          "D6": {
+            "x": 44,
+            "y": 52
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 64,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 23.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.6,
+          "end_sec": 34.5,
+          "type": "title_card",
+          "text_en": "THE COUNTER",
+          "target": "screen",
+          "text_es": "EL CONTRAATAQUE"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Runners split wide",
+          "target": "screen",
+          "text_es": "Los de fuera abren"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "The middle opens",
+          "target": "screen",
+          "text_es": "El centro se abre"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "On the counter: run wide or straight?",
+          "target": "screen",
+          "text_es": "En el contraataque: ¿abres o vas recto?"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · COUNTER",
+          "target": "screen",
+          "text_es": "PITCH IQ · CONTRAATAQUE"
+        }
+      ],
+      "voiceover_en": "On the counter, the wide runs open the middle. Wide or straight?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 30.88,
+          "text": "On the counter,"
+        },
+        {
+          "start_sec": 30.88,
+          "end_sec": 32.99,
+          "text": "the wide runs open the middle."
+        },
+        {
+          "start_sec": 32.99,
+          "end_sec": 34.35,
+          "text": "Wide or straight?"
+        }
+      ],
+      "voiceover_es": "En el contraataque, abrir la carrera abre el centro. ¿Abres o vas recto?",
+      "caption_cues_es": [
+        {
+          "start_sec": 29.65,
+          "end_sec": 30.99,
+          "text": "En el contraataque,"
+        },
+        {
+          "start_sec": 30.99,
+          "end_sec": 33.02,
+          "text": "abrir la carrera abre el centro."
+        },
+        {
+          "start_sec": 33.02,
+          "end_sec": 34.35,
+          "text": "¿Abres o vas recto?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 75,
+        "es": 71
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same start in A and B",
+    "No pass, so no offside",
+    "No shot or goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A10",
+    "ball_position": {
+      "x": 50.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

@@ -1,0 +1,1772 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP013",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Switch of Play: Overload to Isolate",
+  "title_es": "Cambio de frente: cargar para aislar",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 36.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Left central midfielder (ON THE BALL)",
+      "role_es": "Interior izquierdo (CON BALÓN)",
+      "initial_position": {
+        "x": 62,
+        "y": 30
+      }
+    },
+    {
+      "id": "A11",
+      "team": "A",
+      "role_en": "Left winger",
+      "role_es": "Extremo izquierdo",
+      "initial_position": {
+        "x": 76,
+        "y": 12
+      }
+    },
+    {
+      "id": "A3",
+      "team": "A",
+      "role_en": "Left-back",
+      "role_es": "Lateral izquierdo",
+      "initial_position": {
+        "x": 66,
+        "y": 8
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "Attacking midfielder",
+      "role_es": "Mediapunta",
+      "initial_position": {
+        "x": 72,
+        "y": 34
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Striker",
+      "role_es": "Delantero",
+      "initial_position": {
+        "x": 80,
+        "y": 46
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Holding midfielder (THE SWITCHER)",
+      "role_es": "Volante de contención (EL DEL CAMBIO)",
+      "initial_position": {
+        "x": 55,
+        "y": 50
+      }
+    },
+    {
+      "id": "A7",
+      "team": "A",
+      "role_en": "Right winger (ISOLATED)",
+      "role_es": "Extremo derecho (AISLADO)",
+      "initial_position": {
+        "x": 78,
+        "y": 92
+      }
+    },
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Right-back",
+      "role_es": "Lateral derecho",
+      "initial_position": {
+        "x": 60,
+        "y": 80
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Full-back on A11",
+      "role_es": "Lateral sobre A11",
+      "initial_position": {
+        "x": 78,
+        "y": 16
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Winger tracking A3",
+      "role_es": "Extremo que sigue a A3",
+      "initial_position": {
+        "x": 68,
+        "y": 16
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 66,
+        "y": 34
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Midfielder",
+      "role_es": "Volante",
+      "initial_position": {
+        "x": 70,
+        "y": 44
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 82,
+        "y": 32
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Centre-back",
+      "role_es": "Central",
+      "initial_position": {
+        "x": 82,
+        "y": 46
+      }
+    },
+    {
+      "id": "D11",
+      "team": "D",
+      "role_en": "Forward pressing A8",
+      "role_es": "Delantero que presiona a A8",
+      "initial_position": {
+        "x": 58,
+        "y": 36
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Far full-back on A7 (ALONE)",
+      "role_es": "Lateral lejano sobre A7 (SOLO)",
+      "initial_position": {
+        "x": 79,
+        "y": 84
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Goalkeeper",
+      "role_es": "Arquero",
+      "initial_position": {
+        "x": 97,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A8",
+    "position": {
+      "x": 62,
+      "y": 30,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: crowd on one side",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "slow push-in 3%"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 58,
+            "y": 36
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 30,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A7",
+          "duration_sec": 3.3,
+          "notes": "Green ring pulses on the isolated A7."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "FAR AWAY?",
+          "target": "A7",
+          "text_es": "¿LEJOS?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHERE'S THE SPACE?",
+          "target": "screen",
+          "text_es": "¿DÓNDE ESTÁ EL ESPACIO?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "Five players near the ball. The best option is far away.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.73,
+          "text": "Five players near the ball."
+        },
+        {
+          "start_sec": 1.73,
+          "end_sec": 3.35,
+          "text": "The best option is far away."
+        }
+      ],
+      "voiceover_es": "Cinco jugadores junto al balón. La mejor opción está lejos.",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.84,
+          "text": "Cinco jugadores junto al balón."
+        },
+        {
+          "start_sec": 1.84,
+          "end_sec": 3.35,
+          "text": "La mejor opción está lejos."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: left side overloaded",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 58,
+            "y": 36
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 30,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A8",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "ground_zone_orange_translucent",
+          "text_en": "CROWDED",
+          "target": "polygon:(56,4)(84,4)(84,48)(56,48)",
+          "text_es": "CARGADO"
+        },
+        {
+          "start_sec": 4.7,
+          "end_sec": 7.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "FREE SIDE",
+          "target": "polygon:(66,70)(92,70)(92,99)(66,99)",
+          "text_es": "LADO LIBRE"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "Your team is crowding the left. Their defence followed.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.72,
+          "text": "Your team is crowding the left."
+        },
+        {
+          "start_sec": 5.72,
+          "end_sec": 7.35,
+          "text": "Their defence followed."
+        }
+      ],
+      "voiceover_es": "Tu equipo carga la izquierda. Su defensa los siguió.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.71,
+          "text": "Tu equipo carga la izquierda."
+        },
+        {
+          "start_sec": 5.71,
+          "end_sec": 7.35,
+          "text": "Su defensa los siguió."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Forces it on the crowded side",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 58,
+            "y": 36
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 30,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.8,
+          "type": "step_in_lane",
+          "actor_id": "D3",
+          "from": {
+            "x": 78,
+            "y": 16
+          },
+          "to": {
+            "x": 74,
+            "y": 15
+          },
+          "duration_sec": 0.6,
+          "notes": "D3 reads the pass and steps in."
+        },
+        {
+          "time_sec": 7.8,
+          "type": "close_down",
+          "actor_id": "D11",
+          "from": {
+            "x": 58,
+            "y": 36
+          },
+          "to": {
+            "x": 60,
+            "y": 33
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "pass_ground",
+          "actor_id": "A8",
+          "target_id": "D3",
+          "from": {
+            "x": 62,
+            "y": 30
+          },
+          "to": {
+            "x": 74,
+            "y": 15
+          },
+          "duration_sec": 0.8,
+          "notes": "Forced pass toward A11 in traffic: intercepted by D3."
+        },
+        {
+          "time_sec": 8.9,
+          "type": "interception",
+          "actor_id": "D3",
+          "duration_sec": 0.0,
+          "notes": "New ball holder: D3."
+        },
+        {
+          "time_sec": 9.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.1,
+          "end_sec": 8.9,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A8->A11 (cut by D3)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.1,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "TOO CROWDED",
+          "target": "D3",
+          "text_es": "DEMASIADA GENTE"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · FORCE IT",
+          "target": "screen",
+          "text_es": "A · INSISTIR"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "He keeps forcing it on the crowded side. Too many defenders there. Ball lost.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.96,
+          "text": "He keeps forcing it on the crowded side."
+        },
+        {
+          "start_sec": 10.96,
+          "end_sec": 13.19,
+          "text": "Too many defenders there."
+        },
+        {
+          "start_sec": 13.19,
+          "end_sec": 14.35,
+          "text": "Ball lost."
+        }
+      ],
+      "voiceover_es": "Insiste por el lado cargado. Ahí hay demasiados rivales. Balón perdido.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.27,
+          "text": "Insiste por el lado cargado."
+        },
+        {
+          "start_sec": 10.27,
+          "end_sec": 12.81,
+          "text": "Ahí hay demasiados rivales."
+        },
+        {
+          "start_sec": 12.81,
+          "end_sec": 14.35,
+          "text": "Balón perdido."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.1,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 8.9,
+          "desc": "interception thud"
+        },
+        {
+          "time_sec": 9.1,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 58,
+            "y": 36
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 30,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 74,
+            "y": 15
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 60,
+            "y": 33
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "D3",
+        "ball_position": {
+          "x": 74,
+          "y": 15,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Back, then switch",
+      "start_sec": 16.5,
+      "end_sec": 25.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "wide follow of the ball, 0.3 s lag"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 58,
+            "y": 36
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 62,
+          "y": 30,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.8,
+          "type": "close_down",
+          "actor_id": "D11",
+          "from": {
+            "x": 58,
+            "y": 36
+          },
+          "to": {
+            "x": 60,
+            "y": 33
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.9,
+          "type": "pass_ground",
+          "actor_id": "A8",
+          "target_id": "A6",
+          "from": {
+            "x": 62,
+            "y": 30
+          },
+          "to": {
+            "x": 55,
+            "y": 50
+          },
+          "duration_sec": 0.8,
+          "notes": "Back into the middle."
+        },
+        {
+          "time_sec": 17.9,
+          "type": "switch_pass",
+          "actor_id": "A6",
+          "target_id": "A7",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 78,
+            "y": 92
+          },
+          "duration_sec": 1.6,
+          "notes": "Long diagonal switch, ~37 m, lofted (z up to ~6 m)."
+        },
+        {
+          "time_sec": 18.1,
+          "type": "slide_late",
+          "actor_id": "D5",
+          "from": {
+            "x": 82,
+            "y": 46
+          },
+          "to": {
+            "x": 83,
+            "y": 56
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.1,
+          "type": "slide_late",
+          "actor_id": "D8",
+          "from": {
+            "x": 70,
+            "y": 44
+          },
+          "to": {
+            "x": 70,
+            "y": 54
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.5,
+          "type": "set_1v1",
+          "actor_id": "D2",
+          "from": {
+            "x": 79,
+            "y": 84
+          },
+          "to": {
+            "x": 80,
+            "y": 86
+          },
+          "duration_sec": 1.0,
+          "notes": "D2 alone against A7."
+        },
+        {
+          "time_sec": 19.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.3,
+          "notes": "Freeze on A7's first touch: 1v1 with space. No outcome."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.9,
+          "end_sec": 17.7,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A8->A6",
+          "text_es": ""
+        },
+        {
+          "start_sec": 17.9,
+          "end_sec": 19.5,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A6->A7",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.7,
+          "end_sec": 25.0,
+          "type": "label_chip_green_check",
+          "text_en": "1 v 1 + SPACE",
+          "target": "A7",
+          "text_es": "1 v 1 + ESPACIO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · SWITCH",
+          "target": "screen",
+          "text_es": "B · CAMBIO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "Now the crowd stays on one side, and the ball goes to the other. Your winger is one against one, with space.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 19.07,
+          "text": "Now the crowd stays on one side,"
+        },
+        {
+          "start_sec": 19.07,
+          "end_sec": 21.42,
+          "text": "and the ball goes to the other."
+        },
+        {
+          "start_sec": 21.42,
+          "end_sec": 23.77,
+          "text": "Your winger is one against one,"
+        },
+        {
+          "start_sec": 23.77,
+          "end_sec": 24.85,
+          "text": "with space."
+        }
+      ],
+      "voiceover_es": "Ahora la gente se queda en un lado y el balón va al otro. Tu extremo queda uno contra uno, con espacio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.96,
+          "text": "Ahora la gente se queda en un"
+        },
+        {
+          "start_sec": 18.96,
+          "end_sec": 21.14,
+          "text": "lado y el balón va al otro."
+        },
+        {
+          "start_sec": 21.14,
+          "end_sec": 22.86,
+          "text": "Tu extremo queda uno"
+        },
+        {
+          "start_sec": 22.86,
+          "end_sec": 24.85,
+          "text": "contra uno, con espacio."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.9,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 17.9,
+          "desc": "long pass strike"
+        },
+        {
+          "time_sec": 19.7,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: the crowd is bait",
+      "start_sec": 25.0,
+      "end_sec": 31.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 44
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 82,
+            "y": 46
+          },
+          "D11": {
+            "x": 60,
+            "y": 33
+          },
+          "D2": {
+            "x": 79,
+            "y": 84
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 55.0,
+          "y": 50.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 17.9
+      },
+      "events": [
+        {
+          "time_sec": 25.2,
+          "type": "highlight",
+          "actor_id": "A6",
+          "duration_sec": 5.5,
+          "notes": "Counters appear over each side."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 25.2,
+          "end_sec": 31.0,
+          "type": "count_chip_orange",
+          "text_en": "5 v 4",
+          "target": "left side",
+          "text_es": "5 v 4"
+        },
+        {
+          "start_sec": 26.2,
+          "end_sec": 31.0,
+          "type": "count_chip_green",
+          "text_en": "1 v 1",
+          "target": "A7 vs D2",
+          "text_es": "1 v 1"
+        },
+        {
+          "start_sec": 27.0,
+          "end_sec": 31.0,
+          "type": "pass_arc_white_dashed",
+          "text_en": "",
+          "target": "A6->A7",
+          "text_es": ""
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "The crowd isn't there to finish the move. It's there to pull them over.",
+      "caption_cues_en": [
+        {
+          "start_sec": 25.15,
+          "end_sec": 28.42,
+          "text": "The crowd isn't there to finish the move."
+        },
+        {
+          "start_sec": 28.42,
+          "end_sec": 30.85,
+          "text": "It's there to pull them over."
+        }
+      ],
+      "voiceover_es": "La acumulación no está para terminar la jugada. Está para arrastrarlos.",
+      "caption_cues_es": [
+        {
+          "start_sec": 25.15,
+          "end_sec": 26.98,
+          "text": "La acumulación no está"
+        },
+        {
+          "start_sec": 26.98,
+          "end_sec": 28.95,
+          "text": "para terminar la jugada."
+        },
+        {
+          "start_sec": 28.95,
+          "end_sec": 30.85,
+          "text": "Está para arrastrarlos."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 25.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 31.0,
+      "end_sec": 36.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind team A, ~34 m behind target, 32 m high, looking toward +x; WIDE frame: full width y 0-100, x 50-100",
+        "target": {
+          "x": 70,
+          "y": 50
+        },
+        "fov_deg_vertical": 64,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 62,
+            "y": 30
+          },
+          "A11": {
+            "x": 76,
+            "y": 12
+          },
+          "A3": {
+            "x": 66,
+            "y": 8
+          },
+          "A10": {
+            "x": 72,
+            "y": 34
+          },
+          "A9": {
+            "x": 80,
+            "y": 46
+          },
+          "A6": {
+            "x": 55,
+            "y": 50
+          },
+          "A7": {
+            "x": 78,
+            "y": 92
+          },
+          "A2": {
+            "x": 60,
+            "y": 80
+          },
+          "D3": {
+            "x": 78,
+            "y": 16
+          },
+          "D7": {
+            "x": 68,
+            "y": 16
+          },
+          "D6": {
+            "x": 66,
+            "y": 34
+          },
+          "D8": {
+            "x": 70,
+            "y": 54
+          },
+          "D4": {
+            "x": 82,
+            "y": 32
+          },
+          "D5": {
+            "x": 83,
+            "y": 56
+          },
+          "D11": {
+            "x": 60,
+            "y": 33
+          },
+          "D2": {
+            "x": 80,
+            "y": 86
+          },
+          "D1": {
+            "x": 97,
+            "y": 50
+          }
+        },
+        "ball_holder": "A7",
+        "ball_position": {
+          "x": 78,
+          "y": 92,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 25.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 31.1,
+          "end_sec": 36.0,
+          "type": "title_card",
+          "text_en": "OVERLOAD TO ISOLATE",
+          "target": "screen",
+          "text_es": "CARGAR PARA AISLAR"
+        },
+        {
+          "start_sec": 31.5,
+          "end_sec": 36.0,
+          "type": "rule_line_1",
+          "text_en": "Overload one side",
+          "target": "screen",
+          "text_es": "Carga un lado"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 36.0,
+          "type": "rule_line_2",
+          "text_en": "Then switch to the free side",
+          "target": "screen",
+          "text_es": "Luego cambia al lado libre"
+        },
+        {
+          "start_sec": 33.8,
+          "end_sec": 36.0,
+          "type": "cta_chip",
+          "text_en": "Would you switch it or keep it?",
+          "target": "screen",
+          "text_es": "¿Cambiarías de frente o insistirías?"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWITCH OF PLAY",
+          "target": "screen",
+          "text_es": "PITCH IQ · CAMBIO DE FRENTE"
+        }
+      ],
+      "voiceover_en": "Overload one side, finish on the other. Would you switch it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 34.13,
+          "text": "Overload one side, finish on the other."
+        },
+        {
+          "start_sec": 34.13,
+          "end_sec": 35.85,
+          "text": "Would you switch it?"
+        }
+      ],
+      "voiceover_es": "Carga un lado y termina en el otro. ¿Cambiarías de frente?",
+      "caption_cues_es": [
+        {
+          "start_sec": 31.15,
+          "end_sec": 33.94,
+          "text": "Carga un lado y termina en el otro."
+        },
+        {
+          "start_sec": 33.94,
+          "end_sec": 35.85,
+          "text": "¿Cambiarías de frente?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 83,
+        "es": 76
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: pass into the crowded side intercepted by D3",
+    "S5: switch reaches A7 before D5/D8 finish sliding",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A8",
+    "ball_position": {
+      "x": 62,
+      "y": 30,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

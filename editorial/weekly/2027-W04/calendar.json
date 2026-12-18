@@ -1,0 +1,311 @@
+{
+  "week_id": "2027-W04",
+  "timezone": "America/Bogota",
+  "start_date": "2027-01-25",
+  "end_date": "2027-01-31",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP037",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "chance creation",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-25",
+      "title_en": "The Cutback: Pass It Back to the Spot",
+      "hook_en": "He reaches the byline. Why not just cross it?",
+      "learning_objective_en": "At the byline, pull the ball back to the penalty spot area for a late runner facing goal",
+      "title_es": "El pase atrás: al punto penal",
+      "hook_es": "Llega a la línea de fondo. ¿Por qué no centra y ya?",
+      "learning_objective_es": "En la línea de fondo, tirar el pase atrás a la zona del punto penal para un compañero que llega de frente",
+      "problem": "The winger reaches the byline and lifts a high cross into a crowd of defenders and the goalkeeper.",
+      "solution": "The winger pulls the ball back to the penalty-spot area, where a late runner arrives facing goal while defenders run toward their own goal.",
+      "key_takeaway": "At the byline, look back: the late runner at the spot is facing goal.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Cross or cutback: what do you choose?",
+      "cta_es": "¿Centro o pase atrás: qué eliges?",
+      "sources": [
+        {
+          "title": "Sport Session Planner — Session 69: Cutback and finish",
+          "url": "https://www.sportsessionplanner.com/s/BN2ai/Session-69.-Cutback-and-finish..html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Session built on cutbacks from the byline."
+        },
+        {
+          "title": "Futbol Island — Cutback in soccer",
+          "url": "https://futbolisland.app/learn/soccer-terms/cutback",
+          "accessed_on": "2026-12-15",
+          "note": "Runners stop near the penalty spot instead of running into the goal area."
+        }
+      ],
+      "score": 4.35,
+      "performance_hypothesis": "Chance-creation topic: does a 'why not just cross?' hook spark debate in comments?",
+      "risk_notes": "A cross is not always wrong; the CTA asks the viewer. Freeze at the runner's first touch, no goal shown.",
+      "production_notes": "One master animation; see episodes/EP037/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP038",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "set pieces",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-27",
+      "title_en": "Short Corners: Why Play It Short?",
+      "hook_en": "A corner, and they play it short. Waste of time?",
+      "learning_objective_en": "Use a 2-on-1 at the corner flag to change the crossing angle and pull a defender out of the box",
+      "title_es": "Córner en corto: ¿para qué?",
+      "hook_es": "Un córner y lo juegan en corto. ¿Pérdida de tiempo?",
+      "learning_objective_es": "Usar el 2 contra 1 junto al banderín para cambiar el ángulo del centro y sacar a un defensor del área",
+      "problem": "The direct corner goes into a set, crowded box; the defenders face the ball and head it clear.",
+      "solution": "If only one defender comes out, play short: two against one near the flag, then the return pass gives a new crossing angle with a defender pulled out of the box.",
+      "key_takeaway": "Two against one at the flag: change the angle, then deliver.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Short corner: smart or a waste?",
+      "cta_es": "Córner en corto: ¿inteligente o pérdida de tiempo?",
+      "sources": [
+        {
+          "title": "The Mastermind Site — The case for short corners",
+          "url": "https://themastermindsite.com/2022/11/01/the-case-for-short-corners/",
+          "accessed_on": "2026-12-15",
+          "note": "New crossing angles, overloads out wide, disorganising the opposition."
+        },
+        {
+          "title": "Successful corners (coaching PDF)",
+          "url": "https://cdn1.sportngin.com/attachments/document/0074/3320/successfulcorners.pdf",
+          "accessed_on": "2026-12-15",
+          "note": "Practise short corners to give a better angle to cross."
+        },
+        {
+          "title": "IFAB — Law 17: The corner kick",
+          "url": "https://www.theifab.com/laws/latest/the-corner-kick/",
+          "accessed_on": "2026-12-15",
+          "note": "Opponents at least 9.15 m from the corner arc until the ball is in play."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Debate format: does an 'is this a waste of time?' hook raise comments versus teaching hooks?",
+      "risk_notes": "Opponents start 9.15 m from the corner arc (Law 17). The return pass is made with the receiver behind the ball (no offside). Short corners are a choice, not always better.",
+      "production_notes": "One master animation; see episodes/EP038/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP039",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "defensive transition",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-29",
+      "title_en": "Recovery Run: Run to Your Goal, Not the Ball",
+      "hook_en": "He sprints his hardest. And it doesn't help. Why?",
+      "learning_objective_en": "After losing the ball, sprint on a line toward your own goal to get goal-side, then engage",
+      "title_es": "Repliegue: corre a tu arco, no al balón",
+      "hook_es": "Corre con todo. Y no sirve de nada. ¿Por qué?",
+      "learning_objective_es": "Tras perder el balón, correr en línea hacia el propio arco para quedar entre balón y arco, y después encarar",
+      "problem": "The defender chases the ball from behind; the attacker simply cuts inside and the defender can never get in front.",
+      "solution": "Sprint on a line toward your own goal, get goal-side of the attacker, then slow down and engage.",
+      "key_takeaway": "Recover toward your goal first, then toward the ball.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "When you lose it: chase the ball or run to your goal?",
+      "cta_es": "Cuando la pierdes: ¿persigues el balón o corres a tu arco?",
+      "sources": [
+        {
+          "title": "Sport Session Planner — Defending in the initial 3rd: recovery runs",
+          "url": "https://www.sportsessionplanner.com/s/Q5v3i/Defending-in-the-initial-3rd---Recovery-Runs.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Sprint back, head up, angle of the recovery run, get goal side, then slow down."
+        },
+        {
+          "title": "Women's Soccer Coaching — Defensive recovery runs",
+          "url": "https://www.womenssoccercoaching.com/soccer-drills-games/full-sessions/defensive-recovery-runs",
+          "accessed_on": "2026-12-15",
+          "note": "Sprint back through a recovery zone after losing the ball."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Effort-is-not-enough angle: does 'he sprints and it doesn't help' resonate with amateur players?",
+      "risk_notes": "No foul or tackle from behind shown. Freeze when the defender is goal-side.",
+      "production_notes": "One master animation; see episodes/EP039/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP040",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "offense / spacing",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-26",
+      "title_en": "Drive and Kick: Spacing Makes It Work",
+      "hook_en": "Same drive, same pass. One shot is open, one isn't. Why?",
+      "learning_objective_en": "Space to the corner three when a teammate drives, so the help defender has too far to recover",
+      "problem": "The shooter stands too close to the paint; his defender helps on the drive and recovers in one step.",
+      "solution": "The shooter spaces to the corner three; if his defender helps, the kick-out leaves him too far to recover.",
+      "key_takeaway": "When a teammate drives, get wide: distance makes the kick-out open.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Where do you stand when a teammate drives?",
+      "sources": [
+        {
+          "title": "Breakthrough Basketball — Drive-kick-swing drills (Nate Steege)",
+          "url": "https://www.breakthroughbasketball.com/drills/steege-drive-kick-swing",
+          "accessed_on": "2026-12-15",
+          "note": "Drive to force help; stay spaced ready to receive; fill open spots."
+        },
+        {
+          "title": "Drive and kick basketball drills (video)",
+          "url": "https://www.youtube.com/watch?v=DUIDA6WjJhY",
+          "accessed_on": "2026-12-15",
+          "note": "Attack the basket, draw defenders, find open shooters."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Spacing told through one player: does a 'same drive, same pass' hook clarify an abstract idea?",
+      "risk_notes": "No shot result shown; freeze on the catch with the defender's distance visible.",
+      "production_notes": "One master animation; see episodes/EP040/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP041",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offense vs man coverage",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-28",
+      "title_en": "Mesh: Why the Receivers Cross So Close",
+      "hook_en": "Two receivers almost collide on purpose. Why?",
+      "learning_objective_en": "Show how two shallow crossing routes run close together create traffic that frees a receiver against man coverage",
+      "problem": "Against man coverage, two crossing routes run far apart: each defender just follows his man and nobody gets open.",
+      "solution": "The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.",
+      "key_takeaway": "Against man, make them run through traffic.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Seen this on Sundays? Spot the mesh next time 👇",
+      "sources": [
+        {
+          "title": "Win With The Pass — Mesh concept explained: how to beat man coverage",
+          "url": "https://winwiththepass.com/mesh-concept-explained-how-to-beat-man-coverage/",
+          "accessed_on": "2026-12-15",
+          "note": "Two shallow crossers create a natural rub for man defenders."
+        },
+        {
+          "title": "CoachYouths — Mesh passing concept",
+          "url": "https://www.footballplaybookdesigner.com/library/article/mesh",
+          "accessed_on": "2026-12-15",
+          "note": "Mesh is designed to beat man; defenders chase across traffic."
+        }
+      ],
+      "score": 4.25,
+      "performance_hypothesis": "Recognisable NFL concept with a visual 'near collision' hook: does curiosity drive watch time?",
+      "risk_notes": "Receivers cross each other; they never block a defender (that would be offensive pass interference). Freeze on the catch.",
+      "production_notes": "One master animation; see episodes/EP041/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP042",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "doubles tactics",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-30",
+      "title_en": "Doubles: Down the Middle",
+      "hook_en": "Two players, one ball. Who takes it?",
+      "learning_objective_en": "In doubles, hit down the middle between the two opponents: it takes away their angles and makes them decide who takes it",
+      "problem": "The player goes for the wide alley; the ball pulls the opponent wide and opens a sharp angle back.",
+      "solution": "He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.",
+      "key_takeaway": "In doubles, the middle takes away the angle and asks them a question.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "In doubles, who takes the middle ball?",
+      "sources": [
+        {
+          "title": "The Tennis Garage — Basic doubles strategies: take control of the net",
+          "url": "https://thetennisgarage.com/blogs/news/basic-doubles-strategies-take-control-of-the-net",
+          "accessed_on": "2026-12-15",
+          "note": "Drill it straight down the middle between the two opposing players."
+        }
+      ],
+      "score": 4.15,
+      "performance_hypothesis": "First doubles episode: does club-doubles content (and padel-adjacent audiences) widen reach?",
+      "risk_notes": "No point outcome shown; freeze on the hesitation.",
+      "production_notes": "One master animation; see episodes/EP042/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "Counterattack: Run Wide",
+      "title_es": "Contraataque: abre la carrera",
+      "note": "Reserve; scheduled for 2027-W05. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "basketball",
+      "title_en": "Basketball: Box Out",
+      "note": "Reserve; scheduled for 2027-W05. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "week_id": "2027-W03",
+  "timezone": "America/Bogota",
+  "start_date": "2027-01-18",
+  "end_date": "2027-01-24",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP031",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "movement / roles",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-18",
+      "title_en": "The False Nine: Drop to Open the Door",
+      "hook_en": "The striker runs away from goal. On purpose. Why?",
+      "learning_objective_en": "Show how a striker dropping deep drags a centre-back out and opens space behind for a runner",
+      "title_es": "El falso nueve: bajar para abrir la puerta",
+      "hook_es": "El delantero se aleja del arco. A propósito. ¿Por qué?",
+      "learning_objective_es": "Mostrar cómo el delantero que baja arrastra a un central y abre espacio a la espalda para otro",
+      "problem": "The striker stays high between two centre-backs: two against one, back to goal, nothing opens.",
+      "solution": "The striker drops into midfield; if a centre-back follows, the space he leaves is attacked by a winger's diagonal run.",
+      "key_takeaway": "If he follows you, someone else gets his space.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "Classic nine or false nine?",
+      "cta_es": "¿Nueve clásico o falso nueve?",
+      "sources": [
+        {
+          "title": "FC Barcelona US — The false nine: origin and strategy explained",
+          "url": "https://fcbarcelona.us/false-nine-soccer/",
+          "accessed_on": "2026-12-15",
+          "note": "Dropping deep drags central defenders out, creating space behind for wingers or attacking midfielders."
+        },
+        {
+          "title": "Coaches' Voice — The half-spaces: football tactics explained",
+          "url": "https://learning.coachesvoice.com/cv/half-spaces-football-tactics-explained/",
+          "accessed_on": "2026-12-15",
+          "note": "Context: receiving between the lines and runners into channels."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Role explainer: does a famous-concept title ('false nine') outperform principle titles in search and saves?",
+      "risk_notes": "Real players are not named or shown. If the centre-back doesn't follow, the false nine is free between the lines (mentioned in the still).",
+      "production_notes": "One master animation; see episodes/EP031/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP032",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "finishing movement",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-20",
+      "title_en": "Attack the Near Post",
+      "hook_en": "Great cross. Nobody gets there. Whose fault?",
+      "learning_objective_en": "Attack the near post in front of the defender instead of waiting for the cross to arrive",
+      "title_es": "Ataca el primer palo",
+      "hook_es": "Gran centro. Nadie llega. ¿De quién es la culpa?",
+      "learning_objective_es": "Atacar el primer palo por delante del defensor en lugar de esperar a que llegue el centro",
+      "problem": "The striker waits on the penalty spot; the defender steps across in front of him and clears the low cross.",
+      "solution": "Feint toward the far post, then dart to the near post as the crosser lifts his head, getting in front of the defender first.",
+      "key_takeaway": "Don't wait for the cross; attack the near post in front of the defender.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Near post or far post: where do you go?",
+      "cta_es": "¿Primer o segundo palo: adónde vas?",
+      "sources": [
+        {
+          "title": "Soccer Coach Weekly — Attack the near post",
+          "url": "https://www.soccercoachweekly.net/practice-plans/smart-sessions-core-skills/attack-the-near-post/",
+          "accessed_on": "2026-12-15",
+          "note": "Head toward the far post before attacking the near post; anticipate the cross."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Striker movement for young players: does 'whose fault?' framing increase comments?",
+      "risk_notes": "Freeze at the moment of contact with the ball; no goal or save shown. The striker is behind the ball at the cross (not offside).",
+      "production_notes": "One master animation; see episodes/EP032/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP033",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "defending principles",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-22",
+      "title_en": "Cover Your Teammate: The Second Defender",
+      "hook_en": "One dribble beats two defenders. How is that possible?",
+      "learning_objective_en": "Position as the second defender: goal-side of the presser, at an angle, a few metres behind",
+      "title_es": "Cubre a tu compañero: el segundo defensor",
+      "hook_es": "Un regate supera a dos defensores. ¿Cómo es posible?",
+      "learning_objective_es": "Ubicarse como segundo defensor: entre el balón y el arco, en ángulo, unos metros detrás del que presiona",
+      "problem": "The second defender stands level with the presser; one dribble past the first defender beats both.",
+      "solution": "The second defender drops goal-side at an angle behind the presser, so if the presser is beaten the cover is already there to engage.",
+      "key_takeaway": "Second defender: behind, at an angle, never level.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Do you stand level or behind your teammate?",
+      "cta_es": "¿Te pones en línea o detrás de tu compañero?",
+      "sources": [
+        {
+          "title": "Playspedia — Pressure, cover, balance in soccer",
+          "url": "https://playspedia.com/articles/pressure-cover-balance-soccer",
+          "accessed_on": "2026-12-15",
+          "note": "Cover: goal side of the presser, at an angle, a few yards behind."
+        },
+        {
+          "title": "Holliston Soccer — Basic defending (PDF)",
+          "url": "https://hollistonsoccer.org/wp-content/uploads/2014/05/Basic-Defending.pdf",
+          "accessed_on": "2026-12-15",
+          "note": "The second defender's job is to cover the first defender."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Defending principle for youth players: does the 'never level' rule get saved by coaches?",
+      "risk_notes": "Distances are approximate ('a few metres'); no numbers on screen. Different from EP014 (that was the presser's own technique); this is the teammate's position.",
+      "production_notes": "One master animation; see episodes/EP033/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP034",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "singles tactics",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-19",
+      "title_en": "Approach Down the Line, Not Cross-Court",
+      "hook_en": "Good approach. Perfect position at the net. Still passed. Why?",
+      "learning_objective_en": "Hit the approach shot down the line and follow it, so the net position covers the passing shots",
+      "problem": "The player approaches cross-court and runs to the middle of the net; the opponent has a wide-open line for the passing shot.",
+      "solution": "Approach down the line and follow the ball to the net, slightly to that side: the line is covered and the cross-court pass is a harder, longer shot.",
+      "key_takeaway": "Approach down the line, and follow the ball to the net.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Where do you hit your approach?",
+      "sources": [
+        {
+          "title": "Essential Tennis — Approach shot strategy: cross court vs down the line (post)",
+          "url": "https://www.facebook.com/essentialtennis/posts/the-target-you-pick-on-an-approach-is-not-free-go-cross-court-and-the-correct-ne/1749963120507005/",
+          "accessed_on": "2026-12-15",
+          "note": "Cross-court approach leaves you far from the correct net position."
+        },
+        {
+          "title": "How to approach the net in tennis: cross vs down the line (video)",
+          "url": "https://www.youtube.com/watch?v=vZ5aWXoSStE",
+          "accessed_on": "2026-12-15",
+          "note": "Direction and targets of approach shots."
+        }
+      ],
+      "score": 4.1,
+      "performance_hypothesis": "Court geometry explainer: do passing-lane graphics make tennis tactics clear to casual players?",
+      "risk_notes": "A general guideline, not an absolute rule (cross-court approaches exist). No point won or lost shown.",
+      "production_notes": "One master animation; see episodes/EP034/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP035",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "offense vs zone",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-21",
+      "title_en": "Beat the 2-3 Zone: Get to the Middle",
+      "hook_en": "They pass it around the zone for twenty seconds. Then take a bad shot.",
+      "learning_objective_en": "Against a 2-3 zone, flash a player into the high post (free-throw line) so the zone has to react from the middle",
+      "problem": "The offense passes the ball around the outside; the zone just shifts with every pass and nothing opens.",
+      "solution": "A player flashes into the free-throw line between the zone's lines; when the middle defender steps up, the baseline opens.",
+      "key_takeaway": "Against a zone, the ball in the middle makes everyone move.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Against a zone: swing it outside or get to the middle?",
+      "sources": [
+        {
+          "title": "Basketball HQ — How to score against a 2-3 zone",
+          "url": "https://www.basketballhq.com/how-to-score-against-a-2-3-zone-in-basketball-2",
+          "accessed_on": "2026-12-15",
+          "note": "Ball movement and player movement through the zone; standing around the perimeter doesn't work."
+        },
+        {
+          "title": "Ron Sen Basketball — Attacking the 2-3 zone",
+          "url": "https://ronsenbasketball.blogspot.com/2022/06/attacking-2-3-zone.html",
+          "accessed_on": "2026-12-15",
+          "note": "Duke's DR FlaPS: drive gaps, reverse the ball, flash to open spaces."
+        }
+      ],
+      "score": 4.15,
+      "performance_hypothesis": "Youth and amateur coaches face zones every week: does a zone-buster get saved by coaches?",
+      "risk_notes": "Freeze on the pass to the open player; no score shown.",
+      "production_notes": "One master animation; see episodes/EP035/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP036",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "pass concept vs coverage",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-23",
+      "title_en": "Beat Cover 2: Drop It in the Hole",
+      "hook_en": "Two deep safeties. So where's the open space?",
+      "learning_objective_en": "Find the sideline hole in Cover 2: behind the flat cornerback, in front of the deep-half safety",
+      "problem": "The quarterback throws deep down the sideline; the deep-half safety is already there.",
+      "solution": "The receiver releases outside and settles in the hole between the corner (sitting in the flat) and the safety (deep half); the ball is dropped in over the corner before the safety arrives.",
+      "key_takeaway": "In Cover 2, throw over the corner and in front of the safety.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Could you spot the hole before the snap?",
+      "sources": [
+        {
+          "title": "CoachYouths — Cover 2 (library)",
+          "url": "https://www.footballplaybookdesigner.com/library/article/cover-2",
+          "accessed_on": "2026-12-15",
+          "note": "Sideline hole: behind the flat corner, in front of the deep-half safety."
+        }
+      ],
+      "score": 4.1,
+      "performance_hypothesis": "Coverage explainer: does zone shading (who covers what) work for non-American viewers?",
+      "risk_notes": "Show zones as simple shading; no interception or touchdown shown. Linemen pass protect behind the line of scrimmage.",
+      "production_notes": "One master animation; see episodes/EP036/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "The Cutback Zone",
+      "title_es": "La zona del pase atrás",
+      "note": "Reserve; scheduled for 2027-W04. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "american_football",
+      "title_en": "The Mesh vs Man Coverage",
+      "note": "Reserve; scheduled for 2027-W04. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

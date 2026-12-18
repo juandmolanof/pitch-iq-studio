@@ -1,0 +1,925 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP024",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "The Split Step: Why You're Always Late",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "tennis",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 34.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
+  "teams": [
+    {
+      "id": "PA",
+      "name_en": "Player A / our side (blue)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF"
+    },
+    {
+      "id": "PB",
+      "name_en": "Player B / opponent (orange)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A"
+    }
+  ],
+  "players": [
+    {
+      "id": "PA",
+      "team": "PA",
+      "role_en": "Our player",
+      "initial_position": {
+        "x": 12,
+        "y": 36
+      }
+    },
+    {
+      "id": "PB",
+      "team": "PB",
+      "role_en": "Opponent (about to hit)",
+      "initial_position": {
+        "x": 88,
+        "y": 40
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "PB",
+    "position": {
+      "x": 87.5,
+      "y": 41,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: always late",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 36
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 87.5,
+          "y": 41,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "LATE?",
+          "target": "PA"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY LATE?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You're fast. So why are you always late to the ball?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.06,
+          "text": "You're fast."
+        },
+        {
+          "start_sec": 1.06,
+          "end_sec": 3.35,
+          "text": "So why are you always late to the ball?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "court ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: recovering",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 36
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 88,
+          "y": 40,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "PB",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "timing_bar",
+          "text_en": "OPPONENT HITS",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You've just hit. Your opponent is about to hit back.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.77,
+          "text": "You've just hit."
+        },
+        {
+          "start_sec": 4.77,
+          "end_sec": 6.85,
+          "text": "Your opponent is about to hit back."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Still walking",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 36
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 88,
+          "y": 40,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.0,
+          "type": "recover_walk",
+          "actor_id": "PA",
+          "from": {
+            "x": 12,
+            "y": 36
+          },
+          "to": {
+            "x": 11,
+            "y": 45
+          },
+          "duration_sec": 1.2,
+          "notes": "Still walking at the opponent's contact (0.6)."
+        },
+        {
+          "time_sec": 7.6,
+          "type": "groundstroke",
+          "actor_id": "PB",
+          "from": {
+            "x": 88,
+            "y": 40
+          },
+          "to": {
+            "x": 16,
+            "y": 74
+          },
+          "duration_sec": 1.1,
+          "notes": "Cross-court groundstroke."
+        },
+        {
+          "time_sec": 8.2,
+          "type": "late_first_step",
+          "actor_id": "PA",
+          "from": {
+            "x": 11,
+            "y": 45
+          },
+          "to": {
+            "x": 13,
+            "y": 66
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.5,
+          "notes": "Freeze: ball past, PA short."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.6,
+          "end_sec": 13.5,
+          "type": "timing_bar_marker_red",
+          "text_en": "STILL MOVING",
+          "target": "screen"
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "LATE",
+          "target": "PA"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · STILL WALKING",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You're still walking when he hits. Your first step starts late, and the ball gets past you.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.47,
+          "text": "You're still walking when he hits."
+        },
+        {
+          "start_sec": 9.47,
+          "end_sec": 11.44,
+          "text": "Your first step starts late,"
+        },
+        {
+          "start_sec": 11.44,
+          "end_sec": 13.35,
+          "text": "and the ball gets past you."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.6,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 9.0,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 36
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 87.5,
+          "y": 41,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 13,
+            "y": 66
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 16,
+          "y": 74,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Split step",
+      "start_sec": 15.5,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 12,
+            "y": 36
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PB",
+        "ball_position": {
+          "x": 87.5,
+          "y": 41,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "recover",
+          "actor_id": "PA",
+          "from": {
+            "x": 12,
+            "y": 36
+          },
+          "to": {
+            "x": 11,
+            "y": 48
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.95,
+          "type": "split_step",
+          "actor_id": "PA",
+          "duration_sec": 0.2,
+          "notes": "Lands as PB makes contact."
+        },
+        {
+          "time_sec": 16.1,
+          "type": "groundstroke",
+          "actor_id": "PB",
+          "target_id": "PA",
+          "from": {
+            "x": 88,
+            "y": 40
+          },
+          "to": {
+            "x": 14,
+            "y": 70
+          },
+          "duration_sec": 1.1,
+          "notes": "Same cross-court groundstroke."
+        },
+        {
+          "time_sec": 16.2,
+          "type": "first_step_explosive",
+          "actor_id": "PA",
+          "from": {
+            "x": 11,
+            "y": 48
+          },
+          "to": {
+            "x": 14,
+            "y": 70
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "Freeze with PA set to hit."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.95,
+          "end_sec": 23.0,
+          "type": "timing_bar_marker_green",
+          "text_en": "SPLIT STEP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 23.0,
+          "type": "label_chip_green_check",
+          "text_en": "ON TIME",
+          "target": "PA"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · SPLIT STEP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now you recover, then split step just before he hits. You land ready, and your first step is on time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.6,
+          "text": "Now you recover, then split"
+        },
+        {
+          "start_sec": 17.6,
+          "end_sec": 19.43,
+          "text": "step just before he hits."
+        },
+        {
+          "start_sec": 19.43,
+          "end_sec": 20.67,
+          "text": "You land ready,"
+        },
+        {
+          "start_sec": 20.67,
+          "end_sec": 22.85,
+          "text": "and your first step is on time."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 15.95,
+          "desc": "soft hop"
+        },
+        {
+          "time_sec": 16.1,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 17.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: timing, not speed",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 11,
+            "y": 48
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 81.27,
+          "y": 42.73,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.2,
+        "ghost_of_master_time_sec": 7.7,
+        "ghost_positions": {
+          "PA": {
+            "x": 11.42,
+            "y": 41.25
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 23.2,
+          "type": "highlight",
+          "actor_id": "PA",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.2,
+          "end_sec": 29.0,
+          "type": "timing_bar_compare",
+          "text_en": "SAME SPEED, EARLIER START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same speed, same shot. The only difference is when your first step starts.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.15,
+          "end_sec": 24.92,
+          "text": "Same speed, same shot."
+        },
+        {
+          "start_sec": 24.92,
+          "end_sec": 27.01,
+          "text": "The only difference is when"
+        },
+        {
+          "start_sec": 27.01,
+          "end_sec": 28.85,
+          "text": "your first step starts."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.0,
+      "end_sec": 34.0,
+      "camera": {
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "target": {
+          "x": 40,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "PA": {
+            "x": 14,
+            "y": 70
+          },
+          "PB": {
+            "x": 88,
+            "y": 40
+          }
+        },
+        "ball_holder": "PA",
+        "ball_position": {
+          "x": 14,
+          "y": 70,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.1,
+          "end_sec": 34.0,
+          "type": "title_card",
+          "text_en": "THE SPLIT STEP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.0,
+          "type": "rule_line_1",
+          "text_en": "Recover first",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 34.0,
+          "type": "rule_line_2",
+          "text_en": "Split step just before they hit",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "Do you split step on every shot?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · SPLIT STEP",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Split step just before they hit. Do you do it on every shot?",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.15,
+          "end_sec": 31.67,
+          "text": "Split step just before they hit."
+        },
+        {
+          "start_sec": 31.67,
+          "end_sec": 33.85,
+          "text": "Do you do it on every shot?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 86
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5 split step lands as PB hits",
+    "Ball crosses the net in both branches",
+    "No point outcome shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "PB",
+    "ball_position": {
+      "x": 87.5,
+      "y": 41,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a window around a full tennis court",
+    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
+    "size_m": {
+      "x": 30.77,
+      "y": 14.97
+    },
+    "court": "singles 23.77 x 8.23 m (ITF)"
+  }
+}

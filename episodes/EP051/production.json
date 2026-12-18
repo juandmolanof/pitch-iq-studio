@@ -1,0 +1,1285 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP051",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "High Line? Your Keeper Starts High",
+  "title_es": "¿Línea alta? Tu arquero arranca adelantado",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Attacking team (in possession)",
+      "name_es": "Equipo atacante (con balón)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defending team",
+      "name_es": "Equipo defensor",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A8",
+      "team": "A",
+      "role_en": "Their midfielder (ON THE BALL)",
+      "role_es": "Su volante (CON BALÓN)",
+      "initial_position": {
+        "x": 45,
+        "y": 50
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Their striker",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 66,
+        "y": 48
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Our centre-back (high line)",
+      "role_es": "Nuestro central (línea alta)",
+      "initial_position": {
+        "x": 66,
+        "y": 44
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Our centre-back (high line)",
+      "role_es": "Nuestro central (línea alta)",
+      "initial_position": {
+        "x": 66,
+        "y": 58
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Our goalkeeper (YOU)",
+      "role_es": "Nuestro arquero (TÚ)",
+      "initial_position": {
+        "x": 99,
+        "y": 50
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Our midfielder",
+      "role_es": "Nuestro volante",
+      "initial_position": {
+        "x": 52,
+        "y": 54
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A8",
+    "position": {
+      "x": 45.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: whose job?",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 45.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "YOU?",
+          "target": "D1",
+          "text_es": "¿TÚ?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHOSE JOB?",
+          "target": "screen",
+          "text_es": "¿DE QUIÉN?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "One ball over the top. Whose job was it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.91,
+          "text": "One ball over the top."
+        },
+        {
+          "start_sec": 1.91,
+          "end_sec": 3.35,
+          "text": "Whose job was it?"
+        }
+      ],
+      "voiceover_es": "Un balón a la espalda y se acabó. ¿De quién era?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.27,
+          "text": "Un balón a la espalda y se acabó."
+        },
+        {
+          "start_sec": 2.27,
+          "end_sec": 3.35,
+          "text": "¿De quién era?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: the space behind",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 45,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "ground_zone_neutral",
+          "text_en": "SPACE BEHIND",
+          "target": "polygon:(66,30)(99,30)(99,70)(66,70)",
+          "text_es": "ESPACIO A LA ESPALDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "Your line is high. Look at the space behind it.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.18,
+          "text": "Your line is high."
+        },
+        {
+          "start_sec": 5.18,
+          "end_sec": 7.35,
+          "text": "Look at the space behind it."
+        }
+      ],
+      "voiceover_es": "Tu línea está alta. Mira el espacio a su espalda.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.19,
+          "text": "Tu línea está alta."
+        },
+        {
+          "start_sec": 5.19,
+          "end_sec": 7.35,
+          "text": "Mira el espacio a su espalda."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · On his line",
+      "start_sec": 7.5,
+      "end_sec": 14.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 45,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 8.3,
+          "type": "run_in_behind",
+          "actor_id": "A9",
+          "from": {
+            "x": 66,
+            "y": 48
+          },
+          "to": {
+            "x": 82,
+            "y": 48
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.3,
+          "type": "through_pass",
+          "actor_id": "A8",
+          "from": {
+            "x": 45,
+            "y": 50
+          },
+          "to": {
+            "x": 82,
+            "y": 48
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "turn_and_chase",
+          "actor_id": "D4",
+          "from": {
+            "x": 66,
+            "y": 44
+          },
+          "to": {
+            "x": 74,
+            "y": 46
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "late_start",
+          "actor_id": "D1",
+          "from": {
+            "x": 99,
+            "y": 50
+          },
+          "to": {
+            "x": 93,
+            "y": 49
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 10.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 3.8,
+          "notes": "A9 alone, before the shot."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.3,
+          "end_sec": 9.7,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A8->(82,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.2,
+          "end_sec": 14.0,
+          "type": "red_x_icon_and_ring",
+          "text_en": "ALONE",
+          "target": "A9",
+          "text_es": "SOLO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · ON THE LINE",
+          "target": "screen",
+          "text_es": "A · EN LA LÍNEA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "The keeper stays on his line. Ball over the top, and the striker is alone.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.06,
+          "text": "The keeper stays on his line."
+        },
+        {
+          "start_sec": 10.06,
+          "end_sec": 11.71,
+          "text": "Ball over the top,"
+        },
+        {
+          "start_sec": 11.71,
+          "end_sec": 13.85,
+          "text": "and the striker is alone."
+        }
+      ],
+      "voiceover_es": "El arquero se queda en su línea. Balón a la espalda, y el delantero queda solo.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.13,
+          "text": "El arquero se queda en su línea."
+        },
+        {
+          "start_sec": 10.13,
+          "end_sec": 11.76,
+          "text": "Balón a la espalda,"
+        },
+        {
+          "start_sec": 11.76,
+          "end_sec": 13.85,
+          "text": "y el delantero queda solo."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.3,
+          "desc": "long pass"
+        },
+        {
+          "time_sec": 10.2,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.0,
+      "end_sec": 16.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 45.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 82,
+            "y": 48
+          },
+          "D4": {
+            "x": 74,
+            "y": 46
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 93,
+            "y": 49
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 82,
+          "y": 48,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.15,
+          "end_sec": 15.85,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.0,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Starts high",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 99,
+            "y": 50
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": "A8",
+        "ball_position": {
+          "x": 45.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.0,
+          "type": "step_up_with_line",
+          "actor_id": "D1",
+          "from": {
+            "x": 99,
+            "y": 50
+          },
+          "to": {
+            "x": 86,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.8,
+          "type": "run_in_behind",
+          "actor_id": "A9",
+          "from": {
+            "x": 66,
+            "y": 48
+          },
+          "to": {
+            "x": 77,
+            "y": 48
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.8,
+          "type": "through_pass",
+          "actor_id": "A8",
+          "target_id": "D1",
+          "from": {
+            "x": 45,
+            "y": 50
+          },
+          "to": {
+            "x": 81.56,
+            "y": 48.22
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.6,
+          "type": "sweep",
+          "actor_id": "D1",
+          "from": {
+            "x": 86,
+            "y": 50
+          },
+          "to": {
+            "x": 81,
+            "y": 48
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.5,
+          "type": "clearance",
+          "actor_id": "D1",
+          "from": {
+            "x": 81,
+            "y": 48
+          },
+          "to": {
+            "x": 62,
+            "y": 85
+          },
+          "duration_sec": 1.1,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.7,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.3,
+          "notes": "D1 clears with his feet outside the box."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.0,
+          "end_sec": 17.6,
+          "type": "arrow_orange",
+          "text_en": "STEP UP",
+          "target": "D1",
+          "text_es": "ADELÁNTATE"
+        },
+        {
+          "start_sec": 16.8,
+          "end_sec": 18.4,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A8->D1",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.7,
+          "end_sec": 24.0,
+          "type": "label_chip_green_check",
+          "text_en": "FIRST TO IT",
+          "target": "D1",
+          "text_es": "LLEGA PRIMERO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · START HIGH",
+          "target": "screen",
+          "text_es": "B · ADELANTADO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "Now the keeper starts high, near the edge of his box. He reads it early and clears it first, with his feet.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.14,
+          "text": "Now the keeper starts high,"
+        },
+        {
+          "start_sec": 18.14,
+          "end_sec": 20.0,
+          "text": "near the edge of his box."
+        },
+        {
+          "start_sec": 20.0,
+          "end_sec": 22.05,
+          "text": "He reads it early and clears"
+        },
+        {
+          "start_sec": 22.05,
+          "end_sec": 23.85,
+          "text": "it first, with his feet."
+        }
+      ],
+      "voiceover_es": "Ahora el arquero arranca alto, cerca del borde del área. Lo lee pronto y despeja primero, con el pie.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.15,
+          "end_sec": 18.42,
+          "text": "Ahora el arquero arranca alto,"
+        },
+        {
+          "start_sec": 18.42,
+          "end_sec": 20.38,
+          "text": "cerca del borde del área."
+        },
+        {
+          "start_sec": 20.38,
+          "end_sec": 22.21,
+          "text": "Lo lee pronto y despeja"
+        },
+        {
+          "start_sec": 22.21,
+          "end_sec": 23.85,
+          "text": "primero, con el pie."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.8,
+          "desc": "long pass"
+        },
+        {
+          "time_sec": 18.5,
+          "desc": "clearance"
+        },
+        {
+          "time_sec": 18.7,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: own the space",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 66,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 92.5,
+            "y": 50.0
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 45.0,
+          "y": 50.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.8,
+        "ghost_of_master_time_sec": 8.3,
+        "ghost_positions": {
+          "D1": {
+            "x": 99,
+            "y": 50
+          }
+        }
+      },
+      "events": [
+        {
+          "time_sec": 24.2,
+          "type": "highlight",
+          "actor_id": "D1",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.2,
+          "end_sec": 30.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "HIS SPACE",
+          "target": "polygon:(66,30)(90,30)(90,70)(66,70)",
+          "text_es": "SU ESPACIO"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "A high line needs a high keeper. Someone has to own the space behind it.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 26.76,
+          "text": "A high line needs a high keeper."
+        },
+        {
+          "start_sec": 26.76,
+          "end_sec": 29.85,
+          "text": "Someone has to own the space behind it."
+        }
+      ],
+      "voiceover_es": "Una línea alta necesita un arquero adelantado. Alguien tiene que ser dueño de ese espacio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.15,
+          "end_sec": 25.64,
+          "text": "Una línea alta necesita"
+        },
+        {
+          "start_sec": 25.64,
+          "end_sec": 27.08,
+          "text": "un arquero adelantado."
+        },
+        {
+          "start_sec": 27.08,
+          "end_sec": 28.47,
+          "text": "Alguien tiene que ser"
+        },
+        {
+          "start_sec": 28.47,
+          "end_sec": 29.85,
+          "text": "dueño de ese espacio."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High side-on view, ~35 m from target, 30 m high; the high line and the goalkeeper both in frame",
+        "target": {
+          "x": 76,
+          "y": 50
+        },
+        "fov_deg_vertical": 60,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A8": {
+            "x": 45,
+            "y": 50
+          },
+          "A9": {
+            "x": 77,
+            "y": 48
+          },
+          "D4": {
+            "x": 66,
+            "y": 44
+          },
+          "D5": {
+            "x": 66,
+            "y": 58
+          },
+          "D1": {
+            "x": 81,
+            "y": 48
+          },
+          "D6": {
+            "x": 52,
+            "y": 54
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 62,
+          "y": 85,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.1,
+          "end_sec": 35.0,
+          "type": "title_card",
+          "text_en": "SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "ARQUERO LÍBERO"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.0,
+          "type": "rule_line_1",
+          "text_en": "Line goes up, you go up",
+          "target": "screen",
+          "text_es": "Sube la línea, subes tú"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 35.0,
+          "type": "rule_line_2",
+          "text_en": "Read it early, get there first",
+          "target": "screen",
+          "text_es": "Léelo pronto, llega primero"
+        },
+        {
+          "start_sec": 32.8,
+          "end_sec": 35.0,
+          "type": "cta_chip",
+          "text_en": "Goalkeepers: on your line or off it?",
+          "target": "screen",
+          "text_es": "Arqueros: ¿en la línea o adelantados?"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · SWEEPER KEEPER",
+          "target": "screen",
+          "text_es": "PITCH IQ · ARQUERO LÍBERO"
+        }
+      ],
+      "voiceover_en": "A high line needs a high keeper. On your line or off it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 32.82,
+          "text": "A high line needs a high keeper."
+        },
+        {
+          "start_sec": 32.82,
+          "end_sec": 34.85,
+          "text": "On your line or off it?"
+        }
+      ],
+      "voiceover_es": "Línea alta, arquero adelantado. ¿En la línea o afuera?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.15,
+          "end_sec": 32.83,
+          "text": "Línea alta, arquero adelantado."
+        },
+        {
+          "start_sec": 32.83,
+          "end_sec": 34.85,
+          "text": "¿En la línea o afuera?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 30.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 86,
+        "es": 82
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: A9 onside at the pass",
+    "S5: D1 clears with his feet outside the box",
+    "No goal shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A8",
+    "ball_position": {
+      "x": 45.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

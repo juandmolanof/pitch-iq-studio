@@ -79,7 +79,7 @@ def check(prod, pids, continuity_skip=(), speed_report=True):
                 lim = BALL_LIMIT if e["type"] in BALL_EVENTS else PLAYER_LIMIT
                 flag = "  <-- TOO FAST" if v > lim else ""
                 if flag: errs.append(f"{s['id']} {e['type']} {e['actor_id']} {v:.1f} m/s too fast")
-                print(f"  {s['id']} {e['type']:18s} {e['actor_id']:4s} {d:5.1f} m in {e['duration_sec']:.1f} s = {v:4.1f} m/s{flag}")
+                print(f"  {s['id']} {e['type']:18s} {str(e['actor_id']):4s} {d:5.1f} m in {e['duration_sec']:.1f} s = {v:4.1f} m/s{flag}")
         for lang in [l.lower() for l in prod.get("required_locales", ["EN", "ES"])]:
             cues = s[f"caption_cues_{lang}"]
             for c in cues:

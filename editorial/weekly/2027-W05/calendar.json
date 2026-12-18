@@ -1,0 +1,311 @@
+{
+  "week_id": "2027-W05",
+  "timezone": "America/Bogota",
+  "start_date": "2027-02-01",
+  "end_date": "2027-02-07",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP043",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "attacking transition",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-02-01",
+      "title_en": "Counterattack: Run Wide, Open the Middle",
+      "hook_en": "Four attackers against two defenders. Why does it fail?",
+      "learning_objective_en": "On a counterattack, wide runners stretch the retreating defenders so the central lane opens for the ball carrier",
+      "title_es": "Contraataque: abre la carrera, abre el centro",
+      "hook_es": "Cuatro atacantes contra dos defensores. ¿Por qué falla?",
+      "learning_objective_es": "En el contraataque, los que corren por fuera abren a los defensores que repliegan y se abre el carril central para el que lleva el balón",
+      "problem": "Every runner sprints straight down the middle; two retreating defenders can cover all of them in one narrow space.",
+      "solution": "The wide runners split toward the touchlines; the two defenders have to spread, and the lane opens in the middle for the ball carrier.",
+      "key_takeaway": "On the counter, the wide runs open the middle.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "On the counter: run wide or straight?",
+      "cta_es": "En el contraataque: ¿abres o vas recto?",
+      "sources": [
+        {
+          "title": "Sport Session Planner — 2014 P2: Creating space",
+          "url": "https://www.sportsessionplanner.com/s/pZb8i/2014-P2-Creating-Space.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Width and depth: use the full width to stretch the opposition."
+        },
+        {
+          "title": "Sport Session Planner — Condensing the space in the centre",
+          "url": "https://www.sportsessionplanner.com/s/T0LHh/Condensing-the-space-in-the-centre-and-blocking-the-direct-path-to-goal.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Defensive transition aims to condense the centre and block the direct path."
+        }
+      ],
+      "score": 4.25,
+      "performance_hypothesis": "Numbers hook ('4 v 2, why does it fail?'): does a paradox hook beat a principle hook in watch time?",
+      "risk_notes": "No passes in the clip, so no offside question. Freeze before the shot.",
+      "production_notes": "One master animation; see episodes/EP043/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP044",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "positioning in possession",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-02-03",
+      "title_en": "Get Out of His Shadow: Support Angles",
+      "hook_en": "He's open. So why can't he get the ball?",
+      "learning_objective_en": "Move out of the defender's cover shadow to create a passing angle and a triangle",
+      "title_es": "Sal de su sombra: ángulos de apoyo",
+      "hook_es": "Está solo. ¿Por qué no le llega el balón?",
+      "learning_objective_es": "Salir de la sombra del defensor para crear una línea de pase y un triángulo",
+      "problem": "The midfielder stands right behind the pressing defender; he looks free but the pass is blocked by the defender's body.",
+      "solution": "Two or three steps sideways take him out of the cover shadow; now there is a clear passing lane and a triangle with the passer.",
+      "key_takeaway": "Free isn't enough; step out of his shadow.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Do you check your angle before asking for it?",
+      "cta_es": "¿Miras tu ángulo antes de pedirla?",
+      "sources": [
+        {
+          "title": "Coach-OS — The triangle in football: training passing options",
+          "url": "https://www.coach-os.com/en/wiki/dreieck-fussball-anspielstationen",
+          "accessed_on": "2026-12-15",
+          "note": "Cover shadow: the area behind a defender screened by his body shape."
+        },
+        {
+          "title": "Villarreal Houston — 8 youth soccer passing drills",
+          "url": "https://www.villarrealhouston.com/post/youth-soccer-passing-drills",
+          "accessed_on": "2026-12-15",
+          "note": "Triangles encourage support angles; flat support stands in the same lane."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Cover-shadow graphic: does a visible 'shadow' cone make the idea instantly clear for youth players?",
+      "risk_notes": "Show the cover shadow as a soft cone behind the defender. No turnover consequence shown beyond the interception.",
+      "production_notes": "One master animation; see episodes/EP044/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP045",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "build-up / roles",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-05",
+      "title_en": "The Inverted Full-Back: Why He Steps Inside",
+      "hook_en": "A full-back in midfield? He's lost. Or is he?",
+      "learning_objective_en": "In build-up, the full-back steps into midfield beside the holding midfielder to create a central overload",
+      "title_es": "El lateral por dentro: por qué se mete al medio",
+      "hook_es": "¿Un lateral en el medio? Está perdido. ¿O no?",
+      "learning_objective_es": "En la salida, el lateral se mete al medio junto al volante de contención para crear superioridad por dentro",
+      "problem": "The full-back stays wide; the holding midfielder is alone against two pressing players and the pass into him is cut.",
+      "solution": "The full-back steps inside next to the holding midfielder; the two pressers can't mark both, so one of them is free to receive.",
+      "key_takeaway": "Step inside: two against two in the middle beats one against two.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 35,
+      "cta_en": "Full-back: wide or inside in build-up?",
+      "cta_es": "Lateral: ¿abierto o por dentro en la salida?",
+      "sources": [
+        {
+          "title": "Coaches' Voice — Inverted full-backs: football tactics explained",
+          "url": "https://learning.coachesvoice.com/cv/inverted-full-backs-guardiola-cancelo-trent-alexander-arnold-lahm-football-tactics/",
+          "accessed_on": "2026-12-15",
+          "note": "Full-backs moving inside add central presence and a numerical overload."
+        },
+        {
+          "title": "Decoding Soccer (Mark Caron) — Inverted fullback training session",
+          "url": "https://decoding-soccer.medium.com/inverted-fullback-training-session-391b272b2446",
+          "accessed_on": "2026-12-15",
+          "note": "Inverting into midfield beside the holding midfielder creates a central overload."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Modern-role explainer: does 'he's lost... or is he?' framing work for viewers who know the term from TV?",
+      "risk_notes": "Real players or coaches are not named. Inverting leaves the flank to the winger; mentioned in the still. No turnover consequence beyond the freeze.",
+      "production_notes": "One master animation; see episodes/EP045/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP046",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "defense / rebounding",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-02-02",
+      "title_en": "Box Out: Find Him Before the Ball",
+      "hook_en": "He's taller, he jumps higher. And he loses the rebound. Why?",
+      "learning_objective_en": "On a shot, find your man first, make contact and hold him away from the basket, then go get the ball",
+      "problem": "The defender turns to watch the ball; his man runs past him and grabs the offensive rebound.",
+      "solution": "When the shot goes up, find your man, put your back into him and hold him out, then go to the ball.",
+      "key_takeaway": "Find, hit, hold: then go get the ball.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Do you find your man or chase the ball?",
+      "sources": [
+        {
+          "title": "Jr. NBA — How to box out and rebound",
+          "url": "https://jr.nba.com/video/how-to-box-out-and-rebound/",
+          "accessed_on": "2026-12-15",
+          "note": "Box out to keep your opponent away from the ball."
+        },
+        {
+          "title": "US Sports Camps — How to box out in basketball",
+          "url": "https://www.ussportscamps.com/tips/basketball/basketball-tip-boxing-out",
+          "accessed_on": "2026-12-15",
+          "note": "Communicate the shot, then box out before going to the ball."
+        }
+      ],
+      "score": 4.15,
+      "performance_hypothesis": "Fundamentals with a paradox hook ('taller, jumps higher, loses'): does it attract youth players?",
+      "risk_notes": "Legal contact only (no push or hold with the arms). No score shown.",
+      "production_notes": "One master animation; see episodes/EP046/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP047",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offense vs zone",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-02-04",
+      "title_en": "Four Verticals: Four Runners, Three Deep",
+      "hook_en": "Three defenders deep. Four receivers running at them. Do the math.",
+      "learning_objective_en": "Against Cover 3, send four receivers deep so the three deep defenders cannot cover them all; throw to the seam the middle safety leaves",
+      "problem": "Only the two outside receivers go deep; three deep defenders cover two routes easily and nothing is open.",
+      "solution": "All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.",
+      "key_takeaway": "Three deep can't cover four: watch the middle safety and throw away from him.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Which seam would you throw?",
+      "sources": [
+        {
+          "title": "BlitzPlaybook — Football coverages explained",
+          "url": "https://blitzplaybook.com/coverages",
+          "accessed_on": "2026-12-15",
+          "note": "Cover 3: three deep defenders, each covering a third."
+        },
+        {
+          "title": "r/MaddenUltimateTeam — Passing concepts vs coverages",
+          "url": "https://www.reddit.com/r/MaddenUltimateTeam/comments/vxpmy7/looking_to_better_understand_what_passing/",
+          "accessed_on": "2026-12-15",
+          "note": "Community summary: four verts against Cover 3 (community source)."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "'Do the math' hooks: does a numbers framing make a coverage concept easy for casual fans?",
+      "risk_notes": "Freeze as the ball arrives; no catch-and-hit or touchdown shown.",
+      "production_notes": "One master animation; see episodes/EP047/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP048",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "singles tactics",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-02-06",
+      "title_en": "He Rushed the Net? Go Over Him",
+      "hook_en": "He's glued to the net. You keep hitting it at him. Why?",
+      "learning_objective_en": "When an opponent closes in tight on the net, lob over him deep instead of trying to pass through him",
+      "problem": "The opponent closes on the net; the player tries a hard drive at him and hands him an easy volley.",
+      "solution": "He lifts the ball over him, deep; the net player has to turn and run back and loses the net.",
+      "key_takeaway": "The closer he comes, the more space there is behind him.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Against a net rusher: pass or lob?",
+      "sources": [
+        {
+          "title": "BasePlay Tennis Academy — What is a lob in tennis?",
+          "url": "https://www.baseplaytennisacademy.com/posts/playing-the-lob",
+          "accessed_on": "2026-12-15",
+          "note": "A high arcing shot over an opponent moving forward or near the net, landing deep."
+        },
+        {
+          "title": "Noah Rabbi — How to lob in tennis",
+          "url": "https://noahrabbi.com/how-to-lob-in-tennis",
+          "accessed_on": "2026-12-15",
+          "note": "The lob is most effective when the opponent is rushing the net."
+        }
+      ],
+      "score": 4.1,
+      "performance_hypothesis": "Simple, satisfying shot (the lob) as a payoff: do 'go over him' visuals drive shares?",
+      "risk_notes": "No point outcome; freeze as the opponent turns. No real players.",
+      "production_notes": "One master animation; see episodes/EP048/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "Low Block: Shift as One",
+      "title_es": "Bloque bajo: muévanse juntos",
+      "note": "Reserve; scheduled for 2027-W06. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "tennis",
+      "title_en": "Tennis: Serve +1",
+      "note": "Reserve; scheduled for 2027-W06. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

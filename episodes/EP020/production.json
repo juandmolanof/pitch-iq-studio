@@ -1,0 +1,1612 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP020",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Goal Kicks: Use the Box",
+  "title_es": "Saque de meta: usa el área",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 35.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Our team (goal kick)",
+      "name_es": "Nuestro equipo (saque de meta)",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "B",
+      "name_en": "Opponent (pressing)",
+      "name_es": "Rival (presionando)",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A1",
+      "team": "A",
+      "role_en": "Our goalkeeper (TAKES THE GOAL KICK)",
+      "role_es": "Nuestro arquero (SACA)",
+      "initial_position": {
+        "x": 5,
+        "y": 50
+      }
+    },
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Our left centre-back",
+      "role_es": "Nuestro central izquierdo",
+      "initial_position": {
+        "x": 8,
+        "y": 30
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Our right centre-back",
+      "role_es": "Nuestro central derecho",
+      "initial_position": {
+        "x": 8,
+        "y": 70
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Our holding midfielder",
+      "role_es": "Nuestro volante de contención",
+      "initial_position": {
+        "x": 22,
+        "y": 50
+      }
+    },
+    {
+      "id": "A2",
+      "team": "A",
+      "role_en": "Our right-back",
+      "role_es": "Nuestro lateral derecho",
+      "initial_position": {
+        "x": 22,
+        "y": 92
+      }
+    },
+    {
+      "id": "A3",
+      "team": "A",
+      "role_en": "Our left-back",
+      "role_es": "Nuestro lateral izquierdo",
+      "initial_position": {
+        "x": 22,
+        "y": 8
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Our striker",
+      "role_es": "Nuestro delantero",
+      "initial_position": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "id": "B9",
+      "team": "B",
+      "role_en": "Their forward",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 19,
+        "y": 42
+      }
+    },
+    {
+      "id": "B10",
+      "team": "B",
+      "role_en": "Their forward",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 19,
+        "y": 58
+      }
+    },
+    {
+      "id": "B8",
+      "team": "B",
+      "role_en": "Their midfielder on A6",
+      "role_es": "Su volante sobre A6",
+      "initial_position": {
+        "x": 26,
+        "y": 50
+      }
+    },
+    {
+      "id": "B7",
+      "team": "B",
+      "role_en": "Their winger",
+      "role_es": "Su extremo",
+      "initial_position": {
+        "x": 32,
+        "y": 78
+      }
+    },
+    {
+      "id": "B11",
+      "team": "B",
+      "role_en": "Their winger",
+      "role_es": "Su extremo",
+      "initial_position": {
+        "x": 32,
+        "y": 22
+      }
+    },
+    {
+      "id": "B4",
+      "team": "B",
+      "role_en": "Their centre-back",
+      "role_es": "Su central",
+      "initial_position": {
+        "x": 56,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A1",
+    "position": {
+      "x": 5.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: free time",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A1",
+        "ball_position": {
+          "x": 5.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A1",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "box_outline_white",
+          "text_en": "",
+          "target": "penalty area",
+          "text_es": ""
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "FREE TIME?",
+          "target": "screen",
+          "text_es": "¿TIEMPO GRATIS?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Goal kicks give you free time. Do you use it?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.21,
+          "text": "Goal kicks give you free time."
+        },
+        {
+          "start_sec": 2.21,
+          "end_sec": 3.35,
+          "text": "Do you use it?"
+        }
+      ],
+      "voiceover_es": "El saque de meta te regala tiempo. ¿Lo usas?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 2.48,
+          "text": "El saque de meta te regala tiempo."
+        },
+        {
+          "start_sec": 2.48,
+          "end_sec": 3.35,
+          "text": "¿Lo usas?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: goal kick",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A1",
+        "ball_position": {
+          "x": 5,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "A5",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "box_outline_white",
+          "text_en": "",
+          "target": "penalty area",
+          "text_es": ""
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_orange",
+          "text_en": "MUST WAIT OUTSIDE",
+          "target": "B9,B10",
+          "text_es": "DEBEN ESPERAR AFUERA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Goal kick. Your centre-backs are split wide, inside the box.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.43,
+          "text": "Goal kick."
+        },
+        {
+          "start_sec": 4.43,
+          "end_sec": 6.33,
+          "text": "Your centre-backs are split wide,"
+        },
+        {
+          "start_sec": 6.33,
+          "end_sec": 7.35,
+          "text": "inside the box."
+        }
+      ],
+      "voiceover_es": "Saque de meta. Tus centrales están abiertos, dentro del área.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 4.61,
+          "text": "Saque de meta."
+        },
+        {
+          "start_sec": 4.61,
+          "end_sec": 6.29,
+          "text": "Tus centrales están abiertos,"
+        },
+        {
+          "start_sec": 6.29,
+          "end_sec": 7.35,
+          "text": "dentro del área."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Long by default",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A1",
+        "ball_position": {
+          "x": 5,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.8,
+          "type": "goal_kick",
+          "actor_id": "A1",
+          "from": {
+            "x": 5,
+            "y": 50
+          },
+          "to": {
+            "x": 52,
+            "y": 50
+          },
+          "duration_sec": 2.0,
+          "notes": "High long goal kick to the halfway line."
+        },
+        {
+          "time_sec": 8.1,
+          "type": "attack_the_ball",
+          "actor_id": "B4",
+          "from": {
+            "x": 56,
+            "y": 50
+          },
+          "to": {
+            "x": 53,
+            "y": 50
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
+          "type": "challenge_run",
+          "actor_id": "A9",
+          "from": {
+            "x": 50,
+            "y": 50
+          },
+          "to": {
+            "x": 51.5,
+            "y": 50
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.8,
+          "type": "aerial_duel",
+          "actor_id": "B4",
+          "duration_sec": 0.4,
+          "notes": "Aerial contest; freeze before the outcome."
+        },
+        {
+          "time_sec": 10.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.5,
+          "notes": "Hold the frame. No outcome is shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.8,
+          "end_sec": 9.8,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "A1->(52,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 10.0,
+          "end_sec": 14.5,
+          "type": "coin_icon_red",
+          "text_en": "50 / 50",
+          "target": "(52,50)",
+          "text_es": "50 / 50"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · LONG",
+          "target": "screen",
+          "text_es": "A · LARGO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "He kicks it long without looking. A fifty-fifty in midfield: it's a coin toss.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.43,
+          "text": "He kicks it long without looking."
+        },
+        {
+          "start_sec": 10.43,
+          "end_sec": 12.71,
+          "text": "A fifty-fifty in midfield:"
+        },
+        {
+          "start_sec": 12.71,
+          "end_sec": 14.35,
+          "text": "it's a coin toss."
+        }
+      ],
+      "voiceover_es": "Saca largo sin mirar. Balón dividido en el medio: es una moneda al aire.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 9.71,
+          "text": "Saca largo sin mirar."
+        },
+        {
+          "start_sec": 9.71,
+          "end_sec": 12.22,
+          "text": "Balón dividido en el medio:"
+        },
+        {
+          "start_sec": 12.22,
+          "end_sec": 14.35,
+          "text": "es una moneda al aire."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.8,
+          "desc": "long kick"
+        },
+        {
+          "time_sec": 10.0,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A1",
+        "ball_position": {
+          "x": 5.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 51.5,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 53,
+            "y": 50
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 52,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Short, inside the box",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A1",
+        "ball_position": {
+          "x": 5.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.8,
+          "type": "press_after_kick",
+          "actor_id": "B10",
+          "from": {
+            "x": 19,
+            "y": 58
+          },
+          "to": {
+            "x": 13,
+            "y": 64
+          },
+          "duration_sec": 1.3,
+          "notes": "B10 may only enter the box once the ball is in play."
+        },
+        {
+          "time_sec": 16.8,
+          "type": "press_after_kick",
+          "actor_id": "B9",
+          "from": {
+            "x": 19,
+            "y": 42
+          },
+          "to": {
+            "x": 14,
+            "y": 50
+          },
+          "duration_sec": 1.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.8,
+          "type": "goal_kick",
+          "actor_id": "A1",
+          "target_id": "A5",
+          "from": {
+            "x": 5,
+            "y": 50
+          },
+          "to": {
+            "x": 8,
+            "y": 70
+          },
+          "duration_sec": 0.8,
+          "notes": "Short goal kick to A5 inside the box. Ball in play when kicked and clearly moves."
+        },
+        {
+          "time_sec": 18.1,
+          "type": "pass_ground",
+          "actor_id": "A5",
+          "target_id": "A2",
+          "from": {
+            "x": 8,
+            "y": 70
+          },
+          "to": {
+            "x": 22,
+            "y": 92
+          },
+          "duration_sec": 0.9,
+          "notes": "A5 plays out to A2 before B10 arrives."
+        },
+        {
+          "time_sec": 19.1,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "Freeze with A2 on the ball and space ahead."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "box_outline_white",
+          "text_en": "",
+          "target": "penalty area",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.8,
+          "end_sec": 17.6,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A1->A5",
+          "text_es": ""
+        },
+        {
+          "start_sec": 18.1,
+          "end_sec": 19.0,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A5->A2",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.1,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "TIME TO PLAY",
+          "target": "A2",
+          "text_es": "TIEMPO PARA JUGAR"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · USE THE BOX",
+          "target": "screen",
+          "text_es": "B · USA EL ÁREA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Now he plays short, inside the box. Their forwards had to wait outside, so your centre-back has time to play.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 19.18,
+          "text": "Now he plays short, inside the box."
+        },
+        {
+          "start_sec": 19.18,
+          "end_sec": 21.71,
+          "text": "Their forwards had to wait outside,"
+        },
+        {
+          "start_sec": 21.71,
+          "end_sec": 24.35,
+          "text": "so your centre-back has time to play."
+        }
+      ],
+      "voiceover_es": "Ahora juega corto, dentro del área. Sus delanteros tuvieron que esperar afuera, así que tu central tiene tiempo para jugar.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.77,
+          "text": "Ahora juega corto, dentro del área."
+        },
+        {
+          "start_sec": 18.77,
+          "end_sec": 20.27,
+          "text": "Sus delanteros tuvieron"
+        },
+        {
+          "start_sec": 20.27,
+          "end_sec": 21.56,
+          "text": "que esperar afuera,"
+        },
+        {
+          "start_sec": 21.56,
+          "end_sec": 22.8,
+          "text": "así que tu central"
+        },
+        {
+          "start_sec": 22.8,
+          "end_sec": 24.35,
+          "text": "tiene tiempo para jugar."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.8,
+          "desc": "short pass"
+        },
+        {
+          "time_sec": 18.1,
+          "desc": "pass kick"
+        },
+        {
+          "time_sec": 19.1,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: Law 16",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 19,
+            "y": 42
+          },
+          "B10": {
+            "x": 19,
+            "y": 58
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 5.0,
+          "y": 50.0,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 16.8
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "B10",
+          "duration_sec": 5.5,
+          "notes": "Distance B10 -> A5 drawn."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "box_outline_white",
+          "text_en": "",
+          "target": "penalty area",
+          "text_es": ""
+        },
+        {
+          "start_sec": 25.1,
+          "end_sec": 30.5,
+          "type": "distance_bar_green",
+          "text_en": "YOUR TIME",
+          "target": "B10->A5",
+          "text_es": "TU TIEMPO"
+        },
+        {
+          "start_sec": 26.1,
+          "end_sec": 30.5,
+          "type": "source_chip_small",
+          "text_en": "IFAB Law 16",
+          "target": "screen",
+          "text_es": "Regla 16 IFAB"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Law sixteen: opponents stay outside the box until the ball is kicked and moves. That distance is your time.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 25.45,
+          "text": "Law sixteen:"
+        },
+        {
+          "start_sec": 25.45,
+          "end_sec": 27.05,
+          "text": "opponents stay outside the box"
+        },
+        {
+          "start_sec": 27.05,
+          "end_sec": 28.88,
+          "text": "until the ball is kicked and moves."
+        },
+        {
+          "start_sec": 28.88,
+          "end_sec": 30.35,
+          "text": "That distance is your time."
+        }
+      ],
+      "voiceover_es": "Regla dieciséis: los rivales fuera del área hasta que se patea. Esa distancia es tu tiempo.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 25.77,
+          "text": "Regla dieciséis:"
+        },
+        {
+          "start_sec": 25.77,
+          "end_sec": 27.14,
+          "text": "los rivales fuera del"
+        },
+        {
+          "start_sec": 27.14,
+          "end_sec": 28.67,
+          "text": "área hasta que se patea."
+        },
+        {
+          "start_sec": 28.67,
+          "end_sec": 30.35,
+          "text": "Esa distancia es tu tiempo."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 35.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind OUR goal, ~22 m behind target, 26 m high, looking toward +x; frame x 0-60, full width",
+        "target": {
+          "x": 20,
+          "y": 52
+        },
+        "fov_deg_vertical": 58,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A1": {
+            "x": 5,
+            "y": 50
+          },
+          "A4": {
+            "x": 8,
+            "y": 30
+          },
+          "A5": {
+            "x": 8,
+            "y": 70
+          },
+          "A6": {
+            "x": 22,
+            "y": 50
+          },
+          "A2": {
+            "x": 22,
+            "y": 92
+          },
+          "A3": {
+            "x": 22,
+            "y": 8
+          },
+          "A9": {
+            "x": 50,
+            "y": 50
+          },
+          "B9": {
+            "x": 14,
+            "y": 50
+          },
+          "B10": {
+            "x": 13,
+            "y": 64
+          },
+          "B8": {
+            "x": 26,
+            "y": 50
+          },
+          "B7": {
+            "x": 32,
+            "y": 78
+          },
+          "B11": {
+            "x": 32,
+            "y": 22
+          },
+          "B4": {
+            "x": 56,
+            "y": 50
+          }
+        },
+        "ball_holder": "A2",
+        "ball_position": {
+          "x": 22,
+          "y": 92,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 35.5,
+          "type": "title_card",
+          "text_en": "USE THE BOX",
+          "target": "screen",
+          "text_es": "USA EL ÁREA"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 35.5,
+          "type": "rule_line_1",
+          "text_en": "Split wide inside the box",
+          "target": "screen",
+          "text_es": "Ábranse dentro del área"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 35.5,
+          "type": "rule_line_2",
+          "text_en": "They wait outside: use the time",
+          "target": "screen",
+          "text_es": "Ellos esperan afuera: usa el tiempo"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Short or long: what does your team do?",
+          "target": "screen",
+          "text_es": "¿Corto o largo: qué hace tu equipo?"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 35.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · GOAL KICK",
+          "target": "screen",
+          "text_es": "PITCH IQ · SAQUE DE META"
+        }
+      ],
+      "voiceover_en": "Split wide inside the box. Short or long: what does your team do?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.51,
+          "text": "Split wide inside the box."
+        },
+        {
+          "start_sec": 32.51,
+          "end_sec": 33.67,
+          "text": "Short or long:"
+        },
+        {
+          "start_sec": 33.67,
+          "end_sec": 35.35,
+          "text": "what does your team do?"
+        }
+      ],
+      "voiceover_es": "Ábranse dentro del área. ¿Corto o largo: qué hace tu equipo?",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.51,
+          "text": "Ábranse dentro del área."
+        },
+        {
+          "start_sec": 32.51,
+          "end_sec": 33.81,
+          "text": "¿Corto o largo:"
+        },
+        {
+          "start_sec": 33.81,
+          "end_sec": 35.35,
+          "text": "qué hace tu equipo?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 88,
+        "es": 82
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: B9 and B10 outside the penalty area (x > 15.71) until the ball is kicked",
+    "Short pass lands inside the box with A5",
+    "No goal or turnover shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "A1",
+    "ball_position": {
+      "x": 5.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

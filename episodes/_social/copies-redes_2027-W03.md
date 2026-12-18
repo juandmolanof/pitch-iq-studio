@@ -225,49 +225,49 @@ Ejemplo simulado con fines didácticos.
 
 ---
 
-# EP035 · Rugby: The Runner Who Never Gets the Ball
+# EP035 · Beat the 2-3 Zone: Get to the Middle
 
 Publicación propuesta (calendario 2027-W03): **jueves 21 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** NEVER TOUCHED IT / *made the break*
+**Texto de portada:** ZONE? / *get to the middle*
 
 ### Instagram Reels
 ```
-His best run of the game. He never touched the ball. 🏉
+They pass it around the zone for twenty seconds. Then take a bad shot. 🏀
 
-🔴 Pass straight to the next man → defenders drift together → tackled
-🟢 Decoy runs a hard line → defender holds → pass behind him → runner hits the gap
+🔴 Pass around the outside → the zone just shifts
+🟢 Flash to the free-throw line → the middle steps up → baseline open
 
-The decoy makes the space.
+Against a zone, get the ball to the middle.
 
-Would you trust the decoy, or take the easy pass? 👇
+Against a zone: swing it outside or get to the middle? 👇
 
-#rugby #rugbyunion #rugbycoaching #sportsiq #rugbytactics
+#basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Never touched the ball 🏉 The decoy runner. #rugby #rugbyunion #rugbycoaching #sportsiq #rugbytactics
+Stuck against a zone? 🏀 Get to the middle. #basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `Rugby: the runner who never gets the ball 🏉 #Shorts`
+**Título:** `Beat the 2-3 zone: get to the middle 🏀 #Shorts`
 
 **Descripción:**
 ```
-Pass straight to the next man and the defence drifts together. Send a decoy on a hard line instead: the defender has to hold for him, and the pass behind him finds a runner hitting the gap.
+Passing around the outside of a 2-3 zone just makes it shift. Flash a player into the free-throw line, between its lines: when the middle defender steps up, the baseline opens.
 
-Would you trust the decoy, or take the easy pass?
+Against a zone: swing it outside or get to the middle?
 
 Simulated example for teaching purposes.
-#rugby #rugbyunion #rugbycoaching
+#basketball #zonedefense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Tag the teammate who does the dirty work 👇
+Against a zone: swing it or get to the middle? 👇
 ```
 
 ---

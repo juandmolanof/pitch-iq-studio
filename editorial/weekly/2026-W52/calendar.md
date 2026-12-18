@@ -93,7 +93,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 ## Reservas (sin ID)
 
 - [football] Switch of Play: Overload to Isolate / Cambio de frente: cargar para aislar: Reserve; scheduled for W53 if not used. No ID.
-- [multisport-en] Rugby: Draw and Pass (2v1): Reserve; scheduled for 2027-W01 if not used. No ID.
+- [multisport-en] The Blitz: Throw Hot: Reserve; scheduled for 2026-W53 if not used. No ID.
 
 ## Experimento de la semana
 

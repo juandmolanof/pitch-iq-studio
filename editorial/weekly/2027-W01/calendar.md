@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Primera semana del año. Fútbol: recibir entre líneas, saque de meta usando la Regla 16 y la pared. SPORT IQ: primer episodio de rugby (fijar y pasar 2v1), la RPO en fútbol americano y el split step en tenis.
+Primera semana del año. Fútbol: recibir entre líneas, saque de meta usando la Regla 16 y la pared. SPORT IQ: la defensa en transición en básquet (aro, balón, tu hombre), la RPO en fútbol americano y el split step en tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -11,7 +11,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2027-01-04 | EP019 | football | football | Receive Between the Lines | Recibe entre líneas | error / rewind / solution | 36 s |
 | 2027-01-06 | EP020 | football | football | Goal Kicks: Use the Box | Saque de meta: usa el área | error / rewind / solution | 36 s |
 | 2027-01-08 | EP021 | football | football | The Wall Pass | La pared | error / rewind / solution | 34 s |
-| 2027-01-05 | EP022 | multisport-en | rugby_union | Rugby 2-on-1: Draw Before You Pass | — | error / rewind / solution | 34 s |
+| 2027-01-05 | EP022 | multisport-en | basketball | Transition Defense: Stop the Ball First | — | error / rewind / solution | 34 s |
 | 2027-01-07 | EP023 | multisport-en | american_football | The RPO: One Defender, Two Jobs | — | two branches (rewind) | 34 s |
 | 2027-01-09 | EP024 | multisport-en | tennis | The Split Step: Why You're Always Late | — | error / rewind / solution | 34 s |
 
@@ -54,17 +54,17 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.2
 - Fuentes: [Coaching American Soccer — Intermediate passing: the give-and-go](https://coachingamericansoccer.com/intermediate-soccer-skills/soccer-give-and-go/); [Bennion Kearny — Give and go soccer drills](https://www.bennionkearny.com/give-and-go-soccer-drills/)
 
-## EP022 · Rugby 2-on-1: Draw Before You Pass
+## EP022 · Transition Defense: Stop the Ball First
 
-- Hook EN: Two attackers, one defender. Why do they still get tackled?
-- Objetivo: Turn a 2-on-1 into a line break by fixing the defender before passing
-- Problema → solución: The ball carrier passes early in a 2-on-1; the defender simply drifts onto the receiver and makes the tackle. → Run straight at the defender's inside shoulder to fix him, then pass late to the support runner, who is in space.
-- Regla: In a 2-on-1, fix the defender first, then pass.
-- CTA: When would you pass: early or late?
-- Hipótesis: First rugby episode: does a universal 2-on-1 idea travel to a non-rugby audience (watch time vs other multisport)?
-- Riesgos: Passes are backward (rugby law); the receiver is always behind the passer. No try and no tackle impact shown; freeze before contact.
+- Hook EN: Everyone found their man. Nobody stopped the ball.
+- Objetivo: In transition defense, the first player back protects the rim and stops the ball; matching up comes after
+- Problema → solución: After a miss, every defender runs to find his own man; nobody stops the ball handler and he goes straight to the rim. → The first defender back sprints to the paint and steps up to stop the ball; the others match up behind him.
+- Regla: In transition: rim first, ball second, your man third.
+- CTA: Getting back on defense: find your man or stop the ball?
+- Hipótesis: Basketball defensive priorities as a simple 'order' (1-2-3): does a numbered rule get saved?
+- Riesgos: Freeze before the layup; no score shown. Generic teams.
 - Puntuación editorial: 4.2
-- Fuentes: [Rugby Toolbox — 2 v 1](https://www.rugbytoolbox.co.nz/training/technique/2-v-1); [Sportplan — 2 v 1 Drawing the Defender](https://www.sportplan.net/drills/Rugby/Decision-making/2-v-1-Drawing-The-Defender-rcd28.jsp)
+- Fuentes: [BCoach — Basketball defense drills (transition defense: stop the ball)](https://basket.bcoach.app/en/basketball-defense-drills/); [r/BasketballTips — Transition defense](https://www.reddit.com/r/BasketballTips/comments/1murrgq/transition_defense/)
 
 ## EP023 · The RPO: One Defender, Two Jobs
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), first rugby episode (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).
+One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).
 
 ## Bloqueos
 

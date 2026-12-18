@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Rugby: kick behind a rushing line
-2. They rush up flat. Why kick instead of pass?
+1. Doubles: down the middle
+2. Two players, one ball. Who takes it?
 
 **Description**
-Against a flat, fast rush defence, passing along the line gets your receiver smashed behind the gain line. Roll a grubber through instead: the space is behind them, and they have to turn.
+In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.
 
-Flat, rushing line?
-The space is behind it
+No angle for them
+Make them decide
 
 Simulated example for teaching purposes.
 
-**CTA:** Pass or kick: what's your call against a rush? Follow SPORT IQ for one sports idea at a time.
+**CTA:** In doubles, who takes the middle ball? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** THEY RUSH? / *kick behind*
+**Cover text (2 lines):** WHO TAKES IT? / *down the middle*
 
-**Hashtags (5):** #rugby #rugbyunion #rugbytactics #sportsiq #rugbycoaching
+**Hashtags (5):** #tennis #doubles #tennistips #sportsiq #tennisstrategy
 
 ## Fuentes y atribución
 

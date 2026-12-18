@@ -1,44 +1,44 @@
-# EP030 · Serve the Seam, Not the Passer · social_copy.md
+# EP030 · Run Around It: The Inside-Out Forehand · social_copy.md
 
 Publicación propuesta (calendario 2027-W02): **sábado 16 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** NOT AT HER / *between them*
+**Texto de portada:** WHY RUN AROUND? / *inside-out*
 
 ### Instagram Reels
 ```
-Same serve, same speed. One gets a perfect pass. Why? 🏐
+Why do pros run all the way around their backhand? 🎾
 
-🔴 Serve at the passer → she doesn't move → perfect pass
-🟢 Serve the seam between two passers → 'whose ball?' → off-target pass
+🔴 Neutral backhand cross-court → into his forehand, he attacks
+🟢 Run around, inside-out forehand → into his backhand corner
 
-Make two passers decide.
+Time on the ball? Your forehand to his backhand.
 
-Where do you aim your serve? 👇
+Do you run around your backhand? 👇
 
-#volleyball #volleyballserve #volleyballtips #volleyballcoach #sportsiq
+#tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Serve the seam 🏐 Make them decide. #volleyball #volleyballserve #volleyballtips #volleyballcoach #sportsiq
+Why run around the backhand? 🎾 #tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
-**Título:** `Serve the seam, not the passer 🏐 #Shorts`
+**Título:** `Run around it: the inside-out forehand 🎾 #Shorts`
 
 **Descripción:**
 ```
-Serve straight at a passer and she doesn't even have to move. Aim at the seam between two passers instead: both have to decide whose ball it is, and the pass often comes off target.
+A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.
 
-Where do you aim your serve?
+Do you run around your backhand?
 
 Simulated example for teaching purposes.
-#volleyball #volleyballserve #volleyballtips
+#tennis #tennistips #forehand
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Servers: where do you aim first? 👇
+Do you run around your backhand? 👇
 ```

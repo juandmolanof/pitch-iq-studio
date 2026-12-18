@@ -225,49 +225,49 @@ Córner en corto: ¿inteligente o pérdida de tiempo? 👇
 
 ---
 
-# EP041 · F1: Why Everyone Pits Under the Safety Car
+# EP041 · Mesh: Why the Receivers Cross So Close
 
 Publicación propuesta (calendario 2027-W04): **jueves 28 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** SAFETY CAR / *cheap stop*
+**Texto de portada:** ON PURPOSE / *the mesh*
 
 ### Instagram Reels
 ```
-The safety car comes out. Why does everyone dive into the pits? 🟡
+Two receivers almost collide. On purpose. Why? 🏈
 
-🔴 Green flag: you crawl down the pit lane, rivals race at full speed → big loss
-🟢 Safety car: rivals are slow too → much smaller loss
+🔴 Crossers far apart → each defender follows his man, nobody open
+🟢 Crossers shoulder to shoulder → the chasing defender hits traffic → receiver free
 
-A stop costs less when everyone else is slow. (Bars are illustrative.)
+Against man, make them run through traffic.
 
-Pit or stay out: what would you call? 👇
+Seen this on Sundays? Spot the mesh next time 👇 👇
 
-#f1 #formula1 #f1strategy #motorsport #sportsiq
+#americanfootball #nfl #footballiq #playbook #sportsiq
 ```
 
 ### TikTok
 ```
-Safety car = cheap pit stop 🟡 Here's why. #f1 #formula1 #f1strategy #motorsport #sportsiq
+Almost collide on purpose? 🏈 The mesh. #americanfootball #nfl #footballiq #playbook #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `F1: why everyone pits under the safety car 🏎️ #Shorts`
+**Título:** `Mesh: why the receivers cross so close 🏈 #Shorts`
 
 **Descripción:**
 ```
-A pit stop costs roughly the same time in the pit lane. Under green flag, your rivals race at full speed meanwhile; under the safety car, they're slow too. So the stop costs much less relative to the field.
+Against man coverage, crossing routes run far apart are easy to follow. Run them shoulder to shoulder and a chasing defender has to go through traffic, and his receiver comes out free. Receivers cross; they never block.
 
-Pit or stay out: what would you call?
+Seen this on Sundays? Spot the mesh next time 👇
 
 Simulated example for teaching purposes.
-#f1 #formula1 #f1strategy
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Pit or stay out: what would you call? 👇
+Seen this on Sundays? Spot the mesh next time 👇
 ```
 
 ---
@@ -360,49 +360,49 @@ Cuando la pierdes: ¿persigues o repliegas? 👇
 
 ---
 
-# EP042 · Rugby: Kick Behind a Rushing Line
+# EP042 · Doubles: Down the Middle
 
 Publicación propuesta (calendario 2027-W04): **sábado 30 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** THEY RUSH? / *kick behind*
+**Texto de portada:** WHO TAKES IT? / *down the middle*
 
 ### Instagram Reels
 ```
-The defence rushes up flat. Why kick instead of pass? 🏉
+Two players, one ball. Who takes it? 🎾
 
-🔴 Pass along the line → tackled behind the gain line
-🟢 Grubber through the line → onside chaser runs onto it, rushers have to turn
+🔴 Wide into the alley → he gets pulled out and finds an angle
+🟢 Down the middle → no angle, and a 'yours or mine?'
 
-If they rush up flat, the space is behind them.
+In doubles, the middle asks them a question.
 
-Pass or kick: what's your call against a rush? 👇
+In doubles, who takes the middle ball? 👇
 
-#rugby #rugbyunion #rugbytactics #sportsiq #rugbycoaching
+#tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-They rush up? 🏉 Kick behind them. #rugby #rugbyunion #rugbytactics #sportsiq #rugbycoaching
+Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
-**Título:** `Rugby: kick behind a rushing line 🏉 #Shorts`
+**Título:** `Doubles: down the middle 🎾 #Shorts`
 
 **Descripción:**
 ```
-Against a flat, fast rush defence, passing along the line gets your receiver smashed behind the gain line. Roll a grubber through instead: the space is behind them, and they have to turn.
+In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.
 
-Pass or kick: what's your call against a rush?
+In doubles, who takes the middle ball?
 
 Simulated example for teaching purposes.
-#rugby #rugbyunion #rugbytactics
+#tennis #doubles #tennistips
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Pass or kick against a rush? 👇
+In doubles, who takes the middle ball? 👇
 ```
 
 ---

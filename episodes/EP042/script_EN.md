@@ -1,34 +1,34 @@
-# EP042 — Rugby: Kick Behind a Rushing Line · script_EN.md
+# EP042 — Doubles: Down the Middle · script_EN.md
 
 Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **87** (~35 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **82** (~33 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** The defence rushes up flat. Why kick instead of pass?
+**Hook:** Two players, one ball. Who takes it?
 
-**CTA:** Spoken + on-screen: 'Pass or kick: what's your call against a rush?'
+**CTA:** Spoken + on-screen: 'In doubles, who takes the middle ball?'
 
 ## VO notes
-- S1 curious tone.
+- S1 playful; S6 calm.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-The defence rushes up flat. Why kick instead of pass? Their line rushes up together. One man stays deep. He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line. Same start. Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn. The faster they rush up, the bigger the space behind them, and the harder it is to turn. If they rush up flat, kick behind them. Pass or kick?
+Two players, one ball. Who takes it? Doubles. One back, one up, on each side. He goes for the alley. The ball pulls their player wide, and gives him a sharp angle back. Same start. Now he hits it down the middle, between both. No angle, and a question: yours or mine? From the middle there's no angle back. And two players have to decide in a split second. In doubles, go down the middle. Who takes that ball on your team?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: why kick? | 00.00–03.50 | The defence rushes up flat. Why kick instead of pass? | **FLAT LINE** (D10-D12-D13) | 00.15–01.80 The defence rushes up flat.<br>01.80–03.35 Why kick instead of pass? |
-| S2 Setup: the rush | 03.50–07.00 | Their line rushes up together. One man stays deep. | **RUSH** (D12)<br>**ONE DEEP** (D15) | 03.65–05.54 Their line rushes up together.<br>05.54–06.85 One man stays deep. |
-| S3 A · Pass into the rush | 07.00–13.50 | He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line. | **GAIN LINE** (x 60)<br>**STOPPED** (A12) | 07.15–08.82 He passes along the line.<br>08.82–11.30 The rush arrives first, and the receiver<br>11.30–13.35 is stopped behind the gain line. |
-| S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
-| S5 B · Grubber | 15.50–23.50 | Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn. | **SPACE BEHIND** (polygon:(68,40)(84,40)(84,62)(68,62))<br>**BEHIND THEM** (A13) | 15.65–18.80 Now he rolls a grubber through the gap.<br>18.80–20.90 His chaser runs onto it,<br>20.90–23.35 and the rushers have to turn. |
-| S6 Why: the rush can't turn | 23.50–29.50 | The faster they rush up, the bigger the space behind them, and the harder it is to turn. | **SPACE BEHIND** (polygon:(68,40)(84,40)(84,62)(68,62)) | 23.65–25.29 The faster they rush up,<br>25.29–26.71 the bigger the space<br>26.71–29.35 behind them, and the harder it is to turn. |
-| S7 Rule card + CTA | 29.50–34.50 | If they rush up flat, kick behind them. Pass or kick? | **THE GRUBBER** (screen)<br>**Flat, rushing line?** (screen)<br>**The space is behind it** (screen)<br>**Pass or kick: what's your call against a rush?** (screen) | 29.65–32.95 If they rush up flat, kick behind them.<br>32.95–34.35 Pass or kick? |
+| S1 Hook: who takes it? | 00.00–03.50 | Two players, one ball. Who takes it? | **WHO?** (screen) | 00.15–02.06 Two players, one ball.<br>02.06–03.35 Who takes it? |
+| S2 Setup: doubles | 03.50–07.00 | Doubles. One back, one up, on each side. | **1 UP · 1 BACK** (screen) | 03.65–04.53 Doubles.<br>04.53–06.85 One back, one up, on each side. |
+| S3 A · Wide | 07.00–14.00 | He goes for the alley. The ball pulls their player wide, and gives him a sharp angle back. | **HIS ANGLE** (from (86,84))<br>**ANGLE GIVEN** (B1) | 07.15–08.92 He goes for the alley.<br>08.92–11.39 The ball pulls their player wide,<br>11.39–13.85 and gives him a sharp angle back. |
+| S4 Reset: same start | 14.00–16.00 | Same start. | **SAME START** (screen) | 14.15–15.85 Same start. |
+| S5 B · Down the middle | 16.00–23.50 | Now he hits it down the middle, between both. No angle, and a question: yours or mine? | **YOURS OR MINE?** ((78,50))<br>**NO ANGLE** (A1) | 16.15–18.10 Now he hits it down the<br>18.10–19.92 middle, between both.<br>19.92–22.01 No angle, and a question:<br>22.01–23.35 yours or mine? |
+| S6 Why: the middle asks a question | 23.50–29.50 | From the middle there's no angle back. And two players have to decide in a split second. | **THE MIDDLE** (polygon:(66,42)(90,42)(90,58)(66,58)) | 23.65–26.06 From the middle there's no angle back.<br>26.06–27.65 And two players have to<br>27.65–29.35 decide in a split second. |
+| S7 Rule card + CTA | 29.50–34.50 | In doubles, go down the middle. Who takes that ball on your team? | **DOWN THE MIDDLE** (screen)<br>**No angle for them** (screen)<br>**Make them decide** (screen)<br>**In doubles, who takes the middle ball?** (screen) | 29.65–31.94 In doubles, go down the middle.<br>31.94–34.35 Who takes that ball on your team? |
 
-Brand chip (whole piece): **SPORT IQ · GRUBBER KICK**  
-Section chips: WHY KICK? → THE SETUP → A · PASS → RESET → B · GRUBBER → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · DOUBLES**  
+Section chips: WHO? → THE SETUP → A · WIDE → RESET → B · THE MIDDLE → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

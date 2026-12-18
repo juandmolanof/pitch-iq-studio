@@ -171,36 +171,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "formula_1",
-      "category": "rules explained",
+      "sport": "american_football",
+      "category": "offense vs pressure",
       "difficulty": "beginner",
       "proposed_publish_date": "2026-12-29",
-      "title_en": "F1 2026: Why the Attack Starts a Lap Earlier",
-      "hook_en": "No DRS anymore. So how does the car behind attack?",
-      "learning_objective_en": "Understand the 2026 Overtake Mode: within one second at the detection point earns extra electrical energy for the next lap",
-      "problem": "The chasing car arrives at the detection point more than one second behind, so it gets no extra energy for the next lap and cannot attack.",
-      "solution": "Push through the corners before the detection point to be within one second there; the next lap the car can use extra electrical energy to attack.",
-      "key_takeaway": "The overtake is earned a lap earlier, at one point on the track.",
-      "visual_format": "comparison A/B",
-      "target_duration_sec": 36,
-      "cta_en": "Where would you attack: the straight or the braking zone?",
+      "title_en": "The Blitz: Throw Where He Came From",
+      "hook_en": "He blitzed. The quarterback held the ball. You know the rest.",
+      "learning_objective_en": "Against a blitz, throw the hot route right away into the space the blitzer just left",
+      "problem": "A linebacker blitzes; the quarterback keeps looking deep and holds the ball, and the extra rusher is unblocked.",
+      "solution": "The quarterback sees the blitz and throws at once to the quick route in the space the blitzer vacated.",
+      "key_takeaway": "When he comes, throw where he came from.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Quarterbacks: hold it or throw hot?",
       "sources": [
         {
-          "title": "Formula 1 — The beginner's guide to the 2026 regulations",
-          "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-2026-regulations.6j0tS0hrHG2T01tpmK6XYz",
+          "title": "Tampa Bay Buccaneers — RED Chalk Talk: Audible/Hot Route",
+          "url": "https://www.buccaneers.com/news/red-chalk-talk-audible-hot-route-16047899",
           "accessed_on": "2026-12-15",
-          "note": "Overtake Mode: within one second at a designated point; extra electrical power (+0.5 MJ) for the whole next lap; replaces DRS."
+          "note": "When the QB predicts a blitz he signals a receiver: a hot route."
         },
         {
-          "title": "Keith Prowse — What is DRS? (and what replaced it in 2026)",
-          "url": "https://www.keithprowsetravel.com/blog/what-is-drs/",
+          "title": "Hot throw vs sight adjustment explained (QB coaching video)",
+          "url": "https://www.facebook.com/Wood7Walker/videos/whats-the-difference-between-a-hit-and-a-sight-adjustment-qs/1152033610761276/",
           "accessed_on": "2026-12-15",
-          "note": "Active Aero for all cars; Overtake Mode within one second at a detection point."
+          "note": "A hot throw is the built-in answer when the defense sends more rushers than can be blocked."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "Rule-change explainer: does a 'what replaced DRS' hook attract new F1 fans?",
-      "risk_notes": "Use only what F1's official 2026 beginner's guide states (within 1 s at a designated point, extra power for the whole next lap, +0.5 MJ). Gaps on screen are ILLUSTRATIVE. No real teams, drivers or circuit.",
+      "score": 4.3,
+      "performance_hypothesis": "Blitz/hot route is a high-interest NFL concept: does an AF topic outperform previous non-football sports, as Juan expects?",
+      "risk_notes": "No sack or hit shown: freeze before contact. Generic teams, no logos.",
       "production_notes": "One master animation; see episodes/EP016/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -214,30 +214,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "volleyball",
-      "category": "team defense",
-      "difficulty": "beginner",
+      "sport": "tennis",
+      "category": "singles positioning",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2026-12-31",
-      "title_en": "Volleyball: Defend the Hole the Block Leaves",
-      "hook_en": "Great block. So why does the ball still land?",
-      "learning_objective_en": "Back-row defenders position into the area the block does not cover",
-      "problem": "The block takes the line, but the back-row defender also stands in the line, behind the block, so the angle is empty.",
-      "solution": "Read the block: if it takes the line, move into the angle (and vice versa). Defend the hole the block leaves.",
-      "key_takeaway": "Don't defend where your block already is: defend the hole it leaves.",
+      "title_en": "Tennis: Stop Running Back to the Centre",
+      "hook_en": "You ran back to the middle like your coach said. And still got passed.",
+      "learning_objective_en": "After you hit, recover to the middle of your opponent's possible angles, not automatically to the centre mark",
+      "problem": "After a cross-court shot the player runs back to the centre mark; the opponent's down-the-line shot is now further away than it needs to be.",
+      "solution": "He recovers to the bisector of the opponent's angles, a step short of the centre on the side he hit to, and both shots are within reach.",
+      "key_takeaway": "Recover to the middle of his angles, not the middle of the court.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
-      "cta_en": "Where would you stand here?",
+      "target_duration_sec": 34,
+      "cta_en": "After a cross-court shot, where do you recover?",
       "sources": [
         {
-          "title": "USA Volleyball — So you want to be a great defender? Learn to read the hitter",
-          "url": "https://usavolleyball.org/resource/so-you-want-to-be-a-great-defender-learn-to-read-the-hitter/",
+          "title": "YouTube — Singles positioning: how to bisect angles on the tennis court",
+          "url": "https://www.youtube.com/watch?v=8vdXddmZxUE",
           "accessed_on": "2026-12-15",
-          "note": "Blockers communicate line/angle so the defense positions for the holes; most attacks go angle."
+          "note": "Stop always recovering to the middle; bisect the angles."
+        },
+        {
+          "title": "Instagram reel — Stop running to center! Recovery angle bisector",
+          "url": "https://www.instagram.com/reel/Dg1E6cTihRI/",
+          "accessed_on": "2026-12-15",
+          "note": "Your recovery spot sits on the bisector of the opponent's two extreme shots."
         }
       ],
-      "score": 4.1,
-      "performance_hypothesis": "First volleyball episode: does an over-the-shoulder camera from behind our end line read well on mobile?",
-      "risk_notes": "Simplified: one hitter, two blockers, three back-row defenders. Real systems vary (rotational, perimeter). Never show the point outcome.",
+      "score": 4.2,
+      "performance_hypothesis": "'Your coach told you X' contrarian hook: does it drive comments from club players?",
+      "risk_notes": "Geometry is illustrative; no point outcome or statistics shown.",
       "production_notes": "One master animation; see episodes/EP017/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -301,7 +307,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), rule-change explainer (EP016), defensive read in volleyball (EP017), offensive answer to denial (EP018).",
+  "weekly_experiment": "One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), blitz/hot-route NFL concept (EP016), contrarian 'not the centre' hook in tennis (EP017), offensive answer to denial (EP018).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

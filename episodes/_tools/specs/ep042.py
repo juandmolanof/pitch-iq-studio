@@ -1,64 +1,61 @@
-"""EP042 · rugby_union · The Grubber Behind a Rush Defence (2027-W04), multisport-en."""
+"""EP042 · tennis (doubles) · Down the Middle (2027-W04), multisport-en."""
 from epkit import *
 
 def build():
-    E = Ep("EP042", "rugby_union", "2027-W04", "2027-01-30",
-      title=("Rugby: Kick Behind a Rushing Line",),
-      brand="SPORT IQ · GRUBBER KICK",
-      hook=("The defence rushes up flat. Why kick instead of pass?",),
-      cta=("Pass or kick: what's your call against a rush?",),
-      objective=("Use a low grubber kick into the space behind a flat, rushing defensive line",),
-      problem="Against a fast, flat rush defence, passing along the line gets the receiver tackled behind the gain line.",
-      solution="The fly-half rolls a grubber through the line into the space behind; an onside chaser runs onto it while the rushers have to turn.",
-      takeaway="If they rush up flat, the space is behind them.",
-      fmt="error / rewind / solution", category="attack / kicking", difficulty="intermediate", score=4.1,
-      hypothesis="Kicking as attack: does a non-obvious 'why kick?' hook work for rugby newcomers?",
-      risk_notes="The chaser is behind the kicker when the ball is kicked (onside). No try shown; freeze as the chaser gathers.",
-      key=["A10", "A13", "D12"],
+    E = Ep("EP042", "tennis", "2027-W04", "2027-01-30",
+      title=("Doubles: Down the Middle",),
+      brand="SPORT IQ · DOUBLES",
+      hook=("Two players, one ball. Who takes it?",),
+      cta=("In doubles, who takes the middle ball?",),
+      objective=("In doubles, hit down the middle between the two opponents: it takes away their angles and makes them decide who takes it",),
+      problem="The player goes for the wide alley; the ball pulls the opponent wide and opens a sharp angle back.",
+      solution="He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.",
+      takeaway="In doubles, the middle takes away the angle and asks them a question.",
+      fmt="error / rewind / solution", category="doubles tactics", difficulty="beginner", score=4.15,
+      hypothesis="First doubles episode: does club-doubles content (and padel-adjacent audiences) widen reach?",
+      risk_notes="No point outcome shown; freeze on the hesitation.",
+      key=["A1", "B1", "B2"],
       research=[
-        "Ratel Rugby (fuente 1): un buen grubber ataca el espacio detrás de los defensores; requiere una línea defensiva plana o que sube rápido, espacio claro detrás del primer defensor y un golpe bajo y controlado.",
-        "Rugby Coach Weekly (fuente 2): técnica del grubber en video.",
-        "Ley del fuera de juego en el pie: el perseguidor está detrás del pateador en el momento de la patada.",
+        "The Tennis Garage, 'Basic doubles strategies' (fuente 1): en dobles, pegarla fuerte por el medio, entre los dos rivales.",
+        "Deducción didáctica: un golpe al medio no ofrece ángulo de vuelta y obliga a los dos rivales a decidir quién la toma.",
       ],
-      sources=[("Ratel Rugby — Kicking in rugby, day 5: the grubber kick (post)", "https://www.facebook.com/ratelrugby/posts/-kicking-in-rugby-day-5-the-grubber-kickthe-grubber-kick-attacks-the-space-defen/1798517674911766/", "Grubber attacks the space behind a flat or rushing line."),
-               ("Rugby Coach Weekly — Video: the grubber kick", "https://www.rugbycoachweekly.net/rugby-drills-and-skills/kicking-catching/video-grubber-kick/", "Grubber kick technique.")],
-      assumptions=["Se muestran 3 atacantes, 3 defensores en línea y el fullback.", "Sin equipos, escudos ni jugadores reales."],
-      glossary=[("grubber", "a low kick that bounces along the ground"), ("rush defence", "defenders sprinting up together to tackle early"), ("gain line", "the line the attack must cross to go forward"), ("onside", "behind the kicker when the ball is kicked")],
-      vo_notes_en=["S1 curious tone."],
-      handoff=["S3: la línea rival sube plana; pase a A12, que queda frenado detrás de la línea de ventaja. Congelar antes del placaje.",
-               "S5: A10 patea un grubber entre D10 y D12; A13 (detrás de A10 al patear) persigue; los defensores giran. Congelar cuando A13 recoge, sin try."],
-      qa=["A13 behind A10 at the kick", "No try or tackle impact shown"],
-      pub={"en": dict(titles=["Rugby: kick behind a rushing line", "They rush up flat. Why kick instead of pass?"],
-                      desc="Against a flat, fast rush defence, passing along the line gets your receiver smashed behind the gain line. Roll a grubber through instead: the space is behind them, and they have to turn.",
-                      cover="THEY RUSH? / *kick behind*", tags=["#rugby", "#rugbyunion", "#rugbytactics", "#sportsiq", "#rugbycoaching"])},
-      social={"en": dict(ig="The defence rushes up flat. Why kick instead of pass? 🏉\n\n🔴 Pass along the line → tackled behind the gain line\n🟢 Grubber through the line → onside chaser runs onto it, rushers have to turn\n\nIf they rush up flat, the space is behind them.",
-                         tt="They rush up? 🏉 Kick behind them.", yt="Rugby: kick behind a rushing line 🏉",
-                         pin="Pass or kick against a rush? 👇")})
+      sources=[("The Tennis Garage — Basic doubles strategies: take control of the net", "https://thetennisgarage.com/blogs/news/basic-doubles-strategies-take-control-of-the-net", "Drill it straight down the middle between the two opposing players.")],
+      assumptions=["Dobles, un jugador al fondo y uno en la red en cada pareja. Sin jugadores, marcas ni torneos reales."],
+      glossary=[("doubles", "two players per side"), ("alley", "the extra strip on each side used only in doubles"), ("down the middle", "between the two opponents")],
+      vo_notes_en=["S1 playful; S6 calm."],
+      handoff=["Cuatro jugadores: A1 y A2 en azul, B1 y B2 en naranja. Pasillos de dobles visibles.",
+               "S3: A1 juega abierto al pasillo; B1 sale abierto y tiene un ángulo cruzado. Congelar.",
+               "S5: A1 juega al medio; B1 y B2 se miran ('¿tuya o mía?'). Congelar en la duda."],
+      qa=["Same rally start in A and B", "Ball clears the net", "No point outcome shown"],
+      pub={"en": dict(titles=["Doubles: down the middle", "Two players, one ball. Who takes it?"],
+                      desc="In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.",
+                      cover="WHO TAKES IT? / *down the middle*", tags=["#tennis", "#doubles", "#tennistips", "#sportsiq", "#tennisstrategy"])},
+      social={"en": dict(ig="Two players, one ball. Who takes it? 🎾\n\n🔴 Wide into the alley → he gets pulled out and finds an angle\n🟢 Down the middle → no angle, and a 'yours or mine?'\n\nIn doubles, the middle asks them a question.",
+                         tt="Two players, one ball 🎾 Down the middle.", yt="Doubles: down the middle 🎾",
+                         pin="In doubles, who takes the middle ball? 👇")})
     p = E.p
-    p("A10", "A", "Fly-half (ON THE BALL)", 60, 45); p("A12", "A", "Inside centre", 57, 55); p("A13", "A", "Outside centre (THE CHASER)", 54, 65)
-    p("D10", "D", "Rushing defender", 68, 44); p("D12", "D", "Rushing defender", 68, 55); p("D13", "D", "Rushing defender", 68, 66); p("D15", "D", "Fullback (deep)", 92, 50)
-    E.setup(holder="A10", ball=(60.6, 45.5), cam_target=(72, 52), fov=56, cam_desc="High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)")
-    E.scene("Hook: why kick?", 3.5, "WHY KICK?", ("The defence rushes up flat. Why kick instead of pass?",),
-            [hl(0.2, "D12", 3.3)], [o(0.6, 3.5, "line_band_orange", "FLAT LINE", "", "D10-D12-D13")], move="slow push-in 5%", sfx=[(0.0, "stadium ambience"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: the rush", 3.5, "THE SETUP", ("Their line rushes up together. One man stays deep.",),
-            [hl(0.3, "D15", 3.0)], [o(0.0, 3.5, "label_chip_orange", "RUSH", "", "D12"), o(0.6, 3.5, "label_chip_white", "ONE DEEP", "", "D15")])
-    E.scene("A · Pass into the rush", 6.5, "A · PASS", ("He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line.",),
-            [mv(0.0, "D10", (63, 44), 0.8, "rush"), mv(0.0, "D12", (62, 55), 0.8, "rush"), mv(0.0, "D13", (63, 66), 0.8, "rush"),
-             ball(0.4, "A10", "spin_pass", "A12", 0.4), mv(0.8, "D12", (60, 55), 0.4, "close"), freeze_at(1.2, 5.3, "Freeze before the tackle, behind the gain line.")],
-            [o(0.0, 6.5, "gain_line_white", "GAIN LINE", "", "x 60"), o(1.2, 6.5, "red_x_icon_and_ring", "STOPPED", "", "A12")],
-            transition="rewind_effect", sfx=[(0.4, "pass"), (1.2, "freeze click + short negative tone")])
+    p("A1", "PA", "Our baseliner", 10, 40); p("A2", "PA", "Our net player", 38, 62)
+    p("B1", "PB", "Opponent baseliner", 89, 64); p("B2", "PB", "Opponent net player", 62, 38)
+    E.setup(holder="B1", ball=(88.5, 64), cam_target=(50, 50), fov=54, cam_type="behind_baseline_high", cam_desc="Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame")
+    start = lambda: [ball(0.3, "B1", "groundstroke", None, 1.0, to=(14, 36)), mv(0.4, "A1", (12, 38), 0.6, "set_up")]
+    E.scene("Hook: who takes it?", 3.5, "WHO?", ("Two players, one ball. Who takes it?",),
+            [hl(0.2, "B1", 3.3), hl(0.2, "B2", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHO?", "", "screen")], move="slow push-in 5%", sfx=[(0.0, "court ambience"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: doubles", 3.5, "THE SETUP", ("Doubles. One back, one up, on each side.",),
+            [hl(0.3, "A1", 3.0)], [o(0.3, 3.5, "label_chip_white", "1 UP · 1 BACK", "", "screen")])
+    E.scene("A · Wide", 7.0, "A · WIDE", ("He goes for the alley. The ball pulls their player wide, and gives him a sharp angle back.",),
+            start() + [ball(1.3, "A1", "groundstroke", None, 1.0, to=(84, 84)), mv(1.4, "B1", (86, 84), 0.9, "pulled_wide"),
+                       freeze_at(2.4, 4.6, "B1 wide with a sharp angle open.")],
+            [o(2.4, 7.0, "angle_wedge_red", "HIS ANGLE", "", "from (86,84)"), o(2.4, 7.0, "red_x_icon_and_ring", "ANGLE GIVEN", "", "B1")],
+            transition="rewind_effect", sfx=[(0.3, "racquet hit"), (1.3, "racquet hit"), (2.4, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · Grubber", 8.0, "B · GRUBBER", ("Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn.",),
-            [mv(0.0, "D10", (63, 44), 0.8, "rush"), mv(0.0, "D12", (63, 55), 0.8, "rush"), mv(0.0, "D13", (63, 66), 0.8, "rush"),
-             ball(0.5, "A10", "grubber_kick", "A13", 1.7, notes="Low kick between D10 and D12; A13 is behind A10 at the kick."),
-             mv(0.5, "A13", (79, 52), 1.7, "chase_kick"), mv(0.9, "D12", (66, 54), 0.8, "turn"), mv(0.5, "D15", (86, 50), 1.6, "come_up"),
-             freeze_at(2.3, 5.7, "A13 gathers, no try.")],
-            [o(0.5, 2.2, "kick_path_white", "", "", "A10->A13"), o(0.0, 8.0, "ground_zone_green_translucent", "SPACE BEHIND", "", "polygon:(68,40)(84,40)(84,62)(68,62)"),
-             o(2.3, 8.0, "label_chip_green_check", "BEHIND THEM", "", "A13")],
-            transition="flash_to_freeze", sfx=[(0.5, "grubber kick"), (2.3, "freeze click")])
-    E.still("Why: the rush can't turn", 6.0, "WHY", ("The faster they rush up, the bigger the space behind them, and the harder it is to turn.",),
-            of=5, at=0.9, events=[hl(0.2, "D12", 5.5)], overlays=[o(0.2, 6.0, "ground_zone_green_translucent", "SPACE BEHIND", "", "polygon:(68,40)(84,40)(84,62)(68,62)")],
+    E.scene("B · Down the middle", 7.5, "B · THE MIDDLE", ("Now he hits it down the middle, between both. No angle, and a question: yours or mine?",),
+            start() + [ball(1.3, "A1", "groundstroke", None, 1.0, to=(80, 50)), mv(1.4, "B1", (84, 55), 0.7, "hesitate"), mv(1.4, "B2", (66, 46), 0.7, "hesitate"),
+                       freeze_at(2.3, 5.2, "B1 and B2 both hesitate.")],
+            [o(1.3, 2.3, "shot_line_white", "", "", "A1->(80,50)"), o(2.3, 7.5, "label_chip_question", "YOURS OR MINE?", "", "(78,50)"), o(2.3, 7.5, "label_chip_green_check", "NO ANGLE", "", "A1")],
+            transition="flash_to_freeze", sfx=[(0.3, "racquet hit"), (1.3, "racquet hit"), (2.3, "freeze click")])
+    E.still("Why: the middle asks a question", 6.0, "WHY", ("From the middle there's no angle back. And two players have to decide in a split second.",),
+            of=5, at=2.0, events=[hl(0.2, "B1", 5.5), hl(0.2, "B2", 5.5)], overlays=[o(0.2, 6.0, "ground_zone_green_translucent", "THE MIDDLE", "", "polygon:(66,42)(90,42)(90,58)(66,58)")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("If they rush up flat, kick behind them. Pass or kick?",), ("THE GRUBBER", ""),
-           [("Flat, rushing line?", ""), ("The space is behind it", "")], ("Pass or kick: what's your call against a rush?", ""))
+    E.rule(5.0, ("In doubles, go down the middle. Who takes that ball on your team?",), ("DOWN THE MIDDLE", ""),
+           [("No angle for them", ""), ("Make them decide", "")], ("In doubles, who takes the middle ball?", ""))
     return E

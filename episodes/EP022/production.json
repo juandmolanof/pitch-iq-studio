@@ -7,29 +7,27 @@
   "required_locales": [
     "EN"
   ],
-  "title_en": "Rugby 2-on-1: Draw Before You Pass",
+  "title_en": "Transition Defense: Stop the Ball First",
   "status": "SCRIPT_READY",
   "version": "v01",
-  "sport": "rugby_union",
+  "sport": "basketball",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 34.5,
+  "duration_sec": 34.0,
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50 m window of a rugby union pitch; x: 0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56; y: 0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over the FULL court; x: 0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense; landmarks: half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim; conversion: x_m = x*0.2865, y_m = y*0.1524",
   "teams": [
     {
-      "id": "A",
-      "name_en": "Attacking team (in possession)",
-      "name_es": "Equipo atacante (con balón)",
+      "id": "O",
+      "name_en": "Offense",
       "kit_primary": "#2F6BFF",
       "kit_secondary": "#FFFFFF",
       "attack_direction": "+x"
     },
     {
-      "id": "D",
-      "name_en": "Defending team",
-      "name_es": "Equipo defensor",
+      "id": "X",
+      "name_en": "Defense",
       "kit_primary": "#FF7A1A",
       "kit_secondary": "#1A1A1A",
       "attack_direction": "-x"
@@ -37,89 +35,115 @@
   ],
   "players": [
     {
-      "id": "A10",
-      "team": "A",
-      "role_en": "Ball carrier",
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler",
+      "initial_position": {
+        "x": 40,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing (left)",
+      "initial_position": {
+        "x": 38,
+        "y": 22
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Wing (right)",
+      "initial_position": {
+        "x": 36,
+        "y": 80
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "First defender back (YOU)",
       "initial_position": {
         "x": 60,
-        "y": 40
-      }
-    },
-    {
-      "id": "A13",
-      "team": "A",
-      "role_en": "Support runner",
-      "initial_position": {
-        "x": 56,
-        "y": 55
-      }
-    },
-    {
-      "id": "D13",
-      "team": "D",
-      "role_en": "Last defender",
-      "initial_position": {
-        "x": 72,
         "y": 48
       }
     },
     {
-      "id": "D12",
-      "team": "D",
-      "role_en": "Defender (beaten, inside)",
+      "id": "X2",
+      "team": "X",
+      "role_en": "Defender",
       "initial_position": {
-        "x": 64,
+        "x": 52,
         "y": 30
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Defender (trailing)",
+      "initial_position": {
+        "x": 46,
+        "y": 68
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "A10",
+    "holder": "O1",
     "position": {
-      "x": 60.6,
-      "y": 40.5,
+      "x": 40.5,
+      "y": 50,
       "z_m": 1.0
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: still tackled",
+      "name": "Hook: nobody on the ball",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
             "x": 60,
-            "y": 40
-          },
-          "A13": {
-            "x": 56,
-            "y": 55
-          },
-          "D13": {
-            "x": 72,
             "y": 48
           },
-          "D12": {
-            "x": 64,
+          "X2": {
+            "x": 52,
             "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 60.6,
-          "y": 40.5,
+          "x": 40.5,
+          "y": 50,
           "z_m": 1.0
         }
       },
@@ -127,7 +151,7 @@
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "D13",
+          "actor_id": "O1",
           "duration_sec": 3.3,
           "notes": ""
         }
@@ -136,43 +160,43 @@
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
-          "type": "count_chip_white",
-          "text_en": "2 v 1",
-          "target": "screen"
+          "type": "label_chip_question",
+          "text_en": "WHO'S ON THE BALL?",
+          "target": "O1"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "section_chip_top_left_2",
-          "text_en": "WHY?",
+          "text_en": "WHO?",
           "target": "screen"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Two attackers, one defender. Why do they still get tackled?",
+      "voiceover_en": "Everyone found their man. Nobody stopped the ball.",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.7,
-          "text": "Two attackers, one defender."
+          "end_sec": 1.78,
+          "text": "Everyone found their man."
         },
         {
-          "start_sec": 1.7,
+          "start_sec": 1.78,
           "end_sec": 3.35,
-          "text": "Why do they still get tackled?"
+          "text": "Nobody stopped the ball."
         }
       ],
       "transition": "cut",
       "sfx": [
         {
           "time_sec": 0.0,
-          "desc": "stadium ambience"
+          "desc": "gym ambience"
         },
         {
           "time_sec": 3.2,
@@ -182,42 +206,50 @@
     },
     {
       "id": "S2",
-      "name": "Setup: the 2-on-1",
+      "name": "Setup: they're running",
       "start_sec": 3.5,
       "end_sec": 7.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
             "x": 60,
-            "y": 40
-          },
-          "A13": {
-            "x": 56,
-            "y": 55
-          },
-          "D13": {
-            "x": 72,
             "y": 48
           },
-          "D12": {
-            "x": 64,
+          "X2": {
+            "x": 52,
             "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 60,
-          "y": 40,
+          "x": 40,
+          "y": 50,
           "z_m": 1.0
         }
       },
@@ -225,32 +257,18 @@
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "A13",
+          "actor_id": "X1",
           "duration_sec": 3.0,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 3.5,
+          "start_sec": 3.8,
           "end_sec": 7.0,
-          "type": "label_chip_white",
-          "text_en": "CARRIER",
-          "target": "A10"
-        },
-        {
-          "start_sec": 3.9,
-          "end_sec": 7.0,
-          "type": "label_chip_white",
-          "text_en": "SUPPORT",
-          "target": "A13"
-        },
-        {
-          "start_sec": 4.3,
-          "end_sec": 7.0,
-          "type": "label_chip_orange_ring",
-          "text_en": "DEFENDER",
-          "target": "D13"
+          "type": "arrow_blue",
+          "text_en": "PUSH",
+          "target": "O1"
         },
         {
           "start_sec": 3.5,
@@ -263,21 +281,21 @@
           "start_sec": 3.5,
           "end_sec": 7.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Ball carrier, support runner, and one defender.",
+      "voiceover_en": "You just missed. They're running the other way.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.58,
-          "text": "Ball carrier, support runner,"
+          "end_sec": 4.86,
+          "text": "You just missed."
         },
         {
-          "start_sec": 5.58,
+          "start_sec": 4.86,
           "end_sec": 6.85,
-          "text": "and one defender."
+          "text": "They're running the other way."
         }
       ],
       "transition": "cut",
@@ -285,120 +303,142 @@
     },
     {
       "id": "S3",
-      "name": "A · Pass early",
+      "name": "A · Find your man",
       "start_sec": 7.0,
       "end_sec": 13.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
             "x": 60,
-            "y": 40
-          },
-          "A13": {
-            "x": 56,
-            "y": 55
-          },
-          "D13": {
-            "x": 72,
             "y": 48
           },
-          "D12": {
-            "x": 64,
+          "X2": {
+            "x": 52,
             "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 60,
-          "y": 40,
+          "x": 40,
+          "y": 50,
           "z_m": 1.0
         }
       },
       "events": [
         {
           "time_sec": 7.0,
-          "type": "carry",
-          "actor_id": "A10",
+          "type": "run_wide_lane",
+          "actor_id": "O2",
           "from": {
-            "x": 60,
-            "y": 40
+            "x": 38,
+            "y": 22
           },
           "to": {
-            "x": 62,
-            "y": 41
+            "x": 78,
+            "y": 14
           },
-          "duration_sec": 0.4,
+          "duration_sec": 1.8,
           "notes": ""
         },
         {
           "time_sec": 7.0,
-          "type": "support_run",
-          "actor_id": "A13",
+          "type": "run_wide_lane",
+          "actor_id": "O3",
           "from": {
-            "x": 56,
-            "y": 55
+            "x": 36,
+            "y": 80
           },
           "to": {
-            "x": 60,
-            "y": 56
+            "x": 76,
+            "y": 86
           },
-          "duration_sec": 0.9,
+          "duration_sec": 1.8,
           "notes": ""
         },
         {
-          "time_sec": 7.4,
-          "type": "spin_pass",
-          "actor_id": "A10",
-          "target_id": "A13",
+          "time_sec": 7.0,
+          "type": "dribble_to_rim",
+          "actor_id": "O1",
           "from": {
-            "x": 62,
-            "y": 41
+            "x": 40,
+            "y": 50
           },
           "to": {
-            "x": 60,
-            "y": 56
+            "x": 84,
+            "y": 50
           },
-          "duration_sec": 0.5,
-          "notes": "Early pass, backward."
+          "duration_sec": 1.8,
+          "notes": ""
         },
         {
-          "time_sec": 7.5,
-          "type": "drift",
-          "actor_id": "D13",
+          "time_sec": 7.2,
+          "type": "chase_own_man",
+          "actor_id": "X1",
           "from": {
-            "x": 72,
+            "x": 60,
             "y": 48
           },
           "to": {
-            "x": 66,
-            "y": 57
+            "x": 74,
+            "y": 82
           },
-          "duration_sec": 1.3,
-          "notes": "D13 drifts onto A13."
+          "duration_sec": 1.4,
+          "notes": ""
         },
         {
-          "time_sec": 7.9,
-          "type": "carry",
-          "actor_id": "A13",
+          "time_sec": 7.2,
+          "type": "chase_own_man",
+          "actor_id": "X2",
           "from": {
-            "x": 60,
-            "y": 56
+            "x": 52,
+            "y": 30
           },
           "to": {
-            "x": 63,
-            "y": 57
+            "x": 72,
+            "y": 18
           },
-          "duration_sec": 0.9,
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "trail",
+          "actor_id": "X3",
+          "from": {
+            "x": 46,
+            "y": 68
+          },
+          "to": {
+            "x": 62,
+            "y": 60
+          },
+          "duration_sec": 1.4,
           "notes": ""
         },
         {
@@ -406,63 +446,54 @@
           "type": "freeze_frame",
           "actor_id": null,
           "duration_sec": 4.6,
-          "notes": "Freeze just before the tackle."
+          "notes": "O1 alone in the lane, before the layup."
         }
       ],
       "overlays": [
         {
-          "start_sec": 7.4,
-          "end_sec": 7.9,
-          "type": "pass_line_solid_white",
-          "text_en": "",
-          "target": "A10->A13"
+          "start_sec": 8.9,
+          "end_sec": 13.5,
+          "type": "ground_zone_red_translucent",
+          "text_en": "OPEN LANE",
+          "target": "polygon:(78,40)(94,40)(94,60)(78,60)"
         },
         {
           "start_sec": 8.9,
           "end_sec": 13.5,
           "type": "red_x_icon_and_ring",
-          "text_en": "2 v 1 BECAME 1 v 1",
-          "target": "A13"
+          "text_en": "NOBODY ON THE BALL",
+          "target": "O1"
         },
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
           "type": "section_chip_top_left_2",
-          "text_en": "A · EARLY",
+          "text_en": "A · YOUR MAN",
           "target": "screen"
         },
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "He passes early. The defender just drifts across and catches the receiver.",
+      "voiceover_en": "Everyone runs to find his own man. The ball goes straight to the rim.",
       "caption_cues_en": [
         {
           "start_sec": 7.15,
-          "end_sec": 8.67,
-          "text": "He passes early."
+          "end_sec": 10.25,
+          "text": "Everyone runs to find his own man."
         },
         {
-          "start_sec": 8.67,
-          "end_sec": 11.22,
-          "text": "The defender just drifts across"
-        },
-        {
-          "start_sec": 11.22,
+          "start_sec": 10.25,
           "end_sec": 13.35,
-          "text": "and catches the receiver."
+          "text": "The ball goes straight to the rim."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
-        {
-          "time_sec": 7.4,
-          "desc": "pass"
-        },
         {
           "time_sec": 8.9,
           "desc": "freeze click + short negative tone"
@@ -475,65 +506,81 @@
       "start_sec": 13.5,
       "end_sec": 15.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
             "x": 60,
-            "y": 40
-          },
-          "A13": {
-            "x": 56,
-            "y": 55
-          },
-          "D13": {
-            "x": 72,
             "y": 48
           },
-          "D12": {
-            "x": 64,
+          "X2": {
+            "x": 52,
             "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 60.6,
-          "y": 40.5,
+          "x": 40.5,
+          "y": 50,
           "z_m": 1.0
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 84,
+            "y": 50
+          },
+          "O2": {
+            "x": 78,
+            "y": 14
+          },
+          "O3": {
+            "x": 76,
+            "y": 86
+          },
+          "X1": {
+            "x": 74,
+            "y": 82
+          },
+          "X2": {
+            "x": 72,
+            "y": 18
+          },
+          "X3": {
             "x": 62,
-            "y": 41
-          },
-          "A13": {
-            "x": 63,
-            "y": 57
-          },
-          "D13": {
-            "x": 66,
-            "y": 57
-          },
-          "D12": {
-            "x": 64,
-            "y": 30
+            "y": 60
           }
         },
-        "ball_holder": "A13",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 63,
-          "y": 57,
+          "x": 84,
+          "y": 50,
           "z_m": 1.0
         }
       },
@@ -565,7 +612,7 @@
           "start_sec": 13.5,
           "end_sec": 15.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
@@ -587,300 +634,339 @@
     },
     {
       "id": "S5",
-      "name": "B · Fix, then pass",
+      "name": "B · Stop the ball",
       "start_sec": 15.5,
-      "end_sec": 23.5,
+      "end_sec": 23.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
+          "O1": {
+            "x": 40,
+            "y": 50
+          },
+          "O2": {
+            "x": 38,
+            "y": 22
+          },
+          "O3": {
+            "x": 36,
+            "y": 80
+          },
+          "X1": {
             "x": 60,
-            "y": 40
-          },
-          "A13": {
-            "x": 56,
-            "y": 55
-          },
-          "D13": {
-            "x": 72,
             "y": 48
           },
-          "D12": {
-            "x": 64,
+          "X2": {
+            "x": 52,
             "y": 30
+          },
+          "X3": {
+            "x": 46,
+            "y": 68
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 60.6,
-          "y": 40.5,
+          "x": 40.5,
+          "y": 50,
           "z_m": 1.0
         }
       },
       "events": [
         {
           "time_sec": 15.5,
-          "type": "carry_at_inside_shoulder",
-          "actor_id": "A10",
+          "type": "run_wide_lane",
+          "actor_id": "O2",
           "from": {
-            "x": 60,
-            "y": 40
+            "x": 38,
+            "y": 22
           },
           "to": {
-            "x": 70,
-            "y": 46
+            "x": 78,
+            "y": 14
           },
-          "duration_sec": 1.4,
+          "duration_sec": 1.8,
           "notes": ""
         },
         {
           "time_sec": 15.5,
-          "type": "support_run",
-          "actor_id": "A13",
+          "type": "run_wide_lane",
+          "actor_id": "O3",
           "from": {
-            "x": 56,
-            "y": 55
+            "x": 36,
+            "y": 80
           },
           "to": {
-            "x": 67,
-            "y": 58
+            "x": 76,
+            "y": 86
           },
           "duration_sec": 1.8,
-          "notes": "Stays behind the carrier."
-        },
-        {
-          "time_sec": 15.9,
-          "type": "commit_to_carrier",
-          "actor_id": "D13",
-          "from": {
-            "x": 72,
-            "y": 48
-          },
-          "to": {
-            "x": 71.5,
-            "y": 45.5
-          },
-          "duration_sec": 1.0,
-          "notes": "D13 has to take the carrier."
-        },
-        {
-          "time_sec": 16.9,
-          "type": "spin_pass",
-          "actor_id": "A10",
-          "target_id": "A13",
-          "from": {
-            "x": 70,
-            "y": 46
-          },
-          "to": {
-            "x": 67.0,
-            "y": 58.0
-          },
-          "duration_sec": 0.4,
-          "notes": "Late pass, backward."
-        },
-        {
-          "time_sec": 17.5,
-          "type": "line_break",
-          "actor_id": "A13",
-          "from": {
-            "x": 67,
-            "y": 58
-          },
-          "to": {
-            "x": 80,
-            "y": 60
-          },
-          "duration_sec": 1.2,
           "notes": ""
         },
         {
-          "time_sec": 18.7,
+          "time_sec": 15.5,
+          "type": "dribble_push",
+          "actor_id": "O1",
+          "from": {
+            "x": 40,
+            "y": 50
+          },
+          "to": {
+            "x": 72,
+            "y": 50
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.5,
+          "type": "sprint_to_paint",
+          "actor_id": "X1",
+          "from": {
+            "x": 60,
+            "y": 48
+          },
+          "to": {
+            "x": 86,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.7,
+          "type": "match_up",
+          "actor_id": "X2",
+          "from": {
+            "x": 52,
+            "y": 30
+          },
+          "to": {
+            "x": 80,
+            "y": 20
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "match_up",
+          "actor_id": "X3",
+          "from": {
+            "x": 46,
+            "y": 68
+          },
+          "to": {
+            "x": 74,
+            "y": 80
+          },
+          "duration_sec": 1.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.5,
+          "type": "step_up_stop_ball",
+          "actor_id": "X1",
+          "from": {
+            "x": 86,
+            "y": 50
+          },
+          "to": {
+            "x": 78,
+            "y": 50
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 4.8,
-          "notes": "Freeze as A13 breaks the line, no try."
+          "duration_sec": 5.7,
+          "notes": "O1 stopped; everyone matched."
         }
       ],
       "overlays": [
         {
-          "start_sec": 15.5,
-          "end_sec": 16.9,
-          "type": "run_line_dashed_blue",
-          "text_en": "",
-          "target": "A10 path"
-        },
-        {
-          "start_sec": 16.9,
-          "end_sec": 17.3,
-          "type": "pass_line_solid_white",
-          "text_en": "",
-          "target": "A10->A13"
-        },
-        {
-          "start_sec": 18.7,
-          "end_sec": 23.5,
+          "start_sec": 16.5,
+          "end_sec": 23.0,
           "type": "label_chip_green_check",
-          "text_en": "SPACE",
-          "target": "A13"
-        },
-        {
-          "start_sec": 15.5,
-          "end_sec": 23.5,
-          "type": "section_chip_top_left_2",
-          "text_en": "B · FIX HIM",
-          "target": "screen"
-        },
-        {
-          "start_sec": 15.5,
-          "end_sec": 23.5,
-          "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
-          "target": "screen"
-        }
-      ],
-      "voiceover_en": "Now he runs straight at the defender's inside shoulder. The defender commits, the pass goes late, and the support runner is in space.",
-      "caption_cues_en": [
-        {
-          "start_sec": 15.65,
-          "end_sec": 17.3,
-          "text": "Now he runs straight at the"
+          "text_en": "BALL STOPPED",
+          "target": "X1"
         },
         {
           "start_sec": 17.3,
-          "end_sec": 18.95,
-          "text": "defender's inside shoulder."
+          "end_sec": 23.0,
+          "type": "label_chip_white",
+          "text_en": "1 RIM · 2 BALL · 3 MAN",
+          "target": "screen"
         },
         {
-          "start_sec": 18.95,
-          "end_sec": 21.3,
-          "text": "The defender commits, the pass goes late,"
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · STOP IT",
+          "target": "screen"
         },
         {
-          "start_sec": 21.3,
-          "end_sec": 23.35,
-          "text": "and the support runner is in space."
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · GET BACK",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now the first one back sprints to the paint, then steps up to stop the ball. The others match up.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.36,
+          "text": "Now the first one back"
+        },
+        {
+          "start_sec": 17.36,
+          "end_sec": 19.01,
+          "text": "sprints to the paint,"
+        },
+        {
+          "start_sec": 19.01,
+          "end_sec": 21.27,
+          "text": "then steps up to stop the ball."
+        },
+        {
+          "start_sec": 21.27,
+          "end_sec": 22.85,
+          "text": "The others match up."
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 16.9,
-          "desc": "pass"
-        },
-        {
-          "time_sec": 18.7,
+          "time_sec": 17.3,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: one defender, one choice",
-      "start_sec": 23.5,
-      "end_sec": 29.5,
+      "name": "Why: the order",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 70,
-            "y": 46
+          "O1": {
+            "x": 60.0,
+            "y": 50.0
           },
-          "A13": {
-            "x": 64.56,
-            "y": 57.33
+          "O2": {
+            "x": 60.22,
+            "y": 17.56
           },
-          "D13": {
-            "x": 71.5,
-            "y": 45.5
+          "O3": {
+            "x": 58.22,
+            "y": 83.33
           },
-          "D12": {
-            "x": 64,
-            "y": 30
+          "X1": {
+            "x": 86,
+            "y": 50
+          },
+          "X2": {
+            "x": 66.0,
+            "y": 25.0
+          },
+          "X3": {
+            "x": 58.25,
+            "y": 73.25
           }
         },
-        "ball_holder": null,
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 70.0,
-          "y": 46.0,
-          "z_m": 0.11
+          "x": 60.0,
+          "y": 50.0,
+          "z_m": 1.0
         },
-        "freeze_of_master_time_sec": 16.9
+        "freeze_of_master_time_sec": 16.5,
+        "ghost_of_master_time_sec": 8.0,
+        "ghost_positions": {
+          "X1": {
+            "x": 68.0,
+            "y": 67.43
+          }
+        }
       },
       "events": [
         {
-          "time_sec": 23.7,
+          "time_sec": 23.2,
           "type": "highlight",
-          "actor_id": "D13",
+          "actor_id": "X1",
           "duration_sec": 5.5,
-          "notes": "D13 ring; dotted line D13 -> A13 crossed out."
+          "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 23.7,
-          "end_sec": 29.5,
-          "type": "label_chip_orange",
-          "text_en": "COMMITTED",
-          "target": "D13"
+          "start_sec": 23.2,
+          "end_sec": 29.0,
+          "type": "label_chip_white",
+          "text_en": "RIM → BALL → MAN",
+          "target": "screen"
         },
         {
-          "start_sec": 24.7,
-          "end_sec": 29.5,
-          "type": "blocked_line_red",
-          "text_en": "TOO FAR",
-          "target": "D13->A13"
-        },
-        {
-          "start_sec": 23.5,
-          "end_sec": 29.5,
+          "start_sec": 23.0,
+          "end_sec": 29.0,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen"
         },
         {
-          "start_sec": 23.5,
-          "end_sec": 29.5,
+          "start_sec": 23.0,
+          "end_sec": 29.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Once the defender commits to the carrier, he can't get to the support runner.",
+      "voiceover_en": "Your man can't score if the ball is already at the rim. Rim, ball, then your man.",
       "caption_cues_en": [
         {
-          "start_sec": 23.65,
-          "end_sec": 26.69,
-          "text": "Once the defender commits to the carrier,"
+          "start_sec": 23.15,
+          "end_sec": 25.09,
+          "text": "Your man can't score if the"
         },
         {
-          "start_sec": 26.69,
-          "end_sec": 29.35,
-          "text": "he can't get to the support runner."
+          "start_sec": 25.09,
+          "end_sec": 27.03,
+          "text": "ball is already at the rim."
+        },
+        {
+          "start_sec": 27.03,
+          "end_sec": 28.85,
+          "text": "Rim, ball, then your man."
         }
       ],
       "transition": "dark_dissolve_0.4s",
       "sfx": [
         {
-          "time_sec": 23.5,
+          "time_sec": 23.0,
           "desc": "freeze click + ambience ducks -12 dB"
         }
       ]
@@ -888,112 +974,115 @@
     {
       "id": "S7",
       "name": "Rule card + CTA",
-      "start_sec": 29.5,
-      "end_sec": 34.5,
+      "start_sec": 29.0,
+      "end_sec": 34.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~24 m behind target, 22 m high, looking toward +x (try line)",
+        "type": "overhead_tilted",
+        "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
         "target": {
           "x": 66,
-          "y": 48
+          "y": 50
         },
-        "fov_deg_vertical": 55,
+        "fov_deg_vertical": 60,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 70,
-            "y": 46
+          "O1": {
+            "x": 72,
+            "y": 50
           },
-          "A13": {
+          "O2": {
+            "x": 78,
+            "y": 14
+          },
+          "O3": {
+            "x": 76,
+            "y": 86
+          },
+          "X1": {
+            "x": 78,
+            "y": 50
+          },
+          "X2": {
             "x": 80,
-            "y": 60
+            "y": 20
           },
-          "D13": {
-            "x": 71.5,
-            "y": 45.5
-          },
-          "D12": {
-            "x": 64,
-            "y": 30
+          "X3": {
+            "x": 74,
+            "y": 80
           }
         },
-        "ball_holder": "A13",
+        "ball_holder": "O1",
         "ball_position": {
-          "x": 80,
-          "y": 60,
+          "x": 72,
+          "y": 50,
           "z_m": 1.0
         },
-        "freeze_of_master_time_sec": 23.5
+        "freeze_of_master_time_sec": 23.0
       },
       "events": [],
       "overlays": [
         {
-          "start_sec": 29.6,
-          "end_sec": 34.5,
+          "start_sec": 29.1,
+          "end_sec": 34.0,
           "type": "title_card",
-          "text_en": "RUGBY 2-ON-1",
-          "target": "screen"
-        },
-        {
-          "start_sec": 30.0,
-          "end_sec": 34.5,
-          "type": "rule_line_1",
-          "text_en": "Run at his inside shoulder",
-          "target": "screen"
-        },
-        {
-          "start_sec": 30.8,
-          "end_sec": 34.5,
-          "type": "rule_line_2",
-          "text_en": "Pass once he commits",
-          "target": "screen"
-        },
-        {
-          "start_sec": 32.3,
-          "end_sec": 34.5,
-          "type": "cta_chip",
-          "text_en": "When would you pass: early or late?",
+          "text_en": "GET BACK RIGHT",
           "target": "screen"
         },
         {
           "start_sec": 29.5,
-          "end_sec": 34.5,
+          "end_sec": 34.0,
+          "type": "rule_line_1",
+          "text_en": "Sprint to the paint",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 34.0,
+          "type": "rule_line_2",
+          "text_en": "Stop the ball, then match up",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "Getting back on defense: find your man or stop the ball?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 34.0,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen"
         },
         {
-          "start_sec": 29.5,
-          "end_sec": 34.5,
+          "start_sec": 29.0,
+          "end_sec": 34.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · RUGBY 2-ON-1",
+          "text_en": "SPORT IQ · GET BACK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Fix the defender, then pass. Early or late: when would you pass?",
+      "voiceover_en": "Rim first, ball second, your man third. Which do you do?",
       "caption_cues_en": [
         {
-          "start_sec": 29.65,
-          "end_sec": 31.65,
-          "text": "Fix the defender, then pass."
+          "start_sec": 29.15,
+          "end_sec": 32.31,
+          "text": "Rim first, ball second, your man third."
         },
         {
-          "start_sec": 31.65,
-          "end_sec": 32.83,
-          "text": "Early or late:"
-        },
-        {
-          "start_sec": 32.83,
-          "end_sec": 34.35,
-          "text": "when would you pass?"
+          "start_sec": 32.31,
+          "end_sec": 33.85,
+          "text": "Which do you do?"
         }
       ],
       "transition": "end",
       "sfx": [
         {
-          "time_sec": 30.0,
+          "time_sec": 29.5,
           "desc": "soft UI tick per rule line"
         }
       ]
@@ -1020,11 +1109,11 @@
   },
   "assets": [
     {
-      "name": "rugby union pitch adapter (try line, 22, 10 m dashes, 5 m and 15 m dashes)",
+      "name": "basketball FULL-court adapter (extend EP004 half court)",
       "status": "to be built in engine/ (original)"
     },
     {
-      "name": "player rig: carry in two hands, pass, dummy, tackle, kick",
+      "name": "player rig: sprint, dribble, outlet pass, layup",
       "status": "to be built in engine/ (original)"
     },
     {
@@ -1050,9 +1139,9 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "Every pass travels backward",
-    "No tackle impact and no try shown",
-    "S5 pass only after D13 commits to A10",
+    "Same start in A and B",
+    "No score shown",
+    "X1 reaches the paint before O1",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
@@ -1061,21 +1150,23 @@
     "Blue/orange team pair; green/red meanings always also carried by icon and text"
   ],
   "initial_state": {
-    "ball_holder": "A10",
+    "ball_holder": "O1",
     "ball_position": {
-      "x": 60.6,
-      "y": 40.5,
+      "x": 40.5,
+      "y": 50,
       "z_m": 1.0
     },
     "positions": "players[].initial_position"
   },
   "coordinate_system_detail": {
-    "units": "normalized 0-100 over a 50 m window of a rugby union pitch",
-    "x": "0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56",
-    "y": "0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+    "units": "normalized 0-100 over the FULL court",
+    "x": "0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense",
     "size_m": {
-      "x": 50,
-      "y": 70
-    }
+      "x": 28.65,
+      "y": 15.24
+    },
+    "landmarks": "half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim",
+    "conversion": "x_m = x*0.2865, y_m = y*0.1524"
   }
 }

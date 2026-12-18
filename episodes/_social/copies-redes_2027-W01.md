@@ -90,49 +90,49 @@ Ejemplo simulado con fines didácticos.
 
 ---
 
-# EP022 · Rugby 2-on-1: Draw Before You Pass
+# EP022 · Transition Defense: Stop the Ball First
 
 Publicación propuesta (calendario 2027-W01): **martes 5 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** 2 v 1 / *fix him first*
+**Texto de portada:** NOBODY ON THE BALL / *stop it first*
 
 ### Instagram Reels
 ```
-Two attackers, one defender. Why do they still get tackled? 🏉
+Everyone found their man. Nobody stopped the ball. 🏀
 
-🔴 Pass early → the defender drifts onto the receiver
-🟢 Run at his inside shoulder → he commits → pass late → space
+🔴 Everyone runs to their own man → free lane to the rim
+🟢 First back sprints to the paint and stops the ball → others match up
 
-In a 2-on-1, fix the defender first.
+Rim, ball, then your man.
 
-When would you pass: early or late? 👇
+Getting back on defense: find your man or stop the ball? 👇
 
-#rugby #rugbyunion #rugbycoaching #sportsiq #rugbytraining
+#basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-2-on-1 and still tackled? 🏉 Fix the defender first. #rugby #rugbyunion #rugbycoaching #sportsiq #rugbytraining
+Nobody stopped the ball? 🏀 Rim first. #basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `Rugby 2-on-1: draw before you pass 🏉 #Shorts`
+**Título:** `Transition defense: stop the ball first 🏀 #Shorts`
 
 **Descripción:**
 ```
-In a 2-on-1, passing early lets the defender drift onto your support runner. Run straight at the defender's inside shoulder until he commits, then pass late: your teammate is in space.
+After a miss, if every defender runs to find his own man, the ball handler goes straight to the rim. The first one back protects the paint and stops the ball; matching up comes after.
 
-When would you pass: early or late?
+Getting back on defense: find your man or stop the ball?
 
 Simulated example for teaching purposes.
-#rugby #rugbyunion #rugbycoaching
+#basketball #defense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Early or late: when do you pass in a 2-on-1? 👇
+Getting back: find your man or stop the ball? 👇
 ```
 
 ---

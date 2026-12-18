@@ -1,37 +1,34 @@
-# EP016 — F1 2026: Why the Attack Starts a Lap Earlier · research.md
+# EP016 — The Blitz: Throw Where He Came From · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: multisport-en (SPORT IQ, solo inglés).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2026-W53/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Understand the 2026 Overtake Mode: within one second at the detection point earns extra electrical energy for the next lap
-- **Problema:** The chasing car arrives at the detection point more than one second behind, so it gets no extra energy for the next lap and cannot attack.
-- **Solución:** Push through the corners before the detection point to be within one second there; the next lap the car can use extra electrical energy to attack.
-- **Regla para recordar:** The overtake is earned a lap earlier, at one point on the track.
-- **Formato:** comparison A/B · duración 36.0 s · nivel beginner
-- **Hook:** EN "No DRS anymore. So how does the car behind attack?"
-- **CTA:** EN "Where would you attack: the straight or the braking zone?"
+- **Objetivo de aprendizaje:** Against a blitz, throw the hot route right away into the space the blitzer just left
+- **Problema:** A linebacker blitzes; the quarterback keeps looking deep and holds the ball, and the extra rusher is unblocked.
+- **Solución:** The quarterback sees the blitz and throws at once to the quick route in the space the blitzer vacated.
+- **Regla para recordar:** When he comes, throw where he came from.
+- **Formato:** error / rewind / solution · duración 33.5 s · nivel beginner
+- **Hook:** EN "He blitzed. The quarterback held the ball. You know the rest."
+- **CTA:** EN "Quarterbacks: hold it or throw hot?"
 
 ## 2. Verificación del concepto
 
-- Guía oficial de F1 para 2026 (fuente 1): Overtake Mode es nuevo en 2026. Si un coche llega a menos de un segundo del que persigue en un punto designado de la pista, durante toda la vuelta siguiente puede usar (y recargar) un poco más de energía eléctrica, +0,5 MJ.
-- La misma guía explica que Overtake Mode reemplaza en la práctica al DRS, y que la aerodinámica activa (alerón móvil) ya la usan todos, todo el tiempo.
-- Fuente 2 (Keith Prowse, divulgativa) confirma el umbral de un segundo en el punto de detección y que el beneficio es eléctrico, no aerodinámico.
-- Las distancias en el mapa son esquemáticas; los tiempos de diferencia (1,2 s y 0,9 s) son ILUSTRATIVOS y llevan esa etiqueta en pantalla (regla de Juan).
+- Buccaneers 'RED Chalk Talk' (fuente 1): cuando el quarterback anticipa un blitz, avisa a uno o más receptores; eso es una 'hot route'.
+- Explicación de 'hot throw' (fuente 2): es la respuesta incorporada del quarterback cuando la defensa manda más jugadores de los que la ofensiva puede bloquear.
+- Deducción didáctica: el linebacker que entra al blitz deja libre su zona; la ruta rápida va a ese espacio.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **Formula 1 — The beginner's guide to the 2026 regulations** — https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-2026-regulations.6j0tS0hrHG2T01tpmK6XYz — Overtake Mode: within one second at a designated point; extra electrical power (+0.5 MJ) for the whole next lap; replaces DRS.
-2. **Keith Prowse — What is DRS? (and what replaced it in 2026)** — https://www.keithprowsetravel.com/blog/what-is-drs/ — Active Aero for all cars; Overtake Mode within one second at a detection point.
+1. **Tampa Bay Buccaneers — RED Chalk Talk: Audible/Hot Route** — https://www.buccaneers.com/news/red-chalk-talk-audible-hot-route-16047899 — When the QB predicts a blitz he signals a receiver: a hot route.
+2. **Hot throw vs sight adjustment explained (QB coaching video)** — https://www.facebook.com/Wood7Walker/videos/whats-the-difference-between-a-hit-and-a-sight-adjustment-qs/1152033610761276/ — A hot throw is the built-in answer when the defense sends more rushers than can be blocked.
 
 ## 4. Supuestos y límites
 
-- Mapa esquemático, no es un circuito real. Dos coches genéricos sin marcas.
-- No se explican otros modos (Boost, Recharge) para mantener una sola idea.
+- 11 contra 11 simplificado; quarterback en shotgun. Sin equipos, logos ni jugadores reales.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
-- Toda cifra en pantalla lleva la etiqueta visible **ILLUSTRATIVE** (regla de Juan para datos simulados).
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
 
 ## 5. Derechos y licencias
@@ -41,10 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario (EN)
 
-- **Overtake Mode**: 2026 F1 system: extra electrical energy for the next lap if within one second at the detection point
-- **detection point**: the designated place on track where the gap is measured
-- **DRS**: Drag Reduction System, the rear-wing flap used until 2025
+- **blitz**: sending an extra defender (here a linebacker) to rush the quarterback
+- **hot route**: a quick route the QB throws to right away against a blitz
+- **unblocked**: a rusher nobody is assigned to block
 
 ## 7. Hipótesis de la semana
 
-- Rule-change explainer: does a 'what replaced DRS' hook attract new F1 fans? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- Blitz/hot route is a high-interest NFL concept: does an AF topic outperform previous non-football sports, as Juan expects? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

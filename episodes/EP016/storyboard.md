@@ -1,14 +1,19 @@
-# EP016 — F1 2026: Why the Attack Starts a Lap Earlier · storyboard.md
+# EP016 — The Blitz: Throw Where He Came From · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
 
 ```json
 {
- "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
- "x": "0 = left edge of the map, 100 = right edge",
- "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+ "units": "normalized 0-100 over a 50-yard window of the field",
+ "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+ "size_m": {
+  "x": 45.72,
+  "y": 48.77
+ },
+ "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
 }
 ```
 
@@ -16,158 +21,179 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| CA | TA | Car A: the chasing car (blue) | 18 | 70 |
-| CB | TB | Car B: the car ahead (orange) | 26 | 70 |
+| O1 | O | Quarterback (shotgun) | 20 | 50 |
+| O2 | O | Running back | 20 | 56 |
+| O3 | O | Left tackle | 29 | 42 |
+| O4 | O | Left guard | 29 | 46 |
+| O5 | O | Center | 29 | 50 |
+| O6 | O | Right guard | 29 | 54 |
+| O7 | O | Right tackle | 29 | 58 |
+| O8 | O | Wide receiver left | 30 | 10 |
+| O9 | O | Wide receiver right | 30 | 90 |
+| O10 | O | Slot right (HOT) | 29.5 | 76 |
+| O11 | O | Slot left | 29.5 | 26 |
+| D1 | D | Defensive end | 31.5 | 40 |
+| D2 | D | Defensive tackle | 31.5 | 47 |
+| D3 | D | Defensive tackle | 31.5 | 53 |
+| D4 | D | Defensive end | 31.5 | 60 |
+| D5 | D | Linebacker | 38 | 46 |
+| D6 | D | Linebacker (BLITZ) | 37 | 66 |
+| D7 | D | Cornerback left | 36 | 10 |
+| D8 | D | Cornerback right | 36 | 90 |
+| D9 | D | Safety | 52 | 40 |
+| D10 | D | Safety | 50 | 76 |
 
-Teams: TA = Car A team (generic) (#2F6BFF); TB = Car B team (generic) (#FF7A1A)
-Initial state: {"positions": "players[].initial_position"}
+Teams: O = Offense (#2F6BFF); D = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: no DRS · 00.00–03.50 s
+## S1 · Hook: you know the rest · 00.00–03.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, static.
+**Camera:** all22_high, target (30,58), FOV 54°, slow push-in 5%.
 
-**Initial state (key actors):** CA (18,70); CB (26,70)
+**Initial state (key actors):** ball holder O5; O1 (20,50); O10 (29.5,76); D6 (37,66); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 00.20 | highlight | CA | — | — | 3.3 |  |
+| 00.20 | highlight | D6 | — | — | 3.3 |  |
 
 **Overlays:**
-- crossed_icon (screen, 00.40–03.50) → EN: **DRS**
-- label_chip_question (CA, 01.00–03.50) → EN: **ATTACK HOW?**
-- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **NO DRS?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- label_chip_orange_ring (D6, 00.60–03.50) → EN: **BLITZ**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **BLITZ**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** No DRS anymore. So how does the car behind attack?  
+**VO EN:** He blitzed. The quarterback held the ball. You know the rest.  
 
-**Transition:** cut.  **Audio/SFX:** 0.0 s minimal electronic pulse; 3.2 s short riser 0.3 s
+**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
 
-## S2 · Setup: the detection point · 03.50–07.50 s
+## S2 · Setup: who's coming · 03.50–07.00 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, static.
+**Camera:** all22_high, target (30,58), FOV 54°, static.
 
-**Initial state (key actors):** CA (18,70); CB (26,70)
+**Initial state (key actors):** ball holder O5; O1 (20,50); O10 (29.5,76); D6 (37,66); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | CA | — | — | 3.5 |  |
+| 03.80 | highlight | D6 | — | — | 3.0 |  |
 
 **Overlays:**
-- detection_line_marker (x 30 line, 04.10–07.50) → EN: **DETECTION POINT**
-- gap_chip (CA-CB, 04.70–07.50) → EN: **GAP: ? s**
-- section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.50) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- count_chip_white (screen, 03.80–07.00) → EN: **5 v 6**
+- section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** Car A chases car B. Watch the line before the straight.  
+**VO EN:** Five blockers, six rushers. Someone is free.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · More than one second · 07.50–14.50 s
+## S3 · A · Holds it · 07.00–13.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, static.
+**Camera:** all22_high, target (30,58), FOV 54°, static.
 
-**Initial state (key actors):** CA (18,70); CB (26,70)
+**Initial state (key actors):** ball holder O5; O1 (20,50); O10 (29.5,76); D6 (37,66); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.70 | drive | CB | — | (26,70) → (78,70) | 3.0 |  |
-| 07.70 | drive | CA | — | (18,70) → (64,70) | 3.0 |  |
-| 10.90 | freeze_frame | None | — | — | 3.6 | Freeze on the straight, gap unchanged. |
+| 07.20 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 07.30 | blitz | D6 | — | (37,66) → (22,54) | 1.2 |  |
+| 07.30 | quick_slant | O10 | — | (29.5,76) → (36,64) | 0.8 |  |
+| 07.30 | go_route | O9 | — | (30,90) → (50,90) | 1.2 |  |
+| 07.50 | drop | O1 | — | (20,50) → (18,50) | 0.4 |  |
+| 07.60 | highlight | O9 | — | — | 1.0 | QB eyes on the deep route |
+| 08.60 | freeze_frame | None | — | — | 4.9 | D6 unblocked, before contact. |
 
 **Overlays:**
-- gap_chip_red (CA-CB at detection, 08.50–14.50) → EN: **GAP 1.2 s · ILLUSTRATIVE**
-- red_x_icon_and_ring (CA, 10.90–14.50) → EN: **NO OVERTAKE MODE**
-- section_chip_top_left_2 (screen, 07.50–14.50) → EN: **A · TOO FAR**
-- brand_chip_top_left (screen, 07.50–14.50) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- arrow_orange (D6 path, 07.30–08.50)
+- red_x_icon_and_ring (D6, 08.60–13.50) → EN: **UNBLOCKED**
+- ground_zone_neutral (polygon:(33,58)(40,58)(40,70)(33,70), 08.60–13.50) → EN: **EMPTY**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · HOLDS IT**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** He crosses the line more than a second behind. No extra energy next lap. He's stuck.  
+**VO EN:** He looks deep and holds the ball. The blitzer is free.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 8.5 s timing beep (low); 10.9 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 7.2 s snap; 8.6 s freeze click + short negative tone
 
-## S4 · Reset: same chase · 14.50–16.50 s
+## S4 · Reset: same start · 13.50–15.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, ease back to the setup framing.
+**Camera:** all22_high, target (30,58), FOV 54°, ease back to the setup framing.
 
-**Initial state (key actors):** CA (64,70); CB (78,70)
+**Initial state (key actors):** ball holder O1; O1 (18,50); O10 (36,64); D6 (22,54); ball {'x': 18, 'y': 50, 'z_m': 1.0}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 14.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
 
 **Overlays:**
-- rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME CHASE**
-- section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET**
-- brand_chip_top_left (screen, 14.50–16.50) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** Same chase.  
+**VO EN:** Same start.  
 
-**Transition:** cut.  **Audio/SFX:** 14.5 s rewind whoosh (original/licensed)
+**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
 
-## S5 · B · Within one second · 16.50–25.00 s
+## S5 · B · Throw hot · 15.50–22.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, static.
+**Camera:** all22_high, target (30,58), FOV 54°, static.
 
-**Initial state (key actors):** CA (18,70); CB (26,70)
+**Initial state (key actors):** ball holder O5; O1 (20,50); O10 (29.5,76); D6 (37,66); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 16.70 | drive | CB | — | (26,70) → (78,70) | 3.0 |  |
-| 16.70 | drive_push | CA | — | (18,70) → (72,70) | 3.0 | Better exit from the final corners; closes the gap before the line. |
-| 20.10 | drive_next_lap | CB | — | (78,70) → (90,70) | 1.6 | NEXT LAP (schematic jump shown with a chip). |
-| 20.10 | attack_with_overtake_mode | CA | — | (72,70) → (90,64) | 1.6 | Pulls alongside. |
-| 21.90 | freeze_frame | None | — | — | 3.1 | Freeze side by side. Overtake not completed. |
+| 15.70 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 15.80 | blitz | D6 | — | (37,66) → (22,54) | 1.2 |  |
+| 15.80 | quick_slant | O10 | — | (29.5,76) → (36,64) | 0.8 |  |
+| 15.80 | go_route | O9 | — | (30,90) → (50,90) | 1.2 |  |
+| 16.00 | drop | O1 | — | (20,50) → (18,50) | 0.4 |  |
+| 16.40 | throw | O1 | O10 | (18,50) → (36,64) | 0.5 |  |
+| 17.00 | freeze_frame | None | — | — | 5.5 | O10 catches in the vacated space. |
 
 **Overlays:**
-- gap_chip_green (CA-CB at detection, 17.50–25.00) → EN: **GAP 0.9 s · ILLUSTRATIVE**
-- next_lap_chip (screen, 19.90–25.00) → EN: **NEXT LAP**
-- energy_glow_blue (CA, 20.10–25.00) → EN: **OVERTAKE MODE**
-- section_chip_top_left_2 (screen, 16.50–25.00) → EN: **B · WITHIN 1 s**
-- brand_chip_top_left (screen, 16.50–25.00) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- pass_line_solid_white (O1->O10, 16.40–16.90)
+- label_chip_green_check (O10, 17.00–22.50) → EN: **WHERE HE CAME FROM**
+- section_chip_top_left_2 (screen, 15.50–22.50) → EN: **B · THROW HOT**
+- brand_chip_top_left (screen, 15.50–22.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** Now he pushes through the last corners and crosses within one second. Next lap: extra electrical energy. Now he can attack.  
+**VO EN:** Now he sees the blitz and throws right away, into the space the blitzer just left.  
 
-**Transition:** flash_to_freeze.  **Audio/SFX:** 17.5 s timing beep (high); 20.1 s electric whine rising; 21.9 s freeze click
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.7 s snap; 16.4 s throw; 17.0 s freeze click
 
-## S6 · Why: earned a lap earlier · 25.00–31.00 s
+## S6 · Why: he left a space · 22.50–28.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, slow 6-degree orbit.
+**Camera:** all22_high, target (30,58), FOV 54°, slow 6-degree orbit.
 
-**Initial state (key actors):** CA (32.4,70.0); CB (39.87,70.0). Freeze of master time 17.5 s.
+**Initial state (key actors):** ball holder O1; O1 (20,50); O10 (31.12,73.0); D6 (34.5,64.0); ball {'x': 20, 'y': 50, 'z_m': 1.0}. Freeze of master time 16.0 s.
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 25.20 | highlight | CA | — | — | 5.5 | Detection line pulses. |
+| 22.70 | highlight | D6 | — | — | 5.5 |  |
 
 **Overlays:**
-- detection_line_marker (x 30 line, 25.20–31.00) → EN: **WITHIN 1 s HERE**
-- info_chip (screen, 26.40–31.00) → EN: **= EXTRA ENERGY NEXT LAP**
-- source_chip_small (screen, 27.40–31.00) → EN: **Source: F1 2026 beginner's guide**
-- section_chip_top_left_2 (screen, 25.00–31.00) → EN: **WHY**
-- brand_chip_top_left (screen, 25.00–31.00) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- ground_zone_green_translucent (polygon:(33,58)(40,58)(40,72)(33,72), 22.70–28.50) → EN: **HIS SPOT**
+- section_chip_top_left_2 (screen, 22.50–28.50) → EN: **WHY**
+- brand_chip_top_left (screen, 22.50–28.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** The pass is earned a lap earlier, at one point on the track. The fight starts before the straight.  
+**VO EN:** A blitzer has to leave his spot to rush. That spot is your answer.  
 
-**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 25.0 s freeze click + music ducks -12 dB
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 22.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 31.00–36.00 s
+## S7 · Rule card + CTA · 28.50–33.50 s
 
-**Camera:** schematic_topdown, target (50,55), FOV 0°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** all22_high, target (30,58), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
-**Initial state (key actors):** CA (90,64); CB (90,70). Freeze of master time 25.0 s.
+**Initial state (key actors):** ball holder O10; O1 (18,50); O10 (36,64); D6 (22,54); ball {'x': 36, 'y': 64, 'z_m': 1.0}. Freeze of master time 22.5 s.
 
 **Overlays:**
-- title_card (screen, 31.10–36.00) → EN: **OVERTAKE MODE**
-- rule_line_1 (screen, 31.50–36.00) → EN: **Within 1 s at the detection point**
-- rule_line_2 (screen, 32.30–36.00) → EN: **Extra energy for the next lap**
-- cta_chip (screen, 33.80–36.00) → EN: **Where would you attack: the straight or the braking zone?**
-- section_chip_top_left_2 (screen, 31.00–36.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 31.00–36.00) → EN: **SPORT IQ · F1 OVERTAKE MODE**
+- title_card (screen, 28.60–33.50) → EN: **THROW HOT**
+- rule_line_1 (screen, 29.00–33.50) → EN: **See the blitz early**
+- rule_line_2 (screen, 29.80–33.50) → EN: **Throw where he left**
+- cta_chip (screen, 31.30–33.50) → EN: **Quarterbacks: hold it or throw hot?**
+- section_chip_top_left_2 (screen, 28.50–33.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 28.50–33.50) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** Within one second at the line, attack next lap. Where would you attack?  
+**VO EN:** When he comes, throw where he came from. Hold it or throw hot?  
 
-**Transition:** end.  **Audio/SFX:** 31.5 s soft UI tick per rule line
+**Transition:** end.  **Audio/SFX:** 29.0 s soft UI tick per rule line
 
 ## Risks per scene
 

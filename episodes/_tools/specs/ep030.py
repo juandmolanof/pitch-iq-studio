@@ -1,62 +1,62 @@
-"""EP030 · volleyball · Serve the Seam (2027-W02), multisport-en."""
+"""EP030 · tennis · Inside-Out Forehand (2027-W02), multisport-en."""
 from epkit import *
 
 def build():
-    E = Ep("EP030", "volleyball", "2027-W02", "2027-01-16",
-      title=("Serve the Seam, Not the Passer",),
-      brand="SPORT IQ · SERVE THE SEAM",
-      hook=("Same serve, same speed. One gets a perfect pass. Why?",),
-      cta=("Where do you aim your serve?",),
-      objective=("Aim the serve at the seam between two passers instead of straight at a passer",),
-      problem="The server aims straight at the best passer; she doesn't have to move and passes perfectly to the setter.",
-      solution="Aim at the seam between two passers: both have to decide whose ball it is, and the pass often comes off target.",
-      takeaway="Serve the seam: make two passers decide.",
-      fmt="error / rewind / solution", category="serving strategy", difficulty="beginner", score=4.1,
-      hypothesis="Aiming lesson: does a target-zone graphic on the opponent court raise saves from players?",
-      risk_notes="Serving the seam doesn't guarantee a bad pass; the video shows one likely outcome and the VO says 'often'. No point shown.",
-      key=["S", "L", "R2", "ST"],
+    E = Ep("EP030", "tennis", "2027-W02", "2027-01-16",
+      title=("Run Around It: The Inside-Out Forehand",),
+      brand="SPORT IQ · INSIDE-OUT",
+      hook=("Why do pros run all the way around their backhand?",),
+      cta=("Do you run around your backhand?",),
+      objective=("With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner",),
+      problem="A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.",
+      solution="He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.",
+      takeaway="Time on the ball? Run around it and send your forehand to his backhand.",
+      fmt="error / rewind / solution", category="singles patterns", difficulty="intermediate", score=4.2,
+      hypothesis="'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?",
+      risk_notes="Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.",
+      key=["PA", "PB"],
       research=[
-        "US Sports Camps (fuente 1): el área entre dos jugadores se llama 'seam'; sacar ahí obliga a los rivales a comunicarse y hace más difícil la recepción.",
-        "The Art of Coaching Volleyball (fuente 2): apuntar a las costuras (seams) para que el saque sea más difícil de recibir.",
+        "Top Tennis Training (fuente 1): el drive invertido (inside-out) es cuando te mueves alrededor de tu revés para golpear de derecha cruzado hacia el revés de un diestro.",
+        "Video 'Why is the inside out / in forehand so effective?' (fuente 2): los profesionales corren alrededor de su revés para usar más su derecha.",
+        "Riesgo didáctico: correr alrededor deja abierta la zona de derecha; por eso el video dice 'si tienes tiempo'.",
       ],
-      sources=[("US Sports Camps — Volleyball tip: serving strategies", "https://www.ussportscamps.com/tips/volleyball/volleyball-tip-serving-strategies", "Serving the seam makes the opponents communicate."),
-               ("The Art of Coaching Volleyball — Serving to the seams", "https://www.theartofcoachingvolleyball.com/serving-to-the-seams/", "Target the seams for tougher serves.")],
-      assumptions=["Recepción rival de 3 jugadores; sin equipos ni jugadores reales."],
-      glossary=[("seam", "the space between two passers"), ("serve receive", "passing the opponent's serve"), ("setter", "the player who sets the attack")],
-      vo_notes_en=["S5: 'whose ball?' as a quick aside."],
-      handoff=["Cámara detrás de nuestra línea de fondo; el campo rival al fondo con zonas de recepción.",
-               "S3: saque directo a L, que recibe sin moverse y pasa perfecto a ST (zona verde de la colocadora).",
-               "S5: mismo saque a la costura L-R2; ambos dudan; R2 recibe incómoda y el pase sale lejos de la red. Congelar sin punto."],
-      qa=["Serve crosses the net in both branches", "S5: pass lands far from the setter", "No point shown"],
-      pub={"en": dict(titles=["Serve the seam, not the passer", "Same serve, same speed: why one gets a perfect pass"],
-                      desc="Serve straight at a passer and she doesn't even have to move. Aim at the seam between two passers instead: both have to decide whose ball it is, and the pass often comes off target.",
-                      cover="NOT AT HER / *between them*", tags=["#volleyball", "#volleyballserve", "#volleyballtips", "#volleyballcoach", "#sportsiq"])},
-      social={"en": dict(ig="Same serve, same speed. One gets a perfect pass. Why? 🏐\n\n🔴 Serve at the passer → she doesn't move → perfect pass\n🟢 Serve the seam between two passers → 'whose ball?' → off-target pass\n\nMake two passers decide.",
-                         tt="Serve the seam 🏐 Make them decide.", yt="Serve the seam, not the passer 🏐",
-                         pin="Servers: where do you aim first? 👇")})
+      sources=[("Top Tennis Training — How to hit the perfect inside-out forehand", "https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/", "Move around your backhand and hit the forehand cross-court into a right-hander's backhand."),
+               ("YouTube — Why is the inside out / in forehand in tennis so effective?", "https://www.youtube.com/watch?v=ZMkiPrlJGKY", "Pros run around their backhand to maximise their forehand.")],
+      assumptions=["Ambos jugadores diestros. Sin jugadores, marcas ni torneos reales."],
+      glossary=[("inside-out forehand", "a forehand hit from the backhand side, cross-court"), ("run around", "moving so the ball is on your forehand side"), ("backhand corner", "the corner on the opponent's backhand side")],
+      vo_notes_en=["S5: 'only when you have time' clearly."],
+      handoff=["Ambos diestros: el revés de PB está en y alta (vista de A).",
+               "S3: PA golpea de revés cruzado a la derecha de PB; PB ataca. Congelar.",
+               "S5: PA se desplaza a la izquierda, golpea de derecha invertida a la esquina de revés de PB. Congelar con PB estirado de revés."],
+      qa=["Same incoming ball in A and B", "PA's body clearly left of the ball in B", "No point outcome shown"],
+      pub={"en": dict(titles=["Run around it: the inside-out forehand", "Why do pros run around their backhand?"],
+                      desc="A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.",
+                      cover="WHY RUN AROUND? / *inside-out*", tags=["#tennis", "#tennistips", "#forehand", "#sportsiq", "#tenniscoach"])},
+      social={"en": dict(ig="Why do pros run all the way around their backhand? 🎾\n\n🔴 Neutral backhand cross-court → into his forehand, he attacks\n🟢 Run around, inside-out forehand → into his backhand corner\n\nTime on the ball? Your forehand to his backhand.",
+                         tt="Why run around the backhand? 🎾", yt="Run around it: the inside-out forehand 🎾",
+                         pin="Do you run around your backhand? 👇")})
     p = E.p
-    p("S", "PA", "Our server", 5, 70); p("ST", "PB", "Opponent setter", 54, 62)
-    p("R1", "PB", "Opponent passer (left)", 76, 25); p("L", "PB", "Opponent best passer (middle)", 77, 46); p("R2", "PB", "Opponent passer (right)", 76, 70)
-    p("F1", "PA", "Our front-row player", 44, 30); p("F2", "PA", "Our front-row player", 44, 55)
-    E.setup(holder="S", ball=(5.5, 70), cam_target=(55, 50), fov=52, cam_type="behind_endline_high", cam_desc="Behind and above our server, ~4 m back, 6 m high, looking across the net at the receiving team")
-    E.scene("Hook: same serve", 3.5, "WHY?", ("Same serve, same speed. One gets a perfect pass.",),
-            [hl(0.2, "S", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHY?", "", "S")], move="slow push-in 5%", sfx=[(0.0, "gym ambience"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: three passers", 3.5, "THE SETUP", ("Three passers. The best one is in the middle.",),
-            [hl(0.3, "L", 3.0)], [o(0.0, 3.5, "label_chip_orange_ring", "BEST PASSER", "", "L"), o(0.6, 3.5, "seam_markers_white", "SEAMS", "", "L-R1, L-R2")])
-    E.scene("A · At the passer", 6.5, "A · AT HER", ("You serve straight at her. She doesn't even move, and the pass is perfect.",),
-            [ball(0.3, "S", "serve", "L", 1.2), ball(1.6, "L", "bump_pass", "ST", 0.9), freeze_at(2.6, 3.9, "Freeze: setter in perfect position.")],
-            [o(0.3, 1.5, "serve_arc_white", "", "", "S->L"), o(2.6, 6.5, "red_x_icon_and_ring", "PERFECT PASS", "", "ST")],
-            transition="rewind_effect", sfx=[(0.3, "serve hit"), (1.5, "forearm pass"), (2.6, "freeze click + short negative tone")])
+    p("PA", "PA", "Our player (right-handed)", 10, 50); p("PB", "PB", "Opponent (right-handed)", 90, 50)
+    E.setup(holder="PB", ball=(89.5, 50), cam_target=(50, 50), fov=50, cam_type="behind_baseline_high", cam_desc="Behind our baseline, ~6 m behind, 9 m high, looking toward +x")
+    incoming = lambda: [ball(0.3, "PB", "groundstroke", None, 1.2, to=(14, 38))]
+    E.scene("Hook: why run around?", 3.5, "WHY?", ("Why do pros run all the way around their backhand?",),
+            [hl(0.2, "PA", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHY?", "", "PA")], move="slow push-in 5%", sfx=[(0.0, "court ambience"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: a slow ball", 3.5, "THE SETUP", ("A slow ball to your backhand side. You have time.",),
+            [hl(0.3, "PA", 3.0)], [o(0.3, 3.5, "label_chip_white", "TIME", "", "PA")])
+    E.scene("A · Backhand cross", 7.0, "A · BACKHAND", ("You hit a safe backhand cross-court. Straight into his forehand, and now he attacks.",),
+            incoming() + [mv(0.4, "PA", (12, 42), 0.9, "set_up_backhand"), ball(1.5, "PA", "groundstroke", None, 1.0, to=(84, 30)),
+                          mv(1.6, "PB", (86, 32), 0.8, "step_in_forehand"), freeze_at(2.6, 4.4, "PB set on his forehand.")],
+            [o(1.5, 2.5, "shot_line_white", "", "", "PA->(84,30)"), o(2.6, 7.0, "red_x_icon_and_ring", "HIS FOREHAND", "", "PB")],
+            transition="rewind_effect", sfx=[(0.3, "racquet hit"), (1.5, "racquet hit"), (2.6, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · The seam", 8.0, "B · THE SEAM", ("Now aim at the seam. Two passers have to decide whose ball it is, and the pass often goes off target.",),
-            [mv(0.9, "L", (79, 55), 0.6, "hesitate"), mv(0.9, "R2", (79, 61), 0.6, "hesitate"), ball(0.3, "S", "serve", "R2", 1.2),
-             ball(1.6, "R2", "bump_pass", None, 0.9, to=(66, 26)), mv(1.8, "ST", (60, 34), 0.8, "chase_pass"), freeze_at(2.6, 5.4, "Freeze: pass far from the net, setter chasing.")],
-            [o(0.0, 8.0, "target_zone_green", "SEAM", "", "(80,58)"), o(0.9, 1.5, "speech_icon", "WHOSE?", "", "L, R2"),
-             o(2.6, 8.0, "label_chip_green_check", "OFF TARGET", "", "ST")],
-            transition="flash_to_freeze", sfx=[(0.3, "serve hit"), (1.5, "awkward forearm pass"), (2.6, "freeze click")])
-    E.still("Why: two players, one decision", 6.0, "WHY", ("At the seam, two passers have to decide in a split second. That doubt costs the pass.",),
-            of=5, at=1.2, events=[hl(0.2, "L", 5.5)], overlays=[o(0.2, 6.0, "split_arrows_orange", "WHOSE BALL?", "", "L, R2")],
+    E.scene("B · Run around it", 7.5, "B · INSIDE-OUT", ("Now you run around it and hit your forehand inside-out, into his backhand corner. Only when you have time.",),
+            incoming() + [mv(0.3, "PA", (12, 31), 1.0, "run_around"), ball(1.5, "PA", "groundstroke", None, 1.0, to=(84, 72)),
+                          mv(1.6, "PB", (86, 68), 0.9, "stretch_backhand"), freeze_at(2.6, 4.9, "PB stretched on his backhand.")],
+            [o(0.3, 1.3, "run_line_dashed_blue", "RUN AROUND", "", "PA path"), o(1.5, 2.5, "shot_line_white", "", "", "PA->(84,72)"), o(2.6, 7.5, "label_chip_green_check", "HIS BACKHAND", "", "PB")],
+            transition="flash_to_freeze", sfx=[(0.3, "racquet hit"), (1.5, "racquet hit"), (2.6, "freeze click")])
+    E.still("Why: your best shot to his weaker side", 6.0, "WHY", ("Your best shot to his weaker side. The price: your forehand side opens.",),
+            of=5, at=1.5, events=[hl(0.2, "PA", 5.5)], overlays=[o(0.2, 6.0, "ground_zone_red_translucent", "OPEN", "", "polygon:(11,55)(30,55)(30,78)(11,78)")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("Serve the seam, make two passers decide. Where do you aim?",), ("SERVE THE SEAM", ""),
-           [("Not at the passer", ""), ("Between two passers", "")], ("Where do you aim your serve?", ""))
+    E.rule(5.0, ("Time on the ball? Forehand to his backhand. Do you run around it?",), ("INSIDE-OUT", ""),
+           [("Only with time", ""), ("Forehand to his backhand", "")], ("Do you run around your backhand?", ""))
     return E

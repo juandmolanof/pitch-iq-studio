@@ -1,34 +1,34 @@
-# EP029 — Why F1 Drivers Turn In Late · script_EN.md
+# EP029 — Outside Zone: Why He Cuts Back · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 35.0 s · 1080×1920 @ 30 fps · channels: multisport-en
+Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **84** (~34 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **77** (~31 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** He's slower into the corner. And faster down the straight. How?
+**Hook:** The whole defense runs one way. So why run with them?
 
-**CTA:** Spoken + on-screen: 'Early apex or late apex: which corner on your track?'
+**CTA:** Spoken + on-screen: 'Running backs: bounce it or cut it back?'
 
 ## VO notes
-- Calm, explanatory. 'apex' = AY-pex.
+- S5: 'plants, and cuts back' with a beat on 'plants'.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-He's slower into the corner. And faster down the straight. A right-hand corner, then the longest straight on the lap. Early turn-in, early apex. He runs wide on the exit and has to wait for full power. Same start. Now he brakes straight, turns in later, and clips a late apex. Straighter exit, full power sooner. A better exit gains speed all the way down the straight. That's why the exit matters more. Before a straight, the exit matters most. Early or late apex?
+The whole defense runs one way. So why run with them? Outside zone: the whole line steps right together. Everyone flows, and he keeps going wide. Straight into the pursuit. Same start. Now he presses the edge, sees them overflow, plants, and cuts back into the lane they left. Pressing the edge makes them commit. Once they all flow, the space is behind them. Press the edge, then read the flow. Bounce it or cut it back?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: slower in, faster out | 00.00–03.50 | He's slower into the corner. And faster down the straight. | **SLOWER = FASTER?** (CA) | 00.15–01.73 He's slower into the corner.<br>01.73–03.35 And faster down the straight. |
-| S2 Setup: corner, then straight | 03.50–07.50 | A right-hand corner, then the longest straight on the lap. | **LONG STRAIGHT** (y 25, x 25-95) | 03.65–05.04 A right-hand corner,<br>05.04–07.35 then the longest straight on the lap. |
-| S3 A · Early apex | 07.50–14.50 | Early turn-in, early apex. He runs wide on the exit and has to wait for full power. | **LIFT** (CA)<br>**HERE** (CA) | 07.65–09.82 Early turn-in, early apex.<br>09.82–12.12 He runs wide on the exit and<br>12.12–14.35 has to wait for full power. |
-| S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
-| S5 B · Late apex | 16.50–24.00 | Now he brakes straight, turns in later, and clips a late apex. Straighter exit, full power sooner. | **FULL POWER** (CA)<br>**FURTHER** (CA) | 16.65–18.48 Now he brakes straight,<br>18.48–21.26 turns in later, and clips a late apex.<br>21.26–23.85 Straighter exit, full power sooner. |
-| S6 Why: the exit wins the straight | 24.00–30.00 | A better exit gains speed all the way down the straight. That's why the exit matters more. | **SAME TIME, FURTHER AHEAD** (ghost CA - CA) | 24.15–26.03 A better exit gains speed all<br>26.03–27.75 the way down the straight.<br>27.75–29.85 That's why the exit matters more. |
-| S7 Rule card + CTA | 30.00–35.00 | Before a straight, the exit matters most. Early or late apex? | **THE LATE APEX** (screen)<br>**Brake straight, turn in later** (screen)<br>**Straighter exit, full power sooner** (screen)<br>**Early apex or late apex: which corner on your track?** (screen) | 30.15–33.22 Before a straight, the exit matters most.<br>33.22–34.85 Early or late apex? |
+| S1 Hook: everyone one way | 00.00–03.50 | The whole defense runs one way. So why run with them? | **FLOW** (defense) | 00.15–02.00 The whole defense runs one way.<br>02.00–03.35 So why run with them? |
+| S2 Setup: outside zone | 03.50–07.00 | Outside zone: the whole line steps right together. | **STRETCH** (line) | 03.65–04.65 Outside zone:<br>04.65–06.85 the whole line steps right together. |
+| S3 A · Keeps going wide | 07.00–14.00 | Everyone flows, and he keeps going wide. Straight into the pursuit. | **INTO THE PURSUIT** (O2) | 07.15–11.10 Everyone flows, and he keeps going wide.<br>11.10–13.85 Straight into the pursuit. |
+| S4 Reset: same start | 14.00–16.00 | Same start. | **SAME START** (screen) | 14.15–15.85 Same start. |
+| S5 B · Press, then cut back | 16.00–23.50 | Now he presses the edge, sees them overflow, plants, and cuts back into the lane they left. | **THE LANE THEY LEFT** (O2) | 16.15–18.08 Now he presses the edge,<br>18.08–19.69 sees them overflow,<br>19.69–21.43 plants, and cuts back<br>21.43–23.35 into the lane they left. |
+| S6 Why: the space is behind them | 23.50–29.50 | Pressing the edge makes them commit. Once they all flow, the space is behind them. | **CUTBACK LANE** (polygon:(32,42)(40,42)(40,54)(32,54)) | 23.65–26.09 Pressing the edge makes them commit.<br>26.09–27.54 Once they all flow,<br>27.54–29.35 the space is behind them. |
+| S7 Rule card + CTA | 29.50–34.50 | Press the edge, then read the flow. Bounce it or cut it back? | **CUT IT BACK** (screen)<br>**Press the edge first** (screen)<br>**They all flow? Cut back** (screen)<br>**Running backs: bounce it or cut it back?** (screen) | 29.65–32.33 Press the edge, then read the flow.<br>32.33–34.35 Bounce it or cut it back? |
 
-Brand chip (whole piece): **SPORT IQ · F1 LATE APEX**  
-Section chips: HOW? → THE SETUP → A · EARLY → RESET → B · LATE → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · OUTSIDE ZONE**  
+Section chips: WHY? → THE SETUP → A · WIDE → RESET → B · CUT BACK → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

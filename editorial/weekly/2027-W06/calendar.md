@@ -93,7 +93,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 ## Reservas (sin ID)
 
 - [football] Third-Man Run, Part 2: The Lay-off / Tercer hombre, parte 2: la descarga: Idea only; needs Juan's OK because EP001 is his finished episode. No ID.
-- [multisport-en] Volleyball: Read the Setter: Reserve idea for 2027-W07. No ID.
+- [multisport-en] Two-Minute Drill: Use the Sideline: Reserve idea for 2027-W07; needs a rulebook source before scripting. No ID.
 
 ## Experimento de la semana
 

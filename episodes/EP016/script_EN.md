@@ -1,34 +1,34 @@
-# EP016 — F1 2026: Why the Attack Starts a Lap Earlier · script_EN.md
+# EP016 — The Blitz: Throw Where He Came From · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 36.0 s · 1080×1920 @ 30 fps · channels: multisport-en
+Status: **SCRIPT_READY** · v01 · 33.5 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **92** (~37 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **74** (~30 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** No DRS anymore. So how does the car behind attack?
+**Hook:** He blitzed. The quarterback held the ball. You know the rest.
 
-**CTA:** Spoken + on-screen: 'Where would you attack: the straight or the braking zone?'
+**CTA:** Spoken + on-screen: 'Quarterbacks: hold it or throw hot?'
 
 ## VO notes
-- Clear and factual; say 'one second' slowly. 'Overtake Mode' capitalised as a name.
+- S1 deadpan, 'you know the rest' with a beat of silence after.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-No DRS anymore. So how does the car behind attack? Car A chases car B. Watch the line before the straight. He crosses the line more than a second behind. No extra energy next lap. He's stuck. Same chase. Now he pushes through the last corners and crosses within one second. Next lap: extra electrical energy. Now he can attack. The pass is earned a lap earlier, at one point on the track. The fight starts before the straight. Within one second at the line, attack next lap. Where would you attack?
+He blitzed. The quarterback held the ball. You know the rest. Five blockers, six rushers. Someone is free. He looks deep and holds the ball. The blitzer is free. Same start. Now he sees the blitz and throws right away, into the space the blitzer just left. A blitzer has to leave his spot to rush. That spot is your answer. When he comes, throw where he came from. Hold it or throw hot?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: no DRS | 00.00–03.50 | No DRS anymore. So how does the car behind attack? | **DRS** (screen)<br>**ATTACK HOW?** (CA) | 00.15–01.25 No DRS anymore.<br>01.25–03.35 So how does the car behind attack? |
-| S2 Setup: the detection point | 03.50–07.50 | Car A chases car B. Watch the line before the straight. | **DETECTION POINT** (x 30 line)<br>**GAP: ? s** (CA-CB) | 03.65–05.05 Car A chases car B.<br>05.05–07.35 Watch the line before the straight. |
-| S3 A · More than one second | 07.50–14.50 | He crosses the line more than a second behind. No extra energy next lap. He's stuck. | **GAP 1.2 s · ILLUSTRATIVE** (CA-CB at detection)<br>**NO OVERTAKE MODE** (CA) | 07.65–09.56 He crosses the line more<br>09.56–11.28 than a second behind.<br>11.28–13.26 No extra energy next lap.<br>13.26–14.35 He's stuck. |
-| S4 Reset: same chase | 14.50–16.50 | Same chase. | **SAME CHASE** (screen) | 14.65–16.35 Same chase. |
-| S5 B · Within one second | 16.50–25.00 | Now he pushes through the last corners and crosses within one second. Next lap: extra electrical energy. Now he can attack. | **GAP 0.9 s · ILLUSTRATIVE** (CA-CB at detection)<br>**NEXT LAP** (screen)<br>**OVERTAKE MODE** (CA) | 16.65–18.63 Now he pushes through the last<br>18.63–21.05 corners and crosses within one second.<br>21.05–21.88 Next lap:<br>21.88–23.53 extra electrical energy.<br>23.53–24.85 Now he can attack. |
-| S6 Why: earned a lap earlier | 25.00–31.00 | The pass is earned a lap earlier, at one point on the track. The fight starts before the straight. | **WITHIN 1 s HERE** (x 30 line)<br>**= EXTRA ENERGY NEXT LAP** (screen)<br>**Source: F1 2026 beginner's guide** (screen) | 25.15–27.10 The pass is earned a lap earlier,<br>27.10–28.70 at one point on the track.<br>28.70–30.85 The fight starts before the straight. |
-| S7 Rule card + CTA | 31.00–36.00 | Within one second at the line, attack next lap. Where would you attack? | **OVERTAKE MODE** (screen)<br>**Within 1 s at the detection point** (screen)<br>**Extra energy for the next lap** (screen)<br>**Where would you attack: the straight or the braking zone?** (screen) | 31.15–33.09 Within one second at the line,<br>33.09–34.28 attack next lap.<br>34.28–35.85 Where would you attack? |
+| S1 Hook: you know the rest | 00.00–03.50 | He blitzed. The quarterback held the ball. You know the rest. | **BLITZ** (D6) | 00.15–00.86 He blitzed.<br>00.86–02.36 The quarterback held the ball.<br>02.36–03.35 You know the rest. |
+| S2 Setup: who's coming | 03.50–07.00 | Five blockers, six rushers. Someone is free. | **5 v 6** (screen) | 03.65–05.57 Five blockers, six rushers.<br>05.57–06.85 Someone is free. |
+| S3 A · Holds it | 07.00–13.50 | He looks deep and holds the ball. The blitzer is free. | **UNBLOCKED** (D6)<br>**EMPTY** (polygon:(33,58)(40,58)(40,70)(33,70)) | 07.15–10.87 He looks deep and holds the ball.<br>10.87–13.35 The blitzer is free. |
+| S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
+| S5 B · Throw hot | 15.50–22.50 | Now he sees the blitz and throws right away, into the space the blitzer just left. | **WHERE HE CAME FROM** (O10) | 15.65–17.50 Now he sees the blitz<br>17.50–19.41 and throws right away,<br>19.41–22.35 into the space the blitzer just left. |
+| S6 Why: he left a space | 22.50–28.50 | A blitzer has to leave his spot to rush. That spot is your answer. | **HIS SPOT** (polygon:(33,58)(40,58)(40,72)(33,72)) | 22.65–26.06 A blitzer has to leave his spot to rush.<br>26.06–28.35 That spot is your answer. |
+| S7 Rule card + CTA | 28.50–33.50 | When he comes, throw where he came from. Hold it or throw hot? | **THROW HOT** (screen)<br>**See the blitz early** (screen)<br>**Throw where he left** (screen)<br>**Quarterbacks: hold it or throw hot?** (screen) | 28.65–31.61 When he comes, throw where he came from.<br>31.61–33.35 Hold it or throw hot? |
 
-Brand chip (whole piece): **SPORT IQ · F1 OVERTAKE MODE**  
-Section chips: NO DRS? → THE SETUP → A · TOO FAR → RESET → B · WITHIN 1 s → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · HOT ROUTE**  
+Section chips: BLITZ → THE SETUP → A · HOLDS IT → RESET → B · THROW HOT → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

@@ -208,36 +208,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "formula_1",
-      "category": "racecraft / rules",
-      "difficulty": "beginner",
+      "sport": "american_football",
+      "category": "offense vs zone",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2027-02-04",
-      "title_en": "F1: Why Defenders Cover the Inside",
-      "hook_en": "He leaves the racing line on purpose. Why?",
-      "learning_objective_en": "Understand defending into a corner: one move to the inside forces the attacker around the longer outside line",
-      "problem": "The leading car stays on the racing line; the car behind dives up the inside under braking and takes the corner.",
-      "solution": "The leader makes one move to the inside before the braking zone; the attacker has to go around the outside, which is longer, and stays behind.",
-      "key_takeaway": "Cover the inside with one move; make him take the long way round.",
-      "visual_format": "comparison A/B",
+      "title_en": "Four Verticals: Four Runners, Three Deep",
+      "hook_en": "Three defenders deep. Four receivers running at them. Do the math.",
+      "learning_objective_en": "Against Cover 3, send four receivers deep so the three deep defenders cannot cover them all; throw to the seam the middle safety leaves",
+      "problem": "Only the two outside receivers go deep; three deep defenders cover two routes easily and nothing is open.",
+      "solution": "All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.",
+      "key_takeaway": "Three deep can't cover four: watch the middle safety and throw away from him.",
+      "visual_format": "error / rewind / solution",
       "target_duration_sec": 34,
-      "cta_en": "Cover the inside or keep the racing line?",
+      "cta_en": "Which seam would you throw?",
       "sources": [
         {
-          "title": "Formula 1 — Explained: F1's Driving Standards Guidelines",
-          "url": "https://www.formula1.com/en/latest/article/explained-everything-you-need-to-know-about-f1s-driving-standards-guidelines.6VnN5LyImVruJmzaq7kZbh",
+          "title": "BlitzPlaybook — Football coverages explained",
+          "url": "https://blitzplaybook.com/coverages",
           "accessed_on": "2026-12-15",
-          "note": "More than one change of direction to defend a position is not permitted."
+          "note": "Cover 3: three deep defenders, each covering a third."
         },
         {
-          "title": "FIA — F1 Driving Standards Guidelines v4.1 (PDF)",
-          "url": "https://www.fia.com/sites/default/files/f1_driving_standards_guidelines_version_4.1_feb_20_2025.pdf",
+          "title": "r/MaddenUltimateTeam — Passing concepts vs coverages",
+          "url": "https://www.reddit.com/r/MaddenUltimateTeam/comments/vxpmy7/looking_to_better_understand_what_passing/",
           "accessed_on": "2026-12-15",
-          "note": "Guidelines, not regulations; overtaking on the inside criteria."
+          "note": "Community summary: four verts against Cover 3 (community source)."
         }
       ],
-      "score": 4.1,
-      "performance_hypothesis": "Racecraft + rule: does showing the 'one move' limit make the clip shareable among F1 fans debating penalties?",
-      "risk_notes": "Driving Standards are guidelines; the 'more than one change of direction to defend is not permitted' line is quoted from the F1 explainer. Covering the inside costs exit speed (said in the still). No real circuit, team or driver.",
+      "score": 4.2,
+      "performance_hypothesis": "'Do the math' hooks: does a numbers framing make a coverage concept easy for casual fans?",
+      "risk_notes": "Freeze as the ball arrives; no catch-and-hit or touchdown shown.",
       "production_notes": "One master animation; see episodes/EP047/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -251,36 +251,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "volleyball",
-      "category": "team defense",
+      "sport": "tennis",
+      "category": "singles tactics",
       "difficulty": "beginner",
       "proposed_publish_date": "2027-02-06",
-      "title_en": "Cover Your Hitter: Win the Blocked Ball",
-      "hook_en": "The spike gets blocked. Point lost? Not if you're ready.",
-      "learning_objective_en": "When a teammate attacks, get low around the hitter to dig a ball blocked back",
-      "problem": "Teammates stand and watch the spike; the block sends it straight down on our side and nobody is there.",
-      "solution": "As the set goes up, teammates close in around the hitter, low and facing the block, so a blocked ball can be dug and replayed.",
-      "key_takeaway": "When your hitter swings, get low around her.",
+      "title_en": "He Rushed the Net? Go Over Him",
+      "hook_en": "He's glued to the net. You keep hitting it at him. Why?",
+      "learning_objective_en": "When an opponent closes in tight on the net, lob over him deep instead of trying to pass through him",
+      "problem": "The opponent closes on the net; the player tries a hard drive at him and hands him an easy volley.",
+      "solution": "He lifts the ball over him, deep; the net player has to turn and run back and loses the net.",
+      "key_takeaway": "The closer he comes, the more space there is behind him.",
       "visual_format": "error / rewind / solution",
       "target_duration_sec": 34,
-      "cta_en": "When your hitter swings: do you watch or cover?",
+      "cta_en": "Against a net rusher: pass or lob?",
       "sources": [
         {
-          "title": "Coaching Volleyball — Hitter coverage strategy",
-          "url": "https://coachingvb.com/hitter-coverage-strategy/",
+          "title": "BasePlay Tennis Academy — What is a lob in tennis?",
+          "url": "https://www.baseplaytennisacademy.com/posts/playing-the-lob",
           "accessed_on": "2026-12-15",
-          "note": "Coverage players stopped, facing the blockers, low."
+          "note": "A high arcing shot over an opponent moving forward or near the net, landing deep."
         },
         {
-          "title": "Coaching Volleyball group — What players stay back when hitting? (post)",
-          "url": "https://www.facebook.com/groups/coachingvolleyball/posts/3727565224057742/",
+          "title": "Noah Rabbi — How to lob in tennis",
+          "url": "https://noahrabbi.com/how-to-lob-in-tennis",
           "accessed_on": "2026-12-15",
-          "note": "Position before the hit by reading setter and hitter."
+          "note": "The lob is most effective when the opponent is rushing the net."
         }
       ],
       "score": 4.1,
-      "performance_hypothesis": "Team-effort lesson: does a 'point lost? not if you're ready' hook increase shares to team chats?",
-      "risk_notes": "No point outcome shown; freeze on the dig.",
+      "performance_hypothesis": "Simple, satisfying shot (the lob) as a payoff: do 'go over him' visuals drive shares?",
+      "risk_notes": "No point outcome; freeze as the opponent turns. No real players.",
       "production_notes": "One master animation; see episodes/EP048/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -301,7 +301,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), rule quote on screen (EP047), team-chat shareable lesson (EP048).",
+  "weekly_experiment": "One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

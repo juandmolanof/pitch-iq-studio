@@ -1,34 +1,34 @@
-# EP017 — Volleyball: Defend the Hole the Block Leaves · script_EN.md
+# EP017 — Tennis: Stop Running Back to the Centre · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 35.0 s · 1080×1920 @ 30 fps · channels: multisport-en
+Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **82** (~33 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **88** (~35 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** Great block. So why does the ball still land?
+**Hook:** You ran back to the middle like your coach said. And still got passed.
 
-**CTA:** Spoken + on-screen: 'Where would you stand here?'
+**CTA:** Spoken + on-screen: 'After a cross-court shot, where do you recover?'
 
 ## VO notes
-- Volleyball words only: block, line, angle, dig, hitter.
+- S6: 'middle of his angles, not the middle of the court' slowly.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-Great block. So why does the ball still land? The ball is set outside. Your block takes the line. But the defender also stands in the line, behind his own block. The angle is empty. Same set. Now the defender reads his block. Line is taken, so he moves into the angle. And the ball comes to him. Your block already covers the line. Your job is the hole it leaves. Defend the hole the block leaves. Where would you stand here?
+You ran back to the middle. And still got passed. You hit cross-court. Now he has two shots: line or cross. You run back to the centre mark. He goes down the line, and you're stretched. Same start. Now you stop a step short, in the middle of his angles. Same shot, and it's in reach. Draw his line and his cross. Stand in the middle of those, not the middle of the court. Middle of his angles, not the middle of the court. Where do you recover?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: great block, ball lands | 00.00–03.50 | Great block. So why does the ball still land? | **WHY?** (BR) | 00.15–01.18 Great block.<br>01.18–03.35 So why does the ball still land? |
-| S2 Setup: the block takes the line | 03.50–07.50 | The ball is set outside. Your block takes the line. | **BLOCK** (RB)<br>**LINE TAKEN** (behind RB toward line)<br>**DEFENDER** (BR) | 03.65–05.44 The ball is set outside.<br>05.44–07.35 Your block takes the line. |
-| S3 A · Defender hides behind the block | 07.50–14.00 | But the defender also stands in the line, behind his own block. The angle is empty. | **EMPTY ANGLE** ((22,58)) | 07.65–09.97 But the defender also stands in<br>09.97–12.29 the line, behind his own block.<br>12.29–13.85 The angle is empty. |
-| S4 Reset: same set | 14.00–16.00 | Same set. | **SAME SET** (screen) | 14.15–15.85 Same set. |
-| S5 B · Defender reads the block | 16.00–24.00 | Now the defender reads his block. Line is taken, so he moves into the angle. And the ball comes to him. | **IN THE HOLE** (BR) | 16.15–18.67 Now the defender reads his block.<br>18.67–21.78 Line is taken, so he moves into the angle.<br>21.78–23.85 And the ball comes to him. |
-| S6 Why: the block already covers the line | 24.00–30.00 | Your block already covers the line. Your job is the hole it leaves. | **BLOCK'S JOB** (behind RB)<br>**YOUR JOB** (polygon:(14,50)(30,50)(30,66)(14,66)) | 24.15–27.15 Your block already covers the line.<br>27.15–29.85 Your job is the hole it leaves. |
-| S7 Rule card + CTA | 30.00–35.00 | Defend the hole the block leaves. Where would you stand here? | **READ THE BLOCK** (screen)<br>**Block takes line → dig angle** (screen)<br>**Block takes angle → dig line** (screen)<br>**Where would you stand here?** (screen) | 30.15–32.70 Defend the hole the block leaves.<br>32.70–34.85 Where would you stand here? |
+| S1 Hook: still passed | 00.00–03.50 | You ran back to the middle. And still got passed. | **THE MIDDLE?** (PA) | 00.15–01.91 You ran back to the middle.<br>01.91–03.35 And still got passed. |
+| S2 Setup: his two shots | 03.50–07.00 | You hit cross-court. Now he has two shots: line or cross. | **LINE · CROSS** (from (86,30)) | 03.65–04.79 You hit cross-court.<br>04.79–05.97 Now he has two shots:<br>05.97–06.85 line or cross. |
+| S3 A · Back to the centre | 07.00–14.00 | You run back to the centre mark. He goes down the line, and you're stretched. | **CENTRE** ((10,50))<br>**STRETCHED** (PA) | 07.15–09.89 You run back to the centre mark.<br>09.89–11.91 He goes down the line,<br>11.91–13.85 and you're stretched. |
+| S4 Reset: same start | 14.00–16.00 | Same start. | **SAME START** (screen) | 14.15–15.85 Same start. |
+| S5 B · The bisector | 16.00–23.50 | Now you stop a step short, in the middle of his angles. Same shot, and it's in reach. | **MIDDLE OF HIS ANGLES** (from (86,30))<br>**IN REACH** (PA) | 16.15–18.43 Now you stop a step short,<br>18.43–20.85 in the middle of his angles.<br>20.85–23.35 Same shot, and it's in reach. |
+| S6 Why: split his angle | 23.50–29.50 | Draw his line and his cross. Stand in the middle of those, not the middle of the court. | **HIS ANGLE, SPLIT** (from (86,30)) | 23.65–25.53 Draw his line and his cross.<br>25.53–27.47 Stand in the middle of those,<br>27.47–29.35 not the middle of the court. |
+| S7 Rule card + CTA | 29.50–34.50 | Middle of his angles, not the middle of the court. Where do you recover? | **RECOVER SMART** (screen)<br>**Draw his two shots** (screen)<br>**Split the angle** (screen)<br>**After a cross-court shot, where do you recover?** (screen) | 29.65–31.09 Middle of his angles,<br>31.09–32.91 not the middle of the court.<br>32.91–34.35 Where do you recover? |
 
-Brand chip (whole piece): **SPORT IQ · READ THE BLOCK**  
-Section chips: WHY? → THE SETUP → A · IN THE SHADOW → RESET → B · READ IT → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · RECOVERY**  
+Section chips: WHY? → THE SETUP → A · CENTRE → RESET → B · BISECTOR → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

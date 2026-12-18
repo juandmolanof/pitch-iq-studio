@@ -214,36 +214,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "formula_1",
-      "category": "race strategy",
-      "difficulty": "beginner",
+      "sport": "american_football",
+      "category": "offense vs man coverage",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2027-01-28",
-      "title_en": "F1: Why Everyone Pits Under the Safety Car",
-      "hook_en": "The safety car comes out. Why does everyone dive into the pits?",
-      "learning_objective_en": "Understand why a pit stop under the safety car costs less time relative to cars on track",
-      "problem": "Under green flag, the car that pits drives the pit lane at limited speed while rivals race at full speed; it rejoins far behind.",
-      "solution": "Under the safety car, rivals on track are slow too, while the pit lane takes about the same time; the relative loss is much smaller.",
-      "key_takeaway": "A pit stop costs less when everyone else is slow.",
-      "visual_format": "comparison A/B",
-      "target_duration_sec": 36,
-      "cta_en": "Pit or stay out: what would you call?",
+      "title_en": "Mesh: Why the Receivers Cross So Close",
+      "hook_en": "Two receivers almost collide on purpose. Why?",
+      "learning_objective_en": "Show how two shallow crossing routes run close together create traffic that frees a receiver against man coverage",
+      "problem": "Against man coverage, two crossing routes run far apart: each defender just follows his man and nobody gets open.",
+      "solution": "The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.",
+      "key_takeaway": "Against man, make them run through traffic.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Seen this on Sundays? Spot the mesh next time 👇",
       "sources": [
         {
-          "title": "Formula 1 — Anatomy of a pit stop",
-          "url": "https://www.formula1.com/en/latest/article/anatomy-of-a-pit-stop-how-do-f1-teams-service-their-cars-in-less-than-two.5p9LNdd8XJdvP4mRsXoGsB",
+          "title": "Win With The Pass — Mesh concept explained: how to beat man coverage",
+          "url": "https://winwiththepass.com/mesh-concept-explained-how-to-beat-man-coverage/",
           "accessed_on": "2026-12-15",
-          "note": "Teams calculate their pit-loss time in practice."
+          "note": "Two shallow crossers create a natural rub for man defenders."
         },
         {
-          "title": "How do you get a 'free pit stop' under the Safety Car in F1? (video)",
-          "url": "https://www.youtube.com/watch?v=YWE85TuXf5I",
+          "title": "CoachYouths — Mesh passing concept",
+          "url": "https://www.footballplaybookdesigner.com/library/article/mesh",
           "accessed_on": "2026-12-15",
-          "note": "Under SC/VSC a stop costs less time relative to the field."
+          "note": "Mesh is designed to beat man; defenders chase across traffic."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "Strategy explainer with two bars: does a relative 'time lost' bar work without numbers?",
-      "risk_notes": "No real numbers: the time-lost bars are proportional sketches with a visible ILLUSTRATIVE tag. The pit lane stays open when the safety car is deployed (sources); the exact gain varies by race.",
+      "score": 4.25,
+      "performance_hypothesis": "Recognisable NFL concept with a visual 'near collision' hook: does curiosity drive watch time?",
+      "risk_notes": "Receivers cross each other; they never block a defender (that would be offensive pass interference). Freeze on the catch.",
       "production_notes": "One master animation; see episodes/EP041/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -257,36 +257,30 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "rugby_union",
-      "category": "attack / kicking",
-      "difficulty": "intermediate",
+      "sport": "tennis",
+      "category": "doubles tactics",
+      "difficulty": "beginner",
       "proposed_publish_date": "2027-01-30",
-      "title_en": "Rugby: Kick Behind a Rushing Line",
-      "hook_en": "The defence rushes up flat. Why kick instead of pass?",
-      "learning_objective_en": "Use a low grubber kick into the space behind a flat, rushing defensive line",
-      "problem": "Against a fast, flat rush defence, passing along the line gets the receiver tackled behind the gain line.",
-      "solution": "The fly-half rolls a grubber through the line into the space behind; an onside chaser runs onto it while the rushers have to turn.",
-      "key_takeaway": "If they rush up flat, the space is behind them.",
+      "title_en": "Doubles: Down the Middle",
+      "hook_en": "Two players, one ball. Who takes it?",
+      "learning_objective_en": "In doubles, hit down the middle between the two opponents: it takes away their angles and makes them decide who takes it",
+      "problem": "The player goes for the wide alley; the ball pulls the opponent wide and opens a sharp angle back.",
+      "solution": "He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.",
+      "key_takeaway": "In doubles, the middle takes away the angle and asks them a question.",
       "visual_format": "error / rewind / solution",
       "target_duration_sec": 34,
-      "cta_en": "Pass or kick: what's your call against a rush?",
+      "cta_en": "In doubles, who takes the middle ball?",
       "sources": [
         {
-          "title": "Ratel Rugby — Kicking in rugby, day 5: the grubber kick (post)",
-          "url": "https://www.facebook.com/ratelrugby/posts/-kicking-in-rugby-day-5-the-grubber-kickthe-grubber-kick-attacks-the-space-defen/1798517674911766/",
+          "title": "The Tennis Garage — Basic doubles strategies: take control of the net",
+          "url": "https://thetennisgarage.com/blogs/news/basic-doubles-strategies-take-control-of-the-net",
           "accessed_on": "2026-12-15",
-          "note": "Grubber attacks the space behind a flat or rushing line."
-        },
-        {
-          "title": "Rugby Coach Weekly — Video: the grubber kick",
-          "url": "https://www.rugbycoachweekly.net/rugby-drills-and-skills/kicking-catching/video-grubber-kick/",
-          "accessed_on": "2026-12-15",
-          "note": "Grubber kick technique."
+          "note": "Drill it straight down the middle between the two opposing players."
         }
       ],
-      "score": 4.1,
-      "performance_hypothesis": "Kicking as attack: does a non-obvious 'why kick?' hook work for rugby newcomers?",
-      "risk_notes": "The chaser is behind the kicker when the ball is kicked (onside). No try shown; freeze as the chaser gathers.",
+      "score": 4.15,
+      "performance_hypothesis": "First doubles episode: does club-doubles content (and padel-adjacent audiences) widen reach?",
+      "risk_notes": "No point outcome shown; freeze on the hesitation.",
       "production_notes": "One master animation; see episodes/EP042/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -307,7 +301,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), number-free strategy bars (EP041), kicking as attack (EP042).",
+  "weekly_experiment": "One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

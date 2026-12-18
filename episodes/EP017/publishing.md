@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Volleyball: defend the hole the block leaves
-2. Great block... so why does the ball still land?
+1. Tennis: stop running back to the centre
+2. Back to the middle, and still passed. Why?
 
 **Description**
-The block takes the line. If the back-row defender also stands in the line, the angle is empty. Read your block: if it takes the line, defend the angle. Don't defend where your block already is.
+After a cross-court shot, the centre mark is not always the right place to recover. Draw your opponent's two extreme shots and stand in the middle of that angle: a step short of the centre on the side you hit to.
 
-Block takes line → dig angle
-Block takes angle → dig line
+Draw his two shots
+Split the angle
 
 Simulated example for teaching purposes.
 
-**CTA:** Where would you stand here? Follow SPORT IQ for one sports idea at a time.
+**CTA:** After a cross-court shot, where do you recover? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** GREAT BLOCK... / *wrong spot*
+**Cover text (2 lines):** BACK TO THE MIDDLE? / *not quite*
 
-**Hashtags (5):** #volleyball #volleyballtips #volleyballcoach #volleyballdefense #sportsiq
+**Hashtags (5):** #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 
 ## Fuentes y atribución
 

@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Semana de fin de año. Fútbol: cambio de frente (carga para aislar), defensa del uno contra uno y presión tras pérdida. SPORT IQ: el Overtake Mode de la F1 2026, la defensa de vóley que lee el bloqueo y el corte por la puerta de atrás en baloncesto.
+Semana de fin de año. Fútbol: cambio de frente (carga para aislar), defensa del uno contra uno y presión tras pérdida. SPORT IQ (prioridad de Juan: fútbol americano, básquet y tenis): la hot route contra el blitz, dónde recuperarse en tenis (la bisectriz) y el corte por la puerta de atrás en baloncesto.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -11,8 +11,8 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2026-12-28 | EP013 | football | football | Switch of Play: Overload to Isolate | Cambio de frente: cargar para aislar | error / rewind / solution | 36 s |
 | 2026-12-30 | EP014 | football | football | Defending 1v1: Don't Dive In | Defender el uno contra uno: no te lances | error / rewind / solution | 36 s |
 | 2027-01-01 | EP015 | football | football | Counter-Press: The Seconds After Losing It | Presión tras pérdida | error / rewind / solution | 35 s |
-| 2026-12-29 | EP016 | multisport-en | formula_1 | F1 2026: Why the Attack Starts a Lap Earlier | — | comparison A/B | 36 s |
-| 2026-12-31 | EP017 | multisport-en | volleyball | Volleyball: Defend the Hole the Block Leaves | — | error / rewind / solution | 35 s |
+| 2026-12-29 | EP016 | multisport-en | american_football | The Blitz: Throw Where He Came From | — | error / rewind / solution | 34 s |
+| 2026-12-31 | EP017 | multisport-en | tennis | Tennis: Stop Running Back to the Centre | — | error / rewind / solution | 34 s |
 | 2027-01-02 | EP018 | multisport-en | basketball | Beat the Denial: the Backdoor Cut | — | error / rewind / solution | 35 s |
 
 ## EP013 · Switch of Play: Overload to Isolate / Cambio de frente: cargar para aislar
@@ -54,29 +54,29 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.3
 - Fuentes: [The Bench View Soccer — Gegenpressing explained](https://thebenchviewsoccer.com/guides/gegenpressing); [Renderfoot — Gegenpressing explained](https://www.renderfoot.com/blog/gegenpressing-explained)
 
-## EP016 · F1 2026: Why the Attack Starts a Lap Earlier
+## EP016 · The Blitz: Throw Where He Came From
 
-- Hook EN: No DRS anymore. So how does the car behind attack?
-- Objetivo: Understand the 2026 Overtake Mode: within one second at the detection point earns extra electrical energy for the next lap
-- Problema → solución: The chasing car arrives at the detection point more than one second behind, so it gets no extra energy for the next lap and cannot attack. → Push through the corners before the detection point to be within one second there; the next lap the car can use extra electrical energy to attack.
-- Regla: The overtake is earned a lap earlier, at one point on the track.
-- CTA: Where would you attack: the straight or the braking zone?
-- Hipótesis: Rule-change explainer: does a 'what replaced DRS' hook attract new F1 fans?
-- Riesgos: Use only what F1's official 2026 beginner's guide states (within 1 s at a designated point, extra power for the whole next lap, +0.5 MJ). Gaps on screen are ILLUSTRATIVE. No real teams, drivers or circuit.
+- Hook EN: He blitzed. The quarterback held the ball. You know the rest.
+- Objetivo: Against a blitz, throw the hot route right away into the space the blitzer just left
+- Problema → solución: A linebacker blitzes; the quarterback keeps looking deep and holds the ball, and the extra rusher is unblocked. → The quarterback sees the blitz and throws at once to the quick route in the space the blitzer vacated.
+- Regla: When he comes, throw where he came from.
+- CTA: Quarterbacks: hold it or throw hot?
+- Hipótesis: Blitz/hot route is a high-interest NFL concept: does an AF topic outperform previous non-football sports, as Juan expects?
+- Riesgos: No sack or hit shown: freeze before contact. Generic teams, no logos.
+- Puntuación editorial: 4.3
+- Fuentes: [Tampa Bay Buccaneers — RED Chalk Talk: Audible/Hot Route](https://www.buccaneers.com/news/red-chalk-talk-audible-hot-route-16047899); [Hot throw vs sight adjustment explained (QB coaching video)](https://www.facebook.com/Wood7Walker/videos/whats-the-difference-between-a-hit-and-a-sight-adjustment-qs/1152033610761276/)
+
+## EP017 · Tennis: Stop Running Back to the Centre
+
+- Hook EN: You ran back to the middle like your coach said. And still got passed.
+- Objetivo: After you hit, recover to the middle of your opponent's possible angles, not automatically to the centre mark
+- Problema → solución: After a cross-court shot the player runs back to the centre mark; the opponent's down-the-line shot is now further away than it needs to be. → He recovers to the bisector of the opponent's angles, a step short of the centre on the side he hit to, and both shots are within reach.
+- Regla: Recover to the middle of his angles, not the middle of the court.
+- CTA: After a cross-court shot, where do you recover?
+- Hipótesis: 'Your coach told you X' contrarian hook: does it drive comments from club players?
+- Riesgos: Geometry is illustrative; no point outcome or statistics shown.
 - Puntuación editorial: 4.2
-- Fuentes: [Formula 1 — The beginner's guide to the 2026 regulations](https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-2026-regulations.6j0tS0hrHG2T01tpmK6XYz); [Keith Prowse — What is DRS? (and what replaced it in 2026)](https://www.keithprowsetravel.com/blog/what-is-drs/)
-
-## EP017 · Volleyball: Defend the Hole the Block Leaves
-
-- Hook EN: Great block. So why does the ball still land?
-- Objetivo: Back-row defenders position into the area the block does not cover
-- Problema → solución: The block takes the line, but the back-row defender also stands in the line, behind the block, so the angle is empty. → Read the block: if it takes the line, move into the angle (and vice versa). Defend the hole the block leaves.
-- Regla: Don't defend where your block already is: defend the hole it leaves.
-- CTA: Where would you stand here?
-- Hipótesis: First volleyball episode: does an over-the-shoulder camera from behind our end line read well on mobile?
-- Riesgos: Simplified: one hitter, two blockers, three back-row defenders. Real systems vary (rotational, perimeter). Never show the point outcome.
-- Puntuación editorial: 4.1
-- Fuentes: [USA Volleyball — So you want to be a great defender? Learn to read the hitter](https://usavolleyball.org/resource/so-you-want-to-be-a-great-defender-learn-to-read-the-hitter/)
+- Fuentes: [YouTube — Singles positioning: how to bisect angles on the tennis court](https://www.youtube.com/watch?v=8vdXddmZxUE); [Instagram reel — Stop running to center! Recovery angle bisector](https://www.instagram.com/reel/Dg1E6cTihRI/)
 
 ## EP018 · Beat the Denial: the Backdoor Cut
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), rule-change explainer (EP016), defensive read in volleyball (EP017), offensive answer to denial (EP018).
+One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), blitz/hot-route NFL concept (EP016), contrarian 'not the centre' hook in tennis (EP017), offensive answer to denial (EP018).
 
 ## Bloqueos
 

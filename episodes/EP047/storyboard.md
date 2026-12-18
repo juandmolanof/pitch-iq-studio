@@ -1,14 +1,19 @@
-# EP047 — F1: Why Defenders Cover the Inside · storyboard.md
+# EP047 — Four Verticals: Four Runners, Three Deep · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
 
 ```json
 {
- "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
- "x": "0 = left edge of the map, 100 = right edge",
- "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+ "units": "normalized 0-100 over a 50-yard window of the field",
+ "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+ "size_m": {
+  "x": 45.72,
+  "y": 48.77
+ },
+ "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
 }
 ```
 
@@ -16,160 +21,189 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| CA | TA | Car A: defending (blue) | 40 | 36 |
-| CB | TB | Car B: attacking (orange) | 30 | 36 |
+| O1 | O | Quarterback (shotgun) | 20 | 50 |
+| O2 | O | Running back | 20 | 57 |
+| O3 | O | Left tackle | 29 | 42 |
+| O4 | O | Left guard | 29 | 46 |
+| O5 | O | Center | 29 | 50 |
+| O6 | O | Right guard | 29 | 54 |
+| O7 | O | Right tackle | 29 | 58 |
+| O8 | O | Wide receiver left | 30 | 10 |
+| O11 | O | Slot left | 29.5 | 28 |
+| O10 | O | Slot right | 29.5 | 72 |
+| O9 | O | Wide receiver right | 30 | 90 |
+| D1 | D | Defensive end | 31.5 | 40 |
+| D2 | D | Defensive tackle | 31.5 | 47 |
+| D3 | D | Defensive tackle | 31.5 | 53 |
+| D4 | D | Defensive end | 31.5 | 60 |
+| D5 | D | Linebacker (hook) | 38 | 50 |
+| D10 | D | Curl/flat left | 36 | 24 |
+| D11 | D | Curl/flat right | 36 | 76 |
+| D7 | D | Cornerback (deep third left) | 37 | 10 |
+| D8 | D | Cornerback (deep third right) | 37 | 90 |
+| D9 | D | Safety (deep middle third) | 55 | 50 |
 
-Teams: TA = Car A team (generic) (#2F6BFF); TB = Car B team (generic) (#FF7A1A)
-Initial state: {"positions": "players[].initial_position"}
+Teams: O = Offense (#2F6BFF); D = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: off the line · 00.00–03.50 s
+## S1 · Hook: do the math · 00.00–03.50 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, static.
+**Camera:** all22_high, target (45,50), FOV 60°, slow push-in 5%.
 
-**Initial state (key actors):** CA (40,36); CB (30,36)
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 00.20 | highlight | CA | — | — | 3.3 |  |
+| 00.20 | highlight | D9 | — | — | 3.3 |  |
 
 **Overlays:**
-- label_chip_question (CA, 00.60–03.50) → EN: **ON PURPOSE?**
-- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · F1 DEFENDING**
+- count_chip_white (screen, 00.60–03.50) → EN: **3 v 4**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **DO THE MATH**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · FOUR VERTS**
 
-**VO EN:** He leaves the racing line on purpose. Why?  
+**VO EN:** Three defenders deep. Four receivers running at them.  
 
-**Transition:** cut.  **Audio/SFX:** 0.0 s minimal electronic pulse; 3.2 s short riser 0.3 s
+**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
 
-## S2 · Setup: right-hand corner · 03.50–07.00 s
+## S2 · Setup: Cover 3 · 03.50–07.00 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, static.
+**Camera:** all22_high, target (45,50), FOV 60°, static.
 
-**Initial state (key actors):** CA (40,36); CB (30,36)
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | CB | — | — | 3.0 |  |
+| 03.80 | highlight | D9 | — | — | 3.0 |  |
 
 **Overlays:**
-- corner_inside_marker ((84,48), 03.90–07.00) → EN: **INSIDE**
+- deep_thirds_orange (x 55-80, 03.50–07.00) → EN: **THIRD · THIRD · THIRD**
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · F1 DEFENDING**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · FOUR VERTS**
 
-**VO EN:** A right-hand corner. The car behind is close.  
+**VO EN:** Cover 3: three defenders, each guarding a deep third.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · Racing line · 07.00–14.00 s
+## S3 · A · Two deep · 07.00–13.50 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, static.
+**Camera:** all22_high, target (45,50), FOV 60°, static.
 
-**Initial state (key actors):** CA (40,36); CB (30,36)
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.20 | racing_line | CA | — | (40,36) → (72,36) | 1.6 |  |
-| 07.20 | slipstream | CB | — | (30,36) → (66,36) | 1.0 |  |
-| 08.20 | dive_inside | CB | — | (66,36) → (76,46) | 0.8 |  |
-| 08.80 | turn_in | CA | — | (72,36) → (84,46) | 0.6 |  |
-| 09.00 | apex_inside | CB | — | (76,46) → (86,56) | 0.6 |  |
-| 09.70 | freeze_frame | None | — | — | 4.3 | CB ahead at the apex. |
+| 07.20 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 07.30 | go_route | O8 | — | (30,10) → (60,10) | 1.8 |  |
+| 07.30 | go_route | O9 | — | (30,90) → (60,90) | 1.8 |  |
+| 07.30 | bail_deep_third | D7 | — | (37,10) → (62,12) | 1.8 |  |
+| 07.30 | bail_deep_third | D8 | — | (37,90) → (62,88) | 1.8 |  |
+| 07.30 | out_route | O11 | — | (29.5,28) → (40,18) | 1.0 |  |
+| 07.30 | out_route | O10 | — | (29.5,72) → (40,82) | 1.0 |  |
+| 07.30 | flat | D10 | — | (36,24) → (40,20) | 1.0 |  |
+| 07.30 | flat | D11 | — | (36,76) → (40,80) | 1.0 |  |
+| 07.30 | deep_middle | D9 | — | (55,50) → (58,50) | 1.2 |  |
+| 07.50 | drop | O1 | — | (20,50) → (16,50) | 0.6 |  |
+| 09.20 | freeze_frame | None | — | — | 4.3 | Every route covered. |
 
 **Overlays:**
-- racing_line_red (CB path, 08.20–14.00)
-- red_x_icon_and_ring (CA, 09.70–14.00) → EN: **PASSED**
-- section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · RACING LINE**
-- brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · F1 DEFENDING**
+- red_x_icon_and_ring (screen, 09.20–13.50) → EN: **ALL COVERED**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · TWO DEEP**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · FOUR VERTS**
 
-**VO EN:** He stays on the racing line. The car behind dives up the inside under braking.  
+**VO EN:** Only two receivers go deep. Three defenders cover them easily.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 8.2 s engine downshift; 9.7 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 7.2 s snap; 9.2 s freeze click + short negative tone
 
-## S4 · Reset: same start · 14.00–16.00 s
+## S4 · Reset: same start · 13.50–15.50 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, ease back to the setup framing.
+**Camera:** all22_high, target (45,50), FOV 60°, ease back to the setup framing.
 
-**Initial state (key actors):** CA (84,46); CB (86,56)
+**Initial state (key actors):** ball holder O1; O10 (40,82); D9 (58,50); O1 (16,50); ball {'x': 16, 'y': 50, 'z_m': 1.0}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 14.00 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
 
 **Overlays:**
-- rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
-- section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
-- brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · F1 DEFENDING**
+- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · FOUR VERTS**
 
 **VO EN:** Same start.  
 
-**Transition:** cut.  **Audio/SFX:** 14.0 s rewind whoosh (original/licensed)
+**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
 
-## S5 · B · One move inside · 16.00–23.50 s
+## S5 · B · Four deep · 15.50–23.00 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, static.
+**Camera:** all22_high, target (45,50), FOV 60°, static.
 
-**Initial state (key actors):** CA (40,36); CB (30,36)
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 16.20 | one_move_to_inside | CA | — | (40,36) → (60,45) | 1.0 |  |
-| 16.20 | slipstream | CB | — | (30,36) → (66,36) | 1.0 |  |
-| 17.20 | brake_on_inside | CA | — | (60,45) → (80,46) | 0.8 |  |
-| 17.20 | go_outside | CB | — | (66,36) → (80,34) | 0.8 |  |
-| 18.00 | apex | CA | — | (80,46) → (86,54) | 0.6 |  |
-| 18.00 | long_way_round | CB | — | (80,34) → (92,50) | 0.6 |  |
-| 18.70 | freeze_frame | None | — | — | 4.8 | CA still ahead. |
-
-**Overlays:**
-- move_chip_white (CA, 16.20–17.20) → EN: **ONE MOVE**
-- racing_line_orange (CB path, 17.20–23.50) → EN: **LONG WAY**
-- label_chip_green_check (CA, 18.70–23.50) → EN: **STILL AHEAD**
-- section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · COVER**
-- brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · F1 DEFENDING**
-
-**VO EN:** Now he makes one move to the inside before braking. The attacker has to go round the outside, and stays behind.  
-
-**Transition:** flash_to_freeze.  **Audio/SFX:** 17.2 s engine downshift; 18.7 s freeze click
-
-## S6 · Why: the long way round · 23.50–29.50 s
-
-**Camera:** schematic_topdown, target (60,50), FOV 0°, slow 6-degree orbit.
-
-**Initial state (key actors):** CA (86,54); CB (92,50). Freeze of master time 18.6 s.
+**Initial state (key actors):** ball holder O5; O10 (29.5,72); D9 (55,50); O1 (20,50); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 23.70 | highlight | CA | — | — | 5.5 |  |
+| 15.70 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 15.80 | go_route | O8 | — | (30,10) → (60,10) | 1.8 |  |
+| 15.80 | go_route | O9 | — | (30,90) → (60,90) | 1.8 |  |
+| 15.80 | bail_deep_third | D7 | — | (37,10) → (62,12) | 1.8 |  |
+| 15.80 | bail_deep_third | D8 | — | (37,90) → (62,88) | 1.8 |  |
+| 15.80 | seam | O11 | — | (29.5,28) → (62,30) | 1.9 |  |
+| 15.80 | seam | O10 | — | (29.5,72) → (62,70) | 1.9 |  |
+| 15.80 | lean_to_seam | D9 | — | (55,50) → (60,40) | 1.5 |  |
+| 15.80 | curl_drop | D10 | — | (36,24) → (42,26) | 1.0 |  |
+| 15.80 | curl_drop | D11 | — | (36,76) → (42,74) | 1.0 |  |
+| 16.00 | drop | O1 | — | (20,50) → (16,50) | 0.6 |  |
+| 17.40 | throw | O1 | O10 | (16,50) → (62,70) | 1.0 |  |
+| 18.20 | freeze_frame | None | — | — | 4.8 | Ball arriving in the right seam. |
 
 **Overlays:**
-- racing_line_orange (CB path, 23.70–29.50) → EN: **LONGER**
-- source_chip_small (screen, 25.10–29.50) → EN: **F1 Driving Standards**
-- section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
-- brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · F1 DEFENDING**
+- deep_thirds_orange (x 55-80, 16.50–23.00)
+- pass_arc_white (O1->O10, 17.40–18.40)
+- label_chip_green_check (O10, 18.20–23.00) → EN: **OPEN SEAM**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · FOUR DEEP**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · FOUR VERTS**
 
-**VO EN:** The outside is longer. He gives up some exit speed, but keeps the place. And only one move.  
+**VO EN:** Now all four go deep. The middle safety can only take one seam, so the ball goes to the other.  
 
-**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + music ducks -12 dB
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.7 s snap; 17.4 s throw; 18.2 s freeze click
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S6 · Why: three can't cover four · 23.00–29.00 s
 
-**Camera:** schematic_topdown, target (60,50), FOV 0°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** all22_high, target (45,50), FOV 60°, slow 6-degree orbit.
 
-**Initial state (key actors):** CA (86,54); CB (92,50). Freeze of master time 23.5 s.
+**Initial state (key actors):** ball holder O1; O10 (55.16,70.42); D9 (60,40); O1 (16,50); ball {'x': 16, 'y': 50, 'z_m': 1.0}. Freeze of master time 17.3 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | D9 | — | — | 5.5 |  |
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **DEFENDING**
-- rule_line_1 (screen, 30.00–34.50) → EN: **One move, before braking**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Make him go the long way**
-- cta_chip (screen, 32.30–34.50) → EN: **Cover the inside or keep the racing line?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · F1 DEFENDING**
+- split_arrows_orange (D9, 23.20–29.00) → EN: **ONE SEAM ONLY**
+- section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · FOUR VERTS**
 
-**VO EN:** Cover the inside with one move. Inside or racing line?  
+**VO EN:** Three can't cover four. Watch the middle safety, and throw away from him.  
 
-**Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.00–34.00 s
+
+**Camera:** all22_high, target (45,50), FOV 60°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder O10; O10 (62,70); D9 (60,40); O1 (16,50); ball {'x': 62, 'y': 70, 'z_m': 1.0}. Freeze of master time 23.0 s.
+
+**Overlays:**
+- title_card (screen, 29.10–34.00) → EN: **FOUR VERTICALS**
+- rule_line_1 (screen, 29.50–34.00) → EN: **Send four deep**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Throw away from the safety**
+- cta_chip (screen, 31.80–34.00) → EN: **Which seam would you throw?**
+- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · FOUR VERTS**
+
+**VO EN:** Four deep against three. Which seam would you throw?  
+
+**Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 
 ## Risks per scene
 

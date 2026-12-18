@@ -1,44 +1,44 @@
-# EP042 · Rugby: Kick Behind a Rushing Line · social_copy.md
+# EP042 · Doubles: Down the Middle · social_copy.md
 
 Publicación propuesta (calendario 2027-W04): **sábado 30 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** THEY RUSH? / *kick behind*
+**Texto de portada:** WHO TAKES IT? / *down the middle*
 
 ### Instagram Reels
 ```
-The defence rushes up flat. Why kick instead of pass? 🏉
+Two players, one ball. Who takes it? 🎾
 
-🔴 Pass along the line → tackled behind the gain line
-🟢 Grubber through the line → onside chaser runs onto it, rushers have to turn
+🔴 Wide into the alley → he gets pulled out and finds an angle
+🟢 Down the middle → no angle, and a 'yours or mine?'
 
-If they rush up flat, the space is behind them.
+In doubles, the middle asks them a question.
 
-Pass or kick: what's your call against a rush? 👇
+In doubles, who takes the middle ball? 👇
 
-#rugby #rugbyunion #rugbytactics #sportsiq #rugbycoaching
+#tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-They rush up? 🏉 Kick behind them. #rugby #rugbyunion #rugbytactics #sportsiq #rugbycoaching
+Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
-**Título:** `Rugby: kick behind a rushing line 🏉 #Shorts`
+**Título:** `Doubles: down the middle 🎾 #Shorts`
 
 **Descripción:**
 ```
-Against a flat, fast rush defence, passing along the line gets your receiver smashed behind the gain line. Roll a grubber through instead: the space is behind them, and they have to turn.
+In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.
 
-Pass or kick: what's your call against a rush?
+In doubles, who takes the middle ball?
 
 Simulated example for teaching purposes.
-#rugby #rugbyunion #rugbytactics
+#tennis #doubles #tennistips
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Pass or kick against a rush? 👇
+In doubles, who takes the middle ball? 👇
 ```

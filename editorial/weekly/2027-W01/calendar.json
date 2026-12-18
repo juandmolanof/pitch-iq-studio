@@ -165,36 +165,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "rugby_union",
-      "category": "attack / decision making",
+      "sport": "basketball",
+      "category": "defense / transition",
       "difficulty": "beginner",
       "proposed_publish_date": "2027-01-05",
-      "title_en": "Rugby 2-on-1: Draw Before You Pass",
-      "hook_en": "Two attackers, one defender. Why do they still get tackled?",
-      "learning_objective_en": "Turn a 2-on-1 into a line break by fixing the defender before passing",
-      "problem": "The ball carrier passes early in a 2-on-1; the defender simply drifts onto the receiver and makes the tackle.",
-      "solution": "Run straight at the defender's inside shoulder to fix him, then pass late to the support runner, who is in space.",
-      "key_takeaway": "In a 2-on-1, fix the defender first, then pass.",
+      "title_en": "Transition Defense: Stop the Ball First",
+      "hook_en": "Everyone found their man. Nobody stopped the ball.",
+      "learning_objective_en": "In transition defense, the first player back protects the rim and stops the ball; matching up comes after",
+      "problem": "After a miss, every defender runs to find his own man; nobody stops the ball handler and he goes straight to the rim.",
+      "solution": "The first defender back sprints to the paint and steps up to stop the ball; the others match up behind him.",
+      "key_takeaway": "In transition: rim first, ball second, your man third.",
       "visual_format": "error / rewind / solution",
       "target_duration_sec": 34,
-      "cta_en": "When would you pass: early or late?",
+      "cta_en": "Getting back on defense: find your man or stop the ball?",
       "sources": [
         {
-          "title": "Rugby Toolbox — 2 v 1",
-          "url": "https://www.rugbytoolbox.co.nz/training/technique/2-v-1",
+          "title": "BCoach — Basketball defense drills (transition defense: stop the ball)",
+          "url": "https://basket.bcoach.app/en/basketball-defense-drills/",
           "accessed_on": "2026-12-15",
-          "note": "Carrier runs at speed to commit the defender, then passes."
+          "note": "Defenders prioritise the rim and stopping the ball."
         },
         {
-          "title": "Sportplan — 2 v 1 Drawing the Defender",
-          "url": "https://www.sportplan.net/drills/Rugby/Decision-making/2-v-1-Drawing-The-Defender-rcd28.jsp",
+          "title": "r/BasketballTips — Transition defense",
+          "url": "https://www.reddit.com/r/BasketballTips/comments/1murrgq/transition_defense/",
           "accessed_on": "2026-12-15",
-          "note": "Wait until the defender is close before passing."
+          "note": "Community discussion on stopping the ball in transition (community source)."
         }
       ],
       "score": 4.2,
-      "performance_hypothesis": "First rugby episode: does a universal 2-on-1 idea travel to a non-rugby audience (watch time vs other multisport)?",
-      "risk_notes": "Passes are backward (rugby law); the receiver is always behind the passer. No try and no tackle impact shown; freeze before contact.",
+      "performance_hypothesis": "Basketball defensive priorities as a simple 'order' (1-2-3): does a numbered rule get saved?",
+      "risk_notes": "Freeze before the layup; no score shown. Generic teams.",
       "production_notes": "One master animation; see episodes/EP022/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -295,7 +295,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), first rugby episode (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).",
+  "weekly_experiment": "One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

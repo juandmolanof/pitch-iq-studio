@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Why F1 drivers turn in late
-2. Slower into the corner, faster down the straight
+1. Outside zone: why he cuts back
+2. The whole defense runs one way. Why run with them?
 
 **Description**
-Turn in early and you carry speed in, but run wide on exit and wait for full power. Turn in later, clip a late apex, and the exit is straighter: full power earlier, faster all the way down the straight.
+Outside zone stretches the defense sideways. If the running back keeps going wide, he runs into the pursuit. Press the edge, and when everyone flows, plant and cut back into the space they left.
 
-Brake straight, turn in later
-Straighter exit, full power sooner
+Press the edge first
+They all flow? Cut back
 
 Simulated example for teaching purposes.
 
-**CTA:** Early apex or late apex: which corner on your track? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Running backs: bounce it or cut it back? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** SLOWER IN / *faster out*
+**Cover text (2 lines):** THEY ALL FLOW / *cut back*
 
-**Hashtags (5):** #f1 #formula1 #racingline #motorsport #sportsiq
+**Hashtags (5):** #americanfootball #nfl #footballiq #runningback #sportsiq
 
 ## Fuentes y atribución
 

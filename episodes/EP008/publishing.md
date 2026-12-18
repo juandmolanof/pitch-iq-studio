@@ -12,7 +12,7 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 Same pass, same pressure. One midfielder receives facing his own goal and can only go backwards. The other opens his body before the ball arrives, takes it on the back foot and the forward pass is already in front of him.
 
 Open your body before the ball
-Receive on the back foot
+Back foot if the space is ahead
 
 Simulated example for teaching purposes.
 
@@ -32,7 +32,7 @@ Simulated example for teaching purposes.
 Mismo pase, misma presión. Un volante recibe mirando su arco y solo puede jugar hacia atrás. El otro se perfila antes de que llegue el balón, controla con el pie lejano y el pase hacia adelante ya está frente a él.
 
 Ábrete antes del balón
-Recibe con el pie lejano
+Pie lejano si el espacio está adelante
 
 Ejemplo simulado con fines didácticos.
 

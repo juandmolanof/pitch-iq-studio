@@ -769,6 +769,14 @@
           "text_es": "MISMO INICIO"
         },
         {
+          "start_sec": 15.0,
+          "end_sec": 16.5,
+          "type": "prediction_card_lower_third",
+          "text_en": "WHEN WOULD YOU PRESS?",
+          "target": "screen",
+          "text_es": "¿CUÁNDO PRESIONARÍAS?"
+        },
+        {
           "start_sec": 14.5,
           "end_sec": 16.5,
           "type": "section_chip_top_left_2",
@@ -952,6 +960,21 @@
           "notes": "A10 steps onto B6."
         },
         {
+          "time_sec": 17.6,
+          "type": "jump_to_cb_lane",
+          "actor_id": "A11",
+          "from": {
+            "x": 72,
+            "y": 20
+          },
+          "to": {
+            "x": 80,
+            "y": 30
+          },
+          "duration_sec": 1.6,
+          "notes": "A11 steps up toward B4 so the keeper's pass back to B4 is covered too (pressing chain)."
+        },
+        {
           "time_sec": 19.3,
           "type": "freeze_frame",
           "actor_id": null,
@@ -1115,8 +1138,8 @@
             "y": 70.38
           },
           "A11": {
-            "x": 72,
-            "y": 20
+            "x": 77.5,
+            "y": 26.87
           },
           "B1": {
             "x": 96,
@@ -1202,40 +1225,40 @@
           "text_es": "PITCH IQ · SEÑAL DE PRESIÓN"
         }
       ],
-      "voiceover_en": "The ball's travel time is your sprint time. The curve takes away the easy pass back.",
+      "voiceover_en": "The ball's travel time is your sprint time. The curve blocks the easy pass out.",
       "caption_cues_en": [
         {
           "start_sec": 25.15,
-          "end_sec": 26.75,
+          "end_sec": 26.83,
           "text": "The ball's travel time"
         },
         {
-          "start_sec": 26.75,
-          "end_sec": 28.23,
+          "start_sec": 26.83,
+          "end_sec": 28.39,
           "text": "is your sprint time."
         },
         {
-          "start_sec": 28.23,
+          "start_sec": 28.39,
           "end_sec": 30.85,
-          "text": "The curve takes away the easy pass back."
+          "text": "The curve blocks the easy pass out."
         }
       ],
-      "voiceover_es": "El tiempo que viaja el balón es tu tiempo para correr. La curva le quita el pase fácil.",
+      "voiceover_es": "El tiempo que viaja el balón es tu tiempo para correr. La curva le tapa la salida fácil.",
       "caption_cues_es": [
         {
           "start_sec": 25.15,
-          "end_sec": 27.03,
+          "end_sec": 27.01,
           "text": "El tiempo que viaja el balón"
         },
         {
-          "start_sec": 27.03,
-          "end_sec": 28.75,
+          "start_sec": 27.01,
+          "end_sec": 28.71,
           "text": "es tu tiempo para correr."
         },
         {
-          "start_sec": 28.75,
+          "start_sec": 28.71,
           "end_sec": 30.85,
-          "text": "La curva le quita el pase fácil."
+          "text": "La curva le tapa la salida fácil."
         }
       ],
       "transition": "dark_dissolve_0.4s",
@@ -1276,8 +1299,8 @@
             "y": 66
           },
           "A11": {
-            "x": 72,
-            "y": 20
+            "x": 80,
+            "y": 30
           },
           "B1": {
             "x": 96,
@@ -1427,7 +1450,7 @@
         }
       ],
       "word_count": {
-        "en": 85,
+        "en": 84,
         "es": 87
       }
     },
@@ -1467,8 +1490,9 @@
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
     "S3: A9 presses B4 with no trigger and B4 passes square to B5",
-    "S5: A9 starts his sprint exactly when B4 plays back to B1 (master 18.0 s)",
-    "A9's run curves to block the B1->B4 lane",
+    "S5: A9 starts his sprint exactly when B4 plays back to B1 (master 17.5 s)",
+    "A9's run curves to block the B1->B5 lane; A11 steps toward B4 (pressing chain)",
+    "S4 shows the prediction card WHEN WOULD YOU PRESS? on the reset frame",
     "No recovery or goal shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",

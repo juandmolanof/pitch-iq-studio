@@ -188,7 +188,7 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 30.6, "y": 40, "z_m"
 **Overlays:**
 - title_card (screen, 30.60–35.50) → EN: **RECEIVE ON THE HALF-TURN** · ES: **RECIBE PERFILADO**
 - rule_line_1 (screen, 31.00–35.50) → EN: **Open your body before the ball** · ES: **Ábrete antes del balón**
-- rule_line_2 (screen, 31.80–35.50) → EN: **Receive on the back foot** · ES: **Recibe con el pie lejano**
+- rule_line_2 (screen, 31.80–35.50) → EN: **Back foot if the space is ahead** · ES: **Pie lejano si el espacio está adelante**
 - cta_chip (screen, 33.30–35.50) → EN: **Which foot do you receive with?** · ES: **¿Con qué pie recibes tú?**
 - section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
 - brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · HALF-TURN** · ES: **PITCH IQ · PERFILADO**

@@ -26,7 +26,7 @@ Mismo pase. ¿Por qué solo uno juega hacia adelante? Tu central juega al medio.
 | S4 Reset: same start | 14.50–16.50 | Mismo inicio. | **MISMO INICIO** (screen) | 14.65–16.35 Mismo inicio. |
 | S5 B · Side-on: forward pass in view | 16.50–24.50 | Ahora abre el cuerpo antes de que llegue el balón. Controla con el pie lejano y ya tiene el pase adelante. | **ADELANTE** (A10) | 16.65–18.59 Ahora abre el cuerpo antes<br>18.59–20.35 de que llegue el balón.<br>20.35–22.29 Controla con el pie lejano<br>22.29–24.35 y ya tiene el pase adelante. |
 | S6 Why: side-on sees both | 24.50–30.50 | Perfilado ve las dos cosas: la presión y el pase adelante. | **VE LA PRESIÓN** (D8)<br>**VE EL PASE** (A10) | 24.65–27.38 Perfilado ve las dos cosas:<br>27.38–30.35 la presión y el pase adelante. |
-| S7 Rule card + CTA | 30.50–35.50 | Ábrete antes de que llegue. ¿Con qué pie recibes tú? | **RECIBE PERFILADO** (screen)<br>**Ábrete antes del balón** (screen)<br>**Recibe con el pie lejano** (screen)<br>**¿Con qué pie recibes tú?** (screen) | 30.65–33.11 Ábrete antes de que llegue.<br>33.11–35.35 ¿Con qué pie recibes tú? |
+| S7 Rule card + CTA | 30.50–35.50 | Ábrete antes de que llegue. ¿Con qué pie recibes tú? | **RECIBE PERFILADO** (screen)<br>**Ábrete antes del balón** (screen)<br>**Pie lejano si el espacio está adelante** (screen)<br>**¿Con qué pie recibes tú?** (screen) | 30.65–33.11 Ábrete antes de que llegue.<br>33.11–35.35 ¿Con qué pie recibes tú? |
 
 Brand chip (whole piece): **PITCH IQ · PERFILADO**  
 Section chips: ¿MISMO PASE? → EL PUNTO DE PARTIDA → A · CERRADO → MISMO INICIO → B · PERFILADO → POR QUÉ → PRINCIPIO CLAVE

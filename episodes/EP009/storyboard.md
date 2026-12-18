@@ -118,6 +118,7 @@ Initial state: {"ball_holder": "B4", "ball_position": {"x": 85.4, "y": 38, "z_m"
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START** · ES: **MISMO INICIO**
+- prediction_card_lower_third (screen, 15.00–16.50) → EN: **WHEN WOULD YOU PRESS?** · ES: **¿CUÁNDO PRESIONARÍAS?**
 - section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.50–16.50) → EN: **PITCH IQ · PRESSING TRIGGER** · ES: **PITCH IQ · SEÑAL DE PRESIÓN**
 
@@ -139,6 +140,7 @@ Initial state: {"ball_holder": "B4", "ball_position": {"x": 85.4, "y": 38, "z_m"
 | 17.50 | pass_ground | B4 | B1 | (86,38) → (96,50) | 1.2 | Back pass to the goalkeeper: THE TRIGGER. |
 | 17.60 | jump_to_fullback_lane | A7 | — | (72,80) → (80,66) | 1.6 | A7 pushes up toward B5 and B3. |
 | 17.60 | mark_pivot | A10 | — | (70,54) → (75,51) | 1.0 | A10 steps onto B6. |
+| 17.60 | jump_to_cb_lane | A11 | — | (72,20) → (80,30) | 1.6 | A11 steps up toward B4 so the keeper's pass back to B4 is covered too (pressing chain). |
 | 19.30 | freeze_frame | None | — | — | 5.7 | Freeze as the keeper takes his first touch with A9 arriving. No outcome. |
 
 **Overlays:**
@@ -172,8 +174,8 @@ Initial state: {"ball_holder": "B4", "ball_position": {"x": 85.4, "y": 38, "z_m"
 - section_chip_top_left_2 (screen, 25.00–31.00) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 25.00–31.00) → EN: **PITCH IQ · PRESSING TRIGGER** · ES: **PITCH IQ · SEÑAL DE PRESIÓN**
 
-**VO EN:** The ball's travel time is your sprint time. The curve takes away the easy pass back.  
-**VO ES:** El tiempo que viaja el balón es tu tiempo para correr. La curva le quita el pase fácil.  
+**VO EN:** The ball's travel time is your sprint time. The curve blocks the easy pass out.  
+**VO ES:** El tiempo que viaja el balón es tu tiempo para correr. La curva le tapa la salida fácil.  
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 25.0 s freeze click + ambience ducks -12 dB
 
@@ -199,5 +201,5 @@ Initial state: {"ball_holder": "B4", "ball_position": {"x": 85.4, "y": 38, "z_m"
 ## Risks per scene
 
 - **S3:** A9's sprint is straight (no curve) so the square lane stays open.
-- **S4:** Must end in the exact S2 state.
+- **S4:** Must end in the exact S2 state. Prediction pause: the card asks the viewer before the answer.
 - **S5:** A9 must start exactly with the pass, not before. Curve visible.

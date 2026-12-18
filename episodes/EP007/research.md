@@ -19,11 +19,14 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - La sesión de Elite Soccer (fuente 1) lo plantea para romper la última línea en el último tercio; Sport Session Planner (fuente 2) insiste en que el atacante se aleje primero del balón hacia el lado ciego del defensor mientras el balón viaja.
 - La lección del video es la secuencia: primero salir de su vista, luego atacar la espalda en el momento del pase. No se promete gol: el congelado ocurre antes del remate.
 - Fuera de juego (Regla 11 IFAB, conocimiento general): en el pase, A9 está a la altura o por detrás del penúltimo defensor; lo verifica el QA del storyboard.
+- Revisión Codex 2026-12-17 (verificada 2026-12-18): el Grupo de Estudio Técnico de FIFA (fuente 3) recomienda carreras por el lado ciego, fuera de la línea de visión del defensor, y cronometradas para no estar en fuera de juego al pase. Coincide con el paquete; se añade una línea de fuera de juego visible en el fotograma del pase (Regla 11, fuente 4).
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
 1. **Elite Soccer Coaching — Blind side runs** — https://elitesoccercoaching.net/attacking/blind-side-runs2/ — Blind-side runs to break the last line in the final third.
 2. **Sport Session Planner — Blind run in the attacking 3rd** — https://www.sportsessionplanner.com/s/OeGU/Blind-run-in-the-attacking-3rd.html?interface=en — Pull away to the defender's blind side while the ball is travelling, then run.
+3. **FIFA Training Centre — Inner channel runs: the best attacking run in football (TSG, U-17 World Cup 2025)** — https://www.fifatrainingcentre.com/en/game/tournaments/fu17wc/2025/inner-channel-runs-the-best-attacking-run-in-football.php — Key points: blindside runs behind defenders and out of their line of sight; timing so the runner is not offside; pass weight to receive in stride (Codex review, read 2026-12-18).
+4. **IFAB — Laws of the Game, Law 11 Offside** — https://www.theifab.com/laws/latest/offside/ — Onside if level with the second-last opponent when the ball is played (Codex review).
 
 ## 4. Supuestos y límites
 

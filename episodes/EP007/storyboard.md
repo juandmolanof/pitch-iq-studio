@@ -154,6 +154,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62.6, "y": 62, "z_m"
 - label_chip_green (A9, 17.10–18.70) → EN: **BLIND SIDE** · ES: **LADO CIEGO**
 - run_line_dashed_green (A9 path, 18.70–25.50)
 - pass_line_solid_white (A8->A9, 18.80–20.00)
+- offside_line_dashed_white (line at D4 x 81, A9 level, 18.80–19.60) → EN: **ONSIDE** · ES: **HABILITADO**
 - label_chip_green_check (A9, 20.70–25.50) → EN: **IN BEHIND** · ES: **A LA ESPALDA**
 - section_chip_top_left_2 (screen, 16.50–25.50) → EN: **B · BLIND SIDE** · ES: **B · LADO CIEGO**
 - brand_chip_top_left (screen, 16.50–25.50) → EN: **PITCH IQ · BLIND-SIDE RUN** · ES: **PITCH IQ · LADO CIEGO**
@@ -209,5 +210,5 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62.6, "y": 62, "z_m"
 
 - **S3:** A9 must stay inside the vision cone the whole run; D5 wins the ball cleanly (no foul). No counter-attack shown.
 - **S4:** Must end in the exact S2 state.
-- **S5:** A9 must leave the vision cone before running. Onside at the pass (21.3 s master).
+- **S5:** A9 must leave the vision cone before running. Onside at the pass (18.8 s master).
 - **S6:** Ghost of A9 from version A (35% opacity) shows where he was seen.

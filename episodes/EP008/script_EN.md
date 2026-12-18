@@ -26,7 +26,7 @@ Same pass. Why can only one play forward? Your centre-back plays into midfield. 
 | S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
 | S5 B · Side-on: forward pass in view | 16.50–24.50 | Now he opens his body before the ball arrives. Back-foot touch, and the forward pass is already in front of him. | **FORWARD** (A10) | 16.65–18.21 Now he opens his body<br>18.21–19.95 before the ball arrives.<br>19.95–22.15 Back-foot touch, and the forward<br>22.15–24.35 pass is already in front of him. |
 | S6 Why: side-on sees both | 24.50–30.50 | Side-on, he sees both things: the pressure and the pass forward. | **PRESSURE IN VIEW** (D8)<br>**PASS IN VIEW** (A10) | 24.65–27.31 Side-on, he sees both things:<br>27.31–30.35 the pressure and the pass forward. |
-| S7 Rule card + CTA | 30.50–35.50 | Open before it arrives. Which foot do you receive with? | **RECEIVE ON THE HALF-TURN** (screen)<br>**Open your body before the ball** (screen)<br>**Receive on the back foot** (screen)<br>**Which foot do you receive with?** (screen) | 30.65–32.72 Open before it arrives.<br>32.72–35.35 Which foot do you receive with? |
+| S7 Rule card + CTA | 30.50–35.50 | Open before it arrives. Which foot do you receive with? | **RECEIVE ON THE HALF-TURN** (screen)<br>**Open your body before the ball** (screen)<br>**Back foot if the space is ahead** (screen)<br>**Which foot do you receive with?** (screen) | 30.65–32.72 Open before it arrives.<br>32.72–35.35 Which foot do you receive with? |
 
 Brand chip (whole piece): **PITCH IQ · HALF-TURN**  
 Section chips: SAME PASS? → THE SETUP → A · CLOSED → RESET → B · OPEN → WHY → KEY PRINCIPLE

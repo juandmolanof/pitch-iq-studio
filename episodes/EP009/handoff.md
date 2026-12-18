@@ -33,8 +33,9 @@
 
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
 - S3: A9 presses B4 with no trigger and B4 passes square to B5
-- S5: A9 starts his sprint exactly when B4 plays back to B1 (master 18.0 s)
-- A9's run curves to block the B1->B4 lane
+- S5: A9 starts his sprint exactly when B4 plays back to B1 (master 17.5 s)
+- A9's run curves to block the B1->B5 lane; A11 steps toward B4 (pressing chain)
+- S4 shows the prediction card WHEN WOULD YOU PRESS? on the reset frame
 - No recovery or goal shown
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state

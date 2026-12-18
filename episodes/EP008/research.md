@@ -20,12 +20,15 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - Continuidad con EP003 (escanear): EP003 enseña a mirar; EP008 enseña a colocar el cuerpo. Es el siguiente paso de la serie, no un duplicado.
 - Comparación justa: el pase de A4 y la carrera de presión de D8 son idénticos en A y B. Solo cambia el cuerpo de A6.
 - Matiz: no siempre conviene recibir de lado (por ejemplo, con un rival pegado a la espalda a veces es mejor proteger). La regla del video es para cuando hay tiempo para perfilarse.
+- Revisión Codex 2026-12-17 (verificada 2026-12-18): la FA (fuentes nuevas) pide planear la siguiente acción y perfilar el cuerpo para ver balón y arco antes de recibir; el primer control depende del espacio y de los compañeros. Por eso la tarjeta dice 'pie lejano si el espacio está adelante' y no una regla absoluta.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
 1. **The Mastermind Site — The importance of receiving the ball on the half-turn** — https://themastermindsite.com/2018/10/14/the-importance-of-receiving-the-ball-on-the-half-turn/ — Open body position to receive with either foot and see both sides.
 2. **Sport Session Planner — Receiving on the Half-Turn** — https://www.sportsessionplanner.com/s/UONV/Receiving-on-the-Half-Turn.html?interface=en — Purpose: body opened up to the most options.
 3. **Inter CTFC — Receiving on the back foot** — https://www.interctfc.com/receiving-on-back-foot — Back-foot receiving as a key midfield skill.
+4. **The FA — Top tips for receiving the ball** — https://www.thefa.com/bootroom/resources/coaching/top-tips-for-receiving-the-ball — Scan and plan the next move before receiving; body shape so you can see ball and goal; first touch depends on teammates (Codex review, read 2026-12-18).
+5. **The FA — How to help players improve their receiving skills** — https://www.thefa.com/bootroom/resources/coaching/how-to-help-players-improve-their-receiving-skills — Receiving technique (Codex review).
 
 ## 4. Supuestos y límites
 

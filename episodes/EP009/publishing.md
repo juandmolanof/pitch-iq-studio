@@ -9,7 +9,7 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 2. Don't press on hope: press on the back pass
 
 **Description**
-Your striker sprints at the centre-back, one square pass beats him and the press is broken. Wait for the trigger instead: the pass back to the keeper. Sprint while the ball travels and curve your run to cut off the return pass.
+Your striker sprints at the centre-back, one square pass beats him and the press is broken. Wait for the trigger instead: the pass back to the keeper. Sprint while the ball travels and curve your run to block the keeper's easy pass out.
 
 Wait for the trigger
 Sprint while the ball travels
@@ -29,7 +29,7 @@ Simulated example for teaching purposes.
 2. No presiones por ilusión: presiona con el pase atrás
 
 **Descripción**
-Tu delantero corre al central, un pase lateral lo supera y la presión se rompe. Mejor espera la señal: el pase atrás al arquero. Corre mientras viaja el balón y curva tu carrera para quitarle el pase de vuelta.
+Tu delantero corre al central, un pase lateral lo supera y la presión se rompe. Mejor espera la señal: el pase atrás al arquero. Corre mientras viaja el balón y curva tu carrera para taparle la salida fácil al arquero.
 
 Espera la señal
 Corre mientras viaja el balón

@@ -36,6 +36,7 @@
 - A6 body orientation clearly different (closed in S3, side-on in S5) before the ball arrives
 - D8 identical path in S3 and S5
 - No outcome after the forward pass
+- Rule card says the back foot depends on where the space is (Codex: foot and body shape follow space and next action); never presented as absolute
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

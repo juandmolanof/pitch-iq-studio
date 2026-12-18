@@ -11,7 +11,7 @@ Publicación propuesta (calendario 2026-W52): **viernes 25 dic 2026**. Copies pa
 He runs the most. Why does he win nothing? 🏃
 
 🔴 Pressing with no trigger → one square pass and the press is broken
-🟢 Wait for the back pass to the keeper → sprint while the ball travels → curve your run to cut off the return
+🟢 Wait for the back pass to the keeper → sprint while the ball travels → curve your run to block the keeper's easy pass out
 
 The ball's travel time is your sprint time.
 
@@ -30,7 +30,7 @@ Run less, press better ⏱️ The back pass is your trigger. #football #soccer #
 
 **Descripción:**
 ```
-Your striker sprints at the centre-back, one square pass beats him and the press is broken. Wait for the trigger instead: the pass back to the keeper. Sprint while the ball travels and curve your run to cut off the return pass.
+Your striker sprints at the centre-back, one square pass beats him and the press is broken. Wait for the trigger instead: the pass back to the keeper. Sprint while the ball travels and curve your run to block the keeper's easy pass out.
 
 What's your team's pressing trigger?
 
@@ -52,7 +52,7 @@ What's the trigger your coach uses to press? 👇
 Es el que más corre. ¿Por qué no recupera nada? 🏃
 
 🔴 Presionar sin señal → un pase lateral y la presión se rompe
-🟢 Espera el pase atrás al arquero → corre mientras viaja el balón → curva la carrera para cortar el pase de vuelta
+🟢 Espera el pase atrás al arquero → corre mientras viaja el balón → curva la carrera para taparle la salida fácil
 
 El tiempo que viaja el balón es tu tiempo para correr.
 
@@ -71,7 +71,7 @@ Corre menos, presiona mejor ⏱️ El pase atrás es tu señal. #fútbol #tácti
 
 **Descripción:**
 ```
-Tu delantero corre al central, un pase lateral lo supera y la presión se rompe. Mejor espera la señal: el pase atrás al arquero. Corre mientras viaja el balón y curva tu carrera para quitarle el pase de vuelta.
+Tu delantero corre al central, un pase lateral lo supera y la presión se rompe. Mejor espera la señal: el pase atrás al arquero. Corre mientras viaja el balón y curva tu carrera para taparle la salida fácil al arquero.
 
 ¿Cuál es la señal de presión de tu equipo?
 

@@ -21,10 +21,13 @@ def build():
         "Continuidad con EP003 (escanear): EP003 enseña a mirar; EP008 enseña a colocar el cuerpo. Es el siguiente paso de la serie, no un duplicado.",
         "Comparación justa: el pase de A4 y la carrera de presión de D8 son idénticos en A y B. Solo cambia el cuerpo de A6.",
         "Matiz: no siempre conviene recibir de lado (por ejemplo, con un rival pegado a la espalda a veces es mejor proteger). La regla del video es para cuando hay tiempo para perfilarse.",
+        "Revisión Codex 2026-12-17 (verificada 2026-12-18): la FA (fuentes nuevas) pide planear la siguiente acción y perfilar el cuerpo para ver balón y arco antes de recibir; el primer control depende del espacio y de los compañeros. Por eso la tarjeta dice 'pie lejano si el espacio está adelante' y no una regla absoluta.",
       ],
       sources=[("The Mastermind Site — The importance of receiving the ball on the half-turn", "https://themastermindsite.com/2018/10/14/the-importance-of-receiving-the-ball-on-the-half-turn/", "Open body position to receive with either foot and see both sides."),
                ("Sport Session Planner — Receiving on the Half-Turn", "https://www.sportsessionplanner.com/s/UONV/Receiving-on-the-Half-Turn.html?interface=en", "Purpose: body opened up to the most options."),
-               ("Inter CTFC — Receiving on the back foot", "https://www.interctfc.com/receiving-on-back-foot", "Back-foot receiving as a key midfield skill.")],
+               ("Inter CTFC — Receiving on the back foot", "https://www.interctfc.com/receiving-on-back-foot", "Back-foot receiving as a key midfield skill."),
+               ("The FA — Top tips for receiving the ball", "https://www.thefa.com/bootroom/resources/coaching/top-tips-for-receiving-the-ball", "Scan and plan the next move before receiving; body shape so you can see ball and goal; first touch depends on teammates (Codex review, read 2026-12-18)."),
+               ("The FA — How to help players improve their receiving skills", "https://www.thefa.com/bootroom/resources/coaching/how-to-help-players-improve-their-receiving-skills", "Receiving technique (Codex review).")],
       assumptions=["Se muestran 12 jugadores del sector central; el resto queda fuera de cuadro."],
       glossary=[("half-turn", "perfilado / media vuelta"), ("back foot", "pie lejano / pie de atrás"), ("closed body", "cuerpo cerrado"), ("first touch", "primer control")],
       pron=[("half-turn", "HAF-turn")],
@@ -33,7 +36,7 @@ def build():
                "Cuña de visión de A6 (triángulo verde translúcido) en S5 y S6: incluye a A10. En S3 la cuña solo incluye a A4.",
                "D8 hace exactamente el mismo recorrido en S3 y S5.",
                "Primer control de A6 en S5 con el pie derecho (el lejano al balón)."],
-      qa=["A6 body orientation clearly different (closed in S3, side-on in S5) before the ball arrives", "D8 identical path in S3 and S5", "No outcome after the forward pass"],
+      qa=["A6 body orientation clearly different (closed in S3, side-on in S5) before the ball arrives", "D8 identical path in S3 and S5", "No outcome after the forward pass", "Rule card says the back foot depends on where the space is (Codex: foot and body shape follow space and next action); never presented as absolute"],
       pub={"en": dict(titles=["Receive on the half-turn: same pass, different player", "Why you can't play forward: your body shape"],
                       desc="Same pass, same pressure. One midfielder receives facing his own goal and can only go backwards. The other opens his body before the ball arrives, takes it on the back foot and the forward pass is already in front of him.",
                       cover="SAME PASS / *different body*", tags=["#football", "#soccer", "#footballtactics", "#midfielder", "#soccercoaching", "#footballiq"]),
@@ -100,6 +103,6 @@ def build():
             ghosts=((3, 1.2), ["A6"]), transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")],
             risk="Ghost A6 at 35% opacity, rotated to face his own goal.")
     E.rule(5.0, ("Open before it arrives. Which foot do you receive with?", "Ábrete antes de que llegue. ¿Con qué pie recibes tú?"),
-           ("RECEIVE ON THE HALF-TURN", "RECIBE PERFILADO"), [("Open your body before the ball", "Ábrete antes del balón"), ("Receive on the back foot", "Recibe con el pie lejano")],
+           ("RECEIVE ON THE HALF-TURN", "RECIBE PERFILADO"), [("Open your body before the ball", "Ábrete antes del balón"), ("Back foot if the space is ahead", "Pie lejano si el espacio está adelante")],
            ("Which foot do you receive with?", "¿Con qué pie recibes tú?"))
     return E

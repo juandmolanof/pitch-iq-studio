@@ -92,6 +92,17 @@ function ensureSfxLibrary() {
     const burst = Math.sin(2 * Math.PI * 18 * t) > 0 ? 1 : 0.25;
     return (Math.sin(2 * Math.PI * 820 * t) * 0.5 + (Math.random() * 2 - 1) * 0.25) * burst * Math.exp(-t * 5) * 0.35;
   });
+  gen('whoosh', 0.26, (t, d) => {
+    const u = t / d;
+    const env = Math.sin(u * Math.PI) ** 1.6;
+    const sweep = Math.sin(2 * Math.PI * (180 + 420 * u) * t) * 0.22;
+    return (sweep + (Math.random() * 2 - 1) * 0.28) * env * 0.42;
+  });
+  gen('tennis_hit', 0.16, (t) => {
+    const ping = Math.sin(2 * Math.PI * (340 * Math.exp(-t * 16) + 145) * t) * Math.exp(-t * 32);
+    const snap = (Math.random() * 2 - 1) * Math.exp(-t * 90) * 0.38;
+    return (ping * 0.78 + snap) * 0.75;
+  });
 }
 
 function mapSfxDescToFile(desc = '') {
@@ -100,31 +111,42 @@ function mapSfxDescToFile(desc = '') {
   if (/riser|build/.test(d)) return 'riser.wav';
   if (/pit|gun|wrench|tyre|tire/.test(d)) return 'pit_gun.wav';
   if (/engine|car|pass-by|rev/.test(d)) return 'engine.wav';
+  if (/racket|racquet|forehand|groundstroke|tennis|string/.test(d)) return 'tennis_hit.wav';
   if (/dribble|bounce|floor|sneaker/.test(d)) return 'bounce.wav';
   if (/swish|net|goal|score|catch/.test(d)) return 'swish.wav';
   if (/kick|pass|tackle|throw|snap|hit|pad/.test(d)) return 'kick.wav';
-  if (/chime|rule|ding|swap|reveal|check/.test(d)) return 'chime.wav';
+  if (/chime|rule|ding|swap|reveal|check|flash|trigger/.test(d)) return 'chime.wav';
   if (/ambience|bed/.test(d)) return null;
   return 'ui_pop.wav';
 }
 
+// v3.1 Original 112 BPM modern sports-doc percussive groove (100% original DSP synthesis, zero copyrighted music)
 function generateAmbientBed(outPath, durationSec) {
   const sr = 48000;
   const len = Math.ceil(sr * durationSec);
   const s = new Float32Array(len);
-  const beatDur = 60 / 104;
+  const beatDur = 60 / 112;
+  const halfBeat = beatDur / 2;
   let pink = 0;
   for (let i = 0; i < len; i++) {
     const t = i / sr;
     const beatPos = (t % beatDur) / beatDur;
+    const subPos = (t % halfBeat) / halfBeat;
+    const beatIdx = Math.floor(t / beatDur);
     const roots = [73.42, 87.31, 65.41, 98.0];
-    const root = roots[Math.floor(t / (beatDur * 4)) % 4];
-    const bass = Math.sin(2 * Math.PI * root * t) * (0.24 + 0.30 * Math.exp(-beatPos * 4.5));
-    const pad = Math.sin(2 * Math.PI * (root * 2) * t) * 0.08;
+    const root = roots[Math.floor(beatIdx / 4) % 4];
+    // Punchy muted sports-doc kick on beats 1 & 3 (and subtle syncopated ghost kick)
+    const isKick = (beatIdx % 2 === 0);
+    const kick = isKick ? Math.sin(2 * Math.PI * (95 * Math.exp(-beatPos * 16) + 42) * (beatPos * beatDur)) * Math.exp(-beatPos * 14) * 0.42 : 0;
+    // Crisp soft hi-hat pulse on 8th notes
     const n = Math.random() * 2 - 1;
-    pink = pink * 0.965 + n * 0.035;
-    const fade = Math.min(1, t / 0.8) * Math.min(1, Math.max(0, (durationSec - t) / 1.2));
-    s[i] = (bass * 0.18 + pad * 0.12 + pink * 0.06) * fade;
+    const hat = n * Math.exp(-subPos * 38) * (beatIdx % 2 === 1 ? 0.14 : 0.08);
+    // Warm modern sub-bass + octave harmonic pulse
+    const bass = Math.sin(2 * Math.PI * root * t) * (0.20 + 0.24 * Math.exp(-beatPos * 5.2));
+    const pad = Math.sin(2 * Math.PI * (root * 2) * t) * 0.08;
+    pink = pink * 0.96 + n * 0.04;
+    const fade = Math.min(1, t / 0.5) * Math.min(1, Math.max(0, (durationSec - t) / 1.0));
+    s[i] = (kick + hat + bass * 0.24 + pad * 0.12 + pink * 0.04) * fade;
   }
   writeWav(outPath, s, sr);
 }
@@ -235,11 +257,17 @@ async function synthesizeLocale(production, locale) {
   };
 
   const sfxEvents = [];
-  for (const sc of production.scenes) {
+  for (let sIdx = 0; sIdx < production.scenes.length; sIdx++) {
+    const sc = production.scenes[sIdx];
+    const isRewind = (sc.events || []).some((e) => e.type === 'rewind');
+    // v3.1 Crisp subtle transition whoosh on scene changes for snappy retention!
+    if (sIdx > 0 && !isRewind && sceneMap[sIdx]) {
+      sfxEvents.push({ file: 'whoosh.wav', time: Math.max(0, Number((sceneMap[sIdx].real_start - 0.04).toFixed(3))), gain: 0.30 });
+    }
     for (const s of sc.sfx || []) {
       const file = mapSfxDescToFile(s.desc || s.type || '');
       if (file && fs.existsSync(path.join(SFX_DIR, file))) {
-        sfxEvents.push({ file, time: Number(remap(s.time_sec).toFixed(3)), gain: 0.48 });
+        sfxEvents.push({ file, time: Number(remap(s.time_sec).toFixed(3)), gain: 0.50 });
       }
     }
   }
@@ -248,7 +276,7 @@ async function synthesizeLocale(production, locale) {
   generateAmbientBed(bedPath, totalDuration);
 
   const inputs = ['-i', bedPath];
-  const filterParts = ['[0:a]highpass=f=60,lowpass=f=420,volume=0.12[bed]'];
+  const filterParts = ['[0:a]highpass=f=45,lowpass=f=5200,volume=0.22[bed]'];
   const mixLabels = ['[bed]'];
   let idx = 1;
 

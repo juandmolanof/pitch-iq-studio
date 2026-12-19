@@ -46,12 +46,26 @@ function createGridironBallTexture() {
   const ctx = c.getContext('2d');
   ctx.fillStyle = '#7C3E1D';
   ctx.fillRect(0, 0, 256, 128);
-  // White stripes + laces
   ctx.fillStyle = '#F8FAFC';
   ctx.fillRect(40, 0, 12, 128);
   ctx.fillRect(204, 0, 12, 128);
   ctx.fillRect(102, 58, 52, 6);
   for (let lx = 108; lx <= 148; lx += 8) ctx.fillRect(lx, 50, 3, 22);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+function createTennisBallTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256; c.height = 128;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#D8FF2A';
+  ctx.fillRect(0, 0, 256, 128);
+  ctx.strokeStyle = '#FFFFFF';
+  ctx.lineWidth = 8;
+  ctx.beginPath(); ctx.arc(64, 64, 44, 0, Math.PI * 2); ctx.stroke();
+  ctx.beginPath(); ctx.arc(192, 64, 44, 0, Math.PI * 2); ctx.stroke();
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
@@ -68,36 +82,62 @@ export function createBallSystem(scene, sport, sportAdapter) {
   if (sport === 'american_football') {
     const geo = new THREE.SphereGeometry(radius, 18, 14);
     geo.scale(1.45, 0.85, 0.85);
-    mesh = new THREE.Mesh(
-      geo,
-      new THREE.MeshStandardMaterial({ map: createGridironBallTexture(), roughness: 0.55 })
-    );
+    mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: createGridironBallTexture(), roughness: 0.55 }));
   } else if (sport === 'basketball') {
+    mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 20, 16), new THREE.MeshStandardMaterial({ map: createBasketballTexture(), roughness: 0.62 }));
+  } else if (sport === 'tennis') {
     mesh = new THREE.Mesh(
-      new THREE.SphereGeometry(radius, 20, 16),
-      new THREE.MeshStandardMaterial({ map: createBasketballTexture(), roughness: 0.62 })
+      new THREE.SphereGeometry(radius, 18, 14),
+      new THREE.MeshStandardMaterial({ map: createTennisBallTexture(), roughness: 0.55, emissive: 0x6b8800, emissiveIntensity: 0.35 })
     );
   } else {
-    mesh = new THREE.Mesh(
-      new THREE.SphereGeometry(radius, 20, 16),
-      new THREE.MeshStandardMaterial({ map: createFootballTexture(), roughness: 0.42 })
-    );
+    mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 20, 16), new THREE.MeshStandardMaterial({ map: createFootballTexture(), roughness: 0.42 }));
   }
   mesh.castShadow = true;
   scene.add(mesh);
 
   const shadow = new THREE.Mesh(
-    new THREE.CircleGeometry(radius * 1.2, 16),
+    new THREE.CircleGeometry(radius * 1.25, 16),
     new THREE.MeshBasicMaterial({ color: 0x09160a, transparent: true, opacity: 0.42, depthWrite: false })
   );
   shadow.rotation.x = -Math.PI / 2;
   shadow.position.y = 0.016;
   scene.add(shadow);
 
+  // v3.1 Viral Visual Polish: Luminous 12-point tapered comet trail during ball flight!
+  const trailColor = sport === 'tennis' ? 0xd8ff2a : sport === 'basketball' ? 0xff9f43 : 0x60f7b8;
+  const trailDots = [];
+  for (let i = 0; i < 12; i++) {
+    const frac = 1 - i / 12;
+    const dot = new THREE.Mesh(
+      new THREE.SphereGeometry(radius * (0.28 + 0.52 * frac), 10, 8),
+      new THREE.MeshBasicMaterial({ color: trailColor, transparent: true, opacity: 0.42 * frac, depthWrite: false })
+    );
+    dot.visible = false;
+    scene.add(dot);
+    trailDots.push(dot);
+  }
+
+  // v3.1 Expanding ground impact shockwave ring (passes, shots, tennis bounces!)
+  const rippleMat = new THREE.MeshBasicMaterial({
+    color: trailColor,
+    transparent: true,
+    opacity: 0,
+    side: THREE.DoubleSide,
+    depthWrite: false
+  });
+  const rippleRing = new THREE.Mesh(new THREE.RingGeometry(0.75, 1.0, 32), rippleMat);
+  rippleRing.rotation.x = -Math.PI / 2;
+  rippleRing.position.y = 0.035;
+  rippleRing.visible = false;
+  scene.add(rippleRing);
+
   function update(ballState, t) {
     if (!ballState || !ballState.visible) {
       mesh.visible = false;
       shadow.visible = false;
+      for (const d of trailDots) d.visible = false;
+      rippleRing.visible = false;
       return;
     }
     mesh.visible = true;
@@ -105,7 +145,6 @@ export function createBallSystem(scene, sport, sportAdapter) {
 
     const [bx, byRaw, bz] = ballState.pos;
     let by = Math.max(radius, byRaw ?? radius);
-    // Dribble bounce for basketball when held by a player
     if (sport === 'basketball' && ballState.dribbling) {
       by = radius + Math.abs(Math.sin(t * 9.5)) * 0.85;
     }
@@ -115,6 +154,31 @@ export function createBallSystem(scene, sport, sportAdapter) {
     mesh.rotation.x = bz * 1.4;
     shadow.position.set(bx, 0.016, bz);
     shadow.scale.setScalar(Math.max(0.4, 1 - (by - radius) * 0.12));
+
+    // Render deterministic flight comet trail
+    const trailPts = ballState.trail || [];
+    for (let i = 0; i < trailDots.length; i++) {
+      const dot = trailDots[i];
+      const pt = trailPts[i];
+      if (pt) {
+        dot.position.set(pt[0], Math.max(radius * 0.6, pt[1]), pt[2]);
+        dot.visible = true;
+      } else {
+        dot.visible = false;
+      }
+    }
+
+    // Render expanding impact ripple on kicks / strokes / bounces
+    if (ballState.ripple && ballState.ripple.progress > 0 && ballState.ripple.progress < 1) {
+      const rp = ballState.ripple.progress;
+      rippleRing.visible = true;
+      rippleRing.position.set(ballState.ripple.pos[0], 0.036, ballState.ripple.pos[1]);
+      const baseScale = sport === 'football' ? 3.4 : sport === 'american_football' ? 2.4 : 1.5;
+      rippleRing.scale.setScalar(0.4 + rp * baseScale);
+      rippleMat.opacity = (1 - rp) * 0.78;
+    } else {
+      rippleRing.visible = false;
+    }
   }
 
   return { mesh, update };

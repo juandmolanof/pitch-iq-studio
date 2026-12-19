@@ -5,17 +5,17 @@ import { clamp01, lerp, lerp2, lerp3, getEasing, fadeWindow, parseCoordString } 
 
 const BALL_FLIGHT_TYPES = new Set([
   'pass', 'pass_ground', 'through_pass', 'cross_ground', 'cutback', 'bounce_pass',
-  'throw', 'snap', 'shot', 'jump_shot'
+  'skip_pass', 'groundstroke', 'throw', 'snap', 'shot', 'jump_shot'
 ]);
 
 const BALL_POSSESS_TYPES = new Set([
-  'carry', 'carry_inside', 'carry_wide', 'counter_carry', 'dribble', 'dribble_in_place',
-  'drive', 'drive_off_screen', 'retreat_dribble', 'receive', 'receive_open_body',
-  'touch_turn', 'turn_and_carry', 'catch', 'handoff', 'inside_run', 'tackle'
+  'carry', 'carry_inside', 'carry_wide', 'counter_carry', 'carry_deep', 'dribble', 'dribble_in_place',
+  'drive', 'drive_off_screen', 'baseline_drive', 'retreat_dribble', 'receive', 'receive_open_body',
+  'touch_turn', 'turn_and_carry', 'catch', 'handoff', 'inside_run', 'tackle', 'interception', 'groundstroke_contact'
 ]);
 
 const NON_MOTION_TYPES = new Set([
-  'idle', 'highlight', 'freeze_frame', 'pre_snap_set', 'scan_head_turn', 'pit_stop', 'pass_attempt_fails'
+  'idle', 'highlight', 'freeze_frame', 'pre_snap_set', 'scan_head_turn', 'pit_stop', 'pass_attempt_fails', 'groundstroke_contact'
 ]);
 
 function buildTimeRemapper(production, audioSync) {
@@ -99,6 +99,10 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
             loft = 4.0;
             endY = 1.4;
             if (ev.actor_id) armRaiseEvents.push({ actorId: ev.actor_id, t0, t1: t0 + 0.55 });
+          } else if (ev.type === 'groundstroke') {
+            loft = 2.6;
+            endY = 0.85;
+            if (ev.actor_id) armRaiseEvents.push({ actorId: ev.actor_id, t0, t1: t0 + 0.45 });
           } else if (ev.type === 'bounce_pass') {
             loft = 0.9;
             endY = 0.9;
@@ -111,11 +115,12 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
           ballFlights.push({
             t0,
             t1: Math.max(t0 + 0.18, t1),
-            from: [fromW[0], ev.type === 'jump_shot' ? 2.1 : ballR, fromW[1]],
+            from: [fromW[0], ev.type === 'jump_shot' ? 2.1 : ev.type === 'groundstroke' ? 1.0 : ballR, fromW[1]],
             to: [toW[0], endY, toW[1]],
             loft,
             nextHolder: ev.target_id || null,
-            bounce: ev.type === 'bounce_pass'
+            bounce: ev.type === 'bounce_pass',
+            tennisBounce: ev.type === 'groundstroke'
           });
         }
         continue;
@@ -259,48 +264,98 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
       };
     }
 
-    // 2. Evaluate ball (for ball sports only; F1 has ball: null)
-    let ball = { visible: false, pos: [0, 0, 0], dribbling: false };
+    // 2. Evaluate ball + v3.1 luminous comet trail & ground impact ripple!
+    let ball = { visible: false, pos: [0, 0, 0], dribbling: false, trail: [], ripple: null };
+    function sampleFlightPos(bf, uRaw) {
+      const u = clamp01(uRaw);
+      const x = lerp(bf.from[0], bf.to[0], u);
+      const z = lerp(bf.from[2], bf.to[2], u);
+      let y = lerp(bf.from[1], bf.to[1], u);
+      if (bf.bounce) {
+        y = u < 0.55 ? lerp(1.0, ballR, u / 0.55) : lerp(ballR, 1.0, (u - 0.55) / 0.45);
+      } else if (bf.tennisBounce) {
+        // Clears net high (~2.3m at u=0.45), bounces crisply on court at u=0.82, rises to strike height!
+        if (u < 0.82) {
+          const nu = u / 0.82;
+          y = lerp(bf.from[1], ballR, nu) + Math.sin(nu * Math.PI) * 2.0;
+        } else {
+          const nu = (u - 0.82) / 0.18;
+          y = lerp(ballR, 0.95, nu);
+        }
+      } else {
+        y += Math.sin(u * Math.PI) * Math.max(0, bf.loft - Math.max(bf.from[1], bf.to[1]));
+      }
+      return [x, y, z];
+    }
+
     if (sportAdapter.hasBall) {
       let inFlight = null;
       for (const bf of sc.ballFlights) {
         if (t >= bf.t0 && t <= bf.t1) { inFlight = bf; break; }
       }
       if (inFlight) {
-        const u = clamp01((t - inFlight.t0) / Math.max(0.001, inFlight.t1 - inFlight.t0));
-        const x = lerp(inFlight.from[0], inFlight.to[0], u);
-        const z = lerp(inFlight.from[2], inFlight.to[2], u);
-        let y = lerp(inFlight.from[1], inFlight.to[1], u);
-        if (inFlight.bounce) {
-          // V-bounce on hardwood floor at u = 0.55
-          y = u < 0.55 ? lerp(1.0, ballR, u / 0.55) : lerp(ballR, 1.0, (u - 0.55) / 0.45);
-        } else {
-          y += Math.sin(u * Math.PI) * Math.max(0, inFlight.loft - Math.max(inFlight.from[1], inFlight.to[1]));
+        const dur = Math.max(0.001, inFlight.t1 - inFlight.t0);
+        const u = clamp01((t - inFlight.t0) / dur);
+        const curPos = sampleFlightPos(inFlight, u);
+        // 12-point deterministic trailing comet behind moving ball
+        const trail = [];
+        for (let k = 1; k <= 12; k++) {
+          const tu = u - k * 0.028;
+          if (tu >= 0) trail.push(sampleFlightPos(inFlight, tu));
         }
-        ball = { visible: true, pos: [x, y, z], dribbling: false };
+        // Expanding ground ripple at launch (and at tennis bounce!)
+        let ripple = null;
+        if (t - inFlight.t0 < 0.45) {
+          ripple = { pos: [inFlight.from[0], inFlight.from[2]], progress: (t - inFlight.t0) / 0.45 };
+        } else if (inFlight.tennisBounce && u >= 0.82 && u <= 1.0) {
+          const bp = sampleFlightPos(inFlight, 0.82);
+          ripple = { pos: [bp[0], bp[2]], progress: (u - 0.82) / 0.18 };
+        }
+        ball = { visible: true, pos: curPos, dribbling: false, trail, ripple };
       } else {
         let holder = sc.raw.initial_state?.ball_holder || null;
         let dribbling = false;
-        // Apply completed flights & possessor updates
+        let recentRipple = null;
         for (const bf of sc.ballFlights) {
-          if (t > bf.t1) holder = bf.nextHolder;
+          if (t > bf.t1) {
+            holder = bf.nextHolder;
+            if (t - bf.t1 < 0.42) {
+              recentRipple = { pos: [bf.to[0], bf.to[2]], progress: (t - bf.t1) / 0.42 };
+            }
+          }
         }
         for (const pc of sc.possessorChanges) {
           if (t >= pc.t) { holder = pc.holder; dribbling = pc.dribbling; }
         }
         if (holder && players[holder]) {
           const hp = players[holder].pos;
-          const offset = sportAdapter.id === 'basketball' ? 0.55 : 0.85;
-          ball = { visible: true, pos: [hp[0] + offset, sportAdapter.id === 'basketball' ? 1.0 : ballR, hp[1] + 0.15], dribbling };
+          const offset = sportAdapter.id === 'basketball' ? 0.55 : sportAdapter.id === 'tennis' ? 0.45 : 0.85;
+          ball = { visible: true, pos: [hp[0] + offset, sportAdapter.id === 'basketball' ? 1.0 : ballR, hp[1] + 0.15], dribbling, trail: [], ripple: recentRipple };
         } else if (sc.raw.initial_state?.ball_position) {
           const bp = normToW(sc.raw.initial_state.ball_position);
-          ball = { visible: true, pos: [bp[0], sc.raw.initial_state.ball_position.z_m || ballR, bp[1]], dribbling: false };
+          ball = { visible: true, pos: [bp[0], sc.raw.initial_state.ball_position.z_m || ballR, bp[1]], dribbling: false, trail: [], ripple: recentRipple };
         }
       }
     }
 
-    // 3. Camera evaluation via sport adapter (smooth cross-fade across scene transitions)
-    const camNow = sportAdapter.computeCamera(sc.raw.camera, sceneU);
+    // 3. v3.1 Dynamic Broadcast Cinema Camera (progressive dolly + subtle action lead + crisp scene cut punch!)
+    const camBase = sportAdapter.computeCamera(sc.raw.camera, sceneU);
+    let camNow = camBase;
+    if (production.sport !== 'formula_1') {
+      const cutPunch = Math.exp(-Math.max(0, t - sc.startT) * 7.5) * 0.045;
+      const dolly = lerp(1.02, 0.91, getEasing('easeInOut')(sceneU)) + cutPunch;
+      const dx = camBase.pos[0] - camBase.target[0];
+      const dy = camBase.pos[1] - camBase.target[1];
+      const dz = camBase.pos[2] - camBase.target[2];
+      // Subtle ball lead so the frame breathes organically with live action
+      const leadX = ball.visible ? (ball.pos[0] - camBase.target[0]) * 0.08 : 0;
+      const leadZ = ball.visible ? (ball.pos[2] - camBase.target[2]) * 0.05 : 0;
+      camNow = {
+        pos: [camBase.target[0] + leadX + dx * dolly, camBase.target[1] + dy * dolly, camBase.target[2] + leadZ + dz * dolly],
+        target: [camBase.target[0] + leadX, camBase.target[1], camBase.target[2] + leadZ],
+        fov: camBase.fov
+      };
+    }
 
     // 4. Rewind overlay intensity
     let rewindOverlay = 0;
@@ -343,8 +398,13 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
         continue;
       }
 
-      // Title / Question / Rule cards
-      if (tp === 'title_card' || tp === 'question_card_center' || tp.startsWith('rule_line_')) {
+      // Title / Question / Rule / Flash / Prediction / Countdown / Tennis compare cards
+      if (
+        tp === 'title_card' || tp === 'question_card_center' || tp.startsWith('rule_line_') ||
+        tp === 'trigger_flash_chip' || tp === 'prediction_card_lower_third' ||
+        tp === 'countdown_3_2_1' || tp === 'length_compare_bars' || tp === 'net_height_label' ||
+        tp.startsWith('distance_bar_')
+      ) {
         screenCards.push({ type: tp, text: txt, opacity: op });
         continue;
       }
@@ -360,19 +420,26 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
         continue;
       }
 
-      // Line of scrimmage (EP005)
-      if (tp === 'line_of_scrimmage') {
-        const [lx] = sportAdapter.normToWorld(30, 50);
-        losLine = { worldX: lx, opacity: op };
+      // Line of scrimmage (EP005/EP012) & Offside line (EP007)
+      if (tp === 'line_of_scrimmage' || tp === 'offside_line_dashed_white') {
+        const coord = parseCoordString(tgt);
+        const defX = tp === 'offside_line_dashed_white' ? 76 : 30;
+        const [lx] = sportAdapter.normToWorld(coord ? coord.x : defX, 50);
+        losLine = { worldX: lx, color: tp === 'offside_line_dashed_white' ? '#F8FAFC' : '#3B82F6', opacity: op };
         continue;
       }
 
-      // Vision cone (EP003)
-      if (tp.startsWith('vision_cone')) {
-        const p = players[tgt] || players.A6;
+      // Vision cone (EP003) & Cover Shadow Wedge (EP009)
+      if (tp.startsWith('vision_cone') || tp === 'cover_shadow_grey') {
+        const p = players[tgt] || players.A6 || players.A9;
         if (p) {
           const sweepAngle = tp.includes('sweep') ? Math.sin(t * 6.5) * 0.85 : 0;
-          visionCone = { pos: p.pos, angle: sweepAngle, color: '#FFFFFF', opacity: op };
+          visionCone = {
+            pos: p.pos,
+            angle: sweepAngle,
+            color: tp === 'cover_shadow_grey' ? '#94A3B8' : '#FFFFFF',
+            opacity: op
+          };
         }
         continue;
       }
@@ -382,21 +449,25 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
         const coord = parseCoordString(tgt);
         const posW = coord ? normToW(coord) : (players[tgt]?.pos || sportAdapter.normToWorld(50, 50));
         const col = tp.includes('green') ? '#22E58A' : tp.includes('orange') ? '#FF7A1A' : '#FFFFFF';
-        zones.push({ pos: posW, radius: sportAdapter.id === 'basketball' ? 2.4 : 4.8, color: col, opacity: op });
+        zones.push({ pos: posW, radius: sportAdapter.id === 'basketball' ? 2.4 : sportAdapter.id === 'tennis' ? 2.2 : 4.8, color: col, opacity: op });
         continue;
       }
 
-      // Arrows & passing / run lines (supports "A2->(82,93)" or "A4->A6")
-      if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed')) {
-        const col = tp.includes('green') ? '#22E58A' : tp.includes('orange') ? '#FF7A1A' : tp.includes('blue') ? '#3B82F6' : '#FFFFFF';
-        const solid = tp.includes('solid');
+      // Arrows & passing / run / rotation / release / rush / tennis ball path lines
+      if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed') || tp === 'ball_path_white_arc') {
+        const col = tp.includes('green') ? '#22E58A'
+          : tp.includes('red') ? '#FF4D4F'
+          : tp.includes('orange') ? '#FF7A1A'
+          : tp.includes('blue') ? '#3B82F6'
+          : '#FFFFFF';
+        const solid = tp.includes('solid') || tp === 'ball_path_white_arc';
         const parts = tgt.split('->');
         if (parts.length === 2) {
           const p0 = parseCoordString(parts[0]) ? normToW(parseCoordString(parts[0])) : players[parts[0].trim()]?.pos;
           const p1 = parseCoordString(parts[1]) ? normToW(parseCoordString(parts[1])) : players[parts[1].trim()]?.pos;
           if (p0 && p1) {
-            const prog = getEasing('easeOutCubic')((t - ov.startT) / 0.75);
-            lines.push({ from: p0, to: p1, color: col, solid, progress: prog, opacity: op * 0.92 });
+            const prog = getEasing('easeOutCubic')((t - ov.startT) / 0.65);
+            lines.push({ from: p0, to: p1, color: col, solid, progress: prog, opacity: op * 0.94 });
           }
         }
         if (txt && players[tgt.split(',')[0].trim()]) {
@@ -437,8 +508,11 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
       }
     }
 
-    // 6. Active caption
+    // 6. Active caption + exact word progress (0..1) for v3.1 kinetic word-pop captions!
     const activeCap = captions.find((c) => t >= c.start - 0.04 && t <= c.end + 0.08);
+    const captionProgress = activeCap
+      ? clamp01((t - activeCap.start) / Math.max(0.08, activeCap.end - activeCap.start))
+      : 0;
 
     return {
       players,
@@ -457,7 +531,8 @@ export function compileProductionTimeline(production, sportAdapter, lang = 'en',
       losLine,
       ctaText,
       sourceChip,
-      caption: activeCap ? activeCap.text : ''
+      caption: activeCap ? activeCap.text : '',
+      captionProgress
     };
   }
 

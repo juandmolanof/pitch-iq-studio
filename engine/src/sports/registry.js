@@ -2,8 +2,8 @@ import { footballAdapter } from './football.js';
 import { basketballAdapter } from './basketball.js';
 import { americanFootballAdapter } from './american-football.js';
 import { formula1Adapter } from './formula-1.js';
+import { tennisAdapter } from './tennis.js';
 import {
-  tennisAdapter,
   iceHockeyAdapter,
   baseballAdapter,
   rugbyAdapter,

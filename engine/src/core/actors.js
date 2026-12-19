@@ -217,6 +217,27 @@ function createAthleteRig(playerCfg, teamsMap, index, sport, scale) {
     forearm.position.y = -0.35;
     forearm.castShadow = !isFaded;
     pivot.add(forearm);
+    // Add stylized 3D tennis racket to right hand in tennis mode!
+    if (sport === 'tennis' && side === 1) {
+      const racket = new THREE.Group();
+      racket.position.set(0, -0.52, 0.14);
+      racket.rotation.x = Math.PI * 0.35;
+      const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.32, 8), new THREE.MeshStandardMaterial({ color: 0x111827 }));
+      handle.position.y = 0.16;
+      racket.add(handle);
+      const hoop = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.022, 8, 20), new THREE.MeshStandardMaterial({ color: 0x22e58a }));
+      hoop.position.y = 0.48;
+      hoop.scale.set(0.85, 1.15, 1);
+      racket.add(hoop);
+      const strings = new THREE.Mesh(
+        new THREE.CircleGeometry(0.16, 16),
+        new THREE.MeshBasicMaterial({ color: 0xffffff, wireframe: true, transparent: true, opacity: 0.75 })
+      );
+      strings.position.y = 0.48;
+      strings.scale.set(0.85, 1.15, 1);
+      racket.add(strings);
+      pivot.add(racket);
+    }
     torso.add(pivot);
     return pivot;
   }

@@ -3,18 +3,19 @@ import * as THREE from 'three';
 const WIDTH = 1080;
 const HEIGHT = 1920;
 
-function formatCaptionHtml(text, lang) {
+// v3.1 Viral Kinetic Word-Pop Captions: highlights the currently spoken word with active scale/color pop!
+function formatKineticCaptionHtml(text, progress = 0) {
   if (!text) return '';
-  if (lang === 'es') {
-    return text
-      .replace(/\b(desdoblamiento exterior|desdoblamiento interior|por fuera|por dentro|escanea|escanear|libre|abierta|tercer hombre|espacio libre)\b/gi, '<span class="hl-emerald">$1</span>')
-      .replace(/\b(trampa|error|robo|contraataque|cierras|ciego|presion)\b/gi, '<span class="hl-danger">$1</span>')
-      .replace(/\b(Rebobinemos|rebobinar|primero|puerta|segundo|perfilado)\b/gi, '<span class="hl-gold">$1</span>');
-  }
-  return text
-    .replace(/\b(overlap|underlap|open|free|scan|undercut|fresh tyres|window|crossing route|roll|pull-up|clean)\b/gi, '<span class="hl-emerald">$1</span>')
-    .replace(/\b(trap|blind side|bite|drop|hedge|dirty air|stuck|stolen|steals|tackle)\b/gi, '<span class="hl-danger">$1</span>')
-    .replace(/\b(rewind|play-action|second defender|one step|pit stop|before the ball)\b/gi, '<span class="hl-gold">$1</span>');
+  const words = text.trim().split(/\s+/);
+  if (words.length === 0) return '';
+  const activeIdx = Math.min(words.length - 1, Math.floor(progress * words.length));
+  return words
+    .map((w, idx) => {
+      if (idx === activeIdx) return `<span class="kw-active">${w}</span>`;
+      if (idx < activeIdx) return `<span class="kw-spoken">${w}</span>`;
+      return `<span class="kw-next">${w}</span>`;
+    })
+    .join(' ');
 }
 
 export function createHudSystem(lang = 'en', isDraft = false, channelBrand = {}) {
@@ -117,7 +118,11 @@ export function createHudSystem(lang = 'en', isDraft = false, channelBrand = {})
 
     for (const c of otherCards) {
       if (!c.text) continue;
-      const cls = c.type === 'title_card' ? 'title-card' : 'question-card';
+      const cls = c.type === 'title_card' ? 'title-card'
+        : c.type === 'trigger_flash_chip' || c.type === 'countdown_3_2_1' ? 'flash-card'
+        : c.type.startsWith('distance_bar_green') ? 'bar-card bar-green'
+        : c.type.startsWith('distance_bar_red') ? 'bar-card bar-red'
+        : 'question-card';
       cardHtml.push(`<div class="${cls}" style="opacity:${c.opacity.toFixed(2)}">${c.text}</div>`);
     }
     if (rules.length > 0) {
@@ -173,9 +178,9 @@ export function createHudSystem(lang = 'en', isDraft = false, channelBrand = {})
       sourceWrap.style.display = 'none';
     }
 
-    // Safe-zone Captions
+    // v3.1 Safe-zone Kinetic Word-Pop Captions
     if (state.caption) {
-      captionText.innerHTML = formatCaptionHtml(state.caption, lang);
+      captionText.innerHTML = formatKineticCaptionHtml(state.caption, state.captionProgress ?? 0);
       captionText.style.opacity = '1';
     } else {
       captionText.innerHTML = '';

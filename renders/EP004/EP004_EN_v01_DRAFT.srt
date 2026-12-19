@@ -1,0 +1,75 @@
+1
+00:00:00,140 --> 00:00:01,470
+The screen worked.
+
+2
+00:00:01,470 --> 00:00:03,381
+Why is the shot still wrong?
+
+3
+00:00:03,721 --> 00:00:06,215
+Two defenders guard the pick-and-roll.
+
+4
+00:00:06,215 --> 00:00:07,829
+The second one decides it.
+
+5
+00:00:08,519 --> 00:00:10,372
+He shoots without reading him.
+
+6
+00:00:10,372 --> 00:00:12,796
+The second defender already stepped up.
+
+7
+00:00:13,696 --> 00:00:14,337
+Rewind.
+
+8
+00:00:15,077 --> 00:00:15,816
+Branch A:
+
+9
+00:00:15,816 --> 00:00:18,311
+he drops back to protect the rim.
+
+10
+00:00:18,311 --> 00:00:20,436
+The space is in front of him.
+
+11
+00:00:20,436 --> 00:00:21,083
+Pull up.
+
+12
+00:00:21,983 --> 00:00:22,881
+Same screen.
+
+13
+00:00:23,621 --> 00:00:25,275
+Branch B: he steps up.
+
+14
+00:00:25,275 --> 00:00:27,847
+Now two defenders are on the ball,
+
+15
+00:00:27,847 --> 00:00:29,776
+so your screener is open.
+
+16
+00:00:29,776 --> 00:00:30,787
+Hit the roll.
+
+17
+00:00:31,477 --> 00:00:34,088
+The screen doesn't give you the answer.
+
+18
+00:00:34,088 --> 00:00:35,828
+The second defender does.
+
+19
+00:00:35,828 --> 00:00:38,280
+Which defender would you read first?

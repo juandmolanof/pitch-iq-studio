@@ -10,7 +10,7 @@ const getArg = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1
 
 const EPS = getArg('--eps', 'EP002,EP003,EP004,EP005,EP006').split(',').map((s) => s.trim()).filter(Boolean);
 const VERSION = getArg('--version', 'v01');
-const STYLE = getArg('--style', '3d').toLowerCase();
+const STYLE = getArg('--style', 'whiteboard').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const STYLE_FLAG = ['--style', STYLE];
 const IS_FINAL = args.includes('--final');

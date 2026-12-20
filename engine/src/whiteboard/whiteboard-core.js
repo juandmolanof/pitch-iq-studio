@@ -406,49 +406,94 @@ async function boot() {
         continue;
       }
 
-      // Ground highlight circles
+      // Ground highlight circles / polygons
       if (tp.startsWith('ground_zone')) {
-        const coord = parseCoordString(targetStr);
-        const center = coord ? toScreen(coord.x, coord.y, focusX, focusY, zoom) : (screenPlayers[targetStr] || { x: vp.x + vp.w / 2, y: vp.y + vp.h / 2 });
+        const polyMatches = [...targetStr.matchAll(/\(\s*([\d.]+)\s*,\s*([\d.]+)\s*\)/g)];
+        let center;
+        let rx = 72, ry = 54;
+        if (polyMatches.length >= 3) {
+          const pts = polyMatches.map((m) => toScreen(parseFloat(m[1]), parseFloat(m[2]), focusX, focusY, zoom));
+          const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
+          const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+          center = { x: (minX + maxX) / 2, y: (minY + maxY) / 2 };
+          rx = Math.max(46, (maxX - minX) * 0.54);
+          ry = Math.max(40, (maxY - minY) * 0.54);
+        } else {
+          const coord = parseCoordString(targetStr);
+          center = coord ? toScreen(coord.x, coord.y, focusX, focusY, zoom) : (screenPlayers[targetStr] || { x: vp.x + vp.w / 2, y: vp.y + vp.h / 2 });
+        }
         const col = tp.includes('green') ? '#16A34A' : tp.includes('orange') ? '#EA580C' : '#2563EB';
-        const tip = drawSketchCircle(ctx, center.x, center.y, 72, 54, {
+        const tip = drawSketchCircle(ctx, center.x, center.y, rx, ry, {
           color: col,
-          fill: col === '#16A34A' ? 'rgba(34,197,94,0.18)' : 'rgba(249,115,22,0.16)',
+          fill: col === '#16A34A' ? 'rgba(34,197,94,0.20)' : 'rgba(249,115,22,0.16)',
           width: 5,
-          progress: drawP,
+          progress: isThumb ? 1 : drawP,
           seed: hashSeed(tp + targetStr),
           alpha: op
         });
-        if (drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
+        if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
         continue;
       }
 
-      // Vision cone (whiteboard highlighter wedge + dashed hand-inked sightlines!)
-      if (tp.startsWith('vision_cone') || tp === 'cover_shadow_grey') {
-        const anchorId = targetStr.split('->')[0].trim();
+      // Vision cone / vision wedge / cover shadow (whiteboard highlighter wedge + dashed sightlines!)
+      if (tp.startsWith('vision_cone') || tp.startsWith('vision_wedge') || tp === 'cover_shadow_grey') {
+        const idMatches = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
+        const anchorId = idMatches[0] || targetStr.split('->')[0].trim();
+        const secondId = idMatches[1] || null;
         const p = screenPlayers[anchorId] || screenPlayers.D5 || screenPlayers.A6 || screenPlayers.D4;
         if (p) {
           ctx.save();
-          ctx.globalAlpha = op * 0.28;
-          ctx.fillStyle = tp === 'cover_shadow_grey' ? '#64748B' : '#FACC15';
-          const ang = ballScreen ? Math.atan2(ballScreen.y - p.y, ballScreen.x - p.x) : Math.PI;
-          const coneR = 205;
+          const isGreen = tp.includes('green');
+          const isRed = tp.includes('red');
+          const isGrey = tp === 'cover_shadow_grey';
+          ctx.globalAlpha = op * (isGrey ? 0.30 : 0.28);
+          ctx.fillStyle = isGrey ? '#64748B' : isGreen ? '#22C55E' : isRed ? '#EF4444' : '#FACC15';
+
+          let ang = ballScreen ? Math.atan2(ballScreen.y - p.y, ballScreen.x - p.x) : 0;
+          let halfSpan = 0.50;
+          let coneR = 205;
+          if (/facing\s*-x/i.test(targetStr) || isRed) {
+            ang = Math.PI;
+            halfSpan = 0.42;
+            coneR = 175;
+          } else if (/side-on/i.test(targetStr) || isGreen) {
+            ang = 0.12;
+            halfSpan = 0.92;
+            coneR = 235;
+          } else if (isGrey && secondId && screenPlayers[secondId]) {
+            ang = Math.atan2(screenPlayers[secondId].y - p.y, screenPlayers[secondId].x - p.x);
+            halfSpan = 0.34;
+            coneR = Math.min(260, Math.hypot(screenPlayers[secondId].x - p.x, screenPlayers[secondId].y - p.y) + 25);
+          }
+
           ctx.beginPath();
           ctx.moveTo(p.x, p.y - 18);
-          ctx.arc(p.x, p.y - 18, coneR, ang - 0.50, ang + 0.50);
+          ctx.arc(p.x, p.y - 18, coneR, ang - halfSpan, ang + halfSpan);
           ctx.closePath();
           ctx.fill();
-          ctx.globalAlpha = op * 0.55;
-          ctx.strokeStyle = tp === 'cover_shadow_grey' ? '#475569' : '#CA8A04';
-          ctx.lineWidth = 3;
+          ctx.globalAlpha = op * 0.60;
+          ctx.strokeStyle = isGrey ? '#475569' : isGreen ? '#15803D' : isRed ? '#B91C1C' : '#CA8A04';
+          ctx.lineWidth = 3.2;
           ctx.setLineDash([9, 8]);
           ctx.beginPath();
           ctx.moveTo(p.x, p.y - 18);
-          ctx.lineTo(p.x + Math.cos(ang - 0.50) * coneR, p.y - 18 + Math.sin(ang - 0.50) * coneR);
+          ctx.lineTo(p.x + Math.cos(ang - halfSpan) * coneR, p.y - 18 + Math.sin(ang - halfSpan) * coneR);
           ctx.moveTo(p.x, p.y - 18);
-          ctx.lineTo(p.x + Math.cos(ang + 0.50) * coneR, p.y - 18 + Math.sin(ang + 0.50) * coneR);
+          ctx.lineTo(p.x + Math.cos(ang + halfSpan) * coneR, p.y - 18 + Math.sin(ang + halfSpan) * coneR);
           ctx.stroke();
           ctx.restore();
+        }
+        continue;
+      }
+
+      // Chain / link connector (e.g. basketball help-the-helper X4->X2)
+      if (tp === 'chain_icon') {
+        const idMatches = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
+        if (idMatches.length >= 2 && screenPlayers[idMatches[0]] && screenPlayers[idMatches[1]]) {
+          const p0 = screenPlayers[idMatches[0]], p1 = screenPlayers[idMatches[1]];
+          drawSketchLine(ctx, p0.x, p0.y, p1.x, p1.y, {
+            color: '#EA580C', width: 5, dashed: true, progress: isThumb ? 1 : drawP, seed: hashSeed(targetStr), alpha: op * 0.9
+          });
         }
         continue;
       }
@@ -467,28 +512,17 @@ async function boot() {
         continue;
       }
 
-      // Hand-drawn arrows (ghost, run, pass, rotation, tennis arc, AND "A9 path" trajectory curves!)
+      // Hand-drawn arrows (ghost, run, pass, rotation, rush, release, tennis arc, AND player path curves!)
       if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed') || tp === 'ball_path_white_arc') {
         const col = tp.includes('green') ? '#16A34A'
           : tp.includes('red') ? '#DC2626'
           : tp.includes('orange') ? '#EA580C'
           : tp.includes('blue') ? '#2563EB'
+          : tp.includes('grey') ? '#64748B'
           : '#18181B';
         const dashed = tp.includes('dashed') || tp.includes('ghost');
-        const parts = targetStr.split('->');
-        if (parts.length === 2) {
-          const c0 = parseCoordString(parts[0]);
-          const c1 = parseCoordString(parts[1]);
-          const p0 = c0 ? toScreen(c0.x, c0.y, focusX, focusY, zoom) : screenPlayers[parts[0].trim()];
-          const p1 = c1 ? toScreen(c1.x, c1.y, focusX, focusY, zoom) : screenPlayers[parts[1].trim()];
-          if (p0 && p1) {
-            const tip = drawSketchArrow(ctx, p0.x, p0.y, p1.x, p1.y, {
-              color: col, width: 7.5, progress: isThumb ? 1 : drawP, dashed, seed: hashSeed(targetStr), alpha: op
-            });
-            if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
-          }
-        } else if (/path$/i.test(targetStr)) {
-          const pid = targetStr.replace(/\s*path$/i, '').trim();
+
+        const drawPlayerPathArrow = (pid, seedTag) => {
           const tSampleEnd = Math.min(sc.endT - 0.05, Math.max(ov.endT, sc.startT + 1.2));
           const steps = 10;
           const pts = [];
@@ -497,7 +531,7 @@ async function boot() {
             const pNorm = evalPos(tk)[pid];
             if (pNorm) pts.push(toScreen(pNorm.x, pNorm.y, focusX, focusY, zoom));
           }
-          if (pts.length >= 2) {
+          if (pts.length >= 2 && Math.hypot(pts[pts.length - 1].x - pts[0].x, pts[pts.length - 1].y - pts[0].y) > 12) {
             const progPath = isThumb ? 1 : clamp01((t - ov.startT) / Math.max(0.55, Math.min(1.25, (ov.endT - ov.startT) * 0.55)));
             const segCount = pts.length - 1;
             const maxSeg = progPath * segCount;
@@ -508,15 +542,46 @@ async function boot() {
               const isLast = k === segCount - 1;
               if (isLast && localP > 0.35) {
                 lastTip = drawSketchArrow(ctx, pts[k].x, pts[k].y, pts[k + 1].x, pts[k + 1].y, {
-                  color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(targetStr + k), alpha: op
+                  color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(seedTag + k), alpha: op
                 }) || lastTip;
               } else {
                 lastTip = drawSketchLine(ctx, pts[k].x, pts[k].y, pts[k + 1].x, pts[k + 1].y, {
-                  color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(targetStr + k), alpha: op
+                  color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(seedTag + k), alpha: op
                 }) || lastTip;
               }
             }
             if (!isThumb && progPath < 0.97 && lastTip) activeMarker = { x: lastTip.x, y: lastTip.y, color: col };
+            return true;
+          }
+          return false;
+        };
+
+        const parts = targetStr.split('->');
+        if (parts.length === 2) {
+          const c1 = parseCoordString(parts[1]);
+          const destId = parts[1].trim();
+          const p1 = c1 ? toScreen(c1.x, c1.y, focusX, focusY, zoom) : screenPlayers[destId];
+          const srcTokens = parts[0].split(',').map((s) => s.trim()).filter(Boolean);
+          let drewAny = false;
+          for (const st of srcTokens) {
+            const c0 = parseCoordString(st);
+            const p0 = c0 ? toScreen(c0.x, c0.y, focusX, focusY, zoom) : screenPlayers[st];
+            if (p0 && p1) {
+              const tip = drawSketchArrow(ctx, p0.x, p0.y, p1.x, p1.y, {
+                color: col, width: 7.5, progress: isThumb ? 1 : drawP, dashed, seed: hashSeed(st + destId), alpha: op
+              });
+              if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
+              drewAny = true;
+            }
+          }
+          if (!drewAny && srcTokens.length > 0 && screenPlayers[srcTokens[0]]) {
+            drawPlayerPathArrow(srcTokens[0], targetStr);
+          }
+        } else {
+          // Handles "A9 path", "A9 curved path", "X4 help", "O5,O6,O7"
+          const pids = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
+          for (const pid of pids) {
+            if (screenPlayers[pid]) drawPlayerPathArrow(pid, targetStr + pid);
           }
         }
         continue;

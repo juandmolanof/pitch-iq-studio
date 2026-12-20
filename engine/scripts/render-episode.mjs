@@ -11,6 +11,8 @@ const getArg = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1
 const EP_ID = getArg('--ep', 'EP002');
 const LANG = getArg('--lang', 'en').toLowerCase();
 const VERSION = getArg('--version', 'v01');
+const STYLE = getArg('--style', '3d').toLowerCase();
+const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const IS_QA = args.includes('--qa');
 const IS_THUMB = args.includes('--thumb');
 const IS_DRAFT = !args.includes('--final');
@@ -59,7 +61,8 @@ async function run() {
     draft: IS_DRAFT ? '1' : '0',
     thumb: IS_THUMB ? '1' : '0'
   });
-  const url = `http://127.0.0.1:${port}/engine/src/index.html?${query.toString()}`;
+  const entryHtml = STYLE === 'whiteboard' ? 'engine/src/whiteboard/index.html' : 'engine/src/index.html';
+  const url = `http://127.0.0.1:${port}/${entryHtml}?${query.toString()}`;
 
   const browser = await chromium.launch({
     executablePath: fs.existsSync(CHROME_EXEC) ? CHROME_EXEC : undefined,
@@ -87,11 +90,11 @@ async function run() {
     if (IS_THUMB) {
       const f = Math.min(totalFrames - 1, Math.round(meta.thumbnailTimeSec * fps));
       await page.evaluate(({ frame, fpsVal }) => window.renderFrame(frame, fpsVal), { frame: f, fpsVal: fps });
-      const out = path.join(RENDER_DIR, `thumbnail_${L}${suffix}.png`);
+      const out = path.join(RENDER_DIR, `thumbnail_${L}${STYLE_TAG}${suffix}.png`);
       await page.screenshot({ path: out, type: 'png' });
-      console.log(`[${EP_ID} ${L}] Thumbnail -> ${out} (err=${consoleErrors.length + pageErrors.length})`);
+      console.log(`[${EP_ID} ${L}${STYLE_TAG}] Thumbnail -> ${out} (err=${consoleErrors.length + pageErrors.length})`);
     } else if (IS_QA) {
-      const tmp = path.join(RENDER_DIR, `_qa_${L}`);
+      const tmp = path.join(RENDER_DIR, `_qa_${L}${STYLE_TAG}`);
       const fDir = path.join(tmp, 'f'), lDir = path.join(tmp, 'l');
       fs.mkdirSync(fDir, { recursive: true }); fs.mkdirSync(lDir, { recursive: true });
       const fracs = [0, 0.09, 0.19, 0.29, 0.39, 0.49, 0.59, 0.69, 0.78, 0.86, 0.93, 0.98];
@@ -104,19 +107,22 @@ async function run() {
         const sec = (f / fps).toFixed(1);
         execFileSync('ffmpeg', [
           '-y', '-i', raw,
-          '-vf', `scale=420:-1,drawbox=x=0:y=0:w=240:h=34:color=black@0.75:t=fill,drawtext=text='${EP_ID} ${L} F${f} (${sec}s)':x=10:y=8:fontsize=18:fontcolor=white`,
+          '-vf', `scale=420:-1,drawbox=x=0:y=0:w=260:h=34:color=black@0.75:t=fill,drawtext=text='${EP_ID} ${L}${STYLE_TAG} F${f} (${sec}s)':x=10:y=8:fontsize=18:fontcolor=white`,
           path.join(lDir, `l_${String(i + 1).padStart(2, '0')}.png`)
         ], { stdio: 'ignore' });
       }
-      const sheet = path.join(RENDER_DIR, `preview_contact_sheet_${L}.png`);
+      const sheet = path.join(RENDER_DIR, `preview_contact_sheet_${L}${STYLE_TAG}.png`);
       execFileSync('ffmpeg', ['-y', '-i', path.join(lDir, 'l_%02d.png'), '-vf', 'tile=4x3:padding=6:color=0x111518', sheet], { stdio: 'ignore' });
       fs.rmSync(tmp, { recursive: true, force: true });
-      console.log(`[${EP_ID} ${L}] QA Sheet -> ${sheet} (err=${consoleErrors.length + pageErrors.length})`);
+      console.log(`[${EP_ID} ${L}${STYLE_TAG}] QA Sheet -> ${sheet} (err=${consoleErrors.length + pageErrors.length})`);
     } else {
       const outFile = LANG === 'clean'
-        ? path.join(RENDER_DIR, `${EP_ID}_BASE_CLEAN_${VERSION}.mp4`)
-        : path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${suffix}.mp4`);
-      const audioFile = path.join(RENDER_DIR, 'audio', `master_${L}.wav`);
+        ? path.join(RENDER_DIR, `${EP_ID}_BASE_CLEAN_${VERSION}${STYLE_TAG}.mp4`)
+        : path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${STYLE_TAG}${suffix}.mp4`);
+      const styledAudio = path.join(RENDER_DIR, 'audio', `master_${L}${STYLE_TAG}.wav`);
+      const audioFile = (STYLE_TAG && fs.existsSync(styledAudio))
+        ? styledAudio
+        : path.join(RENDER_DIR, 'audio', `master_${L}.wav`);
 
       const ffArgs = ['-y', '-f', 'image2pipe', '-vcodec', 'mjpeg', '-framerate', String(fps), '-i', 'pipe:0'];
       if (LANG !== 'clean' && fs.existsSync(audioFile)) {

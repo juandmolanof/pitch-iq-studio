@@ -30,10 +30,16 @@ engine/
       basketball.js                    # NBA hardwood half-court, paint, 3-pt arc, 3D backboard/rim/net, indoor arena stands
       american-football.js             # 50-yd NFL turf window, 5-yd stripes, hashes, yard numbers, LOS, All-22 End-Zone camera
       formula-1.js                     # Top-55% 3D schematic asphalt circuit + kerbs + pit lane/box + bottom-45% timing panel
-      scaffolds.js                     # Pluggable adapter scaffolds: tennis, ice_hockey, baseball, rugby, volleyball
+      scaffolds.js                     # Pluggable adapter scaffolds: ice_hockey, baseball, rugby, volleyball
+      tennis.js                        # 3D Grand Slam hard-court + rackets
+    whiteboard/
+      index.html                       # Editorial Tactical Whiteboard 1080x1920 viewport + kinetic highlighter captions
+      sketch-draw.js                   # Hand-inked stroke primitives, expressive players, animated marker hand & felt eraser
+      venues.js                        # Watercolor + hand-inked boards for Football, Tennis, Basketball, American Football & F1
+      whiteboard-core.js               # Universal v3 Whiteboard renderer (reads exact same production.json contracts!)
   scripts/
-    generate-audio.mjs                 # Locale-aware voice synthesis + original procedural sport SFX + loudnorm (-16 LUFS) + .srt export
-    render-episode.mjs                 # Deterministic Chromium -> FFmpeg (strict TV-range yuv420p H.264 + 48kHz AAC) renderer
+    generate-audio.mjs                 # Locale-aware voice synthesis + sport/whiteboard ASMR SFX + loudnorm (-16 LUFS) + .srt export
+    render-episode.mjs                 # Deterministic Chromium -> FFmpeg renderer (--style 3d | --style whiteboard)
     produce-week.mjs                   # Batch orchestrator + ffprobe/SHA-256 verification + manifest & qa_report generator
 ```
 
@@ -60,10 +66,17 @@ node engine/scripts/produce-week.mjs --eps EP002 --version v01 --final
 
 ### Single-episode granular commands
 ```bash
+# 3D Style (default)
 node engine/scripts/generate-audio.mjs --ep EP004 --version v01
 node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01 --qa
 node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01 --thumb
 node engine/scripts/render-episode.mjs --ep EP004 --lang en --version v01
+
+# Viral Tactical Whiteboard Style (hand-drawn live + marker/eraser ASMR SFX)
+node engine/scripts/generate-audio.mjs --ep EP007 --style whiteboard --reuse-tts
+node engine/scripts/render-episode.mjs --ep EP007 --lang es --style whiteboard --qa
+node engine/scripts/render-episode.mjs --ep EP007 --lang es --style whiteboard --thumb
+node engine/scripts/render-episode.mjs --ep EP007 --lang es --style whiteboard
 ```
 
 ---

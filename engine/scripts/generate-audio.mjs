@@ -9,6 +9,9 @@ const getArg = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1
 
 const EP_ID = getArg('--ep', 'EP002');
 const VERSION = getArg('--version', 'v01');
+const STYLE = getArg('--style', '3d').toLowerCase();
+const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
+const REUSE_TTS = args.includes('--reuse-tts');
 const IS_DRAFT = !args.includes('--final');
 const PROD_PATH = path.join(REPO_ROOT, 'episodes', EP_ID, 'production.json');
 const RENDER_DIR = path.join(REPO_ROOT, 'renders', EP_ID);
@@ -102,6 +105,21 @@ function ensureSfxLibrary() {
     const ping = Math.sin(2 * Math.PI * (340 * Math.exp(-t * 16) + 145) * t) * Math.exp(-t * 32);
     const snap = (Math.random() * 2 - 1) * Math.exp(-t * 90) * 0.38;
     return (ping * 0.78 + snap) * 0.75;
+  });
+  // Whiteboard ASMR tactile dry-erase marker scribble & felt eraser sweep (original DSP)
+  gen('marker_draw', 0.34, (t, d) => {
+    const u = t / d;
+    const env = Math.sin(u * Math.PI) ** 0.75 * (0.65 + 0.35 * Math.sin(2 * Math.PI * 19 * t));
+    const squeak = Math.sin(2 * Math.PI * (1550 + 380 * Math.sin(u * Math.PI * 2.2)) * t) * 0.22;
+    const scratch = (Math.random() * 2 - 1) * 0.28 * Math.sin(2 * Math.PI * 1100 * t);
+    return (squeak + scratch) * env * 0.34;
+  });
+  gen('eraser_wipe', 0.56, (t, d) => {
+    const u = t / d;
+    const strokeEnv = Math.sin(u * Math.PI) * (0.45 + 0.55 * Math.abs(Math.sin(u * Math.PI * 2.5)));
+    const felt = (Math.random() * 2 - 1) * (0.35 + 0.25 * Math.sin(2 * Math.PI * 420 * t));
+    const low = Math.sin(2 * Math.PI * (190 + 110 * u) * t) * 0.14;
+    return (felt + low) * strokeEnv * 0.42;
   });
 }
 
@@ -209,15 +227,19 @@ async function synthesizeLocale(production, locale) {
 
     const cueDir = path.join(langDir, sc.id);
     fs.mkdirSync(cueDir, { recursive: true });
-    console.log(`[${EP_ID} ${L}] ${sc.id} (${voiceId})`);
-    const audioFilePath = await synthWithRetry(cueDir, voText);
     const trimmedWav = path.join(langDir, `${sc.id}.wav`);
-    execFileSync('ffmpeg', [
-      '-y', '-i', audioFilePath,
-      '-af', 'silenceremove=start_periods=1:start_silence=0.03:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-42dB,areverse,aresample=48000',
-      '-ac', '1',
-      trimmedWav
-    ], { stdio: 'ignore' });
+    if (REUSE_TTS && fs.existsSync(trimmedWav)) {
+      console.log(`[${EP_ID} ${L}${STYLE_TAG}] ${sc.id} (reusing cached trimmed VO)`);
+    } else {
+      console.log(`[${EP_ID} ${L}${STYLE_TAG}] ${sc.id} (${voiceId})`);
+      const audioFilePath = await synthWithRetry(cueDir, voText);
+      execFileSync('ffmpeg', [
+        '-y', '-i', audioFilePath,
+        '-af', 'silenceremove=start_periods=1:start_silence=0.03:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_silence=0.05:start_threshold=-42dB,areverse,aresample=48000',
+        '-ac', '1',
+        trimmedWav
+      ], { stdio: 'ignore' });
+    }
 
     const voDur = ffprobeDuration(trimmedWav);
     const isRewind = (sc.events || []).some((e) => e.type === 'rewind');
@@ -257,17 +279,31 @@ async function synthesizeLocale(production, locale) {
   };
 
   const sfxEvents = [];
+  let lastMarkerTime = -10;
   for (let sIdx = 0; sIdx < production.scenes.length; sIdx++) {
     const sc = production.scenes[sIdx];
     const isRewind = (sc.events || []).some((e) => e.type === 'rewind');
-    // v3.1 Crisp subtle transition whoosh on scene changes for snappy retention!
-    if (sIdx > 0 && !isRewind && sceneMap[sIdx]) {
-      sfxEvents.push({ file: 'whoosh.wav', time: Math.max(0, Number((sceneMap[sIdx].real_start - 0.04).toFixed(3))), gain: 0.30 });
+    // v3.1 Crisp subtle transition whoosh on scene changes (or eraser wipe on whiteboard rewind!)
+    if (STYLE === 'whiteboard' && isRewind && sceneMap[sIdx]) {
+      sfxEvents.push({ file: 'eraser_wipe.wav', time: Math.max(0, Number((sceneMap[sIdx].real_start + 0.04).toFixed(3))), gain: 0.44 });
+    } else if (sIdx > 0 && !isRewind && sceneMap[sIdx]) {
+      sfxEvents.push({ file: STYLE === 'whiteboard' ? 'marker_draw.wav' : 'whoosh.wav', time: Math.max(0, Number((sceneMap[sIdx].real_start - 0.02).toFixed(3))), gain: STYLE === 'whiteboard' ? 0.30 : 0.30 });
+    }
+    if (STYLE === 'whiteboard') {
+      for (const ov of sc.overlays || []) {
+        if (['arrow', 'dashed_arrow', 'curved_arrow', 'zone', 'lane_highlight', 'corridor', 'highlight_circle', 'x_out'].includes(ov.type)) {
+          const tDraw = Number(remap(ov.start_sec).toFixed(3));
+          if (tDraw - lastMarkerTime >= 1.35) {
+            sfxEvents.push({ file: 'marker_draw.wav', time: tDraw, gain: 0.28 });
+            lastMarkerTime = tDraw;
+          }
+        }
+      }
     }
     for (const s of sc.sfx || []) {
       const file = mapSfxDescToFile(s.desc || s.type || '');
       if (file && fs.existsSync(path.join(SFX_DIR, file))) {
-        sfxEvents.push({ file, time: Number(remap(s.time_sec).toFixed(3)), gain: 0.50 });
+        sfxEvents.push({ file, time: Number(remap(s.time_sec).toFixed(3)), gain: STYLE === 'whiteboard' ? 0.40 : 0.50 });
       }
     }
   }
@@ -276,7 +312,8 @@ async function synthesizeLocale(production, locale) {
   generateAmbientBed(bedPath, totalDuration);
 
   const inputs = ['-i', bedPath];
-  const filterParts = ['[0:a]highpass=f=45,lowpass=f=5200,volume=0.22[bed]'];
+  const bedVol = STYLE === 'whiteboard' ? 0.17 : 0.22;
+  const filterParts = [`[0:a]highpass=f=45,lowpass=f=5200,volume=${bedVol}[bed]`];
   const mixLabels = ['[bed]'];
   let idx = 1;
 
@@ -297,8 +334,8 @@ async function synthesizeLocale(production, locale) {
     idx++;
   }
 
-  const masterWav = path.join(AUDIO_DIR, `master_${L}.wav`);
-  const masterMp3 = path.join(AUDIO_DIR, `master_${L}.mp3`);
+  const masterWav = path.join(AUDIO_DIR, `master_${L}${STYLE_TAG}.wav`);
+  const masterMp3 = path.join(AUDIO_DIR, `master_${L}${STYLE_TAG}.mp3`);
   const filterComplex =
     filterParts.join(';') +
     `;${mixLabels.join('')}amix=inputs=${mixLabels.length}:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[out]`;
@@ -324,12 +361,16 @@ async function synthesizeLocale(production, locale) {
     scene_map: sceneMap,
     captions
   };
-  fs.writeFileSync(path.join(AUDIO_DIR, `sync_${L}.json`), JSON.stringify(syncData, null, 2));
+  if (!REUSE_TTS || !fs.existsSync(path.join(AUDIO_DIR, `sync_${L}.json`))) {
+    fs.writeFileSync(path.join(AUDIO_DIR, `sync_${L}.json`), JSON.stringify(syncData, null, 2));
+  }
 
   const suffix = IS_DRAFT ? '_DRAFT' : '';
   const srtPath = path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${suffix}.srt`);
-  writeSrt(srtPath, captions);
-  console.log(`[${EP_ID} ${L}] Done -> ${totalDuration}s | ${captions.length} SRT cues -> ${srtPath}`);
+  if (!REUSE_TTS || !fs.existsSync(srtPath)) {
+    writeSrt(srtPath, captions);
+  }
+  console.log(`[${EP_ID} ${L}${STYLE_TAG}] Done -> ${totalDuration}s | ${sfxEvents.length} SFX -> ${masterWav}`);
 }
 
 const production = JSON.parse(fs.readFileSync(PROD_PATH, 'utf8'));

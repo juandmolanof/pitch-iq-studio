@@ -4,7 +4,7 @@
 
 Semana de fin de año. Fútbol: cambio de frente (carga para aislar), defensa del uno contra uno y presión tras pérdida. SPORT IQ (prioridad de Juan: fútbol americano, básquet y tenis): la hot route contra el blitz, dónde recuperarse en tenis (la bisectriz) y el corte por la puerta de atrás en baloncesto.
 
-Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
+Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión editorial Codex completada el 2026-12-24 para EP013–EP015; aprobación de Juan pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
@@ -92,8 +92,8 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Reservas (sin ID)
 
-- [football] The Wall Pass (One-Two) / La pared: Reserve; scheduled for 2027-W01. No ID.
-- [multisport-en] Tennis: The Split Step: Reserve; scheduled for 2027-W01. No ID.
+- Fútbol: Win the Second Ball After a Clearance / Gana la segunda jugada tras un despeje. Sin ID.
+- SPORT IQ EN: The Weak-Side Skip Pass. Sin ID.
 
 ## Experimento de la semana
 
@@ -106,3 +106,36 @@ One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), sho
 - Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.
 - Dates are editorial targets; nothing is published without Juan's approval.
 - Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan.
+
+## Revisión editorial Codex · 24 dic 2026
+
+EP013–EP015 conservan ID, título y fecha tentativa. Claude ya preparó guiones; Juan aún debe revisarlos. EP016–EP018 y sus archivos EN se conservan. **NO_DATA:** el CSV de rendimiento solo contiene cabecera. La auditoría EP001 sigue siendo provisional; audio, derechos y publicación no verificados.
+
+- **EP013 · 28 dic:** cargar un lado y cambiar al lado débil para aislar un 1v1. [FIFA, principio](https://www.fifatrainingcentre.com/en/game/game-analysis/in-possession/switch-of-play.php) y [ejercicio 8v6](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/8v6-small-sided-game-attacking-unbalanced-overloads.php). Probar solo un recuadro del lado débil.
+- **EP014 · 30 dic:** aproximarse, frenar y temporizar el 1v1 según la zona protegida. [FIFA, defensa individual](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/zonal-defending/zonal-defending-1.php) y [orientación del atacante](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/deny-and-protect/defending-in-1v1-orientating-attackers-away-from-goal.php). Probar solo la perspectiva del defensor.
+- **EP015 · 1 ene:** reacción colectiva tras pérdida; presión inmediata puede impedir pase hacia delante sin garantizar robo. [FIFA, ejercicio](https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/counter-pressing.php) y [explicación en español](https://www.fifatrainingcentre.com/es/the-game/team-performance/transition-to-defending/reaccionar-tras-la-perdida-de-balon.php). Análisis [reciente de FIFA sobre Palmeiras](https://www.fifatrainingcentre.com/en/game/tournaments/fic/2026/high-pressing-goal-kicks-and-fast-forward-play.php), publicado la semana del 17 dic, como contexto y no como prueba de demanda. Probar solo una pausa en la pérdida.
+
+Fechas y hora son tentativas, sujetas a producción y aprobación; 1 ene cae en festivo. No hay datos para declarar qué formato funcionó. Medir cada idioma y plataforma por separado a 24 h y 7 días.
+
+### Candidatos puntuados
+
+Criterios: claridad / visual / audiencia / originalidad / facilidad de idioma, ponderados 30/25/20/15/10. Puntuación editorial, no probabilidad de viralidad.
+
+| Idea | Criterios | Total | Decisión |
+|---|---|---:|---|
+| Switch to isolate | 5 / 5 / 4 / 4 / 5 | 4.65 | selected |
+| Delay the 1v1 | 5 / 4.5 / 5 / 4 / 5 | 4.72 | selected |
+| Counter-press after loss | 4.5 / 5 / 4.5 / 4 / 5 | 4.60 | selected |
+| Hot route against blitz | 4 / 4.5 / 4 / 4 / 5 | 4.22 | selected |
+| Recover to angle bisector | 4 / 4.5 / 4 / 4.5 / 5 | 4.30 | selected |
+| Backdoor cut against denial | 4.5 / 4.5 / 4 / 4 / 5 | 4.38 | selected |
+| Second ball after clearance | 4.5 / 4 / 4 / 4 / 5 | 4.25 | reserve |
+| Weak-side skip pass | 4 / 4.5 / 4 / 4 / 5 | 4.22 | reserve |
+| Defend a throw-in lane | 4 / 3.5 / 3.5 / 4 / 5 | 3.88 | defer |
+| Basketball screen-the-screener | 3.5 / 4 / 3.5 / 4.5 / 4 | 3.83 | defer |
+| Tennis approach volley | 4 / 4 / 3.5 / 3.5 / 5 | 3.93 | defer |
+| American football zone flood | 3.5 / 4 / 3.5 / 4 / 4.5 | 3.80 | defer |
+
+**Reservas sin ID:** segunda jugada tras un despeje (fútbol) y pase cruzado al lado débil (baloncesto, EN). Verificar fuentes específicas antes de convertirlas en episodios. Las antiguas reservas «La pared» y «Split step» ya están asignadas a W01 y no son suplentes disponibles.
+
+**Handoff para Claude:** lee `00_PROJECT_BRIEF.md` y `editorial/weekly/2026-W53/calendar.json`. Revisa únicamente EP013–EP015 conforme a `02_CLAUDE_CREATIVE.md`, incorporando estas fuentes en los paquetes existentes. Conserva SCRIPT_READY hasta la revisión de Juan. No publiques ni gastes.

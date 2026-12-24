@@ -5,7 +5,7 @@
   "end_date": "2027-01-03",
   "data_status": "NO_DATA",
   "planning_status": "REVIEWED",
-  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "planned_by": "Claude drafted at Juan's request; Codex editorial review of EP013–EP015 completed 2026-12-24. Juan's script review remains pending.",
   "schema_version": 3,
   "channel_config_version": "3.0",
   "episodes": [
@@ -39,28 +39,22 @@
       "cta_es": "¿Cambiarías de frente o insistirías?",
       "sources": [
         {
-          "title": "FIFA Training Centre — 8v6 small-sided game: switching play and creating overloads",
+          "title": "FIFA Training Centre — Switch of play",
+          "url": "https://www.fifatrainingcentre.com/en/game/game-analysis/in-possession/switch-of-play.php",
+          "accessed_on": "2026-12-24",
+          "note": "Move defenders toward strong side, then exploit 1v1/2v1 on weak side."
+        },
+        {
+          "title": "FIFA Training Centre — 8v6 switching play and creating overloads",
           "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/8v6-small-sided-game-attacking-unbalanced-overloads.php",
-          "accessed_on": "2026-12-15",
-          "note": "Switching from the strong side to the weak side creates 3v2 / 2v1."
-        },
-        {
-          "title": "The Coaches' Voice — Overloads: football tactics explained",
-          "url": "https://learning.coachesvoice.com/cv/overloads-football-tactics-explained-guardiola-liverpool-messi/",
-          "accessed_on": "2026-12-15",
-          "note": "Overload-to-isolate principle."
-        },
-        {
-          "title": "Elite Soccer Coaching — Overload with a switch of play",
-          "url": "https://elitesoccercoaching.net/in-possession/overload-with-a-switch-of-play",
-          "accessed_on": "2026-12-15",
-          "note": "Movement to gain space for the switch."
+          "accessed_on": "2026-12-24",
+          "note": "Coach exercise demonstrates strong-to-weak-side switch."
         }
       ],
-      "score": 4.3,
-      "performance_hypothesis": "Wide camera test: does a wider frame (whole width) keep retention on mobile?",
-      "risk_notes": "Player counts on screen (5 v 4, 1 v 1) are counts in this simulated scene, not statistics. Switch must be quick enough to be credible (~1.6 s flight).",
-      "production_notes": "One master animation; see episodes/EP013/handoff.md.",
+      "score": 4.65,
+      "performance_hypothesis": "Test a simultaneous far-side inset only; measure saves per view after 24 h and 7 d. NO_DATA baseline.",
+      "risk_notes": "Player counts on screen (5 v 4, 1 v 1) are counts in this simulated scene, not statistics. Switch must be quick enough to be credible (~1.6 s flight). Generic simulation only; avoid guaranteed outcomes or use of broadcast footage.",
+      "production_notes": "One master animation; see episodes/EP013/handoff.md. Codex review 2026-12-24: verify EN/ES parity and tactical continuity before Juan review.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
     },
@@ -94,22 +88,22 @@
       "cta_es": "¿Te lanzas o esperas?",
       "sources": [
         {
-          "title": "Sport Session Planner — 1v1 Defending: applying pressure",
-          "url": "https://www.sportsessionplanner.com/s/Lu2ab/1v1-Defending---Applying-Pressure.html?interface=en",
-          "accessed_on": "2026-12-15",
-          "note": "Jockeying with a side-on stance."
+          "title": "FIFA Training Centre — Building the foundations of collective defending",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/zonal-defending/zonal-defending-1.php",
+          "accessed_on": "2026-12-24",
+          "note": "2026 training article: close down, delay, protect space and avoid overcommitting."
         },
         {
-          "title": "Lexington United — Teaching 1 vs. 1 defending (Dick Bate progression)",
-          "url": "https://lexingtonunited.org/teaching-1-vs-1-defending/",
-          "accessed_on": "2026-12-15",
-          "note": "Slow down and get side-on as you approach the attacker."
+          "title": "FIFA Training Centre — Defending in 1v1: orientating attackers away from goal",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/deny-and-protect/defending-in-1v1-orientating-attackers-away-from-goal.php",
+          "accessed_on": "2026-12-24",
+          "note": "Side-on body shape and controlled deceleration in specific edge-of-box scenario."
         }
       ],
-      "score": 4.4,
-      "performance_hypothesis": "Beginner defending topic: does a 'don't do this' hook increase comments?",
-      "risk_notes": "'Show outside' is a common default, not a universal rule (some teams show inside toward cover). Say 'away from goal'. No tackle injury or foul shown.",
-      "production_notes": "One master animation; see episodes/EP014/handoff.md.",
+      "score": 4.72,
+      "performance_hypothesis": "Test defender POV inset only; measure average watch seconds after 24 h and 7 d. NO_DATA baseline.",
+      "risk_notes": "'Show outside' is a common default, not a universal rule (some teams show inside toward cover). Say 'away from goal'. No tackle injury or foul shown. Generic simulation only; avoid guaranteed outcomes or use of broadcast footage.",
+      "production_notes": "One master animation; see episodes/EP014/handoff.md. Codex review 2026-12-24: verify EN/ES parity and tactical continuity before Juan review.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
     },
@@ -143,22 +137,28 @@
       "cta_es": "¿Tu equipo presiona tras pérdida o repliega?",
       "sources": [
         {
-          "title": "The Bench View Soccer — Gegenpressing explained",
-          "url": "https://thebenchviewsoccer.com/guides/gegenpressing",
-          "accessed_on": "2026-12-15",
-          "note": "Pressing immediately after losing the ball, within a few seconds, while the opponent is disorganised."
+          "title": "FIFA Training Centre — Counter-pressing (Boubou)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/counter-pressing.php",
+          "accessed_on": "2026-12-24",
+          "note": "Nearest player presses immediately after loss, at least stopping forward play."
         },
         {
-          "title": "Renderfoot — Gegenpressing explained",
-          "url": "https://www.renderfoot.com/blog/gegenpressing-explained",
-          "accessed_on": "2026-12-15",
-          "note": "Nearest players press the new ball-carrier within seconds."
+          "title": "FIFA Training Centre — Reaccionar tras la pérdida de balón",
+          "url": "https://www.fifatrainingcentre.com/es/the-game/team-performance/transition-to-defending/reaccionar-tras-la-perdida-de-balon.php",
+          "accessed_on": "2026-12-24",
+          "note": "Spanish terminology and collective response; no guaranteed regain."
+        },
+        {
+          "title": "FIFA Training Centre — Palmeiras high pressing goal kicks and fast forward play",
+          "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fic/2026/high-pressing-goal-kicks-and-fast-forward-play.php",
+          "accessed_on": "2026-12-24",
+          "note": "Recent 2026 analysis, published week of 2026-12-17; editorial context only, not audience-demand evidence."
         }
       ],
-      "score": 4.3,
-      "performance_hypothesis": "Transition topic: does showing a ball regain (instead of only a freeze) change completion?",
-      "risk_notes": "Counter-pressing is a team choice with risks (can be bypassed). Present it as one option; CTA asks press or drop. Holiday publish date (1 Jan).",
-      "production_notes": "One master animation; see episodes/EP015/handoff.md.",
+      "score": 4.6,
+      "performance_hypothesis": "Test a pause on the turnover only; measure useful comments per view after 24 h and 7 d. NO_DATA baseline.",
+      "risk_notes": "Counter-pressing is a team choice with risks (can be bypassed). Present it as one option; CTA asks press or drop. Holiday publish date (1 Jan). Generic simulation only; avoid guaranteed outcomes or use of broadcast footage.",
+      "production_notes": "One master animation; see episodes/EP015/handoff.md. Codex review 2026-12-24: verify EN/ES parity and tactical continuity before Juan review.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
     },
@@ -198,7 +198,7 @@
           "note": "A hot throw is the built-in answer when the defense sends more rushers than can be blocked."
         }
       ],
-      "score": 4.3,
+      "score": 4.22,
       "performance_hypothesis": "Blitz/hot route is a high-interest NFL concept: does an AF topic outperform previous non-football sports, as Juan expects?",
       "risk_notes": "No sack or hit shown: freeze before contact. Generic teams, no logos.",
       "production_notes": "One master animation; see episodes/EP016/handoff.md.",
@@ -241,7 +241,7 @@
           "note": "Your recovery spot sits on the bisector of the opponent's two extreme shots."
         }
       ],
-      "score": 4.2,
+      "score": 4.3,
       "performance_hypothesis": "'Your coach told you X' contrarian hook: does it drive comments from club players?",
       "risk_notes": "Geometry is illustrative; no point outcome or statistics shown.",
       "production_notes": "One master animation; see episodes/EP017/handoff.md.",
@@ -284,7 +284,7 @@
           "note": "Step out, defender jumps the pass, cut behind, bounce pass."
         }
       ],
-      "score": 4.3,
+      "score": 4.38,
       "performance_hypothesis": "Offensive counter to a defensive tactic: does a 'stop fighting' hook increase shares?",
       "risk_notes": "Needs an empty baseline area; other offensive players spaced. No made layup shown.",
       "production_notes": "One master animation; see episodes/EP018/handoff.md.",
@@ -295,24 +295,203 @@
   "backup_ideas": [
     {
       "channel_id": "football",
-      "title_en": "The Wall Pass (One-Two)",
-      "title_es": "La pared",
-      "note": "Reserve; scheduled for 2027-W01. No ID."
+      "sport": "football",
+      "title_en": "Win the Second Ball After a Clearance",
+      "title_es": "Gana la segunda jugada tras un despeje",
+      "note": "Unscheduled reserve, no permanent ID; verify detailed coaching source before promotion."
     },
     {
       "channel_id": "multisport-en",
-      "sport": "tennis",
-      "title_en": "Tennis: The Split Step",
-      "note": "Reserve; scheduled for 2027-W01. No ID."
+      "sport": "basketball",
+      "title_en": "The Weak-Side Skip Pass",
+      "note": "Unscheduled EN-only reserve, no permanent ID; verify rule and visual sequence before promotion."
     }
   ],
-  "candidates": [],
-  "weekly_experiment": "One variable per concept: wide camera (EP013), 'don't do this' hook (EP014), showing a regain (EP015), blitz/hot-route NFL concept (EP016), contrarian 'not the centre' hook in tennis (EP017), offensive answer to denial (EP018).",
+  "candidates": [
+    {
+      "idea": "Switch to isolate",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.65,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Delay the 1v1",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4.5,
+        "audience": 5,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.72,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Counter-press after loss",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 5,
+        "audience": 4.5,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.6,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Hot route against blitz",
+      "sport": "american_football",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.22,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Recover to angle bisector",
+      "sport": "tennis",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4.5,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.3,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Backdoor cut against denial",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.38,
+      "decision": "selected",
+      "rationale": "Existing scripted concept; retained after editorial review."
+    },
+    {
+      "idea": "Second ball after clearance",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 4,
+        "audience": 4,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.25,
+      "decision": "reserve",
+      "rationale": "Unscheduled fallback; no ID assigned."
+    },
+    {
+      "idea": "Weak-side skip pass",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 4.22,
+      "decision": "reserve",
+      "rationale": "Unscheduled fallback; no ID assigned."
+    },
+    {
+      "idea": "Defend a throw-in lane",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4,
+        "visual": 3.5,
+        "audience": 3.5,
+        "originality": 4,
+        "locale_ease": 5
+      },
+      "weighted_score": 3.88,
+      "decision": "defer",
+      "rationale": "Deferred for scope or additional source verification."
+    },
+    {
+      "idea": "Basketball screen-the-screener",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 3.5,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 4.5,
+        "locale_ease": 4
+      },
+      "weighted_score": 3.83,
+      "decision": "defer",
+      "rationale": "Deferred for scope or additional source verification."
+    },
+    {
+      "idea": "Tennis approach volley",
+      "sport": "tennis",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 3.5,
+        "locale_ease": 5
+      },
+      "weighted_score": 3.93,
+      "decision": "defer",
+      "rationale": "Deferred for scope or additional source verification."
+    },
+    {
+      "idea": "American football zone flood",
+      "sport": "american_football",
+      "criteria": {
+        "clarity": 3.5,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 4,
+        "locale_ease": 4.5
+      },
+      "weighted_score": 3.8,
+      "decision": "defer",
+      "rationale": "Deferred for scope or additional source verification."
+    }
+  ],
+  "weekly_experiment": "One visual test per football episode: EP013 far-side inset, EP014 defender POV, EP015 turnover pause. Review 24 h and 7 d by platform/language using views, watch time, saves, shares and comments; NO_DATA until measured.",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",
-    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
     "Dates are editorial targets; nothing is published without Juan's approval.",
-    "Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan."
-  ]
+    "Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan.",
+    "Codex editorial review complete for EP013–EP015; Juan script approval remains pending.",
+    "Prior W52 editorial PR #6 conflicts with updated Claude branch; reconcile separately before merge."
+  ],
+  "scoring_method": "Subjective 0–5: tactical clarity 30%, visual 25%, audience relevance 20%, originality 15%, locale production ease 10%. Not a viral probability.",
+  "editorial_review": {
+    "date": "2026-12-24",
+    "scope": "EP013–EP015 football EN/ES; EP016–EP018 preserved",
+    "performance": "NO_DATA; performance.csv has header only",
+    "pilot": "EP001 audit remains provisional: video description and prior frames only; no audio or publication verified",
+    "recent_opportunity": "FIFA Palmeiras analysis published in week of 2026-12-17 supports counter-press context, not a measured trend"
+  }
 }

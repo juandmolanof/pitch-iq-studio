@@ -36,6 +36,7 @@
 - S3: B7 goes past A2 on the inside (toward goal)
 - S5: A2 stays goal-side and inside of B7; B7 pushed toward the touchline
 - No foul or injury shown
+- Defender POV inset in S5 (0.4-2.8 s of the scene); rule card says away from goal (the side depends on the zone protected)
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

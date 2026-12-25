@@ -12,7 +12,7 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 Sprint in and lunge, and one touch takes the attacker past you and toward goal. Instead: close fast, slow down, get side-on and show him toward the touchline. Every second you delay him, your team gets back.
 
 Close fast, then slow down
-Side-on: show him outside
+Side-on: show him away from goal
 
 Simulated example for teaching purposes.
 
@@ -32,7 +32,7 @@ Simulated example for teaching purposes.
 Si llegas corriendo y te lanzas, un toque basta para que el atacante te supere rumbo al arco. Mejor: cierra rápido, frena, ponte de perfil y llévalo hacia la banda. Cada segundo que lo frenas, tu equipo vuelve.
 
 Cierra rápido, luego frena
-De perfil: llévalo afuera
+De perfil: lejos del arco
 
 Ejemplo simulado con fines didácticos.
 

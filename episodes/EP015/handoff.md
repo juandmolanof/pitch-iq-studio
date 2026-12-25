@@ -35,7 +35,8 @@
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
 - S3 and S5 start from the identical lost-ball state
 - S5: A8 is on the B6->B8 lane when the pass is made
-- Recovery shown as a simulated example, then freeze
+- Recovery shown as one simulated example (chip says PASS CUT OUT, not a guaranteed regain), then freeze
+- S4 shows the pause card PRESS OR DROP? on the lost-ball frame
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

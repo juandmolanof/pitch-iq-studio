@@ -12,7 +12,7 @@ def build():
       objective=("Close the attacker quickly, slow down, defend side-on and show him away from goal", "Cerrar rápido al atacante, frenar, defender de perfil y llevarlo lejos del arco"),
       problem="The defender sprints in and lunges; one touch past him and the attacker is through on goal.",
       solution="Close fast, then slow down at about two metres, get side-on and show the attacker toward the touchline while cover arrives.",
-      takeaway="Close fast, then slow down; side-on, show him outside.",
+      takeaway="Close fast, then slow down; side-on, show him away from goal.",
       fmt="error / rewind / solution", category="defending", difficulty="beginner", score=4.4,
       hypothesis="Beginner defending topic: does a 'don't do this' hook increase comments?",
       risk_notes="'Show outside' is a common default, not a universal rule (some teams show inside toward cover). Say 'away from goal'. No tackle injury or foul shown.",
@@ -22,9 +22,12 @@ def build():
         "La progresión de Dick Bate citada por Lexington United (fuente 2) pide reducir velocidad y ponerse de perfil al acercarse; Sport Session Planner (fuente 1) usa el 'jockey' con postura de perfil.",
         "Llevar al atacante hacia la banda (lejos del arco) gana tiempo para que llegue la cobertura. Algunos equipos orientan hacia adentro, hacia la ayuda: el video dice 'lejos del arco' y lo presenta como una opción común.",
         "No se muestran entradas peligrosas, faltas ni lesiones.",
+        "Revisión Codex 2026-12-24 (verificada 2026-12-25): FIFA (fuentes nuevas) pide perfil lateral y temporizar para orientar al atacante lejos del arco; en su ejercicio se le lleva hacia fuera. Coincide con la escena. La tarjeta final dice 'lejos del arco' porque el lado depende de la zona que se protege. Se añade la vista del defensor en S5, la variable de Codex.",
       ],
       sources=[("Sport Session Planner — 1v1 Defending: applying pressure", "https://www.sportsessionplanner.com/s/Lu2ab/1v1-Defending---Applying-Pressure.html?interface=en", "Jockeying with a side-on stance."),
-               ("Lexington United — Teaching 1 vs. 1 defending (Dick Bate progression)", "https://lexingtonunited.org/teaching-1-vs-1-defending/", "Slow down and get side-on as you approach the attacker.")],
+               ("Lexington United — Teaching 1 vs. 1 defending (Dick Bate progression)", "https://lexingtonunited.org/teaching-1-vs-1-defending/", "Slow down and get side-on as you approach the attacker."),
+               ("FIFA Training Centre — Defending in 1v1: orientating attackers away from goal", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/deny-and-protect/defending-in-1v1-orientating-attackers-away-from-goal.php", "Side-on body shape and timing to force the attacker wide, away from goal (Codex review, read 2026-12-25)."),
+               ("FIFA Training Centre — Zonal defending 1", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/zonal-defending/zonal-defending-1.php", "Approach, slow down and delay depending on the zone being protected (Codex review).")],
       assumptions=["Nuestro equipo (azul) defiende el arco en x = 0; el rival (naranja) ataca hacia -x.", "Se muestran 6 jugadores del sector."],
       glossary=[("jockey", "temporizar / acompañar de perfil"), ("side-on", "de perfil"), ("dive in", "lanzarse / tirarse"), ("cover", "cobertura")],
       vo_notes_en=["S3 'dives in' with a quick, sharp read; S5 calmer, patient."], vo_notes_es=["S3 rápido; S5 paciente. 'Temporizar' no se usa en la voz para no complicar."],
@@ -32,7 +35,7 @@ def build():
                "S3: A2 se lanza (pierna estirada) y queda desequilibrado; B7 lo supera hacia adentro. Sin contacto, sin falta.",
                "S5: A2 cierra rápido, frena a ~2 m, perfil con el pie derecho adelantado, cuerpo bloqueando el camino hacia adentro. B7 termina cerca de la banda.",
                "Congelar antes de cualquier robo o regate final."],
-      qa=["S3: B7 goes past A2 on the inside (toward goal)", "S5: A2 stays goal-side and inside of B7; B7 pushed toward the touchline", "No foul or injury shown"],
+      qa=["S3: B7 goes past A2 on the inside (toward goal)", "S5: A2 stays goal-side and inside of B7; B7 pushed toward the touchline", "No foul or injury shown", "Defender POV inset in S5 (0.4-2.8 s of the scene); rule card says away from goal (the side depends on the zone protected)"],
       pub={"en": dict(titles=["Defending 1v1: don't dive in", "The fastest way to lose a 1v1"],
                       desc="Sprint in and lunge, and one touch takes the attacker past you and toward goal. Instead: close fast, slow down, get side-on and show him toward the touchline. Every second you delay him, your team gets back.",
                       cover="DON'T DIVE IN / *be patient*", tags=["#football", "#soccer", "#defending", "#footballtactics", "#soccercoaching", "#footballiq"]),
@@ -76,7 +79,7 @@ def build():
              mv(1.0, "B7", (24, 86), 1.6, "carry_forced_wide", "B7 is pushed toward the touchline."),
              mv(0.8, "A5", (17, 62), 1.4, "cover_arrives", "A5 arrives as cover."), freeze_at(2.8, 5.2, "Freeze: B7 wide, A2 goal-side and inside, cover in place. No tackle shown.")],
             [o(0.7, 8.0, "body_shape_arrow_green", "SIDE-ON", "DE PERFIL", "A2"), o(1.0, 8.0, "direction_arrow_green", "", "", "B7 -> touchline"),
-             o(2.8, 8.0, "label_chip_green_check", "AWAY FROM GOAL", "LEJOS DEL ARCO", "B7")],
+             o(2.8, 8.0, "label_chip_green_check", "AWAY FROM GOAL", "LEJOS DEL ARCO", "B7"), o(0.4, 2.8, "pov_inset_top_right", "DEFENDER'S VIEW", "LO QUE VE EL DEFENSOR", "inset: A2 eye line on B7 and the ball")],
             transition="flash_to_freeze", sfx=[(2.8, "freeze click")])
     E.still("Why: time for help", 6.0, ("WHY", "POR QUÉ"),
             ("Patience wins the one-on-one. Every second you delay him, your team gets back.", "La paciencia gana el uno contra uno. Cada segundo que lo frenas, tu equipo vuelve."),
@@ -84,6 +87,6 @@ def build():
             overlays=[o(0.2, 6.0, "stopwatch_icon", "TIME = HELP", "TIEMPO = AYUDA", "A2"), o(1.0, 6.0, "label_chip_green", "COVER", "COBERTURA", "A5")],
             ghosts=((3, 3.0), ["A2", "B7"]), transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
     E.rule(5.0, ("Close fast, slow down, side-on. Do you dive in or wait?", "Cierra rápido, frena, de perfil. ¿Te lanzas o esperas?"),
-           ("DEFENDING 1v1", "DEFENDER EL 1v1"), [("Close fast, then slow down", "Cierra rápido, luego frena"), ("Side-on: show him outside", "De perfil: llévalo afuera")],
+           ("DEFENDING 1v1", "DEFENDER EL 1v1"), [("Close fast, then slow down", "Cierra rápido, luego frena"), ("Side-on: show him away from goal", "De perfil: lejos del arco")],
            ("Do you dive in or wait?", "¿Te lanzas o esperas?"))
     return E

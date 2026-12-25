@@ -19,11 +19,14 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - The Bench View (fuente 1) lo sitúa en los primeros segundos tras la pérdida; Renderfoot (fuente 2) describe a los jugadores más cercanos presionando al nuevo poseedor mientras decide.
 - Riesgo: si la presión llega tarde o descoordinada, un pase la supera. Por eso el CTA pregunta si el equipo presiona o repliega; no se presenta como regla universal.
 - El video muestra una recuperación simulada (A8 corta el pase). No es un resultado garantizado.
+- Revisión Codex 2026-12-24 (verificada 2026-12-25): FIFA (fuentes nuevas) describe la presión inmediata mientras el rival está desordenado. Codex pide no garantizar el robo: el chip de S5 dice 'pase cortado' y S6 aclara que, aunque no se recupere, se corta el pase adelante. Pausa en la pérdida en S4 ('¿presionar o replegar?'), la variable de Codex.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
 1. **The Bench View Soccer — Gegenpressing explained** — https://thebenchviewsoccer.com/guides/gegenpressing — Pressing immediately after losing the ball, within a few seconds, while the opponent is disorganised.
 2. **Renderfoot — Gegenpressing explained** — https://www.renderfoot.com/blog/gegenpressing-explained — Nearest players press the new ball-carrier within seconds.
+3. **FIFA Training Centre — Counter-pressing session (Noureddine Boubou)** — https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-defending/counter-pressing.php — Quick pressure on the ball carrier while the opponent is disorganised; overloads and compactness (Codex review, read 2026-12-25).
+4. **FIFA Training Centre — Reaccionar tras la pérdida de balón** — https://www.fifatrainingcentre.com/es/the-game/team-performance/transition-to-defending/reaccionar-tras-la-perdida-de-balon.php — Spanish reference for the reaction after losing the ball (Codex review).
 
 ## 4. Supuestos y límites
 

@@ -14,7 +14,9 @@ renders/**
 !renders/README.md
 !renders/**/
 !renders/**/qa_report.md
+!renders/**/qa_report_WB.md
 !renders/**/manifest.json
+!renders/**/manifest_WB.json
 !renders/**/*.srt
 *.blend1
 *.tmp

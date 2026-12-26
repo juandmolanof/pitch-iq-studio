@@ -17,12 +17,13 @@ const HEIGHT = 1920;
 
 const BALL_FLIGHT_TYPES = new Set([
   'pass', 'pass_ground', 'through_pass', 'cross_ground', 'cutback', 'bounce_pass',
-  'skip_pass', 'groundstroke', 'throw', 'snap', 'shot', 'jump_shot'
+  'skip_pass', 'switch_pass', 'chest_pass', 'groundstroke', 'passing_shot', 'throw', 'snap', 'shot', 'jump_shot'
 ]);
 const BALL_POSSESS_TYPES = new Set([
-  'carry', 'carry_inside', 'carry_wide', 'counter_carry', 'carry_deep', 'dribble', 'dribble_in_place',
-  'drive', 'drive_off_screen', 'baseline_drive', 'retreat_dribble', 'receive', 'receive_open_body',
-  'touch_turn', 'turn_and_carry', 'catch', 'handoff', 'inside_run', 'tackle', 'interception', 'groundstroke_contact'
+  'carry', 'carry_inside', 'carry_wide', 'carry_forced_wide', 'counter_carry', 'carry_deep', 'dribble', 'dribble_in_place',
+  'drive', 'drive_off_screen', 'baseline_drive', 'retreat_dribble', 'receive', 'receive_open_body', 'receive_on_the_move',
+  'touch_turn', 'turn_and_carry', 'turn_with_ball', 'knock_past_inside', 'catch', 'handoff', 'inside_run', 'tackle',
+  'interception', 'deflection', 'groundstroke_contact'
 ]);
 const NON_MOTION_TYPES = new Set([
   'idle', 'highlight', 'freeze_frame', 'pre_snap_set', 'scan_head_turn', 'pit_stop', 'pass_attempt_fails', 'groundstroke_contact'
@@ -145,8 +146,9 @@ async function boot() {
   const { remap, durationSec } = buildTimeRemapper(production, audioSync);
   const totalFrames = Math.ceil(durationSec * fps);
 
+  const baseFov = production.scenes?.[0]?.camera?.fov_deg_vertical || 54;
   const vp = getVenueViewport(production.sport, isThumb);
-  const toScreen = createWhiteboardMapper(production.sport, vp);
+  const toScreen = createWhiteboardMapper(production.sport, vp, baseFov);
   const paperCanvas = createPaperCanvas();
   const canvas = document.getElementById('wb-canvas');
   const ctx = canvas.getContext('2d');
@@ -267,8 +269,8 @@ async function boot() {
 
   // Pick an iconic hero frame where a tactical arrow or key play is active
   const heroArrow = allOverlays.find((o) =>
-    (o.type || '').includes('green') && ((o.type || '').includes('arrow') || (o.type || '').includes('line_dashed') || (o.type || '').includes('line_solid'))
-  ) || allOverlays.find((o) => (o.type || '').includes('arrow') || (o.type || '').includes('line_dashed'));
+    (o.type || '').includes('green') && ((o.type || '').includes('arrow') || (o.type || '').includes('line_dashed') || (o.type || '').includes('line_solid') || (o.type || '').includes('bisector'))
+  ) || allOverlays.find((o) => (o.type || '').includes('pass_arc') || (o.type || '').includes('arrow') || (o.type || '').includes('line_dashed'));
   const thumbTime = heroArrow
     ? Math.min(durationSec - 1, heroArrow.startT + Math.min(1.1, (heroArrow.endT - heroArrow.startT) * 0.55))
     : Math.min(durationSec - 1, durationSec * 0.52);
@@ -406,6 +408,70 @@ async function boot() {
         continue;
       }
 
+      // Count chips (e.g. "5 v 4", "1 v 1", "5 v 6")
+      if (tp.startsWith('count_chip')) {
+        if (txt && !isThumb && lang !== 'clean') {
+          const variant = tp.includes('green') ? 'green' : tp.includes('orange') ? 'red' : 'yellow';
+          const ids = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
+          if (ids.length >= 1 && screenPlayers[ids[0]]) {
+            const p0 = screenPlayers[ids[0]];
+            const p1 = ids[1] && screenPlayers[ids[1]] ? screenPlayers[ids[1]] : p0;
+            domTags.push({ x: (p0.x + p1.x) / 2, y: Math.min(p0.y, p1.y) - 56, text: txt, variant, opacity: op });
+          } else if (/left side/i.test(targetStr)) {
+            const posL = toScreen(68, 22, focusX, focusY, zoom);
+            domTags.push({ x: posL.x, y: posL.y, text: txt, variant, opacity: op });
+          } else {
+            screenCards.push({ type: tp, text: txt, opacity: op });
+          }
+        }
+        continue;
+      }
+
+      // Picture-in-Picture Whiteboard Inset Boxes (EP013 weak_side_inset_top_right, EP014 pov_inset_top_right)
+      if (tp === 'weak_side_inset_top_right' || tp === 'pov_inset_top_right') {
+        const bw = 248;
+        const bh = 176;
+        const bx = vp.x + vp.w - bw - 18;
+        const by = vp.y + 18;
+        ctx.save();
+        ctx.globalAlpha = op;
+        ctx.fillStyle = 'rgba(250, 248, 242, 0.96)';
+        ctx.strokeStyle = '#18181B';
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.roundRect(bx, by, bw, bh, 16);
+        ctx.fill();
+        ctx.stroke();
+
+        // Header bar inside inset
+        ctx.fillStyle = '#18181B';
+        ctx.beginPath();
+        ctx.roundRect(bx + 10, by + 10, bw - 20, 32, 8);
+        ctx.fill();
+        ctx.fillStyle = '#FFE047';
+        ctx.font = '900 17px -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText((txt || 'ZOOM').toUpperCase(), bx + bw / 2, by + 26);
+
+        if (tp === 'weak_side_inset_top_right') {
+          // Mini duel: A7 (blue) isolated vs D2 (orange) with open space arrow
+          ctx.fillStyle = 'rgba(34, 197, 94, 0.16)';
+          ctx.fillRect(bx + 16, by + 50, bw - 32, bh - 64);
+          drawSketchPlayer(ctx, bx + 68, by + 126, { jerseyColor: '#2563EB', scale: 0.72, labelId: 'A7', sport: 'football', ringColor: '#16A34A', ringProgress: drawP });
+          drawSketchPlayer(ctx, bx + 158, by + 102, { jerseyColor: '#EA580C', scale: 0.72, labelId: 'D2', sport: 'football' });
+          drawSketchArrow(ctx, bx + 84, by + 120, bx + 194, by + 146, { color: '#16A34A', width: 5, dashed: true, progress: isThumb ? 1 : drawP, seed: 413, alpha: op });
+        } else {
+          // Defender POV eye-line toward attacker & ball
+          drawSketchPlayer(ctx, bx + 64, by + 130, { jerseyColor: '#2563EB', scale: 0.74, labelId: 'A2', sport: 'football', ringColor: '#16A34A', ringProgress: drawP });
+          drawSketchPlayer(ctx, bx + 174, by + 98, { jerseyColor: '#EA580C', scale: 0.74, labelId: 'B7', sport: 'football' });
+          drawSketchBall(ctx, bx + 160, by + 118, 'football', 0.75);
+          drawSketchLine(ctx, bx + 78, by + 112, bx + 162, by + 96, { color: '#16A34A', width: 4, dashed: true, progress: isThumb ? 1 : drawP, seed: 414, alpha: op });
+        }
+        ctx.restore();
+        continue;
+      }
+
       // Ground highlight circles / polygons
       if (tp.startsWith('ground_zone')) {
         const polyMatches = [...targetStr.matchAll(/\(\s*([\d.]+)\s*,\s*([\d.]+)\s*\)/g)];
@@ -420,18 +486,116 @@ async function boot() {
           ry = Math.max(40, (maxY - minY) * 0.54);
         } else {
           const coord = parseCoordString(targetStr);
-          center = coord ? toScreen(coord.x, coord.y, focusX, focusY, zoom) : (screenPlayers[targetStr] || { x: vp.x + vp.w / 2, y: vp.y + vp.h / 2 });
+          const pidMatch = targetStr.match(/\b([A-Z]\d+)\b/)?.[1];
+          center = coord ? toScreen(coord.x, coord.y, focusX, focusY, zoom) : (screenPlayers[pidMatch || targetStr] || { x: vp.x + vp.w / 2, y: vp.y + vp.h / 2 });
         }
         const col = tp.includes('green') ? '#16A34A' : tp.includes('orange') ? '#EA580C' : '#2563EB';
+        const fill = col === '#16A34A' ? 'rgba(34,197,94,0.20)' : col === '#EA580C' ? 'rgba(249,115,22,0.16)' : 'rgba(37,99,235,0.14)';
         const tip = drawSketchCircle(ctx, center.x, center.y, rx, ry, {
           color: col,
-          fill: col === '#16A34A' ? 'rgba(34,197,94,0.20)' : 'rgba(249,115,22,0.16)',
+          fill,
           width: 5,
           progress: isThumb ? 1 : drawP,
           seed: hashSeed(tp + targetStr),
           alpha: op
         });
+        if (txt && !isThumb && lang !== 'clean') {
+          const variant = tp.includes('green') ? 'green' : tp.includes('orange') ? 'red' : 'white';
+          domTags.push({ x: center.x, y: center.y - ry * 0.5, text: txt, variant, opacity: op });
+        }
         if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
+        continue;
+      }
+
+      // Blue Triangle Pressing Outline (EP015)
+      if (tp === 'triangle_outline_blue') {
+        const ids = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
+        const pts = ids.map((id) => screenPlayers[id]).filter(Boolean);
+        if (pts.length >= 3) {
+          ctx.save();
+          ctx.globalAlpha = op * 0.14;
+          ctx.fillStyle = '#2563EB';
+          ctx.beginPath();
+          ctx.moveTo(pts[0].x, pts[0].y);
+          pts.slice(1).forEach((p) => ctx.lineTo(p.x, p.y));
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+          for (let i = 0; i < pts.length; i++) {
+            const p0 = pts[i], p1 = pts[(i + 1) % pts.length];
+            drawSketchLine(ctx, p0.x, p0.y, p1.x, p1.y, {
+              color: '#2563EB', width: 4.5, dashed: true, progress: isThumb ? 1 : drawP, seed: 520 + i, alpha: op * 0.92
+            });
+          }
+        }
+        continue;
+      }
+
+      // Stopwatch Icon (EP014, EP015)
+      if (tp === 'stopwatch_icon') {
+        const pid = targetStr.match(/\b([A-Z]\d+)\b/)?.[1];
+        const p = screenPlayers[pid];
+        if (p) {
+          const sx = p.x + 36;
+          const sy = p.y - 42;
+          ctx.save();
+          ctx.globalAlpha = op;
+          ctx.fillStyle = '#FEF9C3';
+          ctx.strokeStyle = '#18181B';
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.arc(sx, sy, 18, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(sx, sy - 18); ctx.lineTo(sx, sy - 24);
+          ctx.moveTo(sx - 6, sy - 24); ctx.lineTo(sx + 6, sy - 24);
+          ctx.moveTo(sx, sy); ctx.lineTo(sx, sy - 10);
+          ctx.moveTo(sx, sy); ctx.lineTo(sx + 8, sy + 4);
+          ctx.stroke();
+          ctx.restore();
+          if (txt && !isThumb && lang !== 'clean') {
+            domTags.push({ x: p.x, y: p.y - 68, text: txt, variant: 'yellow', opacity: op });
+          }
+        }
+        continue;
+      }
+
+      // Tennis Geometry Overlays (EP017: two_lines_white, target_zone_white, bisector_line_green)
+      if (tp === 'two_lines_white' || tp === 'bisector_line_green') {
+        const origin = parseCoordString(targetStr) || { x: 86, y: 30 };
+        const pOrigin = toScreen(origin.x, origin.y, focusX, focusY, zoom);
+        const pLine = toScreen(10, 26, focusX, focusY, zoom);
+        const pCross = toScreen(10, 74, focusX, focusY, zoom);
+        const pMid = toScreen(10, 42, focusX, focusY, zoom);
+        if (tp === 'two_lines_white') {
+          drawSketchArrow(ctx, pOrigin.x, pOrigin.y, pLine.x, pLine.y, { color: '#1E3A5F', width: 5.5, dashed: true, progress: isThumb ? 1 : drawP, seed: 701, alpha: op });
+          const tip = drawSketchArrow(ctx, pOrigin.x, pOrigin.y, pCross.x, pCross.y, { color: '#1E3A5F', width: 5.5, dashed: true, progress: isThumb ? 1 : drawP, seed: 702, alpha: op });
+          if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: '#1E3A5F' };
+          if (txt && !isThumb && lang !== 'clean') {
+            const pNet = toScreen(48, 50, focusX, focusY, zoom);
+            domTags.push({ x: pNet.x, y: pNet.y - 20, text: txt, variant: 'white', opacity: op });
+          }
+        } else {
+          drawSketchLine(ctx, pOrigin.x, pOrigin.y, pLine.x, pLine.y, { color: '#64748B', width: 3.5, dashed: true, progress: isThumb ? 1 : drawP, seed: 703, alpha: op * 0.55 });
+          drawSketchLine(ctx, pOrigin.x, pOrigin.y, pCross.x, pCross.y, { color: '#64748B', width: 3.5, dashed: true, progress: isThumb ? 1 : drawP, seed: 704, alpha: op * 0.55 });
+          const tip = drawSketchArrow(ctx, pOrigin.x, pOrigin.y, pMid.x, pMid.y, { color: '#16A34A', width: 7.5, progress: isThumb ? 1 : drawP, seed: 705, alpha: op });
+          drawSketchCircle(ctx, pMid.x, pMid.y, 28, 22, { color: '#16A34A', fill: 'rgba(34,197,94,0.22)', width: 4.5, progress: isThumb ? 1 : drawP, seed: 706, alpha: op });
+          if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: '#16A34A' };
+          if (txt && !isThumb && lang !== 'clean') {
+            domTags.push({ x: pMid.x, y: pMid.y - 44, text: txt, variant: 'green', opacity: op });
+          }
+        }
+        continue;
+      }
+
+      if (tp === 'target_zone_white') {
+        const coord = parseCoordString(targetStr) || { x: 10, y: 50 };
+        const c = toScreen(coord.x, coord.y, focusX, focusY, zoom);
+        drawSketchCircle(ctx, c.x, c.y, 32, 24, { color: '#DC2626', fill: 'rgba(220,38,38,0.14)', width: 4.5, progress: isThumb ? 1 : drawP, seed: 709, alpha: op });
+        if (txt && !isThumb && lang !== 'clean') {
+          domTags.push({ x: c.x, y: c.y - 42, text: txt, variant: 'red', opacity: op });
+        }
         continue;
       }
 
@@ -513,7 +677,7 @@ async function boot() {
       }
 
       // Hand-drawn arrows (ghost, run, pass, rotation, rush, release, tennis arc, AND player path curves!)
-      if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed') || tp === 'ball_path_white_arc') {
+      if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed') || tp.includes('pass_arc') || tp === 'ball_path_white_arc') {
         const col = tp.includes('green') ? '#16A34A'
           : tp.includes('red') ? '#DC2626'
           : tp.includes('orange') ? '#EA580C'
@@ -521,6 +685,38 @@ async function boot() {
           : tp.includes('grey') ? '#64748B'
           : '#18181B';
         const dashed = tp.includes('dashed') || tp.includes('ghost');
+
+        const drawCurvedArcArrow = (p0, p1, seedTag) => {
+          const mx = (p0.x + p1.x) / 2 - 48;
+          const my = (p0.y + p1.y) / 2;
+          const segs = 10;
+          const pts = [];
+          for (let k = 0; k <= segs; k++) {
+            const u = k / segs;
+            const iu = 1 - u;
+            pts.push({
+              x: iu * iu * p0.x + 2 * iu * u * mx + u * u * p1.x,
+              y: iu * iu * p0.y + 2 * iu * u * my + u * u * p1.y
+            });
+          }
+          const prog = isThumb ? 1 : drawP;
+          const maxSeg = prog * segs;
+          let lastTip = pts[0];
+          for (let k = 0; k < segs; k++) {
+            const localP = clamp01(maxSeg - k);
+            if (localP <= 0) break;
+            if (k === segs - 1 && localP > 0.35) {
+              lastTip = drawSketchArrow(ctx, pts[k].x, pts[k].y, pts[k + 1].x, pts[k + 1].y, {
+                color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(seedTag + k), alpha: op
+              }) || lastTip;
+            } else {
+              lastTip = drawSketchLine(ctx, pts[k].x, pts[k].y, pts[k + 1].x, pts[k + 1].y, {
+                color: col, width: 7.5, progress: localP, dashed, seed: hashSeed(seedTag + k), alpha: op
+              }) || lastTip;
+            }
+          }
+          return lastTip;
+        };
 
         const drawPlayerPathArrow = (pid, seedTag) => {
           const tSampleEnd = Math.min(sc.endT - 0.05, Math.max(ov.endT, sc.startT + 1.2));
@@ -559,29 +755,49 @@ async function boot() {
         const parts = targetStr.split('->');
         if (parts.length === 2) {
           const c1 = parseCoordString(parts[1]);
-          const destId = parts[1].trim();
-          const p1 = c1 ? toScreen(c1.x, c1.y, focusX, focusY, zoom) : screenPlayers[destId];
+          const destId = parts[1].trim().match(/\b([A-Z]\d+)\b/)?.[1] || parts[1].trim();
+          let p1 = c1 ? toScreen(c1.x, c1.y, focusX, focusY, zoom) : screenPlayers[destId];
+          if (!p1 && /touchline/i.test(parts[1])) {
+            p1 = toScreen(24, 96, focusX, focusY, zoom);
+          }
           const srcTokens = parts[0].split(',').map((s) => s.trim()).filter(Boolean);
           let drewAny = false;
           for (const st of srcTokens) {
             const c0 = parseCoordString(st);
-            const p0 = c0 ? toScreen(c0.x, c0.y, focusX, focusY, zoom) : screenPlayers[st];
+            const srcId = st.match(/\b([A-Z]\d+)\b/)?.[1] || st;
+            const p0 = c0 ? toScreen(c0.x, c0.y, focusX, focusY, zoom) : screenPlayers[srcId];
             if (p0 && p1) {
-              const tip = drawSketchArrow(ctx, p0.x, p0.y, p1.x, p1.y, {
-                color: col, width: 7.5, progress: isThumb ? 1 : drawP, dashed, seed: hashSeed(st + destId), alpha: op
-              });
+              const tip = tp.includes('pass_arc')
+                ? drawCurvedArcArrow(p0, p1, st + destId)
+                : drawSketchArrow(ctx, p0.x, p0.y, p1.x, p1.y, {
+                    color: col, width: 7.5, progress: isThumb ? 1 : drawP, dashed, seed: hashSeed(st + destId), alpha: op
+                  });
               if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: col };
               drewAny = true;
             }
           }
-          if (!drewAny && srcTokens.length > 0 && screenPlayers[srcTokens[0]]) {
-            drawPlayerPathArrow(srcTokens[0], targetStr);
+          if (!drewAny && srcTokens.length > 0) {
+            const firstId = srcTokens[0].match(/\b([A-Z]\d+)\b/)?.[1] || srcTokens[0];
+            if (screenPlayers[firstId]) drawPlayerPathArrow(firstId, targetStr);
           }
         } else {
           // Handles "A9 path", "A9 curved path", "X4 help", "O5,O6,O7"
           const pids = [...targetStr.matchAll(/\b([A-Z]\d+)\b/g)].map((m) => m[1]);
           for (const pid of pids) {
-            if (screenPlayers[pid]) drawPlayerPathArrow(pid, targetStr + pid);
+            if (screenPlayers[pid]) {
+              const drew = drawPlayerPathArrow(pid, targetStr + pid);
+              if (tp === 'body_shape_arrow_green') {
+                const sp = screenPlayers[pid];
+                drawSketchLine(ctx, sp.x - 26, sp.y + 14, sp.x + 26, sp.y - 12, {
+                  color: '#16A34A', width: 5.5, progress: isThumb ? 1 : drawP, seed: 614, alpha: op
+                });
+              } else if (!drew && txt && !isThumb && lang !== 'clean') {
+                domTags.push({ x: screenPlayers[pid].x, y: screenPlayers[pid].y - 58, text: txt, variant: 'green', opacity: op });
+              }
+            }
+          }
+          if (txt && pids[0] && screenPlayers[pids[0]] && tp === 'body_shape_arrow_green' && !isThumb && lang !== 'clean') {
+            domTags.push({ x: screenPlayers[pids[0]].x, y: screenPlayers[pids[0]].y - 58, text: txt, variant: 'green', opacity: op });
           }
         }
         continue;

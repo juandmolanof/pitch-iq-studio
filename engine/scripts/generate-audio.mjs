@@ -291,7 +291,7 @@ async function synthesizeLocale(production, locale) {
     }
     if (STYLE === 'whiteboard') {
       for (const ov of sc.overlays || []) {
-        if (['arrow', 'dashed_arrow', 'curved_arrow', 'zone', 'lane_highlight', 'corridor', 'highlight_circle', 'x_out'].includes(ov.type)) {
+        if (/arrow|line|arc|zone|bisector|triangle|inset|target_zone|two_lines/i.test(ov.type || '')) {
           const tDraw = Number(remap(ov.start_sec).toFixed(3));
           if (tDraw - lastMarkerTime >= 1.35) {
             sfxEvents.push({ file: 'marker_draw.wav', time: tDraw, gain: 0.28 });

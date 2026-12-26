@@ -24,7 +24,7 @@ export function getVenueViewport(sport, isThumb = false) {
 }
 
 // Convert normalized 0–100 coordinates into whiteboard pixel (px, py) with dynamic zoom/pan support!
-export function createWhiteboardMapper(sport, vp) {
+export function createWhiteboardMapper(sport, vp, fov = 54) {
   return function toScreen(xNorm, yNorm, focusX = 50, focusY = 50, zoom = 1.0) {
     if (vp.rotateVertical) {
       // Attack (+x) goes UP the vertical phone screen (bottom -> top)!
@@ -33,14 +33,16 @@ export function createWhiteboardMapper(sport, vp) {
       const uY = (50 - xNorm) / 100;
       const fX = (focusY - 50) / 100;
       const fY = (50 - focusX) / 100;
+      const yBias = sport === 'american_football' ? 0.85 : 0.25;
       return {
         x: vp.x + vp.w / 2 + (uX - fX * 0.22) * vp.w * zoom,
-        y: vp.y + vp.h / 2 + (uY - fY * 0.25) * vp.h * zoom
+        y: vp.y + vp.h / 2 + (uY - fY * yBias) * vp.h * zoom
       };
     }
     // Horizontal orientation (Football & F1): xNorm left->right, yNorm top->bottom
-    const spanX = sport === 'football' ? 54 : 100; // Football frames ~54% of pitch length cleanly in 9:16!
-    const spanY = sport === 'football' ? 78 : 100;
+    const wideFootball = sport === 'football' && fov >= 60;
+    const spanX = sport === 'football' ? (wideFootball ? 62 : 54) : 100;
+    const spanY = sport === 'football' ? (wideFootball ? 108 : 78) : 100;
     const dx = (xNorm - focusX) / spanX;
     const dy = (yNorm - focusY) / spanY;
     return {
@@ -139,11 +141,26 @@ export function drawWhiteboardVenue(ctx, sport, vp, toScreen, focusX, focusY, zo
     drawSketchLine(ctx, kTL.x, kBR.y, kBR.x, kBR.y, { color: ink, width: 4.5, progress: drawProg, seed: 72 });
     drawSketchLine(ctx, kTL.x, kTL.y, kTL.x, kBR.y, { color: ink, width: 4.5, progress: drawProg, seed: 73 });
     drawSketchLine(ctx, kBR.x, kTL.y, kBR.x, kBR.y, { color: ink, width: 4.5, progress: drawProg, seed: 74 });
-    // Rim & 3-point arc
+    // Rim & symmetrical 3-point arc (bottom arc around rim from right baseline to left baseline)
     const rim = pt(88.8, 50);
     const arcRef = pt(38.3, 50);
     const arcR = Math.abs(arcRef.y - rim.y);
-    drawSketchCircle(ctx, rim.x, rim.y, arcR * 0.92, arcR, { color: ink, width: 4.2, progress: drawProg * 0.65, seed: 75 });
+    const rxArc = arcR * 0.92;
+    const ryArc = arcR;
+    const arcSteps = 28;
+    const maxA = Math.floor(arcSteps * drawProg);
+    for (let i = 0; i < maxA; i++) {
+      const a0 = -0.08 * Math.PI + (i / arcSteps) * (1.16 * Math.PI);
+      const a1 = -0.08 * Math.PI + ((i + 1) / arcSteps) * (1.16 * Math.PI);
+      drawSketchLine(
+        ctx,
+        rim.x + Math.cos(a0) * rxArc,
+        rim.y + Math.sin(a0) * ryArc,
+        rim.x + Math.cos(a1) * rxArc,
+        rim.y + Math.sin(a1) * ryArc,
+        { color: ink, width: 4.2, wobble: 1.4, seed: 75 + i, doublePass: false }
+      );
+    }
     drawSketchCircle(ctx, rim.x, rim.y, 16, 16, { color: '#EA580C', fill: 'rgba(234,88,12,0.22)', width: 5, progress: drawProg, seed: 76 });
     drawSketchLine(ctx, tl.x, tl.y, br.x, tl.y, { color: ink, width: 4.5, progress: drawProg, seed: 77 });
   } else if (sport === 'american_football') {

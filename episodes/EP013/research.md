@@ -19,12 +19,14 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - FIFA Training Centre (fuente 1) plantea un juego 8v6 donde cambiar de frente desde el lado fuerte del rival al débil crea superioridades 3v2 o 2v1.
 - La lección: la superioridad del lado cargado no es para terminar allí, sino para abrir el otro lado. El cambio debe ser rápido; si el balón tarda, la defensa bascula.
 - Ejemplo simulado. Los números en pantalla son conteos de jugadores de esta escena, no estadísticas.
+- Revisión Codex 2026-12-24 (verificada 2026-12-25): FIFA (fuente nueva) explica el cambio de frente como mover al rival para abrir espacio en el otro lado. Coincide con el paquete. Se añade un recuadro del lado débil en S2 y S5, la única variable que Codex quiere medir.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
 1. **FIFA Training Centre — 8v6 small-sided game: switching play and creating overloads** — https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/8v6-small-sided-game-attacking-unbalanced-overloads.php — Switching from the strong side to the weak side creates 3v2 / 2v1.
 2. **The Coaches' Voice — Overloads: football tactics explained** — https://learning.coachesvoice.com/cv/overloads-football-tactics-explained-guardiola-liverpool-messi/ — Overload-to-isolate principle.
 3. **Elite Soccer Coaching — Overload with a switch of play** — https://elitesoccercoaching.net/in-possession/overload-with-a-switch-of-play — Movement to gain space for the switch.
+4. **FIFA Training Centre — Switch of play (in possession)** — https://www.fifatrainingcentre.com/en/game/game-analysis/in-possession/switch-of-play.php — Moving the opponent opens spaces; switching exploits the far side (Codex review, read 2026-12-25).
 
 ## 4. Supuestos y límites
 

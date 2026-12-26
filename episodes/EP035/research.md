@@ -1,33 +1,32 @@
-# EP035 — Rugby: The Runner Who Never Gets the Ball · research.md
+# EP035 — Beat the 2-3 Zone: Get to the Middle · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: multisport-en (SPORT IQ, solo inglés).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2027-W03/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Use a decoy runner's hard line to hold a defender, then pass behind him to the runner who hits the gap
-- **Problema:** The carrier passes straight to the next man; the defenders drift together and make the tackle.
-- **Solución:** The first runner attacks a hard line without the ball; the defender has to hold for him, and the pass goes behind the decoy to a runner hitting the gap.
-- **Regla para recordar:** A decoy who runs like he'll get the ball makes the space for the one who does.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
-- **Hook:** EN "His best run of the game. He never touched the ball."
-- **CTA:** EN "Would you trust the decoy, or take the easy pass?"
+- **Objetivo de aprendizaje:** Against a 2-3 zone, flash a player into the high post (free-throw line) so the zone has to react from the middle
+- **Problema:** The offense passes the ball around the outside; the zone just shifts with every pass and nothing opens.
+- **Solución:** A player flashes into the free-throw line between the zone's lines; when the middle defender steps up, the baseline opens.
+- **Regla para recordar:** Against a zone, the ball in the middle makes everyone move.
+- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Hook:** EN "They pass it around the zone for twenty seconds. Then take a bad shot."
+- **CTA:** EN "Against a zone: swing it outside or get to the middle?"
 
 ## 2. Verificación del concepto
 
-- Un decoy (corredor señuelo) ataca la línea con total convicción y obliga a los defensores a decidir, creando espacio para un compañero (fuente 1, Ratel Rugby).
-- VantaSports, jugada con señuelos (fuente 2): las líneas de carrera obligan a los defensores a decidir si siguen a los señuelos o esperan al portador; el corredor ataca el hueco que crean.
-- Ley: el señuelo no puede obstruir a un defensor; en el video se detiene antes del contacto.
+- Basketball HQ, 'How to score against a 2-3 zone' (fuente 1): la mejor forma es con movimiento del balón y de jugadores a través de la zona; quedarse quieto en el perímetro no funciona.
+- Ron Sen, 'Attacking the 2-3 zone' (fuente 2): la regla 'DR FlaPS' de Duke incluye penetrar huecos, invertir el balón y 'flash' a los espacios abiertos.
+- Deducción didáctica: el poste alto (línea de tiros libres) está entre las dos líneas de la zona; si el central sube, queda libre la línea de fondo.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **Ratel Rugby — Rugby IQ: what is a decoy runner? (post)** — https://www.facebook.com/ratelrugby/posts/-rugby-iq-series-day-26what-is-a-decoy-runnernot-every-great-attacking-play-is-m/1775052760591591/ — A decoy attacks the line with full commitment, forcing defenders to decide.
-2. **VantaSports — Rugby crash ball play with decoy runners** — https://www.vantasports.ai/drills/rugby-crash-ball-play-decoy-runners-attacking-set-play — Decoy lines force defenders to decide; the runner hits the gap they create.
+1. **Basketball HQ — How to score against a 2-3 zone** — https://www.basketballhq.com/how-to-score-against-a-2-3-zone-in-basketball-2 — Ball movement and player movement through the zone; standing around the perimeter doesn't work.
+2. **Ron Sen Basketball — Attacking the 2-3 zone** — https://ronsenbasketball.blogspot.com/2022/06/attacking-2-3-zone.html — Duke's DR FlaPS: drive gaps, reverse the ball, flash to open spaces.
 
 ## 4. Supuestos y límites
 
-- Se muestra un 3 contra 3 en el carril central; el resto queda fuera de cuadro.
-- Sin equipos, escudos ni jugadores reales.
+- Media cancha genérica (adaptador de EP004). Sin equipos ni jugadores reales.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -39,11 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario (EN)
 
-- **decoy runner**: a runner who attacks the line without getting the ball
-- **out the back**: a pass behind the decoy
-- **hit the gap**: run hard into the space between two defenders
-- **obstruction**: illegally blocking a defender
+- **2-3 zone**: two defenders up top, three along the baseline, each guarding an area
+- **high post**: the area around the free-throw line
+- **flash**: cut quickly into an open space to receive
 
 ## 7. Hipótesis de la semana
 
-- Off-the-ball hero framing: does 'never touched the ball' get more shares than a technique hook? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- Youth and amateur coaches face zones every week: does a zone-buster get saved by coaches? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

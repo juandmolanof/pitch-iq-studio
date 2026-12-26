@@ -1,65 +1,70 @@
-"""EP041 · formula_1 · The Safety Car Pit Stop (2027-W04), multisport-en. Schematic, no numbers."""
+"""EP041 · american_football · Mesh vs Man Coverage (2027-W04), multisport-en."""
 from epkit import *
 
 def build():
-    E = Ep("EP041", "formula_1", "2027-W04", "2027-01-28",
-      title=("F1: Why Everyone Pits Under the Safety Car",),
-      brand="SPORT IQ · F1 SAFETY CAR",
-      hook=("The safety car comes out. Why does everyone dive into the pits?",),
-      cta=("Pit or stay out: what would you call?",),
-      objective=("Understand why a pit stop under the safety car costs less time relative to cars on track",),
-      problem="Under green flag, the car that pits drives the pit lane at limited speed while rivals race at full speed; it rejoins far behind.",
-      solution="Under the safety car, rivals on track are slow too, while the pit lane takes about the same time; the relative loss is much smaller.",
-      takeaway="A pit stop costs less when everyone else is slow.",
-      fmt="comparison A/B", category="race strategy", difficulty="beginner", score=4.2, illustrative=True,
-      hypothesis="Strategy explainer with two bars: does a relative 'time lost' bar work without numbers?",
-      risk_notes="No real numbers: the time-lost bars are proportional sketches with a visible ILLUSTRATIVE tag. The pit lane stays open when the safety car is deployed (sources); the exact gain varies by race.",
-      key=["CA", "CB"],
+    E = Ep("EP041", "american_football", "2027-W04", "2027-01-28",
+      title=("Mesh: Why the Receivers Cross So Close",),
+      brand="SPORT IQ · MESH",
+      hook=("Two receivers almost collide on purpose. Why?",),
+      cta=("Seen this on Sundays? Spot the mesh next time 👇",),
+      objective=("Show how two shallow crossing routes run close together create traffic that frees a receiver against man coverage",),
+      problem="Against man coverage, two crossing routes run far apart: each defender just follows his man and nobody gets open.",
+      solution="The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.",
+      takeaway="Against man, make them run through traffic.",
+      fmt="error / rewind / solution", category="offense vs man coverage", difficulty="intermediate", score=4.25,
+      hypothesis="Recognisable NFL concept with a visual 'near collision' hook: does curiosity drive watch time?",
+      risk_notes="Receivers cross each other; they never block a defender (that would be offensive pass interference). Freeze on the catch.",
+      key=["O10", "O11", "D10"],
       research=[
-        "Formula 1, 'Anatomy of a pit stop' (fuente 1): cada equipo calcula su 'pit-loss time' (tiempo perdido al entrar a boxes) en los libres.",
-        "Video explicativo 'How do you get a free pit stop under the Safety Car' (fuente 2): con safety car o VSC los coches en pista van más lento, así que la parada cuesta menos tiempo relativo.",
-        "Las barras de tiempo perdido son ILUSTRATIVAS (sin cifras) y llevan esa etiqueta en pantalla (regla de Juan).",
+        "Win With The Pass, 'Mesh concept explained' (fuente 1): dos receptores cruzan por el medio a poca profundidad (4-6 yardas), creando un 'roce' o tráfico natural para los defensores en marca personal.",
+        "CoachYouths, 'Mesh' (fuente 2): el mesh está diseñado para vencer la cobertura hombre a hombre; los defensores tienen que perseguir a través del tráfico.",
+        "Nota de reglamento en el video: los receptores no bloquean al defensor; solo se cruzan.",
       ],
-      sources=[("Formula 1 — Anatomy of a pit stop", "https://www.formula1.com/en/latest/article/anatomy-of-a-pit-stop-how-do-f1-teams-service-their-cars-in-less-than-two.5p9LNdd8XJdvP4mRsXoGsB", "Teams calculate their pit-loss time in practice."),
-               ("How do you get a 'free pit stop' under the Safety Car in F1? (video)", "https://www.youtube.com/watch?v=YWE85TuXf5I", "Under SC/VSC a stop costs less time relative to the field.")],
-      assumptions=["Mapa esquemático: recta principal y carril de boxes paralelos; no es un circuito real.", "Dos coches genéricos; el safety car se muestra como un chip, no como coche."],
-      glossary=[("safety car", "a car that leads the field at reduced speed after an incident"), ("pit lane", "the lane where cars stop for tyres; it has a speed limit"), ("pit loss", "the time a stop costs compared with staying on track")],
-      vo_notes_en=["Calm; stress 'everyone else is slow'."],
-      handoff=["Mapa: recta principal en y 70 (x 10-95), carril de boxes en y 80 (x 20-80).",
-               "Barras de 'TIME LOST' con etiqueta ILLUSTRATIVE en S3, S5 y S6; sin números.",
-               "S5: chip amarillo 'SAFETY CAR' y CB lento en pista; CA hace la misma parada y vuelve delante de CB (caso ilustrativo)."],
-      qa=["Time-lost bars carry the ILLUSTRATIVE tag", "Pit lane sequence identical in A and B", "No real teams or circuit"],
-      pub={"en": dict(titles=["F1: why everyone pits under the safety car", "Safety car out: why does everyone dive into the pits?"],
-                      desc="A pit stop costs roughly the same time in the pit lane. Under green flag, your rivals race at full speed meanwhile; under the safety car, they're slow too. So the stop costs much less relative to the field.",
-                      cover="SAFETY CAR / *cheap stop*", tags=["#f1", "#formula1", "#f1strategy", "#motorsport", "#sportsiq"])},
-      social={"en": dict(ig="The safety car comes out. Why does everyone dive into the pits? 🟡\n\n🔴 Green flag: you crawl down the pit lane, rivals race at full speed → big loss\n🟢 Safety car: rivals are slow too → much smaller loss\n\nA stop costs less when everyone else is slow. (Bars are illustrative.)",
-                         tt="Safety car = cheap pit stop 🟡 Here's why.", yt="F1: why everyone pits under the safety car 🏎️",
-                         pin="Pit or stay out: what would you call? 👇")})
+      sources=[("Win With The Pass — Mesh concept explained: how to beat man coverage", "https://winwiththepass.com/mesh-concept-explained-how-to-beat-man-coverage/", "Two shallow crossers create a natural rub for man defenders."),
+               ("CoachYouths — Mesh passing concept", "https://www.footballplaybookdesigner.com/library/article/mesh", "Mesh is designed to beat man; defenders chase across traffic.")],
+      assumptions=["Cobertura hombre a hombre con un safety profundo. Sin equipos, logos ni jugadores reales."],
+      glossary=[("mesh", "two receivers crossing each other at short depth"), ("man coverage", "each defender follows one receiver"), ("traffic / rub", "the crowd of bodies a chasing defender has to get through")],
+      vo_notes_en=["S1 curious tone."],
+      handoff=["LOS en x 30. O10 y O11 con anillo azul; D10 y D11 con anillo naranja; líneas punteadas de marca personal entre cada par.",
+               "S3: cruces separados por profundidad; los defensores siguen pegados. Congelar.",
+               "S5: cruce hombro con hombro en x 37; D10 queda atrapado detrás de O11; pase a O10 libre. Congelar en la recepción."],
+      qa=["No receiver blocks a defender", "Same snap and alignment in A and B", "No hit after the catch"],
+      pub={"en": dict(titles=["Mesh: why the receivers cross so close", "Two receivers almost collide on purpose"],
+                      desc="Against man coverage, crossing routes run far apart are easy to follow. Run them shoulder to shoulder and a chasing defender has to go through traffic, and his receiver comes out free. Receivers cross; they never block.",
+                      cover="ON PURPOSE / *the mesh*", tags=["#americanfootball", "#nfl", "#footballiq", "#playbook", "#sportsiq"])},
+      social={"en": dict(ig="Two receivers almost collide. On purpose. Why? 🏈\n\n🔴 Crossers far apart → each defender follows his man, nobody open\n🟢 Crossers shoulder to shoulder → the chasing defender hits traffic → receiver free\n\nAgainst man, make them run through traffic.",
+                         tt="Almost collide on purpose? 🏈 The mesh.", yt="Mesh: why the receivers cross so close 🏈",
+                         pin="Seen this on Sundays? Spot the mesh next time 👇")})
     p = E.p
-    p("CA", "TA", "Car A: the car that pits (blue)", 25, 70); p("CB", "TB", "Car B: stays out (orange)", 15, 70)
-    E.setup(cam_target=(50, 70), fov=0, cam_type="schematic_topdown", cam_desc="Top-down schematic: main straight and pit lane; time-lost bar below")
-    E.scene("Hook: everyone pits", 3.5, "WHY?", ("Safety car out. Why does everyone dive into the pits?",),
-            [hl(0.2, "CA", 3.3)], [o(0.6, 3.5, "flag_chip_yellow", "SAFETY CAR", "", "screen")], move="static", sfx=[(0.0, "minimal electronic pulse"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: pit lane", 3.5, "THE SETUP", ("The pit lane has a speed limit. Stops cost time.",),
-            [hl(0.3, "CA", 3.0)], [o(0.0, 3.5, "pit_lane_highlight", "PIT LANE", "", "y 80")])
-    E.scene("A · Green flag", 7.5, "A · GREEN FLAG", ("Under green flag, he crawls down the pit lane while his rival races. He rejoins far behind.",),
-            [mv(0.2, "CA", (30, 80), 0.4, "pit_entry"), mv(0.6, "CA", (50, 80), 1.2, "pit_lane_limit"), act(1.8, "pit_stop", "CA", 0.6),
-             mv(2.4, "CA", (75, 80), 1.4, "pit_lane_limit"), mv(3.8, "CA", (80, 70), 0.4, "pit_exit"), mv(0.2, "CB", (95, 70), 3.2, "race_speed"),
-             freeze_at(4.3, 3.2, "CA rejoins far behind CB.")],
-            [o(0.2, 7.5, "time_lost_bar_red", "TIME LOST · ILLUSTRATIVE", "", "screen"), o(4.3, 7.5, "red_x_icon_and_ring", "FAR BEHIND", "", "CA")],
-            transition="rewind_effect", sfx=[(1.8, "air guns"), (4.3, "freeze click + short negative tone")])
+    p("O1", "O", "Quarterback (shotgun)", 20, 50); p("O2", "O", "Running back", 20, 57)
+    for i, y in zip(range(3, 8), (42, 46, 50, 54, 58)): p(f"O{i}", "O", ["Left tackle", "Left guard", "Center", "Right guard", "Right tackle"][i-3], 29, y)
+    p("O8", "O", "Wide receiver left", 30, 10); p("O9", "O", "Wide receiver right", 30, 90); p("O10", "O", "Receiver (crosser left)", 29.5, 36); p("O11", "O", "Receiver (crosser right)", 29.5, 64)
+    p("D1", "D", "Defensive end", 31.5, 40); p("D2", "D", "Defensive tackle", 31.5, 47); p("D3", "D", "Defensive tackle", 31.5, 53); p("D4", "D", "Defensive end", 31.5, 60)
+    p("D5", "D", "Linebacker", 40, 50); p("D7", "D", "Cornerback on O8", 36, 10); p("D8", "D", "Cornerback on O9", 36, 90)
+    p("D10", "D", "Man on O10", 35, 36); p("D11", "D", "Man on O11", 35, 64); p("D9", "D", "Deep safety", 56, 50)
+    E.setup(holder="O5", ball=(29.5, 50), cam_target=(34, 50), fov=54, cam_type="all22_high", cam_desc="All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 15-55")
+    base = lambda: [ball(0.2, "O5", "snap", "O1", 0.3), mv(0.5, "O1", (18, 50), 0.4, "drop"), mv(0.3, "O8", (50, 10), 1.2, "go_route"), mv(0.3, "D7", (49, 11), 1.2, "trail"),
+                    mv(0.3, "O9", (50, 90), 1.2, "go_route"), mv(0.3, "D8", (49, 89), 1.2, "trail")]
+    E.scene("Hook: on purpose", 3.5, "WHY?", ("Two receivers almost collide on purpose. Why?",),
+            [hl(0.2, "O10", 3.3), hl(0.2, "O11", 3.3)], [o(0.6, 3.5, "label_chip_question", "ON PURPOSE?", "", "screen")], move="slow push-in 5%", sfx=[(0.0, "stadium ambience"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: man coverage", 3.5, "THE SETUP", ("Man coverage: every defender follows one receiver.",),
+            [hl(0.3, "D10", 3.0)], [o(0.3, 3.5, "man_lines_orange_dashed", "MAN", "", "D10-O10, D11-O11")])
+    E.scene("A · Far apart", 6.5, "A · FAR APART", ("They cross far apart. Each defender just follows his man. Nobody is open.",),
+            base() + [mv(0.4, "O10", (36, 58), 1.4, "shallow_cross"), mv(0.4, "D10", (37, 56), 1.4, "trail"),
+                      mv(0.4, "O11", (44, 40), 1.6, "deep_cross"), mv(0.4, "D11", (45, 42), 1.6, "trail"), freeze_at(2.0, 4.5, "Both crossers covered.")],
+            [o(2.0, 6.5, "red_x_icon_and_ring", "COVERED", "", "O10"), o(2.0, 6.5, "red_x_icon_and_ring", "COVERED", "", "O11")],
+            transition="rewind_effect", sfx=[(0.2, "snap"), (2.0, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · Safety car", 8.0, "B · SAFETY CAR", ("Under the safety car, everyone else is slow too. Same stop, much less lost, and here he rejoins ahead.",),
-            [mv(0.2, "CA", (30, 80), 0.4, "pit_entry"), mv(0.6, "CA", (50, 80), 1.2, "pit_lane_limit"), act(1.8, "pit_stop", "CA", 0.6),
-             mv(2.4, "CA", (75, 80), 1.4, "pit_lane_limit"), mv(3.8, "CA", (80, 70), 0.4, "pit_exit"), mv(0.2, "CB", (72, 70), 4.0, "safety_car_speed"),
-             freeze_at(4.3, 3.7, "CA rejoins just ahead of CB (illustrative case).")],
-            [o(0.0, 8.0, "flag_chip_yellow", "SAFETY CAR", "", "screen"), o(0.2, 8.0, "time_lost_bar_green", "TIME LOST · ILLUSTRATIVE", "", "screen"),
-             o(4.3, 8.0, "label_chip_green_check", "STILL AHEAD", "", "CA")],
-            transition="flash_to_freeze", sfx=[(1.8, "air guns"), (4.3, "freeze click")])
-    E.still("Why: relative time", 6.0, "WHY", ("The stop takes the same time. What changes is how far everyone else goes meanwhile.",),
-            of=5, at=4.2, ghosts=((3, 4.2), ["CB"]), events=[hl(0.2, "CB", 5.5)],
-            overlays=[o(0.2, 6.0, "two_bars_compare", "GREEN vs SAFETY CAR · ILLUSTRATIVE", "", "screen")],
-            transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + music ducks -12 dB")])
-    E.rule(5.0, ("A stop costs less when everyone else is slow. Pit or stay out?",), ("SAFETY CAR STOP", ""),
-           [("Same time in the pit lane", ""), ("Rivals slow = smaller loss", "")], ("Pit or stay out: what would you call?", ""))
+    E.scene("B · Cross close", 7.5, "B · THE MESH", ("Now they cross shoulder to shoulder. His defender runs into traffic, and the receiver comes out free.",),
+            base() + [mv(0.4, "O10", (37, 62), 1.4, "mesh_cross"), mv(0.4, "O11", (37.5, 38), 1.4, "mesh_cross"),
+                      mv(0.4, "D10", (36, 48), 1.0, "trail"), mv(1.4, "D10", (36, 52), 0.6, "caught_in_traffic"), mv(0.4, "D11", (39, 42), 1.4, "trail_over_top"),
+                      ball(1.5, "O1", "throw", "O10", 0.5), freeze_at(2.1, 5.4, "O10 catches with space.")],
+            [o(0.9, 1.5, "label_chip_white", "TRAFFIC", "", "(37,50)"), o(1.5, 2.0, "pass_line_solid_white", "", "", "O1->O10"), o(2.1, 7.5, "label_chip_green_check", "FREE", "", "O10")],
+            transition="flash_to_freeze", sfx=[(0.2, "snap"), (1.5, "throw"), (2.1, "freeze click")])
+    E.still("Why: traffic", 6.0, "WHY", ("In man coverage he has to follow his man. Make him run through a crowd to do it.",),
+            of=5, at=1.0, ghosts=((3, 1.0), ["O10", "O11"]), events=[hl(0.2, "D10", 5.5)],
+            overlays=[o(0.2, 6.0, "label_chip_white", "NO BLOCK, JUST A CROSS", "", "(37,50)")],
+            transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
+    E.rule(5.0, ("Against man, make them run through traffic. Spot the mesh next time.",), ("THE MESH", ""),
+           [("Cross shoulder to shoulder", ""), ("Never block, just cross", "")], ("Seen this on Sundays? Spot the mesh next time 👇", ""))
     return E

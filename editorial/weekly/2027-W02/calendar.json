@@ -208,36 +208,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "formula_1",
-      "category": "driving technique",
-      "difficulty": "beginner",
+      "sport": "american_football",
+      "category": "offense / run game",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2027-01-14",
-      "title_en": "Why F1 Drivers Turn In Late",
-      "hook_en": "He's slower into the corner. And faster down the straight. How?",
-      "learning_objective_en": "Understand the late apex: turn in later so the exit is straighter and full power comes earlier onto a straight",
-      "problem": "An early apex carries speed in, but the car runs wide on exit and has to wait for full throttle.",
-      "solution": "Brake in a straight line, turn in later and clip the apex later: the exit is straighter, full power comes earlier, and the car is faster all the way down the straight.",
-      "key_takeaway": "Before a long straight, the exit matters more than the entry.",
-      "visual_format": "comparison A/B",
-      "target_duration_sec": 35,
-      "cta_en": "Early apex or late apex: which corner on your track?",
+      "title_en": "Outside Zone: Why He Cuts Back",
+      "hook_en": "The whole defense runs one way. So why run with them?",
+      "learning_objective_en": "On outside zone, the running back presses the edge to make the defense flow, then cuts back into the lane they leave behind",
+      "problem": "The whole defense flows toward the play side and the running back keeps running wide into the pursuit and the edge defender.",
+      "solution": "The back presses the edge, sees the defenders overflow, plants and cuts back through the backside lane.",
+      "key_takeaway": "Press the edge; if they all flow, the space is behind them.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 34,
+      "cta_en": "Running backs: bounce it or cut it back?",
       "sources": [
         {
-          "title": "DrivingFast.net — The racing line",
-          "url": "https://www.drivingfast.net/racing-line/",
+          "title": "CFB Track — Outside zone / stretch play guide",
+          "url": "https://cfbtrack.com/football-plays/run-plays/outside-zone-stretch",
           "accessed_on": "2026-12-15",
-          "note": "Late apex before a straight: straighten the car, power on earlier, high-speed exit."
+          "note": "Outside zone stretches the front and creates cutback lanes."
         },
         {
-          "title": "SimRacing Pro — What is the apex? Early vs late apex",
-          "url": "https://simracing-pro.com/what-is-apex/",
+          "title": "1footballgeek — The basics (running game)",
+          "url": "https://1footballgeek.wordpress.com/2012/03/26/the-basics-running-game/",
           "accessed_on": "2026-12-15",
-          "note": "Late apex gives a straighter, faster exit; early apex costs exit speed."
+          "note": "Inside zone and outside zone ('stretch') as the main zone runs."
         }
       ],
-      "score": 4.1,
-      "performance_hypothesis": "Driving-technique explainer without numbers: does a schematic ghost comparison hold attention as well as rule explainers?",
-      "risk_notes": "No speeds or lap-time numbers are given; the comparison is relative and schematic. No real circuit, team or driver.",
+      "score": 4.2,
+      "performance_hypothesis": "Run-game episode: do AF viewers engage with a running back decision as much as with passing concepts?",
+      "risk_notes": "No tackle or touchdown shown; freeze in the open lane. Blocks are simplified.",
       "production_notes": "One master animation; see episodes/EP029/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -251,36 +251,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "volleyball",
-      "category": "serving strategy",
-      "difficulty": "beginner",
+      "sport": "tennis",
+      "category": "singles patterns",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2027-01-16",
-      "title_en": "Serve the Seam, Not the Passer",
-      "hook_en": "Same serve, same speed. One gets a perfect pass. Why?",
-      "learning_objective_en": "Aim the serve at the seam between two passers instead of straight at a passer",
-      "problem": "The server aims straight at the best passer; she doesn't have to move and passes perfectly to the setter.",
-      "solution": "Aim at the seam between two passers: both have to decide whose ball it is, and the pass often comes off target.",
-      "key_takeaway": "Serve the seam: make two passers decide.",
+      "title_en": "Run Around It: The Inside-Out Forehand",
+      "hook_en": "Why do pros run all the way around their backhand?",
+      "learning_objective_en": "With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner",
+      "problem": "A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.",
+      "solution": "He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.",
+      "key_takeaway": "Time on the ball? Run around it and send your forehand to his backhand.",
       "visual_format": "error / rewind / solution",
       "target_duration_sec": 34,
-      "cta_en": "Where do you aim your serve?",
+      "cta_en": "Do you run around your backhand?",
       "sources": [
         {
-          "title": "US Sports Camps — Volleyball tip: serving strategies",
-          "url": "https://www.ussportscamps.com/tips/volleyball/volleyball-tip-serving-strategies",
+          "title": "Top Tennis Training — How to hit the perfect inside-out forehand",
+          "url": "https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/",
           "accessed_on": "2026-12-15",
-          "note": "Serving the seam makes the opponents communicate."
+          "note": "Move around your backhand and hit the forehand cross-court into a right-hander's backhand."
         },
         {
-          "title": "The Art of Coaching Volleyball — Serving to the seams",
-          "url": "https://www.theartofcoachingvolleyball.com/serving-to-the-seams/",
+          "title": "YouTube — Why is the inside out / in forehand in tennis so effective?",
+          "url": "https://www.youtube.com/watch?v=ZMkiPrlJGKY",
           "accessed_on": "2026-12-15",
-          "note": "Target the seams for tougher serves."
+          "note": "Pros run around their backhand to maximise their forehand."
         }
       ],
-      "score": 4.1,
-      "performance_hypothesis": "Aiming lesson: does a target-zone graphic on the opponent court raise saves from players?",
-      "risk_notes": "Serving the seam doesn't guarantee a bad pass; the video shows one likely outcome and the VO says 'often'. No point shown.",
+      "score": 4.2,
+      "performance_hypothesis": "'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?",
+      "risk_notes": "Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.",
       "production_notes": "One master animation; see episodes/EP030/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -295,13 +295,13 @@
     },
     {
       "channel_id": "multisport-en",
-      "sport": "rugby_union",
-      "title_en": "Rugby: The Decoy Runner",
+      "sport": "basketball",
+      "title_en": "Basketball: Beat the 2-3 Zone",
       "note": "Reserve; scheduled for 2027-W03. No ID."
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), number-free ghost comparison (EP029), target-zone graphic (EP030).",
+  "weekly_experiment": "One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), 'why do pros...' hook in tennis (EP030).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

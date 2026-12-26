@@ -7,16 +7,16 @@
   "required_locales": [
     "EN"
   ],
-  "title_en": "Volleyball: Defend the Hole the Block Leaves",
+  "title_en": "Tennis: Stop Running Back to the Centre",
   "status": "SCRIPT_READY",
   "version": "v01",
-  "sport": "volleyball",
+  "sport": "tennis",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 35.0,
+  "duration_sec": 34.5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around an 18 x 9 m indoor court; x: 0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6; y: 0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6",
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
   "teams": [
     {
       "id": "PA",
@@ -33,149 +33,71 @@
   ],
   "players": [
     {
-      "id": "H",
+      "id": "PA",
+      "team": "PA",
+      "role_en": "Our player",
+      "initial_position": {
+        "x": 10,
+        "y": 66
+      }
+    },
+    {
+      "id": "PB",
       "team": "PB",
-      "role_en": "Opponent outside hitter",
+      "role_en": "Opponent",
       "initial_position": {
-        "x": 56,
-        "y": 82
-      }
-    },
-    {
-      "id": "S",
-      "team": "PB",
-      "role_en": "Opponent setter (ON THE BALL)",
-      "initial_position": {
-        "x": 53,
-        "y": 58
-      }
-    },
-    {
-      "id": "RB",
-      "team": "PA",
-      "role_en": "Our right-side blocker (takes line)",
-      "initial_position": {
-        "x": 48,
-        "y": 79
-      }
-    },
-    {
-      "id": "MB",
-      "team": "PA",
-      "role_en": "Our middle blocker",
-      "initial_position": {
-        "x": 48,
-        "y": 70
-      }
-    },
-    {
-      "id": "BR",
-      "team": "PA",
-      "role_en": "Our back-right defender (THE KEY DEFENDER)",
-      "initial_position": {
-        "x": 18,
-        "y": 78
-      }
-    },
-    {
-      "id": "BM",
-      "team": "PA",
-      "role_en": "Our middle-back defender",
-      "initial_position": {
-        "x": 14,
+        "x": 90,
         "y": 50
-      }
-    },
-    {
-      "id": "BL",
-      "team": "PA",
-      "role_en": "Our back-left defender",
-      "initial_position": {
-        "x": 18,
-        "y": 22
-      }
-    },
-    {
-      "id": "LF",
-      "team": "PA",
-      "role_en": "Our left-front player",
-      "initial_position": {
-        "x": 42,
-        "y": 26
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "S",
+    "holder": "PA",
     "position": {
-      "x": 53,
-      "y": 58,
-      "z_m": 2.0
+      "x": 10.5,
+      "y": 66,
+      "z_m": 1.0
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: great block, ball lands",
+      "name": "Hook: still passed",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 66
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
+          "PB": {
+            "x": 90,
             "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
           }
         },
-        "ball_holder": "S",
+        "ball_holder": "PA",
         "ball_position": {
-          "x": 53,
-          "y": 58,
-          "z_m": 2.0
+          "x": 10.5,
+          "y": 66,
+          "z_m": 1.0
         }
       },
       "events": [
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "RB",
+          "actor_id": "PA",
           "duration_sec": 3.3,
           "notes": ""
         }
@@ -185,8 +107,8 @@
           "start_sec": 0.6,
           "end_sec": 3.5,
           "type": "label_chip_question",
-          "text_en": "WHY?",
-          "target": "BR"
+          "text_en": "THE MIDDLE?",
+          "target": "PA"
         },
         {
           "start_sec": 0.0,
@@ -199,28 +121,28 @@
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Great block. So why does the ball still land?",
+      "voiceover_en": "You ran back to the middle. And still got passed.",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.18,
-          "text": "Great block."
+          "end_sec": 1.91,
+          "text": "You ran back to the middle."
         },
         {
-          "start_sec": 1.18,
+          "start_sec": 1.91,
           "end_sec": 3.35,
-          "text": "So why does the ball still land?"
+          "text": "And still got passed."
         }
       ],
       "transition": "cut",
       "sfx": [
         {
           "time_sec": 0.0,
-          "desc": "gym ambience"
+          "desc": "court ambience"
         },
         {
           "time_sec": 3.2,
@@ -230,118 +152,85 @@
     },
     {
       "id": "S2",
-      "name": "Setup: the block takes the line",
+      "name": "Setup: his two shots",
       "start_sec": 3.5,
-      "end_sec": 7.5,
+      "end_sec": 7.0,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 66
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
+          "PB": {
+            "x": 90,
             "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
           }
         },
-        "ball_holder": "S",
+        "ball_holder": "PA",
         "ball_position": {
-          "x": 53,
-          "y": 58,
-          "z_m": 2.0
+          "x": 10,
+          "y": 66,
+          "z_m": 1.0
         }
       },
       "events": [
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "RB",
-          "duration_sec": 3.5,
+          "actor_id": "PB",
+          "duration_sec": 3.0,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 3.5,
-          "end_sec": 7.5,
-          "type": "label_chip_white",
-          "text_en": "BLOCK",
-          "target": "RB"
-        },
-        {
-          "start_sec": 4.3,
-          "end_sec": 7.5,
-          "type": "block_shadow_grey",
-          "text_en": "LINE TAKEN",
-          "target": "behind RB toward line"
-        },
-        {
-          "start_sec": 4.9,
-          "end_sec": 7.5,
-          "type": "label_chip_white",
-          "text_en": "DEFENDER",
-          "target": "BR"
+          "start_sec": 3.8,
+          "end_sec": 7.0,
+          "type": "two_lines_white",
+          "text_en": "LINE · CROSS",
+          "target": "from (86,30)"
         },
         {
           "start_sec": 3.5,
-          "end_sec": 7.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
         },
         {
           "start_sec": 3.5,
-          "end_sec": 7.5,
+          "end_sec": 7.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "The ball is set outside. Your block takes the line.",
+      "voiceover_en": "You hit cross-court. Now he has two shots: line or cross.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.44,
-          "text": "The ball is set outside."
+          "end_sec": 4.79,
+          "text": "You hit cross-court."
         },
         {
-          "start_sec": 5.44,
-          "end_sec": 7.35,
-          "text": "Your block takes the line."
+          "start_sec": 4.79,
+          "end_sec": 5.97,
+          "text": "Now he has two shots:"
+        },
+        {
+          "start_sec": 5.97,
+          "end_sec": 6.85,
+          "text": "line or cross."
         }
       ],
       "transition": "cut",
@@ -349,279 +238,234 @@
     },
     {
       "id": "S3",
-      "name": "A · Defender hides behind the block",
-      "start_sec": 7.5,
+      "name": "A · Back to the centre",
+      "start_sec": 7.0,
       "end_sec": 14.0,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 66
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
+          "PB": {
+            "x": 90,
             "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
           }
         },
-        "ball_holder": "S",
+        "ball_holder": "PA",
         "ball_position": {
-          "x": 53,
-          "y": 58,
-          "z_m": 2.0
+          "x": 10,
+          "y": 66,
+          "z_m": 1.0
         }
       },
       "events": [
         {
-          "time_sec": 7.7,
-          "type": "set",
-          "actor_id": "S",
-          "target_id": "H",
+          "time_sec": 7.2,
+          "type": "move_to_ball",
+          "actor_id": "PB",
           "from": {
-            "x": 53,
-            "y": 58
+            "x": 90,
+            "y": 50
           },
           "to": {
-            "x": 56,
-            "y": 82
+            "x": 88,
+            "y": 30
           },
           "duration_sec": 1.0,
-          "notes": "High set to the outside hitter."
-        },
-        {
-          "time_sec": 8.6,
-          "type": "block_jump",
-          "actor_id": "RB",
-          "duration_sec": 0.4,
-          "notes": "RB and MB jump; hands seal the LINE."
-        },
-        {
-          "time_sec": 8.6,
-          "type": "block_jump",
-          "actor_id": "MB",
-          "duration_sec": 0.4,
           "notes": ""
         },
         {
-          "time_sec": 8.9,
-          "type": "spike",
-          "actor_id": "H",
+          "time_sec": 7.3,
+          "type": "groundstroke",
+          "actor_id": "PA",
           "from": {
-            "x": 56,
-            "y": 82
+            "x": 10,
+            "y": 66
           },
           "to": {
-            "x": 22,
-            "y": 58
+            "x": 86,
+            "y": 30
           },
-          "duration_sec": 0.5,
-          "notes": "Hard cross-court (angle) attack into the empty zone."
+          "duration_sec": 0.9,
+          "notes": ""
         },
         {
-          "time_sec": 9.35,
+          "time_sec": 7.5,
+          "type": "recover",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 66
+          },
+          "to": {
+            "x": 10,
+            "y": 50
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.3,
+          "type": "passing_shot",
+          "actor_id": "PB",
+          "from": {
+            "x": 86,
+            "y": 30
+          },
+          "to": {
+            "x": 16,
+            "y": 25
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.5,
+          "type": "chase",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 50
+          },
+          "to": {
+            "x": 12,
+            "y": 28
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.2,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 4.65,
-          "notes": "Freeze just before the ball lands. No point shown."
+          "duration_sec": 4.8,
+          "notes": "PA stretched, ball passing."
         }
       ],
       "overlays": [
         {
           "start_sec": 7.5,
-          "end_sec": 14.0,
-          "type": "block_shadow_grey",
-          "text_en": "",
-          "target": "behind RB"
+          "end_sec": 8.4,
+          "type": "target_zone_white",
+          "text_en": "CENTRE",
+          "target": "(10,50)"
         },
         {
-          "start_sec": 8.9,
-          "end_sec": 9.4,
-          "type": "ball_path_white",
-          "text_en": "",
-          "target": "H->(22,58)"
-        },
-        {
-          "start_sec": 9.35,
+          "start_sec": 9.2,
           "end_sec": 14.0,
           "type": "red_x_icon_and_ring",
-          "text_en": "EMPTY ANGLE",
-          "target": "(22,58)"
+          "text_en": "STRETCHED",
+          "target": "PA"
         },
         {
-          "start_sec": 7.5,
+          "start_sec": 7.0,
           "end_sec": 14.0,
           "type": "section_chip_top_left_2",
-          "text_en": "A · IN THE SHADOW",
+          "text_en": "A · CENTRE",
           "target": "screen"
         },
         {
-          "start_sec": 7.5,
+          "start_sec": 7.0,
           "end_sec": 14.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "But the defender also stands in the line, behind his own block. The angle is empty.",
+      "voiceover_en": "You run back to the centre mark. He goes down the line, and you're stretched.",
       "caption_cues_en": [
         {
-          "start_sec": 7.65,
-          "end_sec": 9.97,
-          "text": "But the defender also stands in"
+          "start_sec": 7.15,
+          "end_sec": 9.89,
+          "text": "You run back to the centre mark."
         },
         {
-          "start_sec": 9.97,
-          "end_sec": 12.29,
-          "text": "the line, behind his own block."
+          "start_sec": 9.89,
+          "end_sec": 11.91,
+          "text": "He goes down the line,"
         },
         {
-          "start_sec": 12.29,
+          "start_sec": 11.91,
           "end_sec": 13.85,
-          "text": "The angle is empty."
+          "text": "and you're stretched."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
         {
-          "time_sec": 8.9,
-          "desc": "spike contact"
+          "time_sec": 7.3,
+          "desc": "racquet hit"
         },
         {
-          "time_sec": 9.35,
+          "time_sec": 8.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 9.2,
           "desc": "freeze click + short negative tone"
         }
       ]
     },
     {
       "id": "S4",
-      "name": "Reset: same set",
+      "name": "Reset: same start",
       "start_sec": 14.0,
       "end_sec": 16.0,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 66
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
+          "PB": {
+            "x": 90,
             "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
           }
         },
-        "ball_holder": "S",
+        "ball_holder": "PA",
         "ball_position": {
-          "x": 53,
-          "y": 58,
-          "z_m": 2.0
+          "x": 10.5,
+          "y": 66,
+          "z_m": 1.0
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 12,
+            "y": 28
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
-            "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
+          "PB": {
+            "x": 88,
+            "y": 30
           }
         },
         "ball_holder": null,
         "ball_position": {
-          "x": 22,
-          "y": 58,
+          "x": 16,
+          "y": 25,
           "z_m": 0.11
         }
       },
@@ -639,7 +483,7 @@
           "start_sec": 14.0,
           "end_sec": 16.0,
           "type": "rewind_chevrons_center",
-          "text_en": "SAME SET",
+          "text_en": "SAME START",
           "target": "screen"
         },
         {
@@ -653,16 +497,16 @@
           "start_sec": 14.0,
           "end_sec": 16.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Same set.",
+      "voiceover_en": "Same start.",
       "caption_cues_en": [
         {
           "start_sec": 14.15,
           "end_sec": 15.85,
-          "text": "Same set."
+          "text": "Same start."
         }
       ],
       "transition": "cut",
@@ -675,319 +519,280 @@
     },
     {
       "id": "S5",
-      "name": "B · Defender reads the block",
+      "name": "B · The bisector",
       "start_sec": 16.0,
-      "end_sec": 24.0,
+      "end_sec": 23.5,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 66
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 18,
-            "y": 78
-          },
-          "BM": {
-            "x": 14,
+          "PB": {
+            "x": 90,
             "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
           }
         },
-        "ball_holder": "S",
+        "ball_holder": "PA",
         "ball_position": {
-          "x": 53,
-          "y": 58,
-          "z_m": 2.0
+          "x": 10.5,
+          "y": 66,
+          "z_m": 1.0
         }
       },
       "events": [
         {
           "time_sec": 16.2,
-          "type": "set",
-          "actor_id": "S",
-          "target_id": "H",
+          "type": "move_to_ball",
+          "actor_id": "PB",
           "from": {
-            "x": 53,
-            "y": 58
+            "x": 90,
+            "y": 50
           },
           "to": {
-            "x": 56,
-            "y": 82
+            "x": 88,
+            "y": 30
           },
           "duration_sec": 1.0,
-          "notes": "High set to the outside hitter."
-        },
-        {
-          "time_sec": 16.4,
-          "type": "shift_to_angle",
-          "actor_id": "BR",
-          "from": {
-            "x": 18,
-            "y": 78
-          },
-          "to": {
-            "x": 21,
-            "y": 60
-          },
-          "duration_sec": 1.0,
-          "notes": "BR leaves the block shadow and sets in the angle seam."
-        },
-        {
-          "time_sec": 17.1,
-          "type": "block_jump",
-          "actor_id": "RB",
-          "duration_sec": 0.4,
-          "notes": "RB and MB jump; hands seal the LINE."
-        },
-        {
-          "time_sec": 17.1,
-          "type": "block_jump",
-          "actor_id": "MB",
-          "duration_sec": 0.4,
           "notes": ""
         },
         {
-          "time_sec": 17.4,
-          "type": "spike",
-          "actor_id": "H",
-          "target_id": "BR",
+          "time_sec": 16.3,
+          "type": "groundstroke",
+          "actor_id": "PA",
           "from": {
-            "x": 56,
-            "y": 82
+            "x": 10,
+            "y": 66
           },
           "to": {
-            "x": 21,
-            "y": 60
+            "x": 86,
+            "y": 30
           },
-          "duration_sec": 0.5,
-          "notes": "Same angle attack, now straight at BR."
+          "duration_sec": 0.9,
+          "notes": ""
         },
         {
-          "time_sec": 17.9,
+          "time_sec": 16.5,
+          "type": "recover",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 66
+          },
+          "to": {
+            "x": 10,
+            "y": 42
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
+          "type": "passing_shot",
+          "actor_id": "PB",
+          "from": {
+            "x": 86,
+            "y": 30
+          },
+          "to": {
+            "x": 16,
+            "y": 25
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.5,
+          "type": "chase",
+          "actor_id": "PA",
+          "from": {
+            "x": 10,
+            "y": 42
+          },
+          "to": {
+            "x": 12,
+            "y": 28
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.2,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 6.1,
-          "notes": "Freeze on the dig platform contact. No point shown."
+          "duration_sec": 5.3,
+          "notes": "PA balanced on the ball."
         }
       ],
       "overlays": [
         {
-          "start_sec": 16.0,
-          "end_sec": 24.0,
-          "type": "block_shadow_grey",
-          "text_en": "",
-          "target": "behind RB"
+          "start_sec": 16.5,
+          "end_sec": 23.5,
+          "type": "bisector_line_green",
+          "text_en": "MIDDLE OF HIS ANGLES",
+          "target": "from (86,30)"
         },
         {
-          "start_sec": 16.4,
-          "end_sec": 24.0,
-          "type": "move_arrow_green",
-          "text_en": "",
-          "target": "BR -> angle"
-        },
-        {
-          "start_sec": 17.9,
-          "end_sec": 24.0,
+          "start_sec": 18.2,
+          "end_sec": 23.5,
           "type": "label_chip_green_check",
-          "text_en": "IN THE HOLE",
-          "target": "BR"
+          "text_en": "IN REACH",
+          "target": "PA"
         },
         {
           "start_sec": 16.0,
-          "end_sec": 24.0,
+          "end_sec": 23.5,
           "type": "section_chip_top_left_2",
-          "text_en": "B · READ IT",
+          "text_en": "B · BISECTOR",
           "target": "screen"
         },
         {
           "start_sec": 16.0,
-          "end_sec": 24.0,
+          "end_sec": 23.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Now the defender reads his block. Line is taken, so he moves into the angle. And the ball comes to him.",
+      "voiceover_en": "Now you stop a step short, in the middle of his angles. Same shot, and it's in reach.",
       "caption_cues_en": [
         {
           "start_sec": 16.15,
-          "end_sec": 18.67,
-          "text": "Now the defender reads his block."
+          "end_sec": 18.43,
+          "text": "Now you stop a step short,"
         },
         {
-          "start_sec": 18.67,
-          "end_sec": 21.78,
-          "text": "Line is taken, so he moves into the angle."
+          "start_sec": 18.43,
+          "end_sec": 20.85,
+          "text": "in the middle of his angles."
         },
         {
-          "start_sec": 21.78,
-          "end_sec": 23.85,
-          "text": "And the ball comes to him."
+          "start_sec": 20.85,
+          "end_sec": 23.35,
+          "text": "Same shot, and it's in reach."
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 17.4,
-          "desc": "spike contact"
+          "time_sec": 16.3,
+          "desc": "racquet hit"
         },
         {
-          "time_sec": 17.9,
+          "time_sec": 17.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 18.2,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: the block already covers the line",
-      "start_sec": 24.0,
-      "end_sec": 30.0,
+      "name": "Why: split his angle",
+      "start_sec": 23.5,
+      "end_sec": 29.5,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 10,
+            "y": 42
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 21,
-            "y": 60
-          },
-          "BM": {
-            "x": 14,
-            "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
+          "PB": {
+            "x": 88,
+            "y": 30
           }
         },
         "ball_holder": null,
         "ball_position": {
-          "x": 56.0,
-          "y": 82.0,
+          "x": 78.22,
+          "y": 29.44,
           "z_m": 0.11
         },
         "freeze_of_master_time_sec": 17.4,
-        "ghost_of_master_time_sec": 8.9,
+        "ghost_of_master_time_sec": 8.4,
         "ghost_positions": {
-          "BR": {
-            "x": 18,
-            "y": 78
+          "PA": {
+            "x": 10,
+            "y": 50
           }
         }
       },
       "events": [
         {
-          "time_sec": 24.2,
+          "time_sec": 23.7,
           "type": "highlight",
-          "actor_id": "BR",
+          "actor_id": "PA",
           "duration_sec": 5.5,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 24.2,
-          "end_sec": 30.0,
-          "type": "block_shadow_grey",
-          "text_en": "BLOCK'S JOB",
-          "target": "behind RB"
+          "start_sec": 23.7,
+          "end_sec": 29.5,
+          "type": "bisector_line_green",
+          "text_en": "HIS ANGLE, SPLIT",
+          "target": "from (86,30)"
         },
         {
-          "start_sec": 25.2,
-          "end_sec": 30.0,
-          "type": "ground_zone_green_translucent",
-          "text_en": "YOUR JOB",
-          "target": "polygon:(14,50)(30,50)(30,66)(14,66)"
-        },
-        {
-          "start_sec": 24.0,
-          "end_sec": 30.0,
+          "start_sec": 23.5,
+          "end_sec": 29.5,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen"
         },
         {
-          "start_sec": 24.0,
-          "end_sec": 30.0,
+          "start_sec": 23.5,
+          "end_sec": 29.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Your block already covers the line. Your job is the hole it leaves.",
+      "voiceover_en": "Draw his line and his cross. Stand in the middle of those, not the middle of the court.",
       "caption_cues_en": [
         {
-          "start_sec": 24.15,
-          "end_sec": 27.15,
-          "text": "Your block already covers the line."
+          "start_sec": 23.65,
+          "end_sec": 25.53,
+          "text": "Draw his line and his cross."
         },
         {
-          "start_sec": 27.15,
-          "end_sec": 29.85,
-          "text": "Your job is the hole it leaves."
+          "start_sec": 25.53,
+          "end_sec": 27.47,
+          "text": "Stand in the middle of those,"
+        },
+        {
+          "start_sec": 27.47,
+          "end_sec": 29.35,
+          "text": "not the middle of the court."
         }
       ],
       "transition": "dark_dissolve_0.4s",
       "sfx": [
         {
-          "time_sec": 24.0,
+          "time_sec": 23.5,
           "desc": "freeze click + ambience ducks -12 dB"
         }
       ]
@@ -995,123 +800,104 @@
     {
       "id": "S7",
       "name": "Rule card + CTA",
-      "start_sec": 30.0,
-      "end_sec": 35.0,
+      "start_sec": 29.5,
+      "end_sec": 34.5,
       "camera": {
-        "type": "behind_endline_high",
-        "position_desc": "High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~6 m behind, 9 m high, looking toward +x",
         "target": {
-          "x": 40,
-          "y": 55
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "H": {
-            "x": 56,
-            "y": 82
+          "PA": {
+            "x": 12,
+            "y": 28
           },
-          "S": {
-            "x": 53,
-            "y": 58
-          },
-          "RB": {
-            "x": 48,
-            "y": 79
-          },
-          "MB": {
-            "x": 48,
-            "y": 70
-          },
-          "BR": {
-            "x": 21,
-            "y": 60
-          },
-          "BM": {
-            "x": 14,
-            "y": 50
-          },
-          "BL": {
-            "x": 18,
-            "y": 22
-          },
-          "LF": {
-            "x": 42,
-            "y": 26
+          "PB": {
+            "x": 88,
+            "y": 30
           }
         },
-        "ball_holder": "BR",
+        "ball_holder": null,
         "ball_position": {
-          "x": 21,
-          "y": 60,
-          "z_m": 2.0
+          "x": 16,
+          "y": 25,
+          "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 24.0
+        "freeze_of_master_time_sec": 23.5
       },
       "events": [],
       "overlays": [
         {
-          "start_sec": 30.1,
-          "end_sec": 35.0,
+          "start_sec": 29.6,
+          "end_sec": 34.5,
           "type": "title_card",
-          "text_en": "READ THE BLOCK",
-          "target": "screen"
-        },
-        {
-          "start_sec": 30.5,
-          "end_sec": 35.0,
-          "type": "rule_line_1",
-          "text_en": "Block takes line → dig angle",
-          "target": "screen"
-        },
-        {
-          "start_sec": 31.3,
-          "end_sec": 35.0,
-          "type": "rule_line_2",
-          "text_en": "Block takes angle → dig line",
-          "target": "screen"
-        },
-        {
-          "start_sec": 32.8,
-          "end_sec": 35.0,
-          "type": "cta_chip",
-          "text_en": "Where would you stand here?",
+          "text_en": "RECOVER SMART",
           "target": "screen"
         },
         {
           "start_sec": 30.0,
-          "end_sec": 35.0,
+          "end_sec": 34.5,
+          "type": "rule_line_1",
+          "text_en": "Draw his two shots",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.8,
+          "end_sec": 34.5,
+          "type": "rule_line_2",
+          "text_en": "Split the angle",
+          "target": "screen"
+        },
+        {
+          "start_sec": 32.3,
+          "end_sec": 34.5,
+          "type": "cta_chip",
+          "text_en": "After a cross-court shot, where do you recover?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 34.5,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen"
         },
         {
-          "start_sec": 30.0,
-          "end_sec": 35.0,
+          "start_sec": 29.5,
+          "end_sec": 34.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · READ THE BLOCK",
+          "text_en": "SPORT IQ · RECOVERY",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Defend the hole the block leaves. Where would you stand here?",
+      "voiceover_en": "Middle of his angles, not the middle of the court. Where do you recover?",
       "caption_cues_en": [
         {
-          "start_sec": 30.15,
-          "end_sec": 32.7,
-          "text": "Defend the hole the block leaves."
+          "start_sec": 29.65,
+          "end_sec": 31.09,
+          "text": "Middle of his angles,"
         },
         {
-          "start_sec": 32.7,
-          "end_sec": 34.85,
-          "text": "Where would you stand here?"
+          "start_sec": 31.09,
+          "end_sec": 32.91,
+          "text": "not the middle of the court."
+        },
+        {
+          "start_sec": 32.91,
+          "end_sec": 34.35,
+          "text": "Where do you recover?"
         }
       ],
       "transition": "end",
       "sfx": [
         {
-          "time_sec": 30.5,
+          "time_sec": 30.0,
           "desc": "soft UI tick per rule line"
         }
       ]
@@ -1126,7 +912,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 82
+        "en": 88
       }
     },
     "music": {
@@ -1138,11 +924,11 @@
   },
   "assets": [
     {
-      "name": "indoor volleyball court adapter (net 2.43 m, antennae, attack lines)",
+      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
       "status": "to be built in engine/ (original)"
     },
     {
-      "name": "player rig: pass, set, approach, spike, block, tip, dig",
+      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
       "status": "to be built in engine/ (original)"
     },
     {
@@ -1168,9 +954,9 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "Block shadow drawn consistently in S3, S5 and S6",
-    "BR inside the shadow in S3, outside (in the angle) in S5",
-    "Point outcome never shown",
+    "Same cross-court shot in A and B",
+    "Ball clears the net",
+    "No point outcome shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
@@ -1179,21 +965,22 @@
     "Blue/orange team pair; green/red meanings always also carried by icon and text"
   ],
   "initial_state": {
-    "ball_holder": "S",
+    "ball_holder": "PA",
     "ball_position": {
-      "x": 53,
-      "y": 58,
-      "z_m": 2.0
+      "x": 10.5,
+      "y": 66,
+      "z_m": 1.0
     },
     "positions": "players[].initial_position"
   },
   "coordinate_system_detail": {
-    "units": "normalized 0-100 over a window around an 18 x 9 m indoor court",
-    "x": "0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6",
-    "y": "0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6",
+    "units": "normalized 0-100 over a window around a full tennis court",
+    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
     "size_m": {
-      "x": 22.0,
-      "y": 13.0
-    }
+      "x": 30.77,
+      "y": 14.97
+    },
+    "court": "singles 23.77 x 8.23 m (ITF)"
   }
 }

@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Fútbol: abrir la carrera en el contraataque, salir de la sombra del defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, defender por dentro en F1 y la cobertura del atacante en vóley.
+Fútbol: abrir la carrera en el contraataque, salir de la sombra del defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, cuatro verticales contra Cover 3 en fútbol americano y el globo contra el que sube a la red en tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -12,8 +12,8 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2027-02-03 | EP044 | football | football | Get Out of His Shadow: Support Angles | Sal de su sombra: ángulos de apoyo | error / rewind / solution | 34 s |
 | 2027-02-05 | EP045 | football | football | The Inverted Full-Back: Why He Steps Inside | El lateral por dentro: por qué se mete al medio | error / rewind / solution | 35 s |
 | 2027-02-02 | EP046 | multisport-en | basketball | Box Out: Find Him Before the Ball | — | error / rewind / solution | 34 s |
-| 2027-02-04 | EP047 | multisport-en | formula_1 | F1: Why Defenders Cover the Inside | — | comparison A/B | 34 s |
-| 2027-02-06 | EP048 | multisport-en | volleyball | Cover Your Hitter: Win the Blocked Ball | — | error / rewind / solution | 34 s |
+| 2027-02-04 | EP047 | multisport-en | american_football | Four Verticals: Four Runners, Three Deep | — | error / rewind / solution | 34 s |
+| 2027-02-06 | EP048 | multisport-en | tennis | He Rushed the Net? Go Over Him | — | error / rewind / solution | 34 s |
 
 ## EP043 · Counterattack: Run Wide, Open the Middle / Contraataque: abre la carrera, abre el centro
 
@@ -66,29 +66,29 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.15
 - Fuentes: [Jr. NBA — How to box out and rebound](https://jr.nba.com/video/how-to-box-out-and-rebound/); [US Sports Camps — How to box out in basketball](https://www.ussportscamps.com/tips/basketball/basketball-tip-boxing-out)
 
-## EP047 · F1: Why Defenders Cover the Inside
+## EP047 · Four Verticals: Four Runners, Three Deep
 
-- Hook EN: He leaves the racing line on purpose. Why?
-- Objetivo: Understand defending into a corner: one move to the inside forces the attacker around the longer outside line
-- Problema → solución: The leading car stays on the racing line; the car behind dives up the inside under braking and takes the corner. → The leader makes one move to the inside before the braking zone; the attacker has to go around the outside, which is longer, and stays behind.
-- Regla: Cover the inside with one move; make him take the long way round.
-- CTA: Cover the inside or keep the racing line?
-- Hipótesis: Racecraft + rule: does showing the 'one move' limit make the clip shareable among F1 fans debating penalties?
-- Riesgos: Driving Standards are guidelines; the 'more than one change of direction to defend is not permitted' line is quoted from the F1 explainer. Covering the inside costs exit speed (said in the still). No real circuit, team or driver.
+- Hook EN: Three defenders deep. Four receivers running at them. Do the math.
+- Objetivo: Against Cover 3, send four receivers deep so the three deep defenders cannot cover them all; throw to the seam the middle safety leaves
+- Problema → solución: Only the two outside receivers go deep; three deep defenders cover two routes easily and nothing is open. → All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.
+- Regla: Three deep can't cover four: watch the middle safety and throw away from him.
+- CTA: Which seam would you throw?
+- Hipótesis: 'Do the math' hooks: does a numbers framing make a coverage concept easy for casual fans?
+- Riesgos: Freeze as the ball arrives; no catch-and-hit or touchdown shown.
+- Puntuación editorial: 4.2
+- Fuentes: [BlitzPlaybook — Football coverages explained](https://blitzplaybook.com/coverages); [r/MaddenUltimateTeam — Passing concepts vs coverages](https://www.reddit.com/r/MaddenUltimateTeam/comments/vxpmy7/looking_to_better_understand_what_passing/)
+
+## EP048 · He Rushed the Net? Go Over Him
+
+- Hook EN: He's glued to the net. You keep hitting it at him. Why?
+- Objetivo: When an opponent closes in tight on the net, lob over him deep instead of trying to pass through him
+- Problema → solución: The opponent closes on the net; the player tries a hard drive at him and hands him an easy volley. → He lifts the ball over him, deep; the net player has to turn and run back and loses the net.
+- Regla: The closer he comes, the more space there is behind him.
+- CTA: Against a net rusher: pass or lob?
+- Hipótesis: Simple, satisfying shot (the lob) as a payoff: do 'go over him' visuals drive shares?
+- Riesgos: No point outcome; freeze as the opponent turns. No real players.
 - Puntuación editorial: 4.1
-- Fuentes: [Formula 1 — Explained: F1's Driving Standards Guidelines](https://www.formula1.com/en/latest/article/explained-everything-you-need-to-know-about-f1s-driving-standards-guidelines.6VnN5LyImVruJmzaq7kZbh); [FIA — F1 Driving Standards Guidelines v4.1 (PDF)](https://www.fia.com/sites/default/files/f1_driving_standards_guidelines_version_4.1_feb_20_2025.pdf)
-
-## EP048 · Cover Your Hitter: Win the Blocked Ball
-
-- Hook EN: The spike gets blocked. Point lost? Not if you're ready.
-- Objetivo: When a teammate attacks, get low around the hitter to dig a ball blocked back
-- Problema → solución: Teammates stand and watch the spike; the block sends it straight down on our side and nobody is there. → As the set goes up, teammates close in around the hitter, low and facing the block, so a blocked ball can be dug and replayed.
-- Regla: When your hitter swings, get low around her.
-- CTA: When your hitter swings: do you watch or cover?
-- Hipótesis: Team-effort lesson: does a 'point lost? not if you're ready' hook increase shares to team chats?
-- Riesgos: No point outcome shown; freeze on the dig.
-- Puntuación editorial: 4.1
-- Fuentes: [Coaching Volleyball — Hitter coverage strategy](https://coachingvb.com/hitter-coverage-strategy/); [Coaching Volleyball group — What players stay back when hitting? (post)](https://www.facebook.com/groups/coachingvolleyball/posts/3727565224057742/)
+- Fuentes: [BasePlay Tennis Academy — What is a lob in tennis?](https://www.baseplaytennisacademy.com/posts/playing-the-lob); [Noah Rabbi — How to lob in tennis](https://noahrabbi.com/how-to-lob-in-tennis)
 
 ## Reservas (sin ID)
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), rule quote on screen (EP047), team-chat shareable lesson (EP048).
+One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).
 
 ## Bloqueos
 

@@ -225,49 +225,49 @@ Entrenadores: ¿cómo enseñan la sombra del defensor? 👇
 
 ---
 
-# EP047 · F1: Why Defenders Cover the Inside
+# EP047 · Four Verticals: Four Runners, Three Deep
 
 Publicación propuesta (calendario 2027-W05): **jueves 4 feb 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** OFF THE LINE / *on purpose*
+**Texto de portada:** 3 DEEP v 4 / *do the math*
 
 ### Instagram Reels
 ```
-He leaves the racing line on purpose. Why? 🏎️
+Three defenders deep. Four receivers running at them. Do the math. 🏈
 
-🔴 Stay on the racing line → the car behind dives up the inside
-🟢 One move to the inside before braking → he has to go the long way round
+🔴 Only two go deep → three defenders cover them easily
+🟢 All four go deep → the middle safety picks one seam → throw the other
 
-Only one move is allowed. Make it count.
+Three can't cover four.
 
-Cover the inside or keep the racing line? 👇
+Which seam would you throw? 👇
 
-#f1 #formula1 #racecraft #motorsport #sportsiq
+#americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### TikTok
 ```
-Off the racing line, on purpose 🏎️ Cover the inside. #f1 #formula1 #racecraft #motorsport #sportsiq
+3 deep v 4 receivers 🏈 Do the math. #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `F1: why defenders cover the inside 🏎️ #Shorts`
+**Título:** `Four verticals: four runners, three deep 🏈 #Shorts`
 
 **Descripción:**
 ```
-Stay on the racing line and the car behind dives up the inside under braking. Make one move to the inside before the braking zone, and the attacker has to go around the outside, the longer way.
+Cover 3 has three deep defenders. Send only two receivers deep and they cover them easily. Send four and the middle safety can only take one seam: throw to the other.
 
-Cover the inside or keep the racing line?
+Which seam would you throw?
 
 Simulated example for teaching purposes.
-#f1 #formula1 #racecraft
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Cover the inside or keep the racing line? 👇
+Which seam would you throw? 👇
 ```
 
 ---
@@ -360,49 +360,49 @@ Lateral: ¿abierto o por dentro en la salida? 👇
 
 ---
 
-# EP048 · Cover Your Hitter: Win the Blocked Ball
+# EP048 · He Rushed the Net? Go Over Him
 
 Publicación propuesta (calendario 2027-W05): **sábado 6 feb 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** BLOCKED? / *covered*
+**Texto de portada:** AT THE NET? / *go over*
 
 ### Instagram Reels
 ```
-The spike gets blocked. Point lost? Not if you're ready. 🏐
+He's glued to the net. You keep hitting it at him. Why? 🎾
 
-🔴 Everyone watches the spike → blocked ball drops on your side
-🟢 Close in around the hitter, low, facing the block → dig it and go again
+🔴 Hard drive at him → easy volley
+🟢 Lob over him, deep → he turns and runs back
 
-When your hitter swings, get low around her.
+The closer he comes, the more space behind him.
 
-When your hitter swings: do you watch or cover? 👇
+Against a net rusher: pass or lob? 👇
 
-#volleyball #volleyballtips #volleyballdefense #volleyballcoach #sportsiq
+#tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-Spike blocked? 🏐 Cover your hitter. #volleyball #volleyballtips #volleyballdefense #volleyballcoach #sportsiq
+Glued to the net? 🎾 Go over him. #tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
-**Título:** `Cover your hitter: win the blocked ball 🏐 #Shorts`
+**Título:** `He rushed the net? Go over him 🎾 #Shorts`
 
 **Descripción:**
 ```
-When a teammate attacks and everyone just watches, a blocked ball drops on your side. As the set goes up, close in around the hitter, low and facing the block, and you can dig it and attack again.
+When your opponent closes in tight on the net, a hard drive at him is just an easy volley. Lift it over him, deep: he has to turn and run back.
 
-When your hitter swings: do you watch or cover?
+Against a net rusher: pass or lob?
 
 Simulated example for teaching purposes.
-#volleyball #volleyballtips #volleyballdefense
+#tennis #tennistips #lob
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Tag the teammate who always covers you 👇
+Against a net rusher: pass or lob? 👇
 ```
 
 ---

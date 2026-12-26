@@ -1,18 +1,20 @@
-# EP022 — Rugby 2-on-1: Draw Before You Pass · storyboard.md
+# EP022 — Transition Defense: Stop the Ball First · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50 m window of a rugby union pitch; x: 0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56; y: 0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)
+**Coordinates:** normalized 0-100; units: normalized 0-100 over the FULL court; x: 0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense; landmarks: half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim; conversion: x_m = x*0.2865, y_m = y*0.1524
 
 ```json
 {
- "units": "normalized 0-100 over a 50 m window of a rugby union pitch",
- "x": "0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56",
- "y": "0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+ "units": "normalized 0-100 over the FULL court",
+ "x": "0 = defensive baseline of the offense, 100 = attacking baseline (offense attacks +x)",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense",
  "size_m": {
-  "x": 50,
-  "y": 70
- }
+  "x": 28.65,
+  "y": 15.24
+ },
+ "landmarks": "half-court line x 50; attacking rim (94.4, 50); own rim (5.6, 50); attacking 3-pt arc 7.24 m from rim",
+ "conversion": "x_m = x*0.2865, y_m = y*0.1524"
 }
 ```
 
@@ -20,84 +22,85 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| A10 | A | Ball carrier | 60 | 40 |
-| A13 | A | Support runner | 56 | 55 |
-| D13 | D | Last defender | 72 | 48 |
-| D12 | D | Defender (beaten, inside) | 64 | 30 |
+| O1 | O | Ball handler | 40 | 50 |
+| O2 | O | Wing (left) | 38 | 22 |
+| O3 | O | Wing (right) | 36 | 80 |
+| X1 | X | First defender back (YOU) | 60 | 48 |
+| X2 | X | Defender | 52 | 30 |
+| X3 | X | Defender (trailing) | 46 | 68 |
 
-Teams: A = Attacking team (in possession) (#2F6BFF); D = Defending team (#FF7A1A)
-Initial state: {"ball_holder": "A10", "ball_position": {"x": 60.6, "y": 40.5, "z_m": 1.0}, "positions": "players[].initial_position"}
+Teams: O = Offense (#2F6BFF); X = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O1", "ball_position": {"x": 40.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: still tackled · 00.00–03.50 s
+## S1 · Hook: nobody on the ball · 00.00–03.50 s
 
-**Camera:** tactical_high, target (66,48), FOV 55°, slow push-in 5%.
+**Camera:** overhead_tilted, target (66,50), FOV 60°, slow push-in 5%.
 
-**Initial state (key actors):** ball holder A10; A10 (60,40); A13 (56,55); D13 (72,48); ball {'x': 60.6, 'y': 40.5, 'z_m': 1.0}
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 00.20 | highlight | D13 | — | — | 3.3 |  |
-
-**Overlays:**
-- count_chip_white (screen, 00.60–03.50) → EN: **2 v 1**
-- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
-
-**VO EN:** Two attackers, one defender. Why do they still get tackled?  
-
-**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
-
-## S2 · Setup: the 2-on-1 · 03.50–07.00 s
-
-**Camera:** tactical_high, target (66,48), FOV 55°, static.
-
-**Initial state (key actors):** ball holder A10; A10 (60,40); A13 (56,55); D13 (72,48); ball {'x': 60, 'y': 40, 'z_m': 1.0}
+**Initial state (key actors):** ball holder O1; X1 (60,48); O1 (40,50); ball {'x': 40.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | A13 | — | — | 3.0 |  |
+| 00.20 | highlight | O1 | — | — | 3.3 |  |
 
 **Overlays:**
-- label_chip_white (A10, 03.50–07.00) → EN: **CARRIER**
-- label_chip_white (A13, 03.90–07.00) → EN: **SUPPORT**
-- label_chip_orange_ring (D13, 04.30–07.00) → EN: **DEFENDER**
+- label_chip_question (O1, 00.60–03.50) → EN: **WHO'S ON THE BALL?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHO?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · GET BACK**
+
+**VO EN:** Everyone found their man. Nobody stopped the ball.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s gym ambience; 3.2 s short riser 0.3 s
+
+## S2 · Setup: they're running · 03.50–07.00 s
+
+**Camera:** overhead_tilted, target (66,50), FOV 60°, static.
+
+**Initial state (key actors):** ball holder O1; X1 (60,48); O1 (40,50); ball {'x': 40, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | X1 | — | — | 3.0 |  |
+
+**Overlays:**
+- arrow_blue (O1, 03.80–07.00) → EN: **PUSH**
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · RUGBY 2-ON-1**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · GET BACK**
 
-**VO EN:** Ball carrier, support runner, and one defender.  
+**VO EN:** You just missed. They're running the other way.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · Pass early · 07.00–13.50 s
+## S3 · A · Find your man · 07.00–13.50 s
 
-**Camera:** tactical_high, target (66,48), FOV 55°, static.
+**Camera:** overhead_tilted, target (66,50), FOV 60°, static.
 
-**Initial state (key actors):** ball holder A10; A10 (60,40); A13 (56,55); D13 (72,48); ball {'x': 60, 'y': 40, 'z_m': 1.0}
+**Initial state (key actors):** ball holder O1; X1 (60,48); O1 (40,50); ball {'x': 40, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.00 | carry | A10 | — | (60,40) → (62,41) | 0.4 |  |
-| 07.00 | support_run | A13 | — | (56,55) → (60,56) | 0.9 |  |
-| 07.40 | spin_pass | A10 | A13 | (62,41) → (60,56) | 0.5 | Early pass, backward. |
-| 07.50 | drift | D13 | — | (72,48) → (66,57) | 1.3 | D13 drifts onto A13. |
-| 07.90 | carry | A13 | — | (60,56) → (63,57) | 0.9 |  |
-| 08.90 | freeze_frame | None | — | — | 4.6 | Freeze just before the tackle. |
+| 07.00 | run_wide_lane | O2 | — | (38,22) → (78,14) | 1.8 |  |
+| 07.00 | run_wide_lane | O3 | — | (36,80) → (76,86) | 1.8 |  |
+| 07.00 | dribble_to_rim | O1 | — | (40,50) → (84,50) | 1.8 |  |
+| 07.20 | chase_own_man | X1 | — | (60,48) → (74,82) | 1.4 |  |
+| 07.20 | chase_own_man | X2 | — | (52,30) → (72,18) | 1.4 |  |
+| 07.30 | trail | X3 | — | (46,68) → (62,60) | 1.4 |  |
+| 08.90 | freeze_frame | None | — | — | 4.6 | O1 alone in the lane, before the layup. |
 
 **Overlays:**
-- pass_line_solid_white (A10->A13, 07.40–07.90)
-- red_x_icon_and_ring (A13, 08.90–13.50) → EN: **2 v 1 BECAME 1 v 1**
-- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · EARLY**
-- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
+- ground_zone_red_translucent (polygon:(78,40)(94,40)(94,60)(78,60), 08.90–13.50) → EN: **OPEN LANE**
+- red_x_icon_and_ring (O1, 08.90–13.50) → EN: **NOBODY ON THE BALL**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · YOUR MAN**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · GET BACK**
 
-**VO EN:** He passes early. The defender just drifts across and catches the receiver.  
+**VO EN:** Everyone runs to find his own man. The ball goes straight to the rim.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 7.4 s pass; 8.9 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 8.9 s freeze click + short negative tone
 
 ## S4 · Reset: same start · 13.50–15.50 s
 
-**Camera:** tactical_high, target (66,48), FOV 55°, ease back to the setup framing.
+**Camera:** overhead_tilted, target (66,50), FOV 60°, ease back to the setup framing.
 
-**Initial state (key actors):** ball holder A13; A10 (62,41); A13 (63,57); D13 (66,57); ball {'x': 63, 'y': 57, 'z_m': 1.0}
+**Initial state (key actors):** ball holder O1; X1 (74,82); O1 (84,50); ball {'x': 84, 'y': 50, 'z_m': 1.0}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
@@ -108,75 +111,75 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 60.6, "y": 40.5, "z
 **Overlays:**
 - rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
 - section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
-- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · GET BACK**
 
 **VO EN:** Same start.  
 
 **Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
 
-## S5 · B · Fix, then pass · 15.50–23.50 s
+## S5 · B · Stop the ball · 15.50–23.00 s
 
-**Camera:** tactical_high, target (66,48), FOV 55°, static.
+**Camera:** overhead_tilted, target (66,50), FOV 60°, static.
 
-**Initial state (key actors):** ball holder A10; A10 (60,40); A13 (56,55); D13 (72,48); ball {'x': 60.6, 'y': 40.5, 'z_m': 1.0}
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 15.50 | carry_at_inside_shoulder | A10 | — | (60,40) → (70,46) | 1.4 |  |
-| 15.50 | support_run | A13 | — | (56,55) → (67,58) | 1.8 | Stays behind the carrier. |
-| 15.90 | commit_to_carrier | D13 | — | (72,48) → (71.5,45.5) | 1.0 | D13 has to take the carrier. |
-| 16.90 | spin_pass | A10 | A13 | (70,46) → (67.0,58.0) | 0.4 | Late pass, backward. |
-| 17.50 | line_break | A13 | — | (67,58) → (80,60) | 1.2 |  |
-| 18.70 | freeze_frame | None | — | — | 4.8 | Freeze as A13 breaks the line, no try. |
-
-**Overlays:**
-- run_line_dashed_blue (A10 path, 15.50–16.90)
-- pass_line_solid_white (A10->A13, 16.90–17.30)
-- label_chip_green_check (A13, 18.70–23.50) → EN: **SPACE**
-- section_chip_top_left_2 (screen, 15.50–23.50) → EN: **B · FIX HIM**
-- brand_chip_top_left (screen, 15.50–23.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
-
-**VO EN:** Now he runs straight at the defender's inside shoulder. The defender commits, the pass goes late, and the support runner is in space.  
-
-**Transition:** flash_to_freeze.  **Audio/SFX:** 16.9 s pass; 18.7 s freeze click
-
-## S6 · Why: one defender, one choice · 23.50–29.50 s
-
-**Camera:** tactical_high, target (66,48), FOV 55°, slow 6-degree orbit.
-
-**Initial state (key actors):** ball holder None; A10 (70,46); A13 (64.56,57.33); D13 (71.5,45.5); ball {'x': 70.0, 'y': 46.0, 'z_m': 0.11}. Freeze of master time 16.9 s.
+**Initial state (key actors):** ball holder O1; X1 (60,48); O1 (40,50); ball {'x': 40.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 23.70 | highlight | D13 | — | — | 5.5 | D13 ring; dotted line D13 -> A13 crossed out. |
+| 15.50 | run_wide_lane | O2 | — | (38,22) → (78,14) | 1.8 |  |
+| 15.50 | run_wide_lane | O3 | — | (36,80) → (76,86) | 1.8 |  |
+| 15.50 | dribble_push | O1 | — | (40,50) → (72,50) | 1.6 |  |
+| 15.50 | sprint_to_paint | X1 | — | (60,48) → (86,50) | 1.0 |  |
+| 15.70 | match_up | X2 | — | (52,30) → (80,20) | 1.6 |  |
+| 15.80 | match_up | X3 | — | (46,68) → (74,80) | 1.6 |  |
+| 16.50 | step_up_stop_ball | X1 | — | (86,50) → (78,50) | 0.6 |  |
+| 17.30 | freeze_frame | None | — | — | 5.7 | O1 stopped; everyone matched. |
 
 **Overlays:**
-- label_chip_orange (D13, 23.70–29.50) → EN: **COMMITTED**
-- blocked_line_red (D13->A13, 24.70–29.50) → EN: **TOO FAR**
-- section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
-- brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
+- label_chip_green_check (X1, 16.50–23.00) → EN: **BALL STOPPED**
+- label_chip_white (screen, 17.30–23.00) → EN: **1 RIM · 2 BALL · 3 MAN**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · STOP IT**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · GET BACK**
 
-**VO EN:** Once the defender commits to the carrier, he can't get to the support runner.  
+**VO EN:** Now the first one back sprints to the paint, then steps up to stop the ball. The others match up.  
 
-**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
+**Transition:** flash_to_freeze.  **Audio/SFX:** 17.3 s freeze click
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S6 · Why: the order · 23.00–29.00 s
 
-**Camera:** tactical_high, target (66,48), FOV 55°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** overhead_tilted, target (66,50), FOV 60°, slow 6-degree orbit.
 
-**Initial state (key actors):** ball holder A13; A10 (70,46); A13 (80,60); D13 (71.5,45.5); ball {'x': 80, 'y': 60, 'z_m': 1.0}. Freeze of master time 23.5 s.
+**Initial state (key actors):** ball holder O1; X1 (86,50); O1 (60.0,50.0); ball {'x': 60.0, 'y': 50.0, 'z_m': 1.0}. Freeze of master time 16.5 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | X1 | — | — | 5.5 |  |
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **RUGBY 2-ON-1**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Run at his inside shoulder**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Pass once he commits**
-- cta_chip (screen, 32.30–34.50) → EN: **When would you pass: early or late?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · RUGBY 2-ON-1**
+- label_chip_white (screen, 23.20–29.00) → EN: **RIM → BALL → MAN**
+- section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · GET BACK**
 
-**VO EN:** Fix the defender, then pass. Early or late: when would you pass?  
+**VO EN:** Your man can't score if the ball is already at the rim. Rim, ball, then your man.  
 
-**Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.00–34.00 s
+
+**Camera:** overhead_tilted, target (66,50), FOV 60°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder O1; X1 (78,50); O1 (72,50); ball {'x': 72, 'y': 50, 'z_m': 1.0}. Freeze of master time 23.0 s.
+
+**Overlays:**
+- title_card (screen, 29.10–34.00) → EN: **GET BACK RIGHT**
+- rule_line_1 (screen, 29.50–34.00) → EN: **Sprint to the paint**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Stop the ball, then match up**
+- cta_chip (screen, 31.80–34.00) → EN: **Getting back on defense: find your man or stop the ball?**
+- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · GET BACK**
+
+**VO EN:** Rim first, ball second, your man third. Which do you do?  
+
+**Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 
 ## Risks per scene
 

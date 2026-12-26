@@ -140,6 +140,7 @@ Initial state: {"ball_holder": "B7", "ball_position": {"x": 29.4, "y": 75, "z_m"
 - body_shape_arrow_green (A2, 17.20–24.50) → EN: **SIDE-ON** · ES: **DE PERFIL**
 - direction_arrow_green (B7 -> touchline, 17.50–24.50)
 - label_chip_green_check (B7, 19.30–24.50) → EN: **AWAY FROM GOAL** · ES: **LEJOS DEL ARCO**
+- pov_inset_top_right (inset: A2 eye line on B7 and the ball, 16.90–19.30) → EN: **DEFENDER'S VIEW** · ES: **LO QUE VE EL DEFENSOR**
 - section_chip_top_left_2 (screen, 16.50–24.50) → EN: **B · PATIENCE** · ES: **B · PACIENCIA**
 - brand_chip_top_left (screen, 16.50–24.50) → EN: **PITCH IQ · 1v1 DEFENDING** · ES: **PITCH IQ · DEFENDER 1v1**
 
@@ -178,7 +179,7 @@ Initial state: {"ball_holder": "B7", "ball_position": {"x": 29.4, "y": 75, "z_m"
 **Overlays:**
 - title_card (screen, 30.60–35.50) → EN: **DEFENDING 1v1** · ES: **DEFENDER EL 1v1**
 - rule_line_1 (screen, 31.00–35.50) → EN: **Close fast, then slow down** · ES: **Cierra rápido, luego frena**
-- rule_line_2 (screen, 31.80–35.50) → EN: **Side-on: show him outside** · ES: **De perfil: llévalo afuera**
+- rule_line_2 (screen, 31.80–35.50) → EN: **Side-on: show him away from goal** · ES: **De perfil: lejos del arco**
 - cta_chip (screen, 33.30–35.50) → EN: **Do you dive in or wait?** · ES: **¿Te lanzas o esperas?**
 - section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
 - brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · 1v1 DEFENDING** · ES: **PITCH IQ · DEFENDER 1v1**

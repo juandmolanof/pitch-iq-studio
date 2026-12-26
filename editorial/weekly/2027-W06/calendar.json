@@ -295,9 +295,9 @@
     },
     {
       "channel_id": "multisport-en",
-      "sport": "volleyball",
-      "title_en": "Volleyball: Read the Setter",
-      "note": "Reserve idea for 2027-W07. No ID."
+      "sport": "american_football",
+      "title_en": "Two-Minute Drill: Use the Sideline",
+      "note": "Reserve idea for 2027-W07; needs a rulebook source before scripting. No ID."
     }
   ],
   "candidates": [],

@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Rugby 2-on-1: draw before you pass
-2. Two attackers, one defender... still tackled?
+1. Transition defense: stop the ball first
+2. Everyone found their man. Nobody stopped the ball.
 
 **Description**
-In a 2-on-1, passing early lets the defender drift onto your support runner. Run straight at the defender's inside shoulder until he commits, then pass late: your teammate is in space.
+After a miss, if every defender runs to find his own man, the ball handler goes straight to the rim. The first one back protects the paint and stops the ball; matching up comes after.
 
-Run at his inside shoulder
-Pass once he commits
+Sprint to the paint
+Stop the ball, then match up
 
 Simulated example for teaching purposes.
 
-**CTA:** When would you pass: early or late? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Getting back on defense: find your man or stop the ball? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** 2 v 1 / *fix him first*
+**Cover text (2 lines):** NOBODY ON THE BALL / *stop it first*
 
-**Hashtags (5):** #rugby #rugbyunion #rugbycoaching #sportsiq #rugbytraining
+**Hashtags (5):** #basketball #defense #hoops #basketballcoach #sportsiq
 
 ## Fuentes y atribución
 

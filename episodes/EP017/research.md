@@ -1,32 +1,32 @@
-# EP017 — Volleyball: Defend the Hole the Block Leaves · research.md
+# EP017 — Tennis: Stop Running Back to the Centre · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: multisport-en (SPORT IQ, solo inglés).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2026-W53/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Back-row defenders position into the area the block does not cover
-- **Problema:** The block takes the line, but the back-row defender also stands in the line, behind the block, so the angle is empty.
-- **Solución:** Read the block: if it takes the line, move into the angle (and vice versa). Defend the hole the block leaves.
-- **Regla para recordar:** Don't defend where your block already is: defend the hole it leaves.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
-- **Hook:** EN "Great block. So why does the ball still land?"
-- **CTA:** EN "Where would you stand here?"
+- **Objetivo de aprendizaje:** After you hit, recover to the middle of your opponent's possible angles, not automatically to the centre mark
+- **Problema:** After a cross-court shot the player runs back to the centre mark; the opponent's down-the-line shot is now further away than it needs to be.
+- **Solución:** He recovers to the bisector of the opponent's angles, a step short of the centre on the side he hit to, and both shots are within reach.
+- **Regla para recordar:** Recover to the middle of his angles, not the middle of the court.
+- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Hook:** EN "You ran back to the middle like your coach said. And still got passed."
+- **CTA:** EN "After a cross-court shot, where do you recover?"
 
 ## 2. Verificación del concepto
 
-- USA Volleyball (fuente 1): la posición de la defensa depende del pase, del armado y de la formación del bloqueo (línea o ángulo). Los bloqueadores deben comunicar si toman línea o ángulo para que la defensa de atrás se ubique y espere los huecos.
-- La misma fuente señala que la mayoría de los ataques van en ángulo por ser el golpe más fácil, y que la aproximación del atacante (ángulo de entrada, hombros) da pistas de la dirección.
-- La lección se simplifica a una regla: no defender donde ya está el bloqueo, sino el hueco que deja. Es una simplificación didáctica de sistemas defensivos reales.
+- Video 'Singles positioning: how to bisect angles on the tennis court' (fuente 1): no recuperar siempre al centro de la pista; ubicarse en la bisectriz de los ángulos del rival.
+- Guía 3D 'Recovery angle bisector' (fuente 2): trazar las dos líneas extremas desde donde golpea el rival; la posición de recuperación está sobre la bisectriz de ese ángulo.
+- La posición exacta del video es ilustrativa (geometría simplificada).
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **USA Volleyball — So you want to be a great defender? Learn to read the hitter** — https://usavolleyball.org/resource/so-you-want-to-be-a-great-defender-learn-to-read-the-hitter/ — Blockers communicate line/angle so the defense positions for the holes; most attacks go angle.
+1. **YouTube — Singles positioning: how to bisect angles on the tennis court** — https://www.youtube.com/watch?v=8vdXddmZxUE — Stop always recovering to the middle; bisect the angles.
+2. **Instagram reel — Stop running to center! Recovery angle bisector** — https://www.instagram.com/reel/Dg1E6cTihRI/ — Your recovery spot sits on the bisector of the opponent's two extreme shots.
 
 ## 4. Supuestos y límites
 
-- Cancha de interior 18 × 9 m vista desde detrás de nuestra línea de fondo.
-- Sin equipos, ligas ni jugadores reales.
+- Individuales, ambos diestros. Sin jugadores, marcas ni torneos reales.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -38,11 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario (EN)
 
-- **line**: attack straight down the sideline
-- **angle**: attack cross-court
-- **block shadow**: the area behind the block that the block already protects
-- **dig**: a defensive pass of an attacked ball
+- **recovery position**: where you move to after hitting, ready for the next ball
+- **bisector**: the line that splits the opponent's possible angles in half
+- **down the line**: a shot parallel to the sideline
 
 ## 7. Hipótesis de la semana
 
-- First volleyball episode: does an over-the-shoulder camera from behind our end line read well on mobile? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- 'Your coach told you X' contrarian hook: does it drive comments from club players? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

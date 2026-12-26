@@ -814,6 +814,14 @@
           "text_es": "MISMO INICIO"
         },
         {
+          "start_sec": 14.5,
+          "end_sec": 16.0,
+          "type": "prediction_card_lower_third",
+          "text_en": "PRESS OR DROP?",
+          "target": "screen",
+          "text_es": "¿PRESIONAR O REPLEGAR?"
+        },
+        {
           "start_sec": 14.0,
           "end_sec": 16.0,
           "type": "section_chip_top_left_2",
@@ -1032,9 +1040,9 @@
           "start_sec": 17.8,
           "end_sec": 24.0,
           "type": "label_chip_green_check",
-          "text_en": "WON BACK",
+          "text_en": "PASS CUT OUT",
           "target": "A8",
-          "text_es": "RECUPERADA"
+          "text_es": "PASE CORTADO"
         },
         {
           "start_sec": 16.0,
@@ -1214,40 +1222,40 @@
           "text_es": "PITCH IQ · PRESIÓN TRAS PÉRDIDA"
         }
       ],
-      "voiceover_en": "Right after winning it, they're not organised yet. That's your best moment to win it back.",
+      "voiceover_en": "They're not organised yet. Even without winning it, you stop the forward pass.",
       "caption_cues_en": [
         {
           "start_sec": 24.15,
-          "end_sec": 25.71,
-          "text": "Right after winning it,"
+          "end_sec": 26.09,
+          "text": "They're not organised yet."
         },
         {
-          "start_sec": 25.71,
-          "end_sec": 27.43,
-          "text": "they're not organised yet."
+          "start_sec": 26.09,
+          "end_sec": 27.91,
+          "text": "Even without winning it,"
         },
         {
-          "start_sec": 27.43,
+          "start_sec": 27.91,
           "end_sec": 29.85,
-          "text": "That's your best moment to win it back."
+          "text": "you stop the forward pass."
         }
       ],
-      "voiceover_es": "Justo después de recuperar, todavía no están ordenados. Es tu mejor momento para recuperarlo.",
+      "voiceover_es": "Todavía no están ordenados. Aunque no la recuperes, cortas el pase adelante.",
       "caption_cues_es": [
         {
           "start_sec": 24.15,
-          "end_sec": 25.88,
-          "text": "Justo después de recuperar,"
+          "end_sec": 26.19,
+          "text": "Todavía no están ordenados."
         },
         {
-          "start_sec": 25.88,
-          "end_sec": 27.61,
-          "text": "todavía no están ordenados."
+          "start_sec": 26.19,
+          "end_sec": 27.99,
+          "text": "Aunque no la recuperes,"
         },
         {
-          "start_sec": 27.61,
+          "start_sec": 27.99,
           "end_sec": 29.85,
-          "text": "Es tu mejor momento para recuperarlo."
+          "text": "cortas el pase adelante."
         }
       ],
       "transition": "dark_dissolve_0.4s",
@@ -1429,8 +1437,8 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 80,
-        "es": 74
+        "en": 77,
+        "es": 72
       }
     },
     "music": {
@@ -1470,7 +1478,8 @@
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
     "S3 and S5 start from the identical lost-ball state",
     "S5: A8 is on the B6->B8 lane when the pass is made",
-    "Recovery shown as a simulated example, then freeze",
+    "Recovery shown as one simulated example (chip says PASS CUT OUT, not a guaranteed regain), then freeze",
+    "S4 shows the pause card PRESS OR DROP? on the lost-ball frame",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",

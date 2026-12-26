@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Cover your hitter: win the blocked ball
-2. Spike blocked. Point lost? Not if you're ready
+1. He rushed the net? Go over him
+2. He's glued to the net. Why hit it at him?
 
 **Description**
-When a teammate attacks and everyone just watches, a blocked ball drops on your side. As the set goes up, close in around the hitter, low and facing the block, and you can dig it and attack again.
+When your opponent closes in tight on the net, a hard drive at him is just an easy volley. Lift it over him, deep: he has to turn and run back.
 
-Close in before the hit
-Low, facing the block
+He closes in tight
+Lift it over, deep
 
 Simulated example for teaching purposes.
 
-**CTA:** When your hitter swings: do you watch or cover? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Against a net rusher: pass or lob? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** BLOCKED? / *covered*
+**Cover text (2 lines):** AT THE NET? / *go over*
 
-**Hashtags (5):** #volleyball #volleyballtips #volleyballdefense #volleyballcoach #sportsiq
+**Hashtags (5):** #tennis #tennistips #lob #sportsiq #tennisstrategy
 
 ## Fuentes y atribución
 

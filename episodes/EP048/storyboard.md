@@ -1,18 +1,19 @@
-# EP048 — Cover Your Hitter: Win the Blocked Ball · storyboard.md
+# EP048 — He Rushed the Net? Go Over Him · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 over a window around an 18 x 9 m indoor court; x: 0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6; y: 0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)
 
 ```json
 {
- "units": "normalized 0-100 over a window around an 18 x 9 m indoor court",
- "x": "0 = 2 m behind our end line, 100 = 2 m behind the opponent end line. Our end line x 9.09, net x 50, opponent end line x 90.91; attack lines x 36.4 / 63.6",
- "y": "0 = 2 m outside our left sideline, 100 = 2 m outside our right sideline (as seen by our team facing the net). Sidelines y 15.4 / 84.6",
+ "units": "normalized 0-100 over a window around a full tennis court",
+ "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+ "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
  "size_m": {
-  "x": 22.0,
-  "y": 13.0
- }
+  "x": 30.77,
+  "y": 14.97
+ },
+ "court": "singles 23.77 x 8.23 m (ITF)"
 }
 ```
 
@@ -20,84 +21,79 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| S | PA | Our setter | 47 | 55 |
-| H | PA | Our outside hitter (ON THE ATTACK) | 46 | 80 |
-| MB | PA | Our middle | 44 | 60 |
-| BR | PA | Our back-right defender | 20 | 75 |
-| BM | PA | Our middle-back defender | 18 | 50 |
-| BL | PA | Our back-left defender | 20 | 25 |
-| B1 | PB | Opponent blocker | 52 | 80 |
-| B2 | PB | Opponent blocker | 52 | 72 |
+| PA | PA | Our player | 10 | 50 |
+| PB | PB | Opponent (rushes the net) | 72 | 50 |
 
 Teams: PA = Player A / our side (blue) (#2F6BFF); PB = Player B / opponent (orange) (#FF7A1A)
-Initial state: {"ball_holder": "S", "ball_position": {"x": 47, "y": 55, "z_m": 2.0}, "positions": "players[].initial_position"}
+Initial state: {"ball_holder": "PB", "ball_position": {"x": 71.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: point lost? · 00.00–03.50 s
+## S1 · Hook: at him again · 00.00–03.50 s
 
-**Camera:** behind_endline_high, target (40,65), FOV 54°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, slow push-in 5%.
 
-**Initial state (key actors):** ball holder S; H (46,80); MB (44,60); BR (20,75); BM (18,50); ball {'x': 47, 'y': 55, 'z_m': 2.0}
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 00.20 | highlight | H | — | — | 3.3 |  |
-
-**Overlays:**
-- label_chip_question (H, 00.60–03.50) → EN: **BLOCKED?**
-- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **LOST?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · HITTER COVERAGE**
-
-**VO EN:** The spike gets blocked. Point lost? Not if you're ready.  
-
-**Transition:** cut.  **Audio/SFX:** 0.0 s gym ambience; 3.2 s short riser 0.3 s
-
-## S2 · Setup: the attack · 03.50–07.00 s
-
-**Camera:** behind_endline_high, target (40,65), FOV 54°, static.
-
-**Initial state (key actors):** ball holder S; H (46,80); MB (44,60); BR (20,75); BM (18,50); ball {'x': 47, 'y': 55, 'z_m': 2.0}
+**Initial state (key actors):** ball holder PB; PA (10,50); PB (72,50); ball {'x': 71.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | H | — | — | 3.0 |  |
+| 00.20 | highlight | PB | — | — | 3.3 |  |
 
 **Overlays:**
-- label_chip_white (H, 03.50–07.00) → EN: **HITTER**
-- label_chip_orange_ring (B1, 04.10–07.00) → EN: **BLOCK**
+- label_chip_question (PB, 00.60–03.50) → EN: **AT HIM?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · THE LOB**
+
+**VO EN:** He's glued to the net. You keep hitting it at him.  
+
+**Transition:** cut.  **Audio/SFX:** 0.0 s court ambience; 3.2 s short riser 0.3 s
+
+## S2 · Setup: he's coming in · 03.50–07.00 s
+
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, static.
+
+**Initial state (key actors):** ball holder PB; PA (10,50); PB (72,50); ball {'x': 72, 'y': 50, 'z_m': 1.0}
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 03.80 | highlight | PB | — | — | 3.0 |  |
+
+**Overlays:**
+- arrow_orange (PB, 03.80–07.00) → EN: **CLOSING IN**
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · HITTER COVERAGE**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · THE LOB**
 
-**VO EN:** The set goes to your hitter. Two blockers are waiting.  
+**VO EN:** He hits an approach and closes on the net.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · Everyone watches · 07.00–13.50 s
+## S3 · A · Drive at him · 07.00–13.50 s
 
-**Camera:** behind_endline_high, target (40,65), FOV 54°, static.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, static.
 
-**Initial state (key actors):** ball holder S; H (46,80); MB (44,60); BR (20,75); BM (18,50); ball {'x': 47, 'y': 55, 'z_m': 2.0}
+**Initial state (key actors):** ball holder PB; PA (10,50); PB (72,50); ball {'x': 72, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.30 | set | S | H | (47,55) → (46,80) | 0.8 |  |
-| 08.10 | spike | H | B1 | (46,80) → (52,80) | 0.15 |  |
-| 08.25 | deflection_ball | B1 | — | (52,80) → (40,78) | 0.6 |  |
-| 08.80 | freeze_frame | None | — | — | 4.7 | Ball about to hit our floor. |
+| 07.30 | close_net | PB | — | (72,50) → (58,52) | 1.0 |  |
+| 07.30 | approach_shot | PB | — | (72,50) → (16,44) | 1.1 |  |
+| 07.40 | set_up | PA | — | (10,50) → (12,46) | 0.8 |  |
+| 08.40 | passing_shot | PA | PB | (16,44) → (58,52) | 0.6 |  |
+| 09.00 | freeze_frame | None | — | — | 4.5 | PB set for an easy volley. |
 
 **Overlays:**
-- red_x_icon_and_ring ((40,78), 08.80–13.50) → EN: **NOBODY HOME**
-- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · WATCHING**
-- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · HITTER COVERAGE**
+- shot_line_white (PA->PB, 08.40–09.00)
+- red_x_icon_and_ring (PB, 09.00–13.50) → EN: **EASY VOLLEY**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · AT HIM**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · THE LOB**
 
-**VO EN:** Everyone stands and watches. The block sends it straight down, and nobody is there.  
+**VO EN:** You drive it hard, right at him. Easy volley.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 7.3 s set; 8.1 s spike; 8.25 s block smack; 8.8 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 7.3 s racquet hit; 8.4 s racquet hit; 9.0 s freeze click + short negative tone
 
 ## S4 · Reset: same start · 13.50–15.50 s
 
-**Camera:** behind_endline_high, target (40,65), FOV 54°, ease back to the setup framing.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, ease back to the setup framing.
 
-**Initial state (key actors):** ball holder None; H (46,80); MB (44,60); BR (20,75); BM (18,50); ball {'x': 40, 'y': 78, 'z_m': 0.11}
+**Initial state (key actors):** ball holder PB; PA (12,46); PB (58,52); ball {'x': 58, 'y': 52, 'z_m': 1.0}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
@@ -108,73 +104,72 @@ Initial state: {"ball_holder": "S", "ball_position": {"x": 47, "y": 55, "z_m": 2
 **Overlays:**
 - rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
 - section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
-- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · HITTER COVERAGE**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · THE LOB**
 
 **VO EN:** Same start.  
 
 **Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
 
-## S5 · B · Cover · 15.50–23.00 s
+## S5 · B · Over him · 15.50–23.00 s
 
-**Camera:** behind_endline_high, target (40,65), FOV 54°, static.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, static.
 
-**Initial state (key actors):** ball holder S; H (46,80); MB (44,60); BR (20,75); BM (18,50); ball {'x': 47, 'y': 55, 'z_m': 2.0}
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 15.80 | set | S | H | (47,55) → (46,80) | 0.8 |  |
-| 15.90 | cover_low | MB | — | (44,60) → (40,76) | 0.6 |  |
-| 15.90 | cover_low | BR | — | (20,75) → (36,84) | 0.6 |  |
-| 15.90 | cover_low | BM | — | (18,50) → (34,70) | 0.7 |  |
-| 16.60 | spike | H | B1 | (46,80) → (52,80) | 0.15 |  |
-| 16.75 | deflection_ball | B1 | MB | (52,80) → (40,76) | 0.6 |  |
-| 17.40 | dig | MB | — | (40,76) → (44,60) | 0.8 |  |
-| 17.50 | freeze_frame | None | — | — | 5.5 | MB digs it up. |
-
-**Overlays:**
-- cup_shape_green (H, 15.90–23.00) → EN: **THE CUP**
-- label_chip_green_check (MB, 17.50–23.00) → EN: **STILL ALIVE**
-- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · COVER**
-- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · HITTER COVERAGE**
-
-**VO EN:** Now, as the set goes up, they close in, low, facing the block. The blocked ball is dug up.  
-
-**Transition:** flash_to_freeze.  **Audio/SFX:** 15.8 s set; 16.6 s spike; 16.75 s block smack; 17.4 s dig; 17.5 s freeze click
-
-## S6 · Why: before the hit · 23.00–29.00 s
-
-**Camera:** behind_endline_high, target (40,65), FOV 54°, slow 6-degree orbit.
-
-**Initial state (key actors):** ball holder None; H (46,80); MB (40,76); BR (36,84); BM (34,70); ball {'x': 46.0, 'y': 80.0, 'z_m': 0.11}. Freeze of master time 16.6 s.
+**Initial state (key actors):** ball holder PB; PA (10,50); PB (72,50); ball {'x': 71.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 23.20 | highlight | MB | — | — | 5.5 |  |
+| 15.80 | close_net | PB | — | (72,50) → (58,52) | 1.0 |  |
+| 15.80 | approach_shot | PB | — | (72,50) → (16,44) | 1.1 |  |
+| 15.90 | set_up | PA | — | (10,50) → (12,46) | 0.8 |  |
+| 16.90 | lob | PA | — | (16,44) → (84,54) | 1.6 |  |
+| 17.10 | turn_and_chase | PB | — | (58,52) → (68,53) | 1.0 |  |
+| 18.10 | freeze_frame | None | — | — | 4.9 | PB turned, running back. |
 
 **Overlays:**
-- cup_shape_green (H, 23.20–29.00) → EN: **LOW · FACING THE BLOCK**
+- lob_arc_white (PA->(84,54), 16.90–18.50)
+- ground_zone_green_translucent (polygon:(66,30)(89,30)(89,70)(66,70), 16.90–23.00) → EN: **BEHIND HIM**
+- label_chip_green_check (PB, 18.10–23.00) → EN: **OFF THE NET**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · OVER HIM**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · THE LOB**
+
+**VO EN:** Now you lift it over him, deep. He has to turn and run back.  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.8 s racquet hit; 16.9 s racquet hit; 18.1 s freeze click
+
+## S6 · Why: the space behind · 23.00–29.00 s
+
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder None; PA (12,46); PB (58,52); ball {'x': 16.0, 'y': 44.0, 'z_m': 0.11}. Freeze of master time 16.9 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | PB | — | — | 5.5 |  |
+
+**Overlays:**
+- ground_zone_green_translucent (polygon:(66,30)(89,30)(89,70)(66,70), 23.20–29.00) → EN: **HIS EMPTY COURT**
 - section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
-- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · HITTER COVERAGE**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · THE LOB**
 
-**VO EN:** Get there before the hit. After the block, it's too late to move.  
+**VO EN:** The closer he comes to the net, the more space he leaves behind him.  
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
 ## S7 · Rule card + CTA · 29.00–34.00 s
 
-**Camera:** behind_endline_high, target (40,65), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
-**Initial state (key actors):** ball holder None; H (46,80); MB (40,76); BR (36,84); BM (34,70); ball {'x': 44, 'y': 60, 'z_m': 0.11}. Freeze of master time 23.0 s.
+**Initial state (key actors):** ball holder None; PA (12,46); PB (68,53); ball {'x': 84, 'y': 54, 'z_m': 0.11}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **HITTER COVERAGE**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Close in before the hit**
-- rule_line_2 (screen, 30.30–34.00) → EN: **Low, facing the block**
-- cta_chip (screen, 31.80–34.00) → EN: **When your hitter swings: do you watch or cover?**
+- title_card (screen, 29.10–34.00) → EN: **GO OVER HIM**
+- rule_line_1 (screen, 29.50–34.00) → EN: **He closes in tight**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Lift it over, deep**
+- cta_chip (screen, 31.80–34.00) → EN: **Against a net rusher: pass or lob?**
 - section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · HITTER COVERAGE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · THE LOB**
 
-**VO EN:** When your hitter swings, get low around her. Watch or cover?  
+**VO EN:** The closer he comes, the more space behind him. Pass or lob?  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

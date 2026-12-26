@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Fútbol: el falso nueve, atacar el primer palo y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, el corredor señuelo en rugby y cómo atacar la Cover 2.
+Fútbol: el falso nueve, atacar el primer palo y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, atacar la zona 2-3 por el poste alto en básquet y cómo atacar la Cover 2.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -12,7 +12,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2027-01-20 | EP032 | football | football | Attack the Near Post | Ataca el primer palo | error / rewind / solution | 34 s |
 | 2027-01-22 | EP033 | football | football | Cover Your Teammate: The Second Defender | Cubre a tu compañero: el segundo defensor | error / rewind / solution | 35 s |
 | 2027-01-19 | EP034 | multisport-en | tennis | Approach Down the Line, Not Cross-Court | — | error / rewind / solution | 34 s |
-| 2027-01-21 | EP035 | multisport-en | rugby_union | Rugby: The Runner Who Never Gets the Ball | — | error / rewind / solution | 34 s |
+| 2027-01-21 | EP035 | multisport-en | basketball | Beat the 2-3 Zone: Get to the Middle | — | error / rewind / solution | 35 s |
 | 2027-01-23 | EP036 | multisport-en | american_football | Beat Cover 2: Drop It in the Hole | — | error / rewind / solution | 35 s |
 
 ## EP031 · The False Nine: Drop to Open the Door / El falso nueve: bajar para abrir la puerta
@@ -66,17 +66,17 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.1
 - Fuentes: [Essential Tennis — Approach shot strategy: cross court vs down the line (post)](https://www.facebook.com/essentialtennis/posts/the-target-you-pick-on-an-approach-is-not-free-go-cross-court-and-the-correct-ne/1749963120507005/); [How to approach the net in tennis: cross vs down the line (video)](https://www.youtube.com/watch?v=vZ5aWXoSStE)
 
-## EP035 · Rugby: The Runner Who Never Gets the Ball
+## EP035 · Beat the 2-3 Zone: Get to the Middle
 
-- Hook EN: His best run of the game. He never touched the ball.
-- Objetivo: Use a decoy runner's hard line to hold a defender, then pass behind him to the runner who hits the gap
-- Problema → solución: The carrier passes straight to the next man; the defenders drift together and make the tackle. → The first runner attacks a hard line without the ball; the defender has to hold for him, and the pass goes behind the decoy to a runner hitting the gap.
-- Regla: A decoy who runs like he'll get the ball makes the space for the one who does.
-- CTA: Would you trust the decoy, or take the easy pass?
-- Hipótesis: Off-the-ball hero framing: does 'never touched the ball' get more shares than a technique hook?
-- Riesgos: The decoy must not block or change his line into a defender (obstruction); he stops short of contact. Every pass travels backward. No try shown.
+- Hook EN: They pass it around the zone for twenty seconds. Then take a bad shot.
+- Objetivo: Against a 2-3 zone, flash a player into the high post (free-throw line) so the zone has to react from the middle
+- Problema → solución: The offense passes the ball around the outside; the zone just shifts with every pass and nothing opens. → A player flashes into the free-throw line between the zone's lines; when the middle defender steps up, the baseline opens.
+- Regla: Against a zone, the ball in the middle makes everyone move.
+- CTA: Against a zone: swing it outside or get to the middle?
+- Hipótesis: Youth and amateur coaches face zones every week: does a zone-buster get saved by coaches?
+- Riesgos: Freeze on the pass to the open player; no score shown.
 - Puntuación editorial: 4.15
-- Fuentes: [Ratel Rugby — Rugby IQ: what is a decoy runner? (post)](https://www.facebook.com/ratelrugby/posts/-rugby-iq-series-day-26what-is-a-decoy-runnernot-every-great-attacking-play-is-m/1775052760591591/); [VantaSports — Rugby crash ball play with decoy runners](https://www.vantasports.ai/drills/rugby-crash-ball-play-decoy-runners-attacking-set-play)
+- Fuentes: [Basketball HQ — How to score against a 2-3 zone](https://www.basketballhq.com/how-to-score-against-a-2-3-zone-in-basketball-2); [Ron Sen Basketball — Attacking the 2-3 zone](https://ronsenbasketball.blogspot.com/2022/06/attacking-2-3-zone.html)
 
 ## EP036 · Beat Cover 2: Drop It in the Hole
 
@@ -93,11 +93,11 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 ## Reservas (sin ID)
 
 - [football] The Cutback Zone / La zona del pase atrás: Reserve; scheduled for 2027-W04. No ID.
-- [multisport-en] F1: Why Pit Under the Safety Car: Reserve; scheduled for 2027-W04. No ID.
+- [multisport-en] The Mesh vs Man Coverage: Reserve; scheduled for 2027-W04. No ID.
 
 ## Experimento de la semana
 
-One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), off-the-ball hero hook (EP035), zone shading (EP036).
+One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).
 
 ## Bloqueos
 

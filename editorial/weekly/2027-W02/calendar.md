@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), cuándo subir o retroceder la línea y la amplitud del extremo. SPORT IQ: closeout en básquet, vértice tardío en F1 y saque a la costura en vóley.
+Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), cuándo subir o retroceder la línea y la amplitud del extremo. SPORT IQ: closeout en básquet, la zona exterior con corte hacia atrás en fútbol americano y la derecha invertida en tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -12,8 +12,8 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2027-01-13 | EP026 | football | football | Open Ball? Drop. | ¿Balón descubierto? Retrocede. | error / rewind / solution | 35 s |
 | 2027-01-15 | EP027 | football | football | Stay Wide to Open the Inside | Quédate abierto para abrir el centro | error / rewind / solution | 36 s |
 | 2027-01-12 | EP028 | multisport-en | basketball | The Closeout: Sprint, Then Chop | — | error / rewind / solution | 34 s |
-| 2027-01-14 | EP029 | multisport-en | formula_1 | Why F1 Drivers Turn In Late | — | comparison A/B | 35 s |
-| 2027-01-16 | EP030 | multisport-en | volleyball | Serve the Seam, Not the Passer | — | error / rewind / solution | 34 s |
+| 2027-01-14 | EP029 | multisport-en | american_football | Outside Zone: Why He Cuts Back | — | error / rewind / solution | 34 s |
+| 2027-01-16 | EP030 | multisport-en | tennis | Run Around It: The Inside-Out Forehand | — | error / rewind / solution | 34 s |
 
 ## EP025 · Stay Onside: Curve Your Run / No quedes en fuera de juego: curva tu desmarque
 
@@ -66,38 +66,38 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.2
 - Fuentes: [Breakthrough Basketball — Defensive close out fundamentals: 5 keys](https://www.breakthroughbasketball.com/defense/keys-close-outs); [WBCA — Closeout drills (PDF)](https://wbca.org/wp-content/uploads/2023/11/Closeout%20Drills%20(6%20Drills).pdf)
 
-## EP029 · Why F1 Drivers Turn In Late
+## EP029 · Outside Zone: Why He Cuts Back
 
-- Hook EN: He's slower into the corner. And faster down the straight. How?
-- Objetivo: Understand the late apex: turn in later so the exit is straighter and full power comes earlier onto a straight
-- Problema → solución: An early apex carries speed in, but the car runs wide on exit and has to wait for full throttle. → Brake in a straight line, turn in later and clip the apex later: the exit is straighter, full power comes earlier, and the car is faster all the way down the straight.
-- Regla: Before a long straight, the exit matters more than the entry.
-- CTA: Early apex or late apex: which corner on your track?
-- Hipótesis: Driving-technique explainer without numbers: does a schematic ghost comparison hold attention as well as rule explainers?
-- Riesgos: No speeds or lap-time numbers are given; the comparison is relative and schematic. No real circuit, team or driver.
-- Puntuación editorial: 4.1
-- Fuentes: [DrivingFast.net — The racing line](https://www.drivingfast.net/racing-line/); [SimRacing Pro — What is the apex? Early vs late apex](https://simracing-pro.com/what-is-apex/)
+- Hook EN: The whole defense runs one way. So why run with them?
+- Objetivo: On outside zone, the running back presses the edge to make the defense flow, then cuts back into the lane they leave behind
+- Problema → solución: The whole defense flows toward the play side and the running back keeps running wide into the pursuit and the edge defender. → The back presses the edge, sees the defenders overflow, plants and cuts back through the backside lane.
+- Regla: Press the edge; if they all flow, the space is behind them.
+- CTA: Running backs: bounce it or cut it back?
+- Hipótesis: Run-game episode: do AF viewers engage with a running back decision as much as with passing concepts?
+- Riesgos: No tackle or touchdown shown; freeze in the open lane. Blocks are simplified.
+- Puntuación editorial: 4.2
+- Fuentes: [CFB Track — Outside zone / stretch play guide](https://cfbtrack.com/football-plays/run-plays/outside-zone-stretch); [1footballgeek — The basics (running game)](https://1footballgeek.wordpress.com/2012/03/26/the-basics-running-game/)
 
-## EP030 · Serve the Seam, Not the Passer
+## EP030 · Run Around It: The Inside-Out Forehand
 
-- Hook EN: Same serve, same speed. One gets a perfect pass. Why?
-- Objetivo: Aim the serve at the seam between two passers instead of straight at a passer
-- Problema → solución: The server aims straight at the best passer; she doesn't have to move and passes perfectly to the setter. → Aim at the seam between two passers: both have to decide whose ball it is, and the pass often comes off target.
-- Regla: Serve the seam: make two passers decide.
-- CTA: Where do you aim your serve?
-- Hipótesis: Aiming lesson: does a target-zone graphic on the opponent court raise saves from players?
-- Riesgos: Serving the seam doesn't guarantee a bad pass; the video shows one likely outcome and the VO says 'often'. No point shown.
-- Puntuación editorial: 4.1
-- Fuentes: [US Sports Camps — Volleyball tip: serving strategies](https://www.ussportscamps.com/tips/volleyball/volleyball-tip-serving-strategies); [The Art of Coaching Volleyball — Serving to the seams](https://www.theartofcoachingvolleyball.com/serving-to-the-seams/)
+- Hook EN: Why do pros run all the way around their backhand?
+- Objetivo: With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner
+- Problema → solución: A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack. → He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.
+- Regla: Time on the ball? Run around it and send your forehand to his backhand.
+- CTA: Do you run around your backhand?
+- Hipótesis: 'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?
+- Riesgos: Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.
+- Puntuación editorial: 4.2
+- Fuentes: [Top Tennis Training — How to hit the perfect inside-out forehand](https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/); [YouTube — Why is the inside out / in forehand in tennis so effective?](https://www.youtube.com/watch?v=ZMkiPrlJGKY)
 
 ## Reservas (sin ID)
 
 - [football] The False Nine Drop / El falso nueve: Reserve; scheduled for 2027-W03. No ID.
-- [multisport-en] Rugby: The Decoy Runner: Reserve; scheduled for 2027-W03. No ID.
+- [multisport-en] Basketball: Beat the 2-3 Zone: Reserve; scheduled for 2027-W03. No ID.
 
 ## Experimento de la semana
 
-One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), number-free ghost comparison (EP029), target-zone graphic (EP030).
+One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), 'why do pros...' hook in tennis (EP030).
 
 ## Bloqueos
 

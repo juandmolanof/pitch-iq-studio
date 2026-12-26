@@ -36,6 +36,7 @@
 - S3: pass into the crowded side intercepted by D3
 - S5: switch reaches A7 before D5/D8 finish sliding
 - No goal shown
+- Weak-side inset (FAR SIDE) visible in S2 and at the start of S5; it never covers the ball or the crowded side
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

@@ -1,34 +1,34 @@
-# EP048 — Cover Your Hitter: Win the Blocked Ball · script_EN.md
+# EP048 — He Rushed the Net? Go Over Him · script_EN.md
 
 Status: **SCRIPT_READY** · v01 · 34.0 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **79** (~32 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **71** (~28 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** The spike gets blocked. Point lost? Not if you're ready.
+**Hook:** He's glued to the net. You keep hitting it at him. Why?
 
-**CTA:** Spoken + on-screen: 'When your hitter swings: do you watch or cover?'
+**CTA:** Spoken + on-screen: 'Against a net rusher: pass or lob?'
 
 ## VO notes
-- S5 energetic.
+- S5: 'over him' with lift in the voice.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-The spike gets blocked. Point lost? Not if you're ready. The set goes to your hitter. Two blockers are waiting. Everyone stands and watches. The block sends it straight down, and nobody is there. Same start. Now, as the set goes up, they close in, low, facing the block. The blocked ball is dug up. Get there before the hit. After the block, it's too late to move. When your hitter swings, get low around her. Watch or cover?
+He's glued to the net. You keep hitting it at him. He hits an approach and closes on the net. You drive it hard, right at him. Easy volley. Same start. Now you lift it over him, deep. He has to turn and run back. The closer he comes to the net, the more space he leaves behind him. The closer he comes, the more space behind him. Pass or lob?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: point lost? | 00.00–03.50 | The spike gets blocked. Point lost? Not if you're ready. | **BLOCKED?** (H) | 00.15–01.44 The spike gets blocked.<br>01.44–02.20 Point lost?<br>02.20–03.35 Not if you're ready. |
-| S2 Setup: the attack | 03.50–07.00 | The set goes to your hitter. Two blockers are waiting. | **HITTER** (H)<br>**BLOCK** (B1) | 03.65–05.32 The set goes to your hitter.<br>05.32–06.85 Two blockers are waiting. |
-| S3 A · Everyone watches | 07.00–13.50 | Everyone stands and watches. The block sends it straight down, and nobody is there. | **NOBODY HOME** ((40,78)) | 07.15–09.28 Everyone stands and watches.<br>09.28–11.72 The block sends it straight down,<br>11.72–13.35 and nobody is there. |
+| S1 Hook: at him again | 00.00–03.50 | He's glued to the net. You keep hitting it at him. | **AT HIM?** (PB) | 00.15–01.62 He's glued to the net.<br>01.62–03.35 You keep hitting it at him. |
+| S2 Setup: he's coming in | 03.50–07.00 | He hits an approach and closes on the net. | **CLOSING IN** (PB) | 03.65–06.85 He hits an approach and closes on the net. |
+| S3 A · Drive at him | 07.00–13.50 | You drive it hard, right at him. Easy volley. | **EASY VOLLEY** (PB) | 07.15–11.36 You drive it hard, right at him.<br>11.36–13.35 Easy volley. |
 | S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
-| S5 B · Cover | 15.50–23.00 | Now, as the set goes up, they close in, low, facing the block. The blocked ball is dug up. | **THE CUP** (H)<br>**STILL ALIVE** (MB) | 15.65–17.69 Now, as the set goes up,<br>17.69–20.61 they close in, low, facing the block.<br>20.61–22.85 The blocked ball is dug up. |
-| S6 Why: before the hit | 23.00–29.00 | Get there before the hit. After the block, it's too late to move. | **LOW · FACING THE BLOCK** (H) | 23.15–25.48 Get there before the hit.<br>25.48–28.85 After the block, it's too late to move. |
-| S7 Rule card + CTA | 29.00–34.00 | When your hitter swings, get low around her. Watch or cover? | **HITTER COVERAGE** (screen)<br>**Close in before the hit** (screen)<br>**Low, facing the block** (screen)<br>**When your hitter swings: do you watch or cover?** (screen) | 29.15–31.01 When your hitter swings,<br>31.01–32.56 get low around her.<br>32.56–33.85 Watch or cover? |
+| S5 B · Over him | 15.50–23.00 | Now you lift it over him, deep. He has to turn and run back. | **BEHIND HIM** (polygon:(66,30)(89,30)(89,70)(66,70))<br>**OFF THE NET** (PB) | 15.65–19.40 Now you lift it over him, deep.<br>19.40–22.85 He has to turn and run back. |
+| S6 Why: the space behind | 23.00–29.00 | The closer he comes to the net, the more space he leaves behind him. | **HIS EMPTY COURT** (polygon:(66,30)(89,30)(89,70)(66,70)) | 23.15–25.82 The closer he comes to the net,<br>25.82–28.85 the more space he leaves behind him. |
+| S7 Rule card + CTA | 29.00–34.00 | The closer he comes, the more space behind him. Pass or lob? | **GO OVER HIM** (screen)<br>**He closes in tight** (screen)<br>**Lift it over, deep** (screen)<br>**Against a net rusher: pass or lob?** (screen) | 29.15–30.76 The closer he comes,<br>30.76–32.74 the more space behind him.<br>32.74–33.85 Pass or lob? |
 
-Brand chip (whole piece): **SPORT IQ · HITTER COVERAGE**  
-Section chips: LOST? → THE SETUP → A · WATCHING → RESET → B · COVER → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · THE LOB**  
+Section chips: WHY? → THE SETUP → A · AT HIM → RESET → B · OVER HIM → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

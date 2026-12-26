@@ -121,6 +121,7 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- prediction_card_lower_third (screen, 14.50–16.00) → EN: **PRESS OR DROP?** · ES: **¿PRESIONAR O REPLEGAR?**
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
 
@@ -148,7 +149,7 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 **Overlays:**
 - press_arrows_blue (A10, A8, A9 -> B6, 16.00–24.00)
 - ground_zone_blue_ring (around B6, 16.60–24.00)
-- label_chip_green_check (A8, 17.80–24.00) → EN: **WON BACK** · ES: **RECUPERADA**
+- label_chip_green_check (A8, 17.80–24.00) → EN: **PASS CUT OUT** · ES: **PASE CORTADO**
 - section_chip_top_left_2 (screen, 16.00–24.00) → EN: **B · PRESS NOW** · ES: **B · PRESIÓN YA**
 - brand_chip_top_left (screen, 16.00–24.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
 
@@ -173,8 +174,8 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 - section_chip_top_left_2 (screen, 24.00–30.00) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.00–30.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
 
-**VO EN:** Right after winning it, they're not organised yet. That's your best moment to win it back.  
-**VO ES:** Justo después de recuperar, todavía no están ordenados. Es tu mejor momento para recuperarlo.  
+**VO EN:** They're not organised yet. Even without winning it, you stop the forward pass.  
+**VO ES:** Todavía no están ordenados. Aunque no la recuperes, cortas el pase adelante.  
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
@@ -199,4 +200,4 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 
 ## Risks per scene
 
-- **S4:** Must end in the exact lost-ball state.
+- **S4:** Must end in the exact lost-ball state. Pause at the loss: the card asks before the answer.

@@ -78,6 +78,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 
 **Overlays:**
 - ground_zone_orange_translucent (polygon:(56,4)(84,4)(84,48)(56,48), 03.80–07.50) → EN: **CROWDED** · ES: **CARGADO**
 - ground_zone_green_translucent (polygon:(66,70)(92,70)(92,99)(66,99), 04.70–07.50) → EN: **FREE SIDE** · ES: **LADO LIBRE**
+- weak_side_inset_top_right (inset: A7 vs D2 close-up, 05.10–07.50) → EN: **FAR SIDE** · ES: **LADO DÉBIL**
 - section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
 
@@ -153,6 +154,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 
 - pass_line_solid_white (A8->A6, 16.90–17.70)
 - pass_arc_white (A6->A7, 17.90–19.50)
 - label_chip_green_check (A7, 19.70–25.00) → EN: **1 v 1 + SPACE** · ES: **1 v 1 + ESPACIO**
+- weak_side_inset_top_right (inset: A7 vs D2 close-up, 16.90–17.90) → EN: **FAR SIDE** · ES: **LADO DÉBIL**
 - section_chip_top_left_2 (screen, 16.50–25.00) → EN: **B · SWITCH** · ES: **B · CAMBIO**
 - brand_chip_top_left (screen, 16.50–25.00) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
 

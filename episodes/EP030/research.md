@@ -1,31 +1,32 @@
-# EP030 — Serve the Seam, Not the Passer · research.md
+# EP030 — Run Around It: The Inside-Out Forehand · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: multisport-en (SPORT IQ, solo inglés).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2027-W02/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Aim the serve at the seam between two passers instead of straight at a passer
-- **Problema:** The server aims straight at the best passer; she doesn't have to move and passes perfectly to the setter.
-- **Solución:** Aim at the seam between two passers: both have to decide whose ball it is, and the pass often comes off target.
-- **Regla para recordar:** Serve the seam: make two passers decide.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
-- **Hook:** EN "Same serve, same speed. One gets a perfect pass. Why?"
-- **CTA:** EN "Where do you aim your serve?"
+- **Objetivo de aprendizaje:** With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner
+- **Problema:** A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.
+- **Solución:** He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.
+- **Regla para recordar:** Time on the ball? Run around it and send your forehand to his backhand.
+- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Hook:** EN "Why do pros run all the way around their backhand?"
+- **CTA:** EN "Do you run around your backhand?"
 
 ## 2. Verificación del concepto
 
-- US Sports Camps (fuente 1): el área entre dos jugadores se llama 'seam'; sacar ahí obliga a los rivales a comunicarse y hace más difícil la recepción.
-- The Art of Coaching Volleyball (fuente 2): apuntar a las costuras (seams) para que el saque sea más difícil de recibir.
+- Top Tennis Training (fuente 1): el drive invertido (inside-out) es cuando te mueves alrededor de tu revés para golpear de derecha cruzado hacia el revés de un diestro.
+- Video 'Why is the inside out / in forehand so effective?' (fuente 2): los profesionales corren alrededor de su revés para usar más su derecha.
+- Riesgo didáctico: correr alrededor deja abierta la zona de derecha; por eso el video dice 'si tienes tiempo'.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **US Sports Camps — Volleyball tip: serving strategies** — https://www.ussportscamps.com/tips/volleyball/volleyball-tip-serving-strategies — Serving the seam makes the opponents communicate.
-2. **The Art of Coaching Volleyball — Serving to the seams** — https://www.theartofcoachingvolleyball.com/serving-to-the-seams/ — Target the seams for tougher serves.
+1. **Top Tennis Training — How to hit the perfect inside-out forehand** — https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/ — Move around your backhand and hit the forehand cross-court into a right-hander's backhand.
+2. **YouTube — Why is the inside out / in forehand in tennis so effective?** — https://www.youtube.com/watch?v=ZMkiPrlJGKY — Pros run around their backhand to maximise their forehand.
 
 ## 4. Supuestos y límites
 
-- Recepción rival de 3 jugadores; sin equipos ni jugadores reales.
+- Ambos jugadores diestros. Sin jugadores, marcas ni torneos reales.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -37,10 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario (EN)
 
-- **seam**: the space between two passers
-- **serve receive**: passing the opponent's serve
-- **setter**: the player who sets the attack
+- **inside-out forehand**: a forehand hit from the backhand side, cross-court
+- **run around**: moving so the ball is on your forehand side
+- **backhand corner**: the corner on the opponent's backhand side
 
 ## 7. Hipótesis de la semana
 
-- Aiming lesson: does a target-zone graphic on the opponent court raise saves from players? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- 'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

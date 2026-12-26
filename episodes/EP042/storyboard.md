@@ -1,18 +1,19 @@
-# EP042 — Rugby: Kick Behind a Rushing Line · storyboard.md
+# EP042 — Doubles: Down the Middle · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50 m window of a rugby union pitch; x: 0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56; y: 0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)
 
 ```json
 {
- "units": "normalized 0-100 over a 50 m window of a rugby union pitch",
- "x": "0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56",
- "y": "0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+ "units": "normalized 0-100 over a window around a full tennis court",
+ "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+ "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
  "size_m": {
-  "x": 50,
-  "y": 70
- }
+  "x": 30.77,
+  "y": 14.97
+ },
+ "court": "singles 23.77 x 8.23 m (ITF)"
 }
 ```
 
@@ -20,164 +21,159 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| A10 | A | Fly-half (ON THE BALL) | 60 | 45 |
-| A12 | A | Inside centre | 57 | 55 |
-| A13 | A | Outside centre (THE CHASER) | 54 | 65 |
-| D10 | D | Rushing defender | 68 | 44 |
-| D12 | D | Rushing defender | 68 | 55 |
-| D13 | D | Rushing defender | 68 | 66 |
-| D15 | D | Fullback (deep) | 92 | 50 |
+| A1 | PA | Our baseliner | 10 | 40 |
+| A2 | PA | Our net player | 38 | 62 |
+| B1 | PB | Opponent baseliner | 89 | 64 |
+| B2 | PB | Opponent net player | 62 | 38 |
 
-Teams: A = Attacking team (in possession) (#2F6BFF); D = Defending team (#FF7A1A)
-Initial state: {"ball_holder": "A10", "ball_position": {"x": 60.6, "y": 45.5, "z_m": 1.0}, "positions": "players[].initial_position"}
+Teams: PA = Player A / our side (blue) (#2F6BFF); PB = Player B / opponent (orange) (#FF7A1A)
+Initial state: {"ball_holder": "B1", "ball_position": {"x": 88.5, "y": 64, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: why kick? · 00.00–03.50 s
+## S1 · Hook: who takes it? · 00.00–03.50 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, slow push-in 5%.
 
-**Initial state (key actors):** ball holder A10; A10 (60,45); A13 (54,65); D12 (68,55); ball {'x': 60.6, 'y': 45.5, 'z_m': 1.0}
+**Initial state (key actors):** ball holder B1; A1 (10,40); B1 (89,64); B2 (62,38); ball {'x': 88.5, 'y': 64, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 00.20 | highlight | D12 | — | — | 3.3 |  |
+| 00.20 | highlight | B1 | — | — | 3.3 |  |
+| 00.20 | highlight | B2 | — | — | 3.3 |  |
 
 **Overlays:**
-- line_band_orange (D10-D12-D13, 00.60–03.50) → EN: **FLAT LINE**
-- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY KICK?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · GRUBBER KICK**
+- label_chip_question (screen, 00.60–03.50) → EN: **WHO?**
+- section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHO?**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** The defence rushes up flat. Why kick instead of pass?  
+**VO EN:** Two players, one ball. Who takes it?  
 
-**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
+**Transition:** cut.  **Audio/SFX:** 0.0 s court ambience; 3.2 s short riser 0.3 s
 
-## S2 · Setup: the rush · 03.50–07.00 s
+## S2 · Setup: doubles · 03.50–07.00 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, static.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, static.
 
-**Initial state (key actors):** ball holder A10; A10 (60,45); A13 (54,65); D12 (68,55); ball {'x': 60, 'y': 45, 'z_m': 1.0}
+**Initial state (key actors):** ball holder B1; A1 (10,40); B1 (89,64); B2 (62,38); ball {'x': 89, 'y': 64, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | D15 | — | — | 3.0 |  |
+| 03.80 | highlight | A1 | — | — | 3.0 |  |
 
 **Overlays:**
-- label_chip_orange (D12, 03.50–07.00) → EN: **RUSH**
-- label_chip_white (D15, 04.10–07.00) → EN: **ONE DEEP**
+- label_chip_white (screen, 03.80–07.00) → EN: **1 UP · 1 BACK**
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · GRUBBER KICK**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** Their line rushes up together. One man stays deep.  
+**VO EN:** Doubles. One back, one up, on each side.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · Pass into the rush · 07.00–13.50 s
+## S3 · A · Wide · 07.00–14.00 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, static.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, static.
 
-**Initial state (key actors):** ball holder A10; A10 (60,45); A13 (54,65); D12 (68,55); ball {'x': 60, 'y': 45, 'z_m': 1.0}
+**Initial state (key actors):** ball holder B1; A1 (10,40); B1 (89,64); B2 (62,38); ball {'x': 89, 'y': 64, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.00 | rush | D10 | — | (68,44) → (63,44) | 0.8 |  |
-| 07.00 | rush | D12 | — | (68,55) → (62,55) | 0.8 |  |
-| 07.00 | rush | D13 | — | (68,66) → (63,66) | 0.8 |  |
-| 07.40 | spin_pass | A10 | A12 | (60,45) → (57,55) | 0.4 |  |
-| 07.80 | close | D12 | — | (62,55) → (60,55) | 0.4 |  |
-| 08.20 | freeze_frame | None | — | — | 5.3 | Freeze before the tackle, behind the gain line. |
+| 07.30 | groundstroke | B1 | — | (89,64) → (14,36) | 1.0 |  |
+| 07.40 | set_up | A1 | — | (10,40) → (12,38) | 0.6 |  |
+| 08.30 | groundstroke | A1 | — | (14,36) → (84,84) | 1.0 |  |
+| 08.40 | pulled_wide | B1 | — | (89,64) → (86,84) | 0.9 |  |
+| 09.40 | freeze_frame | None | — | — | 4.6 | B1 wide with a sharp angle open. |
 
 **Overlays:**
-- gain_line_white (x 60, 07.00–13.50) → EN: **GAIN LINE**
-- red_x_icon_and_ring (A12, 08.20–13.50) → EN: **STOPPED**
-- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · PASS**
-- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · GRUBBER KICK**
+- angle_wedge_red (from (86,84), 09.40–14.00) → EN: **HIS ANGLE**
+- red_x_icon_and_ring (B1, 09.40–14.00) → EN: **ANGLE GIVEN**
+- section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · WIDE**
+- brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line.  
+**VO EN:** He goes for the alley. The ball pulls their player wide, and gives him a sharp angle back.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 7.4 s pass; 8.2 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 7.3 s racquet hit; 8.3 s racquet hit; 9.4 s freeze click + short negative tone
 
-## S4 · Reset: same start · 13.50–15.50 s
+## S4 · Reset: same start · 14.00–16.00 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, ease back to the setup framing.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, ease back to the setup framing.
 
-**Initial state (key actors):** ball holder A12; A10 (60,45); A13 (54,65); D12 (60,55); ball {'x': 57, 'y': 55, 'z_m': 1.0}
+**Initial state (key actors):** ball holder None; A1 (12,38); B1 (86,84); B2 (62,38); ball {'x': 84, 'y': 84, 'z_m': 0.11}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+| 14.00 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
 
 **Overlays:**
-- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
-- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
-- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · GRUBBER KICK**
+- rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
+- brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · DOUBLES**
 
 **VO EN:** Same start.  
 
-**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
+**Transition:** cut.  **Audio/SFX:** 14.0 s rewind whoosh (original/licensed)
 
-## S5 · B · Grubber · 15.50–23.50 s
+## S5 · B · Down the middle · 16.00–23.50 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, static.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, static.
 
-**Initial state (key actors):** ball holder A10; A10 (60,45); A13 (54,65); D12 (68,55); ball {'x': 60.6, 'y': 45.5, 'z_m': 1.0}
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 15.50 | rush | D10 | — | (68,44) → (63,44) | 0.8 |  |
-| 15.50 | rush | D12 | — | (68,55) → (63,55) | 0.8 |  |
-| 15.50 | rush | D13 | — | (68,66) → (63,66) | 0.8 |  |
-| 16.00 | chase_kick | A13 | — | (54,65) → (79,52) | 1.7 |  |
-| 16.00 | come_up | D15 | — | (92,50) → (86,50) | 1.6 |  |
-| 16.00 | grubber_kick | A10 | A13 | (60,45) → (79,52) | 1.7 | Low kick between D10 and D12; A13 is behind A10 at the kick. |
-| 16.40 | turn | D12 | — | (63,55) → (66,54) | 0.8 |  |
-| 17.80 | freeze_frame | None | — | — | 5.7 | A13 gathers, no try. |
-
-**Overlays:**
-- kick_path_white (A10->A13, 16.00–17.70)
-- ground_zone_green_translucent (polygon:(68,40)(84,40)(84,62)(68,62), 15.50–23.50) → EN: **SPACE BEHIND**
-- label_chip_green_check (A13, 17.80–23.50) → EN: **BEHIND THEM**
-- section_chip_top_left_2 (screen, 15.50–23.50) → EN: **B · GRUBBER**
-- brand_chip_top_left (screen, 15.50–23.50) → EN: **SPORT IQ · GRUBBER KICK**
-
-**VO EN:** Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn.  
-
-**Transition:** flash_to_freeze.  **Audio/SFX:** 16.0 s grubber kick; 17.8 s freeze click
-
-## S6 · Why: the rush can't turn · 23.50–29.50 s
-
-**Camera:** tactical_high, target (72,52), FOV 56°, slow 6-degree orbit.
-
-**Initial state (key actors):** ball holder None; A10 (60,45); A13 (59.88,61.94); D12 (63,55); ball {'x': 64.47, 'y': 46.65, 'z_m': 0.11}. Freeze of master time 16.4 s.
+**Initial state (key actors):** ball holder B1; A1 (10,40); B1 (89,64); B2 (62,38); ball {'x': 88.5, 'y': 64, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 23.70 | highlight | D12 | — | — | 5.5 |  |
+| 16.30 | groundstroke | B1 | — | (89,64) → (14,36) | 1.0 |  |
+| 16.40 | set_up | A1 | — | (10,40) → (12,38) | 0.6 |  |
+| 17.30 | groundstroke | A1 | — | (14,36) → (80,50) | 1.0 |  |
+| 17.40 | hesitate | B1 | — | (89,64) → (84,55) | 0.7 |  |
+| 17.40 | hesitate | B2 | — | (62,38) → (66,46) | 0.7 |  |
+| 18.30 | freeze_frame | None | — | — | 5.2 | B1 and B2 both hesitate. |
 
 **Overlays:**
-- ground_zone_green_translucent (polygon:(68,40)(84,40)(84,62)(68,62), 23.70–29.50) → EN: **SPACE BEHIND**
+- shot_line_white (A1->(80,50), 17.30–18.30)
+- label_chip_question ((78,50), 18.30–23.50) → EN: **YOURS OR MINE?**
+- label_chip_green_check (A1, 18.30–23.50) → EN: **NO ANGLE**
+- section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · THE MIDDLE**
+- brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · DOUBLES**
+
+**VO EN:** Now he hits it down the middle, between both. No angle, and a question: yours or mine?  
+
+**Transition:** flash_to_freeze.  **Audio/SFX:** 16.3 s racquet hit; 17.3 s racquet hit; 18.3 s freeze click
+
+## S6 · Why: the middle asks a question · 23.50–29.50 s
+
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, slow 6-degree orbit.
+
+**Initial state (key actors):** ball holder None; A1 (12,38); B1 (84.71,56.29); B2 (65.43,44.86); ball {'x': 60.2, 'y': 45.8, 'z_m': 0.11}. Freeze of master time 18.0 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.70 | highlight | B1 | — | — | 5.5 |  |
+| 23.70 | highlight | B2 | — | — | 5.5 |  |
+
+**Overlays:**
+- ground_zone_green_translucent (polygon:(66,42)(90,42)(90,58)(66,58), 23.70–29.50) → EN: **THE MIDDLE**
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
-- brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · GRUBBER KICK**
+- brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** The faster they rush up, the bigger the space behind them, and the harder it is to turn.  
+**VO EN:** From the middle there's no angle back. And two players have to decide in a split second.  
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
 ## S7 · Rule card + CTA · 29.50–34.50 s
 
-**Camera:** tactical_high, target (72,52), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
-**Initial state (key actors):** ball holder A13; A10 (60,45); A13 (79,52); D12 (66,54); ball {'x': 79, 'y': 52, 'z_m': 1.0}. Freeze of master time 23.5 s.
+**Initial state (key actors):** ball holder None; A1 (12,38); B1 (84,55); B2 (66,46); ball {'x': 80, 'y': 50, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **THE GRUBBER**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Flat, rushing line?**
-- rule_line_2 (screen, 30.80–34.50) → EN: **The space is behind it**
-- cta_chip (screen, 32.30–34.50) → EN: **Pass or kick: what's your call against a rush?**
+- title_card (screen, 29.60–34.50) → EN: **DOWN THE MIDDLE**
+- rule_line_1 (screen, 30.00–34.50) → EN: **No angle for them**
+- rule_line_2 (screen, 30.80–34.50) → EN: **Make them decide**
+- cta_chip (screen, 32.30–34.50) → EN: **In doubles, who takes the middle ball?**
 - section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · GRUBBER KICK**
+- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** If they rush up flat, kick behind them. Pass or kick?  
+**VO EN:** In doubles, go down the middle. Who takes that ball on your team?  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Serve the seam, not the passer
-2. Same serve, same speed: why one gets a perfect pass
+1. Run around it: the inside-out forehand
+2. Why do pros run around their backhand?
 
 **Description**
-Serve straight at a passer and she doesn't even have to move. Aim at the seam between two passers instead: both have to decide whose ball it is, and the pass often comes off target.
+A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.
 
-Not at the passer
-Between two passers
+Only with time
+Forehand to his backhand
 
 Simulated example for teaching purposes.
 
-**CTA:** Where do you aim your serve? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Do you run around your backhand? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** NOT AT HER / *between them*
+**Cover text (2 lines):** WHY RUN AROUND? / *inside-out*
 
-**Hashtags (5):** #volleyball #volleyballserve #volleyballtips #volleyballcoach #sportsiq
+**Hashtags (5):** #tennis #tennistips #forehand #sportsiq #tenniscoach
 
 ## Fuentes y atribución
 

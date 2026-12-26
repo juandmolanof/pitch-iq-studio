@@ -505,6 +505,14 @@
           "text_es": "LADO LIBRE"
         },
         {
+          "start_sec": 5.1,
+          "end_sec": 7.5,
+          "type": "weak_side_inset_top_right",
+          "text_en": "FAR SIDE",
+          "target": "inset: A7 vs D2 close-up",
+          "text_es": "LADO DÉBIL"
+        },
+        {
           "start_sec": 3.5,
           "end_sec": 7.5,
           "type": "section_chip_top_left_2",
@@ -1242,6 +1250,14 @@
           "text_es": "1 v 1 + ESPACIO"
         },
         {
+          "start_sec": 16.9,
+          "end_sec": 17.9,
+          "type": "weak_side_inset_top_right",
+          "text_en": "FAR SIDE",
+          "target": "inset: A7 vs D2 close-up",
+          "text_es": "LADO DÉBIL"
+        },
+        {
           "start_sec": 16.5,
           "end_sec": 25.0,
           "type": "section_chip_top_left_2",
@@ -1740,6 +1756,7 @@
     "S3: pass into the crowded side intercepted by D3",
     "S5: switch reaches A7 before D5/D8 finish sliding",
     "No goal shown",
+    "Weak-side inset (FAR SIDE) visible in S2 and at the start of S5; it never covers the ball or the crowded side",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",

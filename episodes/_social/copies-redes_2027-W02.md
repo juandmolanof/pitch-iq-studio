@@ -225,49 +225,49 @@ Defensores: ¿quién ordena la línea en tu equipo? 👇
 
 ---
 
-# EP029 · Why F1 Drivers Turn In Late
+# EP029 · Outside Zone: Why He Cuts Back
 
 Publicación propuesta (calendario 2027-W02): **jueves 14 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** SLOWER IN / *faster out*
+**Texto de portada:** THEY ALL FLOW / *cut back*
 
 ### Instagram Reels
 ```
-He's slower into the corner. And faster down the straight. How? 🏎️
+The whole defense runs one way. So why run with them? 🏈
 
-🔴 Early apex → runs wide on exit → waits for full power
-🟢 Late apex → straighter exit → full power earlier
+🔴 Keep running wide → straight into the pursuit
+🟢 Press the edge, plant, cut back → into the lane they left
 
-Before a long straight, the exit matters more than the entry.
+If they all flow, the space is behind them.
 
-Early apex or late apex: which corner on your track? 👇
+Running backs: bounce it or cut it back? 👇
 
-#f1 #formula1 #racingline #motorsport #sportsiq
+#americanfootball #nfl #footballiq #runningback #sportsiq
 ```
 
 ### TikTok
 ```
-Slower in, faster out 🏎️ The late apex. #f1 #formula1 #racingline #motorsport #sportsiq
+They all flow? 🏈 Cut back. #americanfootball #nfl #footballiq #runningback #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `Why F1 drivers turn in late 🏎️ #Shorts`
+**Título:** `Outside zone: why he cuts back 🏈 #Shorts`
 
 **Descripción:**
 ```
-Turn in early and you carry speed in, but run wide on exit and wait for full power. Turn in later, clip a late apex, and the exit is straighter: full power earlier, faster all the way down the straight.
+Outside zone stretches the defense sideways. If the running back keeps going wide, he runs into the pursuit. Press the edge, and when everyone flows, plant and cut back into the space they left.
 
-Early apex or late apex: which corner on your track?
+Running backs: bounce it or cut it back?
 
 Simulated example for teaching purposes.
-#f1 #formula1 #racingline
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Sim racers: which corner do you always get wrong? 👇
+Running backs: bounce it or cut it back? 👇
 ```
 
 ---
@@ -360,49 +360,49 @@ Extremos: ¿abiertos o por dentro? 👇
 
 ---
 
-# EP030 · Serve the Seam, Not the Passer
+# EP030 · Run Around It: The Inside-Out Forehand
 
 Publicación propuesta (calendario 2027-W02): **sábado 16 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** NOT AT HER / *between them*
+**Texto de portada:** WHY RUN AROUND? / *inside-out*
 
 ### Instagram Reels
 ```
-Same serve, same speed. One gets a perfect pass. Why? 🏐
+Why do pros run all the way around their backhand? 🎾
 
-🔴 Serve at the passer → she doesn't move → perfect pass
-🟢 Serve the seam between two passers → 'whose ball?' → off-target pass
+🔴 Neutral backhand cross-court → into his forehand, he attacks
+🟢 Run around, inside-out forehand → into his backhand corner
 
-Make two passers decide.
+Time on the ball? Your forehand to his backhand.
 
-Where do you aim your serve? 👇
+Do you run around your backhand? 👇
 
-#volleyball #volleyballserve #volleyballtips #volleyballcoach #sportsiq
+#tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Serve the seam 🏐 Make them decide. #volleyball #volleyballserve #volleyballtips #volleyballcoach #sportsiq
+Why run around the backhand? 🎾 #tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
-**Título:** `Serve the seam, not the passer 🏐 #Shorts`
+**Título:** `Run around it: the inside-out forehand 🎾 #Shorts`
 
 **Descripción:**
 ```
-Serve straight at a passer and she doesn't even have to move. Aim at the seam between two passers instead: both have to decide whose ball it is, and the pass often comes off target.
+A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.
 
-Where do you aim your serve?
+Do you run around your backhand?
 
 Simulated example for teaching purposes.
-#volleyball #volleyballserve #volleyballtips
+#tennis #tennistips #forehand
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Servers: where do you aim first? 👇
+Do you run around your backhand? 👇
 ```
 
 ---

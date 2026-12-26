@@ -2,7 +2,7 @@
 
 ## Resumen ejecutivo
 
-Fútbol: el pase atrás desde la línea de fondo, el córner en corto y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, la parada en boxes con safety car en F1 y el grubber contra una defensa que sube en rugby.
+Fútbol: el pase atrás desde la línea de fondo, el córner en corto y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, el mesh contra marca personal en fútbol americano y el 'por el medio' en dobles de tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
@@ -12,8 +12,8 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 | 2027-01-27 | EP038 | football | football | Short Corners: Why Play It Short? | Córner en corto: ¿para qué? | error / rewind / solution | 35 s |
 | 2027-01-29 | EP039 | football | football | Recovery Run: Run to Your Goal, Not the Ball | Repliegue: corre a tu arco, no al balón | error / rewind / solution | 34 s |
 | 2027-01-26 | EP040 | multisport-en | basketball | Drive and Kick: Spacing Makes It Work | — | error / rewind / solution | 34 s |
-| 2027-01-28 | EP041 | multisport-en | formula_1 | F1: Why Everyone Pits Under the Safety Car | — | comparison A/B | 36 s |
-| 2027-01-30 | EP042 | multisport-en | rugby_union | Rugby: Kick Behind a Rushing Line | — | error / rewind / solution | 34 s |
+| 2027-01-28 | EP041 | multisport-en | american_football | Mesh: Why the Receivers Cross So Close | — | error / rewind / solution | 34 s |
+| 2027-01-30 | EP042 | multisport-en | tennis | Doubles: Down the Middle | — | error / rewind / solution | 34 s |
 
 ## EP037 · The Cutback: Pass It Back to the Spot / El pase atrás: al punto penal
 
@@ -66,29 +66,29 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.2
 - Fuentes: [Breakthrough Basketball — Drive-kick-swing drills (Nate Steege)](https://www.breakthroughbasketball.com/drills/steege-drive-kick-swing); [Drive and kick basketball drills (video)](https://www.youtube.com/watch?v=DUIDA6WjJhY)
 
-## EP041 · F1: Why Everyone Pits Under the Safety Car
+## EP041 · Mesh: Why the Receivers Cross So Close
 
-- Hook EN: The safety car comes out. Why does everyone dive into the pits?
-- Objetivo: Understand why a pit stop under the safety car costs less time relative to cars on track
-- Problema → solución: Under green flag, the car that pits drives the pit lane at limited speed while rivals race at full speed; it rejoins far behind. → Under the safety car, rivals on track are slow too, while the pit lane takes about the same time; the relative loss is much smaller.
-- Regla: A pit stop costs less when everyone else is slow.
-- CTA: Pit or stay out: what would you call?
-- Hipótesis: Strategy explainer with two bars: does a relative 'time lost' bar work without numbers?
-- Riesgos: No real numbers: the time-lost bars are proportional sketches with a visible ILLUSTRATIVE tag. The pit lane stays open when the safety car is deployed (sources); the exact gain varies by race.
-- Puntuación editorial: 4.2
-- Fuentes: [Formula 1 — Anatomy of a pit stop](https://www.formula1.com/en/latest/article/anatomy-of-a-pit-stop-how-do-f1-teams-service-their-cars-in-less-than-two.5p9LNdd8XJdvP4mRsXoGsB); [How do you get a 'free pit stop' under the Safety Car in F1? (video)](https://www.youtube.com/watch?v=YWE85TuXf5I)
+- Hook EN: Two receivers almost collide on purpose. Why?
+- Objetivo: Show how two shallow crossing routes run close together create traffic that frees a receiver against man coverage
+- Problema → solución: Against man coverage, two crossing routes run far apart: each defender just follows his man and nobody gets open. → The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.
+- Regla: Against man, make them run through traffic.
+- CTA: Seen this on Sundays? Spot the mesh next time 👇
+- Hipótesis: Recognisable NFL concept with a visual 'near collision' hook: does curiosity drive watch time?
+- Riesgos: Receivers cross each other; they never block a defender (that would be offensive pass interference). Freeze on the catch.
+- Puntuación editorial: 4.25
+- Fuentes: [Win With The Pass — Mesh concept explained: how to beat man coverage](https://winwiththepass.com/mesh-concept-explained-how-to-beat-man-coverage/); [CoachYouths — Mesh passing concept](https://www.footballplaybookdesigner.com/library/article/mesh)
 
-## EP042 · Rugby: Kick Behind a Rushing Line
+## EP042 · Doubles: Down the Middle
 
-- Hook EN: The defence rushes up flat. Why kick instead of pass?
-- Objetivo: Use a low grubber kick into the space behind a flat, rushing defensive line
-- Problema → solución: Against a fast, flat rush defence, passing along the line gets the receiver tackled behind the gain line. → The fly-half rolls a grubber through the line into the space behind; an onside chaser runs onto it while the rushers have to turn.
-- Regla: If they rush up flat, the space is behind them.
-- CTA: Pass or kick: what's your call against a rush?
-- Hipótesis: Kicking as attack: does a non-obvious 'why kick?' hook work for rugby newcomers?
-- Riesgos: The chaser is behind the kicker when the ball is kicked (onside). No try shown; freeze as the chaser gathers.
-- Puntuación editorial: 4.1
-- Fuentes: [Ratel Rugby — Kicking in rugby, day 5: the grubber kick (post)](https://www.facebook.com/ratelrugby/posts/-kicking-in-rugby-day-5-the-grubber-kickthe-grubber-kick-attacks-the-space-defen/1798517674911766/); [Rugby Coach Weekly — Video: the grubber kick](https://www.rugbycoachweekly.net/rugby-drills-and-skills/kicking-catching/video-grubber-kick/)
+- Hook EN: Two players, one ball. Who takes it?
+- Objetivo: In doubles, hit down the middle between the two opponents: it takes away their angles and makes them decide who takes it
+- Problema → solución: The player goes for the wide alley; the ball pulls the opponent wide and opens a sharp angle back. → He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.
+- Regla: In doubles, the middle takes away the angle and asks them a question.
+- CTA: In doubles, who takes the middle ball?
+- Hipótesis: First doubles episode: does club-doubles content (and padel-adjacent audiences) widen reach?
+- Riesgos: No point outcome shown; freeze on the hesitation.
+- Puntuación editorial: 4.15
+- Fuentes: [The Tennis Garage — Basic doubles strategies: take control of the net](https://thetennisgarage.com/blogs/news/basic-doubles-strategies-take-control-of-the-net)
 
 ## Reservas (sin ID)
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), number-free strategy bars (EP041), kicking as attack (EP042).
+One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).
 
 ## Bloqueos
 

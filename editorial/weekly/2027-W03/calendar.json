@@ -202,36 +202,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "rugby_union",
-      "category": "attack / set play",
+      "sport": "basketball",
+      "category": "offense vs zone",
       "difficulty": "intermediate",
       "proposed_publish_date": "2027-01-21",
-      "title_en": "Rugby: The Runner Who Never Gets the Ball",
-      "hook_en": "His best run of the game. He never touched the ball.",
-      "learning_objective_en": "Use a decoy runner's hard line to hold a defender, then pass behind him to the runner who hits the gap",
-      "problem": "The carrier passes straight to the next man; the defenders drift together and make the tackle.",
-      "solution": "The first runner attacks a hard line without the ball; the defender has to hold for him, and the pass goes behind the decoy to a runner hitting the gap.",
-      "key_takeaway": "A decoy who runs like he'll get the ball makes the space for the one who does.",
+      "title_en": "Beat the 2-3 Zone: Get to the Middle",
+      "hook_en": "They pass it around the zone for twenty seconds. Then take a bad shot.",
+      "learning_objective_en": "Against a 2-3 zone, flash a player into the high post (free-throw line) so the zone has to react from the middle",
+      "problem": "The offense passes the ball around the outside; the zone just shifts with every pass and nothing opens.",
+      "solution": "A player flashes into the free-throw line between the zone's lines; when the middle defender steps up, the baseline opens.",
+      "key_takeaway": "Against a zone, the ball in the middle makes everyone move.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
-      "cta_en": "Would you trust the decoy, or take the easy pass?",
+      "target_duration_sec": 35,
+      "cta_en": "Against a zone: swing it outside or get to the middle?",
       "sources": [
         {
-          "title": "Ratel Rugby — Rugby IQ: what is a decoy runner? (post)",
-          "url": "https://www.facebook.com/ratelrugby/posts/-rugby-iq-series-day-26what-is-a-decoy-runnernot-every-great-attacking-play-is-m/1775052760591591/",
+          "title": "Basketball HQ — How to score against a 2-3 zone",
+          "url": "https://www.basketballhq.com/how-to-score-against-a-2-3-zone-in-basketball-2",
           "accessed_on": "2026-12-15",
-          "note": "A decoy attacks the line with full commitment, forcing defenders to decide."
+          "note": "Ball movement and player movement through the zone; standing around the perimeter doesn't work."
         },
         {
-          "title": "VantaSports — Rugby crash ball play with decoy runners",
-          "url": "https://www.vantasports.ai/drills/rugby-crash-ball-play-decoy-runners-attacking-set-play",
+          "title": "Ron Sen Basketball — Attacking the 2-3 zone",
+          "url": "https://ronsenbasketball.blogspot.com/2022/06/attacking-2-3-zone.html",
           "accessed_on": "2026-12-15",
-          "note": "Decoy lines force defenders to decide; the runner hits the gap they create."
+          "note": "Duke's DR FlaPS: drive gaps, reverse the ball, flash to open spaces."
         }
       ],
       "score": 4.15,
-      "performance_hypothesis": "Off-the-ball hero framing: does 'never touched the ball' get more shares than a technique hook?",
-      "risk_notes": "The decoy must not block or change his line into a defender (obstruction); he stops short of contact. Every pass travels backward. No try shown.",
+      "performance_hypothesis": "Youth and amateur coaches face zones every week: does a zone-buster get saved by coaches?",
+      "risk_notes": "Freeze on the pass to the open player; no score shown.",
       "production_notes": "One master animation; see episodes/EP035/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -283,13 +283,13 @@
     },
     {
       "channel_id": "multisport-en",
-      "sport": "formula_1",
-      "title_en": "F1: Why Pit Under the Safety Car",
+      "sport": "american_football",
+      "title_en": "The Mesh vs Man Coverage",
       "note": "Reserve; scheduled for 2027-W04. No ID."
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), off-the-ball hero hook (EP035), zone shading (EP036).",
+  "weekly_experiment": "One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

@@ -1,74 +1,62 @@
-"""EP017 · volleyball · Defend the Hole the Block Leaves (W53), multisport-en."""
+"""EP017 · tennis · Recover to the Bisector, Not the Centre (2026-W53), multisport-en."""
 from epkit import *
 
 def build():
-    E = Ep("EP017", "volleyball", "2026-W53", "2026-12-31",
-      title=("Volleyball: Defend the Hole the Block Leaves",),
-      brand="SPORT IQ · READ THE BLOCK",
-      hook=("Great block. So why does the ball still land?",),
-      cta=("Where would you stand here?",),
-      objective=("Back-row defenders position into the area the block does not cover",),
-      problem="The block takes the line, but the back-row defender also stands in the line, behind the block, so the angle is empty.",
-      solution="Read the block: if it takes the line, move into the angle (and vice versa). Defend the hole the block leaves.",
-      takeaway="Don't defend where your block already is: defend the hole it leaves.",
-      fmt="error / rewind / solution", category="team defense", difficulty="beginner", score=4.1,
-      hypothesis="First volleyball episode: does an over-the-shoulder camera from behind our end line read well on mobile?",
-      risk_notes="Simplified: one hitter, two blockers, three back-row defenders. Real systems vary (rotational, perimeter). Never show the point outcome.",
-      key=["H", "RB", "MB", "BR"],
+    E = Ep("EP017", "tennis", "2026-W53", "2026-12-31",
+      title=("Tennis: Stop Running Back to the Centre",),
+      brand="SPORT IQ · RECOVERY",
+      hook=("You ran back to the middle like your coach said. And still got passed.",),
+      cta=("After a cross-court shot, where do you recover?",),
+      objective=("After you hit, recover to the middle of your opponent's possible angles, not automatically to the centre mark",),
+      problem="After a cross-court shot the player runs back to the centre mark; the opponent's down-the-line shot is now further away than it needs to be.",
+      solution="He recovers to the bisector of the opponent's angles, a step short of the centre on the side he hit to, and both shots are within reach.",
+      takeaway="Recover to the middle of his angles, not the middle of the court.",
+      fmt="error / rewind / solution", category="singles positioning", difficulty="intermediate", score=4.2,
+      hypothesis="'Your coach told you X' contrarian hook: does it drive comments from club players?",
+      risk_notes="Geometry is illustrative; no point outcome or statistics shown.",
+      key=["PA", "PB"],
       research=[
-        "USA Volleyball (fuente 1): la posición de la defensa depende del pase, del armado y de la formación del bloqueo (línea o ángulo). Los bloqueadores deben comunicar si toman línea o ángulo para que la defensa de atrás se ubique y espere los huecos.",
-        "La misma fuente señala que la mayoría de los ataques van en ángulo por ser el golpe más fácil, y que la aproximación del atacante (ángulo de entrada, hombros) da pistas de la dirección.",
-        "La lección se simplifica a una regla: no defender donde ya está el bloqueo, sino el hueco que deja. Es una simplificación didáctica de sistemas defensivos reales.",
+        "Video 'Singles positioning: how to bisect angles on the tennis court' (fuente 1): no recuperar siempre al centro de la pista; ubicarse en la bisectriz de los ángulos del rival.",
+        "Guía 3D 'Recovery angle bisector' (fuente 2): trazar las dos líneas extremas desde donde golpea el rival; la posición de recuperación está sobre la bisectriz de ese ángulo.",
+        "La posición exacta del video es ilustrativa (geometría simplificada).",
       ],
-      sources=[("USA Volleyball — So you want to be a great defender? Learn to read the hitter", "https://usavolleyball.org/resource/so-you-want-to-be-a-great-defender-learn-to-read-the-hitter/", "Blockers communicate line/angle so the defense positions for the holes; most attacks go angle.")],
-      assumptions=["Cancha de interior 18 × 9 m vista desde detrás de nuestra línea de fondo.", "Sin equipos, ligas ni jugadores reales."],
-      glossary=[("line", "attack straight down the sideline"), ("angle", "attack cross-court"), ("block shadow", "the area behind the block that the block already protects"), ("dig", "a defensive pass of an attacked ball")],
-      vo_notes_en=["Volleyball words only: block, line, angle, dig, hitter."],
-      handoff=["Cancha de vóley (adaptador nuevo). Nuestro equipo (azul) defiende el lado x < 50; red en x 50.",
-               "Dibujar la sombra del bloqueo (zona gris translúcida detrás de RB y MB, hacia la línea).",
-               "S3: BR se queda dentro de la sombra; el balón va al ángulo vacío. S5: BR sale de la sombra al ángulo y el balón le llega.",
-               "Congelar antes del contacto/caída del balón. Sin puntos."],
-      qa=["Block shadow drawn consistently in S3, S5 and S6", "BR inside the shadow in S3, outside (in the angle) in S5", "Point outcome never shown"],
-      pub={"en": dict(titles=["Volleyball: defend the hole the block leaves", "Great block... so why does the ball still land?"],
-                      desc="The block takes the line. If the back-row defender also stands in the line, the angle is empty. Read your block: if it takes the line, defend the angle. Don't defend where your block already is.",
-                      cover="GREAT BLOCK... / *wrong spot*", tags=["#volleyball", "#volleyballtips", "#volleyballcoach", "#volleyballdefense", "#sportsiq"])},
-      social={"en": dict(ig="Great block. So why does the ball still land? 🏐\n\n🔴 Block takes the line and the defender stands in the line too → empty angle\n🟢 Block takes the line → defender moves into the angle\n\nDefend the hole the block leaves.",
-                         tt="Don't defend where your block already is 🏐", yt="Volleyball: defend the hole the block leaves 🏐",
-                         pin="Liberos and defenders: do your blockers tell you line or angle? 👇")})
+      sources=[("YouTube — Singles positioning: how to bisect angles on the tennis court", "https://www.youtube.com/watch?v=8vdXddmZxUE", "Stop always recovering to the middle; bisect the angles."),
+               ("Instagram reel — Stop running to center! Recovery angle bisector", "https://www.instagram.com/reel/Dg1E6cTihRI/", "Your recovery spot sits on the bisector of the opponent's two extreme shots.")],
+      assumptions=["Individuales, ambos diestros. Sin jugadores, marcas ni torneos reales."],
+      glossary=[("recovery position", "where you move to after hitting, ready for the next ball"), ("bisector", "the line that splits the opponent's possible angles in half"), ("down the line", "a shot parallel to the sideline")],
+      vo_notes_en=["S6: 'middle of his angles, not the middle of the court' slowly."],
+      handoff=["Mostrar en S2, S5 y S6 las dos líneas extremas desde PB (paralela y cruzada) y la bisectriz en verde.",
+               "S3: PA vuelve a la marca central (y 50); PB juega paralelo; PA llega estirado. Congelar.",
+               "S5: PA se recupera a la bisectriz (y 42); mismo paralelo; PA llega cómodo. Congelar sin punto."],
+      qa=["Same cross-court shot in A and B", "Ball clears the net", "No point outcome shown"],
+      pub={"en": dict(titles=["Tennis: stop running back to the centre", "Back to the middle, and still passed. Why?"],
+                      desc="After a cross-court shot, the centre mark is not always the right place to recover. Draw your opponent's two extreme shots and stand in the middle of that angle: a step short of the centre on the side you hit to.",
+                      cover="BACK TO THE MIDDLE? / *not quite*", tags=["#tennis", "#tennistips", "#tennisstrategy", "#sportsiq", "#tenniscoach"])},
+      social={"en": dict(ig="You ran back to the middle like your coach said. And still got passed. 🎾\n\n🔴 Recover to the centre mark → down the line is a stretch\n🟢 Recover to the middle of his angles → both shots in reach\n\nMiddle of his angles, not the middle of the court.",
+                         tt="Back to the middle? 🎾 Not quite.", yt="Tennis: stop running back to the centre 🎾",
+                         pin="After a cross-court shot, where do you recover? 👇")})
     p = E.p
-    p("H", "PB", "Opponent outside hitter", 56, 82); p("S", "PB", "Opponent setter (ON THE BALL)", 53, 58)
-    p("RB", "PA", "Our right-side blocker (takes line)", 48, 79); p("MB", "PA", "Our middle blocker", 48, 70)
-    p("BR", "PA", "Our back-right defender (THE KEY DEFENDER)", 18, 78); p("BM", "PA", "Our middle-back defender", 14, 50)
-    p("BL", "PA", "Our back-left defender", 18, 22); p("LF", "PA", "Our left-front player", 42, 26)
-    E.setup(holder="S", ball=(53, 58), cam_target=(40, 55), fov=56, cam_type="behind_endline_high",
-            cam_desc="High behind OUR end line, ~5 m behind and 7 m up, looking over the net toward +x; whole court")
-    play = lambda: [ball(0.2, "S", "set", "H", 1.0, notes="High set to the outside hitter."),
-                    act(1.1, "block_jump", "RB", 0.4, "RB and MB jump; hands seal the LINE."), act(1.1, "block_jump", "MB", 0.4, "")]
-    E.scene("Hook: great block, ball lands", 3.5, "WHY?", ("Great block. So why does the ball still land?",),
-            [hl(0.2, "RB", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHY?", "", "BR")], move="slow push-in 5%",
-            sfx=[(0.0, "gym ambience"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: the block takes the line", 4.0, "THE SETUP", ("The ball is set outside. Your block takes the line.",),
-            [hl(0.3, "RB", 3.5)], [o(0.0, 4.0, "label_chip_white", "BLOCK", "", "RB"), o(0.8, 4.0, "block_shadow_grey", "LINE TAKEN", "", "behind RB toward line"),
-             o(1.4, 4.0, "label_chip_white", "DEFENDER", "", "BR")])
-    E.scene("A · Defender hides behind the block", 6.5, "A · IN THE SHADOW",
-            ("But the defender also stands in the line, behind his own block. The angle is empty.",),
-            play() + [ball(1.4, "H", "spike", None, 0.5, to=(22, 58), notes="Hard cross-court (angle) attack into the empty zone."), freeze_at(1.85, 4.65, "Freeze just before the ball lands. No point shown.")],
-            [o(0.0, 6.5, "block_shadow_grey", "", "", "behind RB"), o(1.4, 1.9, "ball_path_white", "", "", "H->(22,58)"),
-             o(1.85, 6.5, "red_x_icon_and_ring", "EMPTY ANGLE", "", "(22,58)")],
-            transition="rewind_effect", sfx=[(1.4, "spike contact"), (1.85, "freeze click + short negative tone")])
-    E.rewind(vo=("Same set.",), section="RESET", label=("SAME SET", ""), risk="Must end in the exact S2 state.")
-    E.scene("B · Defender reads the block", 8.0, "B · READ IT",
-            ("Now the defender reads his block. Line is taken, so he moves into the angle. And the ball comes to him.",),
-            play() + [mv(0.4, "BR", (21, 60), 1.0, "shift_to_angle", "BR leaves the block shadow and sets in the angle seam."),
-                      ball(1.4, "H", "spike", "BR", 0.5, notes="Same angle attack, now straight at BR."), freeze_at(1.9, 6.1, "Freeze on the dig platform contact. No point shown.")],
-            [o(0.0, 8.0, "block_shadow_grey", "", "", "behind RB"), o(0.4, 8.0, "move_arrow_green", "", "", "BR -> angle"),
-             o(1.9, 8.0, "label_chip_green_check", "IN THE HOLE", "", "BR")],
-            transition="flash_to_freeze", sfx=[(1.4, "spike contact"), (1.9, "freeze click")])
-    E.still("Why: the block already covers the line", 6.0, "WHY",
-            ("Your block already covers the line. Your job is the hole it leaves.",),
-            of=5, at=1.4, events=[hl(0.2, "BR", 5.5)], ghosts=((3, 1.4), ["BR"]),
-            overlays=[o(0.2, 6.0, "block_shadow_grey", "BLOCK'S JOB", "", "behind RB"), o(1.2, 6.0, "ground_zone_green_translucent", "YOUR JOB", "", "polygon:(14,50)(30,50)(30,66)(14,66)")],
+    p("PA", "PA", "Our player", 10, 66); p("PB", "PB", "Opponent", 90, 50)
+    E.setup(holder="PA", ball=(10.5, 66), cam_target=(50, 50), fov=50, cam_type="behind_baseline_high", cam_desc="Behind our baseline, ~6 m behind, 9 m high, looking toward +x")
+    def rally(recover_to):
+        return [ball(0.3, "PA", "groundstroke", None, 0.9, to=(86, 30)), mv(0.2, "PB", (88, 30), 1.0, "move_to_ball"),
+                mv(0.5, "PA", recover_to, 0.9, "recover"), ball(1.3, "PB", "passing_shot", None, 0.9, to=(16, 25)), mv(1.5, "PA", (12, 28), 0.7, "chase")]
+    E.scene("Hook: still passed", 3.5, "WHY?", ("You ran back to the middle. And still got passed.",),
+            [hl(0.2, "PA", 3.3)], [o(0.6, 3.5, "label_chip_question", "THE MIDDLE?", "", "PA")], move="slow push-in 5%", sfx=[(0.0, "court ambience"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: his two shots", 3.5, "THE SETUP", ("You hit cross-court. Now he has two shots: line or cross.",),
+            [hl(0.3, "PB", 3.0)], [o(0.3, 3.5, "two_lines_white", "LINE · CROSS", "", "from (86,30)")])
+    E.scene("A · Back to the centre", 7.0, "A · CENTRE", ("You run back to the centre mark. He goes down the line, and you're stretched.",),
+            rally((10, 50)) + [freeze_at(2.2, 4.8, "PA stretched, ball passing.")],
+            [o(0.5, 1.4, "target_zone_white", "CENTRE", "", "(10,50)"), o(2.2, 7.0, "red_x_icon_and_ring", "STRETCHED", "", "PA")],
+            transition="rewind_effect", sfx=[(0.3, "racquet hit"), (1.3, "racquet hit"), (2.2, "freeze click + short negative tone")])
+    E.rewind(risk="Must end in the exact S2 state.")
+    E.scene("B · The bisector", 7.5, "B · BISECTOR", ("Now you stop a step short, in the middle of his angles. Same shot, and it's in reach.",),
+            rally((10, 42)) + [freeze_at(2.2, 5.3, "PA balanced on the ball.")],
+            [o(0.5, 7.5, "bisector_line_green", "MIDDLE OF HIS ANGLES", "", "from (86,30)"), o(2.2, 7.5, "label_chip_green_check", "IN REACH", "", "PA")],
+            transition="flash_to_freeze", sfx=[(0.3, "racquet hit"), (1.3, "racquet hit"), (2.2, "freeze click")])
+    E.still("Why: split his angle", 6.0, "WHY", ("Draw his line and his cross. Stand in the middle of those, not the middle of the court.",),
+            of=5, at=1.4, ghosts=((3, 1.4), ["PA"]), events=[hl(0.2, "PA", 5.5)], overlays=[o(0.2, 6.0, "bisector_line_green", "HIS ANGLE, SPLIT", "", "from (86,30)")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("Defend the hole the block leaves. Where would you stand here?",), ("READ THE BLOCK", ""),
-           [("Block takes line → dig angle", ""), ("Block takes angle → dig line", "")], ("Where would you stand here?", ""))
+    E.rule(5.0, ("Middle of his angles, not the middle of the court. Where do you recover?",), ("RECOVER SMART", ""),
+           [("Draw his two shots", ""), ("Split the angle", "")], ("After a cross-court shot, where do you recover?", ""))
     return E

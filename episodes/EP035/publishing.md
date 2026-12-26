@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Rugby: the runner who never gets the ball
-2. His best run of the game, and he never touched the ball
+1. Beat the 2-3 zone: get to the middle
+2. 20 seconds of passing outside, then a bad shot
 
 **Description**
-Pass straight to the next man and the defence drifts together. Send a decoy on a hard line instead: the defender has to hold for him, and the pass behind him finds a runner hitting the gap.
+Passing around the outside of a 2-3 zone just makes it shift. Flash a player into the free-throw line, between its lines: when the middle defender steps up, the baseline opens.
 
-Run like you'll get it
-Pass behind the decoy
+Flash to the free-throw line
+Make the middle step up
 
 Simulated example for teaching purposes.
 
-**CTA:** Would you trust the decoy, or take the easy pass? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Against a zone: swing it outside or get to the middle? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** NEVER TOUCHED IT / *made the break*
+**Cover text (2 lines):** ZONE? / *get to the middle*
 
-**Hashtags (5):** #rugby #rugbyunion #rugbycoaching #sportsiq #rugbytactics
+**Hashtags (5):** #basketball #zonedefense #hoops #basketballcoach #sportsiq
 
 ## Fuentes y atribución
 

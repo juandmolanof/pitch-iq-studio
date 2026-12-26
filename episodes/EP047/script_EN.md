@@ -1,34 +1,34 @@
-# EP047 — F1: Why Defenders Cover the Inside · script_EN.md
+# EP047 — Four Verticals: Four Runners, Three Deep · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: multisport-en
+Status: **SCRIPT_READY** · v01 · 34.0 s · 1080×1920 @ 30 fps · channels: multisport-en
 Language: English (international).
-VO word count: **82** (~33 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **71** (~28 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** He leaves the racing line on purpose. Why?
+**Hook:** Three defenders deep. Four receivers running at them. Do the math.
 
-**CTA:** Spoken + on-screen: 'Cover the inside or keep the racing line?'
+**CTA:** Spoken + on-screen: 'Which seam would you throw?'
 
 ## VO notes
-- Say 'one move' clearly.
+- S1 'do the math' with a small smile.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-He leaves the racing line on purpose. Why? A right-hand corner. The car behind is close. He stays on the racing line. The car behind dives up the inside under braking. Same start. Now he makes one move to the inside before braking. The attacker has to go round the outside, and stays behind. The outside is longer. He gives up some exit speed, but keeps the place. And only one move. Cover the inside with one move. Inside or racing line?
+Three defenders deep. Four receivers running at them. Cover 3: three defenders, each guarding a deep third. Only two receivers go deep. Three defenders cover them easily. Same start. Now all four go deep. The middle safety can only take one seam, so the ball goes to the other. Three can't cover four. Watch the middle safety, and throw away from him. Four deep against three. Which seam would you throw?
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: off the line | 00.00–03.50 | He leaves the racing line on purpose. Why? | **ON PURPOSE?** (CA) | 00.15–03.35 He leaves the racing line on purpose. Why? |
-| S2 Setup: right-hand corner | 03.50–07.00 | A right-hand corner. The car behind is close. | **INSIDE** ((84,48)) | 03.65–05.14 A right-hand corner.<br>05.14–06.85 The car behind is close. |
-| S3 A · Racing line | 07.00–14.00 | He stays on the racing line. The car behind dives up the inside under braking. | **PASSED** (CA) | 07.15–09.57 He stays on the racing line.<br>09.57–11.64 The car behind dives up<br>11.64–13.85 the inside under braking. |
-| S4 Reset: same start | 14.00–16.00 | Same start. | **SAME START** (screen) | 14.15–15.85 Same start. |
-| S5 B · One move inside | 16.00–23.50 | Now he makes one move to the inside before braking. The attacker has to go round the outside, and stays behind. | **ONE MOVE** (CA)<br>**LONG WAY** (CB path)<br>**STILL AHEAD** (CA) | 16.15–17.79 Now he makes one move to<br>17.79–19.54 the inside before braking.<br>19.54–21.39 The attacker has to go round<br>21.39–23.35 the outside, and stays behind. |
-| S6 Why: the long way round | 23.50–29.50 | The outside is longer. He gives up some exit speed, but keeps the place. And only one move. | **LONGER** (CB path)<br>**F1 Driving Standards** (screen) | 23.65–25.07 The outside is longer.<br>25.07–26.80 He gives up some exit speed,<br>26.80–28.12 but keeps the place.<br>28.12–29.35 And only one move. |
-| S7 Rule card + CTA | 29.50–34.50 | Cover the inside with one move. Inside or racing line? | **DEFENDING** (screen)<br>**One move, before braking** (screen)<br>**Make him go the long way** (screen)<br>**Cover the inside or keep the racing line?** (screen) | 29.65–32.33 Cover the inside with one move.<br>32.33–34.35 Inside or racing line? |
+| S1 Hook: do the math | 00.00–03.50 | Three defenders deep. Four receivers running at them. | **3 v 4** (screen) | 00.15–01.50 Three defenders deep.<br>01.50–03.35 Four receivers running at them. |
+| S2 Setup: Cover 3 | 03.50–07.00 | Cover 3: three defenders, each guarding a deep third. | **THIRD · THIRD · THIRD** (x 55-80) | 03.65–04.30 Cover 3:<br>04.30–05.32 three defenders,<br>05.32–06.85 each guarding a deep third. |
+| S3 A · Two deep | 07.00–13.50 | Only two receivers go deep. Three defenders cover them easily. | **ALL COVERED** (screen) | 07.15–09.95 Only two receivers go deep.<br>09.95–13.35 Three defenders cover them easily. |
+| S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
+| S5 B · Four deep | 15.50–23.00 | Now all four go deep. The middle safety can only take one seam, so the ball goes to the other. | **OPEN SEAM** (O10) | 15.65–17.42 Now all four go deep.<br>17.42–20.50 The middle safety can only take one seam,<br>20.50–22.85 so the ball goes to the other. |
+| S6 Why: three can't cover four | 23.00–29.00 | Three can't cover four. Watch the middle safety, and throw away from him. | **ONE SEAM ONLY** (D9) | 23.15–25.01 Three can't cover four.<br>25.01–26.93 Watch the middle safety,<br>26.93–28.85 and throw away from him. |
+| S7 Rule card + CTA | 29.00–34.00 | Four deep against three. Which seam would you throw? | **FOUR VERTICALS** (screen)<br>**Send four deep** (screen)<br>**Throw away from the safety** (screen)<br>**Which seam would you throw?** (screen) | 29.15–31.39 Four deep against three.<br>31.39–33.85 Which seam would you throw? |
 
-Brand chip (whole piece): **SPORT IQ · F1 DEFENDING**  
-Section chips: WHY? → THE SETUP → A · RACING LINE → RESET → B · COVER → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **SPORT IQ · FOUR VERTS**  
+Section chips: DO THE MATH → THE SETUP → A · TWO DEEP → RESET → B · FOUR DEEP → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

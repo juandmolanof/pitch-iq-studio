@@ -7,158 +7,115 @@
   "required_locales": [
     "EN"
   ],
-  "title_en": "Rugby: Kick Behind a Rushing Line",
+  "title_en": "Doubles: Down the Middle",
   "status": "SCRIPT_READY",
   "version": "v01",
-  "sport": "rugby_union",
+  "sport": "tennis",
   "visual_format": "error / rewind / solution",
   "duration_sec": 34.5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50 m window of a rugby union pitch; x: 0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56; y: 0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
   "teams": [
     {
-      "id": "A",
-      "name_en": "Attacking team (in possession)",
-      "name_es": "Equipo atacante (con balón)",
+      "id": "PA",
+      "name_en": "Player A / our side (blue)",
       "kit_primary": "#2F6BFF",
-      "kit_secondary": "#FFFFFF",
-      "attack_direction": "+x"
+      "kit_secondary": "#FFFFFF"
     },
     {
-      "id": "D",
-      "name_en": "Defending team",
-      "name_es": "Equipo defensor",
+      "id": "PB",
+      "name_en": "Player B / opponent (orange)",
       "kit_primary": "#FF7A1A",
-      "kit_secondary": "#1A1A1A",
-      "attack_direction": "-x"
+      "kit_secondary": "#1A1A1A"
     }
   ],
   "players": [
     {
-      "id": "A10",
-      "team": "A",
-      "role_en": "Fly-half (ON THE BALL)",
+      "id": "A1",
+      "team": "PA",
+      "role_en": "Our baseliner",
       "initial_position": {
-        "x": 60,
-        "y": 45
+        "x": 10,
+        "y": 40
       }
     },
     {
-      "id": "A12",
-      "team": "A",
-      "role_en": "Inside centre",
+      "id": "A2",
+      "team": "PA",
+      "role_en": "Our net player",
       "initial_position": {
-        "x": 57,
-        "y": 55
+        "x": 38,
+        "y": 62
       }
     },
     {
-      "id": "A13",
-      "team": "A",
-      "role_en": "Outside centre (THE CHASER)",
+      "id": "B1",
+      "team": "PB",
+      "role_en": "Opponent baseliner",
       "initial_position": {
-        "x": 54,
-        "y": 65
+        "x": 89,
+        "y": 64
       }
     },
     {
-      "id": "D10",
-      "team": "D",
-      "role_en": "Rushing defender",
+      "id": "B2",
+      "team": "PB",
+      "role_en": "Opponent net player",
       "initial_position": {
-        "x": 68,
-        "y": 44
-      }
-    },
-    {
-      "id": "D12",
-      "team": "D",
-      "role_en": "Rushing defender",
-      "initial_position": {
-        "x": 68,
-        "y": 55
-      }
-    },
-    {
-      "id": "D13",
-      "team": "D",
-      "role_en": "Rushing defender",
-      "initial_position": {
-        "x": 68,
-        "y": 66
-      }
-    },
-    {
-      "id": "D15",
-      "team": "D",
-      "role_en": "Fullback (deep)",
-      "initial_position": {
-        "x": 92,
-        "y": 50
+        "x": 62,
+        "y": 38
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "A10",
+    "holder": "B1",
     "position": {
-      "x": 60.6,
-      "y": 45.5,
+      "x": 88.5,
+      "y": 64,
       "z_m": 1.0
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: why kick?",
+      "name": "Hook: who takes it?",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 10,
+            "y": 40
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 89,
+            "y": 64
           },
-          "D10": {
-            "x": 68,
-            "y": 44
-          },
-          "D12": {
-            "x": 68,
-            "y": 55
-          },
-          "D13": {
-            "x": 68,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "B1",
         "ball_position": {
-          "x": 60.6,
-          "y": 45.5,
+          "x": 88.5,
+          "y": 64,
           "z_m": 1.0
         }
       },
@@ -166,7 +123,14 @@
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "D12",
+          "actor_id": "B1",
+          "duration_sec": 3.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "B2",
           "duration_sec": 3.3,
           "notes": ""
         }
@@ -175,43 +139,43 @@
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
-          "type": "line_band_orange",
-          "text_en": "FLAT LINE",
-          "target": "D10-D12-D13"
+          "type": "label_chip_question",
+          "text_en": "WHO?",
+          "target": "screen"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "section_chip_top_left_2",
-          "text_en": "WHY KICK?",
+          "text_en": "WHO?",
           "target": "screen"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "The defence rushes up flat. Why kick instead of pass?",
+      "voiceover_en": "Two players, one ball. Who takes it?",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.8,
-          "text": "The defence rushes up flat."
+          "end_sec": 2.06,
+          "text": "Two players, one ball."
         },
         {
-          "start_sec": 1.8,
+          "start_sec": 2.06,
           "end_sec": 3.35,
-          "text": "Why kick instead of pass?"
+          "text": "Who takes it?"
         }
       ],
       "transition": "cut",
       "sfx": [
         {
           "time_sec": 0.0,
-          "desc": "stadium ambience"
+          "desc": "court ambience"
         },
         {
           "time_sec": 3.2,
@@ -221,54 +185,42 @@
     },
     {
       "id": "S2",
-      "name": "Setup: the rush",
+      "name": "Setup: doubles",
       "start_sec": 3.5,
       "end_sec": 7.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 10,
+            "y": 40
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 89,
+            "y": 64
           },
-          "D10": {
-            "x": 68,
-            "y": 44
-          },
-          "D12": {
-            "x": 68,
-            "y": 55
-          },
-          "D13": {
-            "x": 68,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "B1",
         "ball_position": {
-          "x": 60,
-          "y": 45,
+          "x": 89,
+          "y": 64,
           "z_m": 1.0
         }
       },
@@ -276,25 +228,18 @@
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "D15",
+          "actor_id": "A1",
           "duration_sec": 3.0,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 3.5,
-          "end_sec": 7.0,
-          "type": "label_chip_orange",
-          "text_en": "RUSH",
-          "target": "D12"
-        },
-        {
-          "start_sec": 4.1,
+          "start_sec": 3.8,
           "end_sec": 7.0,
           "type": "label_chip_white",
-          "text_en": "ONE DEEP",
-          "target": "D15"
+          "text_en": "1 UP · 1 BACK",
+          "target": "screen"
         },
         {
           "start_sec": 3.5,
@@ -307,21 +252,21 @@
           "start_sec": 3.5,
           "end_sec": 7.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Their line rushes up together. One man stays deep.",
+      "voiceover_en": "Doubles. One back, one up, on each side.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.54,
-          "text": "Their line rushes up together."
+          "end_sec": 4.53,
+          "text": "Doubles."
         },
         {
-          "start_sec": 5.54,
+          "start_sec": 4.53,
           "end_sec": 6.85,
-          "text": "One man stays deep."
+          "text": "One back, one up, on each side."
         }
       ],
       "transition": "cut",
@@ -329,198 +274,174 @@
     },
     {
       "id": "S3",
-      "name": "A · Pass into the rush",
+      "name": "A · Wide",
       "start_sec": 7.0,
-      "end_sec": 13.5,
+      "end_sec": 14.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 10,
+            "y": 40
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 89,
+            "y": 64
           },
-          "D10": {
-            "x": 68,
-            "y": 44
-          },
-          "D12": {
-            "x": 68,
-            "y": 55
-          },
-          "D13": {
-            "x": 68,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "B1",
         "ball_position": {
-          "x": 60,
-          "y": 45,
+          "x": 89,
+          "y": 64,
           "z_m": 1.0
         }
       },
       "events": [
         {
-          "time_sec": 7.0,
-          "type": "rush",
-          "actor_id": "D10",
+          "time_sec": 7.3,
+          "type": "groundstroke",
+          "actor_id": "B1",
           "from": {
-            "x": 68,
-            "y": 44
+            "x": 89,
+            "y": 64
           },
           "to": {
-            "x": 63,
-            "y": 44
+            "x": 14,
+            "y": 36
           },
-          "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 7.0,
-          "type": "rush",
-          "actor_id": "D12",
-          "from": {
-            "x": 68,
-            "y": 55
-          },
-          "to": {
-            "x": 62,
-            "y": 55
-          },
-          "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 7.0,
-          "type": "rush",
-          "actor_id": "D13",
-          "from": {
-            "x": 68,
-            "y": 66
-          },
-          "to": {
-            "x": 63,
-            "y": 66
-          },
-          "duration_sec": 0.8,
+          "duration_sec": 1.0,
           "notes": ""
         },
         {
           "time_sec": 7.4,
-          "type": "spin_pass",
-          "actor_id": "A10",
-          "target_id": "A12",
+          "type": "set_up",
+          "actor_id": "A1",
           "from": {
-            "x": 60,
-            "y": 45
+            "x": 10,
+            "y": 40
           },
           "to": {
-            "x": 57,
-            "y": 55
+            "x": 12,
+            "y": 38
           },
-          "duration_sec": 0.4,
+          "duration_sec": 0.6,
           "notes": ""
         },
         {
-          "time_sec": 7.8,
-          "type": "close",
-          "actor_id": "D12",
+          "time_sec": 8.3,
+          "type": "groundstroke",
+          "actor_id": "A1",
           "from": {
-            "x": 62,
-            "y": 55
+            "x": 14,
+            "y": 36
           },
           "to": {
-            "x": 60,
-            "y": 55
+            "x": 84,
+            "y": 84
           },
-          "duration_sec": 0.4,
+          "duration_sec": 1.0,
           "notes": ""
         },
         {
-          "time_sec": 8.2,
+          "time_sec": 8.4,
+          "type": "pulled_wide",
+          "actor_id": "B1",
+          "from": {
+            "x": 89,
+            "y": 64
+          },
+          "to": {
+            "x": 86,
+            "y": 84
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.4,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 5.3,
-          "notes": "Freeze before the tackle, behind the gain line."
+          "duration_sec": 4.6,
+          "notes": "B1 wide with a sharp angle open."
         }
       ],
       "overlays": [
         {
-          "start_sec": 7.0,
-          "end_sec": 13.5,
-          "type": "gain_line_white",
-          "text_en": "GAIN LINE",
-          "target": "x 60"
+          "start_sec": 9.4,
+          "end_sec": 14.0,
+          "type": "angle_wedge_red",
+          "text_en": "HIS ANGLE",
+          "target": "from (86,84)"
         },
         {
-          "start_sec": 8.2,
-          "end_sec": 13.5,
+          "start_sec": 9.4,
+          "end_sec": 14.0,
           "type": "red_x_icon_and_ring",
-          "text_en": "STOPPED",
-          "target": "A12"
+          "text_en": "ANGLE GIVEN",
+          "target": "B1"
         },
         {
           "start_sec": 7.0,
-          "end_sec": 13.5,
+          "end_sec": 14.0,
           "type": "section_chip_top_left_2",
-          "text_en": "A · PASS",
+          "text_en": "A · WIDE",
           "target": "screen"
         },
         {
           "start_sec": 7.0,
-          "end_sec": 13.5,
+          "end_sec": 14.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "He passes along the line. The rush arrives first, and the receiver is stopped behind the gain line.",
+      "voiceover_en": "He goes for the alley. The ball pulls their player wide, and gives him a sharp angle back.",
       "caption_cues_en": [
         {
           "start_sec": 7.15,
-          "end_sec": 8.82,
-          "text": "He passes along the line."
+          "end_sec": 8.92,
+          "text": "He goes for the alley."
         },
         {
-          "start_sec": 8.82,
-          "end_sec": 11.3,
-          "text": "The rush arrives first, and the receiver"
+          "start_sec": 8.92,
+          "end_sec": 11.39,
+          "text": "The ball pulls their player wide,"
         },
         {
-          "start_sec": 11.3,
-          "end_sec": 13.35,
-          "text": "is stopped behind the gain line."
+          "start_sec": 11.39,
+          "end_sec": 13.85,
+          "text": "and gives him a sharp angle back."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
         {
-          "time_sec": 7.4,
-          "desc": "pass"
+          "time_sec": 7.3,
+          "desc": "racquet hit"
         },
         {
-          "time_sec": 8.2,
+          "time_sec": 8.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 9.4,
           "desc": "freeze click + short negative tone"
         }
       ]
@@ -528,98 +449,74 @@
     {
       "id": "S4",
       "name": "Reset: same start",
-      "start_sec": 13.5,
-      "end_sec": 15.5,
+      "start_sec": 14.0,
+      "end_sec": 16.0,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 10,
+            "y": 40
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 89,
+            "y": 64
           },
-          "D10": {
-            "x": 68,
-            "y": 44
-          },
-          "D12": {
-            "x": 68,
-            "y": 55
-          },
-          "D13": {
-            "x": 68,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "B1",
         "ball_position": {
-          "x": 60.6,
-          "y": 45.5,
+          "x": 88.5,
+          "y": 64,
           "z_m": 1.0
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 12,
+            "y": 38
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 86,
+            "y": 84
           },
-          "D10": {
-            "x": 63,
-            "y": 44
-          },
-          "D12": {
-            "x": 60,
-            "y": 55
-          },
-          "D13": {
-            "x": 63,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A12",
+        "ball_holder": null,
         "ball_position": {
-          "x": 57,
-          "y": 55,
-          "z_m": 1.0
+          "x": 84,
+          "y": 84,
+          "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 13.5,
+          "time_sec": 14.0,
           "type": "rewind",
           "actor_id": null,
           "duration_sec": 2.0,
@@ -628,337 +525,298 @@
       ],
       "overlays": [
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
         },
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen"
         },
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
       "voiceover_en": "Same start.",
       "caption_cues_en": [
         {
-          "start_sec": 13.65,
-          "end_sec": 15.35,
+          "start_sec": 14.15,
+          "end_sec": 15.85,
           "text": "Same start."
         }
       ],
       "transition": "cut",
       "sfx": [
         {
-          "time_sec": 13.5,
+          "time_sec": 14.0,
           "desc": "rewind whoosh (original/licensed)"
         }
       ]
     },
     {
       "id": "S5",
-      "name": "B · Grubber",
-      "start_sec": 15.5,
+      "name": "B · Down the middle",
+      "start_sec": 16.0,
       "end_sec": 23.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 10,
+            "y": 40
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 54,
-            "y": 65
+          "B1": {
+            "x": 89,
+            "y": 64
           },
-          "D10": {
-            "x": 68,
-            "y": 44
-          },
-          "D12": {
-            "x": 68,
-            "y": 55
-          },
-          "D13": {
-            "x": 68,
-            "y": 66
-          },
-          "D15": {
-            "x": 92,
-            "y": 50
+          "B2": {
+            "x": 62,
+            "y": 38
           }
         },
-        "ball_holder": "A10",
+        "ball_holder": "B1",
         "ball_position": {
-          "x": 60.6,
-          "y": 45.5,
+          "x": 88.5,
+          "y": 64,
           "z_m": 1.0
         }
       },
       "events": [
         {
-          "time_sec": 15.5,
-          "type": "rush",
-          "actor_id": "D10",
+          "time_sec": 16.3,
+          "type": "groundstroke",
+          "actor_id": "B1",
           "from": {
-            "x": 68,
-            "y": 44
+            "x": 89,
+            "y": 64
           },
           "to": {
-            "x": 63,
-            "y": 44
+            "x": 14,
+            "y": 36
           },
-          "duration_sec": 0.8,
+          "duration_sec": 1.0,
           "notes": ""
-        },
-        {
-          "time_sec": 15.5,
-          "type": "rush",
-          "actor_id": "D12",
-          "from": {
-            "x": 68,
-            "y": 55
-          },
-          "to": {
-            "x": 63,
-            "y": 55
-          },
-          "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 15.5,
-          "type": "rush",
-          "actor_id": "D13",
-          "from": {
-            "x": 68,
-            "y": 66
-          },
-          "to": {
-            "x": 63,
-            "y": 66
-          },
-          "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.0,
-          "type": "chase_kick",
-          "actor_id": "A13",
-          "from": {
-            "x": 54,
-            "y": 65
-          },
-          "to": {
-            "x": 79,
-            "y": 52
-          },
-          "duration_sec": 1.7,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.0,
-          "type": "come_up",
-          "actor_id": "D15",
-          "from": {
-            "x": 92,
-            "y": 50
-          },
-          "to": {
-            "x": 86,
-            "y": 50
-          },
-          "duration_sec": 1.6,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.0,
-          "type": "grubber_kick",
-          "actor_id": "A10",
-          "target_id": "A13",
-          "from": {
-            "x": 60,
-            "y": 45
-          },
-          "to": {
-            "x": 79,
-            "y": 52
-          },
-          "duration_sec": 1.7,
-          "notes": "Low kick between D10 and D12; A13 is behind A10 at the kick."
         },
         {
           "time_sec": 16.4,
-          "type": "turn",
-          "actor_id": "D12",
+          "type": "set_up",
+          "actor_id": "A1",
           "from": {
-            "x": 63,
-            "y": 55
+            "x": 10,
+            "y": 40
           },
           "to": {
-            "x": 66,
-            "y": 54
+            "x": 12,
+            "y": 38
           },
-          "duration_sec": 0.8,
+          "duration_sec": 0.6,
           "notes": ""
         },
         {
-          "time_sec": 17.8,
+          "time_sec": 17.3,
+          "type": "groundstroke",
+          "actor_id": "A1",
+          "from": {
+            "x": 14,
+            "y": 36
+          },
+          "to": {
+            "x": 80,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "hesitate",
+          "actor_id": "B1",
+          "from": {
+            "x": 89,
+            "y": 64
+          },
+          "to": {
+            "x": 84,
+            "y": 55
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.4,
+          "type": "hesitate",
+          "actor_id": "B2",
+          "from": {
+            "x": 62,
+            "y": 38
+          },
+          "to": {
+            "x": 66,
+            "y": 46
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.3,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 5.7,
-          "notes": "A13 gathers, no try."
+          "duration_sec": 5.2,
+          "notes": "B1 and B2 both hesitate."
         }
       ],
       "overlays": [
         {
-          "start_sec": 16.0,
-          "end_sec": 17.7,
-          "type": "kick_path_white",
+          "start_sec": 17.3,
+          "end_sec": 18.3,
+          "type": "shot_line_white",
           "text_en": "",
-          "target": "A10->A13"
+          "target": "A1->(80,50)"
         },
         {
-          "start_sec": 15.5,
+          "start_sec": 18.3,
           "end_sec": 23.5,
-          "type": "ground_zone_green_translucent",
-          "text_en": "SPACE BEHIND",
-          "target": "polygon:(68,40)(84,40)(84,62)(68,62)"
+          "type": "label_chip_question",
+          "text_en": "YOURS OR MINE?",
+          "target": "(78,50)"
         },
         {
-          "start_sec": 17.8,
+          "start_sec": 18.3,
           "end_sec": 23.5,
           "type": "label_chip_green_check",
-          "text_en": "BEHIND THEM",
-          "target": "A13"
+          "text_en": "NO ANGLE",
+          "target": "A1"
         },
         {
-          "start_sec": 15.5,
+          "start_sec": 16.0,
           "end_sec": 23.5,
           "type": "section_chip_top_left_2",
-          "text_en": "B · GRUBBER",
+          "text_en": "B · THE MIDDLE",
           "target": "screen"
         },
         {
-          "start_sec": 15.5,
+          "start_sec": 16.0,
           "end_sec": 23.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Now he rolls a grubber through the gap. His chaser runs onto it, and the rushers have to turn.",
+      "voiceover_en": "Now he hits it down the middle, between both. No angle, and a question: yours or mine?",
       "caption_cues_en": [
         {
-          "start_sec": 15.65,
-          "end_sec": 18.8,
-          "text": "Now he rolls a grubber through the gap."
+          "start_sec": 16.15,
+          "end_sec": 18.1,
+          "text": "Now he hits it down the"
         },
         {
-          "start_sec": 18.8,
-          "end_sec": 20.9,
-          "text": "His chaser runs onto it,"
+          "start_sec": 18.1,
+          "end_sec": 19.92,
+          "text": "middle, between both."
         },
         {
-          "start_sec": 20.9,
+          "start_sec": 19.92,
+          "end_sec": 22.01,
+          "text": "No angle, and a question:"
+        },
+        {
+          "start_sec": 22.01,
           "end_sec": 23.35,
-          "text": "and the rushers have to turn."
+          "text": "yours or mine?"
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 16.0,
-          "desc": "grubber kick"
+          "time_sec": 16.3,
+          "desc": "racquet hit"
         },
         {
-          "time_sec": 17.8,
+          "time_sec": 17.3,
+          "desc": "racquet hit"
+        },
+        {
+          "time_sec": 18.3,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: the rush can't turn",
+      "name": "Why: the middle asks a question",
       "start_sec": 23.5,
       "end_sec": 29.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 12,
+            "y": 38
           },
-          "A12": {
-            "x": 57,
-            "y": 55
+          "A2": {
+            "x": 38,
+            "y": 62
           },
-          "A13": {
-            "x": 59.88,
-            "y": 61.94
+          "B1": {
+            "x": 84.71,
+            "y": 56.29
           },
-          "D10": {
-            "x": 63,
-            "y": 44
-          },
-          "D12": {
-            "x": 63,
-            "y": 55
-          },
-          "D13": {
-            "x": 63,
-            "y": 66
-          },
-          "D15": {
-            "x": 90.5,
-            "y": 50.0
+          "B2": {
+            "x": 65.43,
+            "y": 44.86
           }
         },
         "ball_holder": null,
         "ball_position": {
-          "x": 64.47,
-          "y": 46.65,
+          "x": 60.2,
+          "y": 45.8,
           "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 16.4
+        "freeze_of_master_time_sec": 18.0
       },
       "events": [
         {
           "time_sec": 23.7,
           "type": "highlight",
-          "actor_id": "D12",
+          "actor_id": "B1",
+          "duration_sec": 5.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 23.7,
+          "type": "highlight",
+          "actor_id": "B2",
           "duration_sec": 5.5,
           "notes": ""
         }
@@ -968,8 +826,8 @@
           "start_sec": 23.7,
           "end_sec": 29.5,
           "type": "ground_zone_green_translucent",
-          "text_en": "SPACE BEHIND",
-          "target": "polygon:(68,40)(84,40)(84,62)(68,62)"
+          "text_en": "THE MIDDLE",
+          "target": "polygon:(66,42)(90,42)(90,58)(66,58)"
         },
         {
           "start_sec": 23.5,
@@ -982,26 +840,26 @@
           "start_sec": 23.5,
           "end_sec": 29.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "The faster they rush up, the bigger the space behind them, and the harder it is to turn.",
+      "voiceover_en": "From the middle there's no angle back. And two players have to decide in a split second.",
       "caption_cues_en": [
         {
           "start_sec": 23.65,
-          "end_sec": 25.29,
-          "text": "The faster they rush up,"
+          "end_sec": 26.06,
+          "text": "From the middle there's no angle back."
         },
         {
-          "start_sec": 25.29,
-          "end_sec": 26.71,
-          "text": "the bigger the space"
+          "start_sec": 26.06,
+          "end_sec": 27.65,
+          "text": "And two players have to"
         },
         {
-          "start_sec": 26.71,
+          "start_sec": 27.65,
           "end_sec": 29.35,
-          "text": "behind them, and the harder it is to turn."
+          "text": "decide in a split second."
         }
       ],
       "transition": "dark_dissolve_0.4s",
@@ -1018,51 +876,39 @@
       "start_sec": 29.5,
       "end_sec": 34.5,
       "camera": {
-        "type": "tactical_high",
-        "position_desc": "High behind the attack, ~26 m behind target, 24 m high, looking toward +x (try line)",
+        "type": "behind_baseline_high",
+        "position_desc": "Behind our baseline, ~7 m behind, 10 m high; all four players and both alleys in frame",
         "target": {
-          "x": 72,
-          "y": 52
+          "x": 50,
+          "y": 50
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 54,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "A10": {
-            "x": 60,
-            "y": 45
+          "A1": {
+            "x": 12,
+            "y": 38
           },
-          "A12": {
-            "x": 57,
+          "A2": {
+            "x": 38,
+            "y": 62
+          },
+          "B1": {
+            "x": 84,
             "y": 55
           },
-          "A13": {
-            "x": 79,
-            "y": 52
-          },
-          "D10": {
-            "x": 63,
-            "y": 44
-          },
-          "D12": {
+          "B2": {
             "x": 66,
-            "y": 54
-          },
-          "D13": {
-            "x": 63,
-            "y": 66
-          },
-          "D15": {
-            "x": 86,
-            "y": 50
+            "y": 46
           }
         },
-        "ball_holder": "A13",
+        "ball_holder": null,
         "ball_position": {
-          "x": 79,
-          "y": 52,
-          "z_m": 1.0
+          "x": 80,
+          "y": 50,
+          "z_m": 0.11
         },
         "freeze_of_master_time_sec": 23.5
       },
@@ -1072,28 +918,28 @@
           "start_sec": 29.6,
           "end_sec": 34.5,
           "type": "title_card",
-          "text_en": "THE GRUBBER",
+          "text_en": "DOWN THE MIDDLE",
           "target": "screen"
         },
         {
           "start_sec": 30.0,
           "end_sec": 34.5,
           "type": "rule_line_1",
-          "text_en": "Flat, rushing line?",
+          "text_en": "No angle for them",
           "target": "screen"
         },
         {
           "start_sec": 30.8,
           "end_sec": 34.5,
           "type": "rule_line_2",
-          "text_en": "The space is behind it",
+          "text_en": "Make them decide",
           "target": "screen"
         },
         {
           "start_sec": 32.3,
           "end_sec": 34.5,
           "type": "cta_chip",
-          "text_en": "Pass or kick: what's your call against a rush?",
+          "text_en": "In doubles, who takes the middle ball?",
           "target": "screen"
         },
         {
@@ -1107,21 +953,21 @@
           "start_sec": 29.5,
           "end_sec": 34.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · GRUBBER KICK",
+          "text_en": "SPORT IQ · DOUBLES",
           "target": "screen"
         }
       ],
-      "voiceover_en": "If they rush up flat, kick behind them. Pass or kick?",
+      "voiceover_en": "In doubles, go down the middle. Who takes that ball on your team?",
       "caption_cues_en": [
         {
           "start_sec": 29.65,
-          "end_sec": 32.95,
-          "text": "If they rush up flat, kick behind them."
+          "end_sec": 31.94,
+          "text": "In doubles, go down the middle."
         },
         {
-          "start_sec": 32.95,
+          "start_sec": 31.94,
           "end_sec": 34.35,
-          "text": "Pass or kick?"
+          "text": "Who takes that ball on your team?"
         }
       ],
       "transition": "end",
@@ -1142,7 +988,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 87
+        "en": 82
       }
     },
     "music": {
@@ -1154,11 +1000,11 @@
   },
   "assets": [
     {
-      "name": "rugby union pitch adapter (try line, 22, 10 m dashes, 5 m and 15 m dashes)",
+      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
       "status": "to be built in engine/ (original)"
     },
     {
-      "name": "player rig: carry in two hands, pass, dummy, tackle, kick",
+      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
       "status": "to be built in engine/ (original)"
     },
     {
@@ -1184,8 +1030,9 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "A13 behind A10 at the kick",
-    "No try or tackle impact shown",
+    "Same rally start in A and B",
+    "Ball clears the net",
+    "No point outcome shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
@@ -1194,21 +1041,22 @@
     "Blue/orange team pair; green/red meanings always also carried by icon and text"
   ],
   "initial_state": {
-    "ball_holder": "A10",
+    "ball_holder": "B1",
     "ball_position": {
-      "x": 60.6,
-      "y": 45.5,
+      "x": 88.5,
+      "y": 64,
       "z_m": 1.0
     },
     "positions": "players[].initial_position"
   },
   "coordinate_system_detail": {
-    "units": "normalized 0-100 over a 50 m window of a rugby union pitch",
-    "x": "0 = 50 m from the opponent try line, 100 = the opponent try line (attack +x); 22 m line at x 56",
-    "y": "0 = left touchline, 100 = right touchline as seen by the attack (pitch width 70 m)",
+    "units": "normalized 0-100 over a window around a full tennis court",
+    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
+    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
     "size_m": {
-      "x": 50,
-      "y": 70
-    }
+      "x": 30.77,
+      "y": 14.97
+    },
+    "court": "singles 23.77 x 8.23 m (ITF)"
   }
 }

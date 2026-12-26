@@ -1,44 +1,44 @@
-# EP029 · Why F1 Drivers Turn In Late · social_copy.md
+# EP029 · Outside Zone: Why He Cuts Back · social_copy.md
 
 Publicación propuesta (calendario 2027-W02): **jueves 14 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** SLOWER IN / *faster out*
+**Texto de portada:** THEY ALL FLOW / *cut back*
 
 ### Instagram Reels
 ```
-He's slower into the corner. And faster down the straight. How? 🏎️
+The whole defense runs one way. So why run with them? 🏈
 
-🔴 Early apex → runs wide on exit → waits for full power
-🟢 Late apex → straighter exit → full power earlier
+🔴 Keep running wide → straight into the pursuit
+🟢 Press the edge, plant, cut back → into the lane they left
 
-Before a long straight, the exit matters more than the entry.
+If they all flow, the space is behind them.
 
-Early apex or late apex: which corner on your track? 👇
+Running backs: bounce it or cut it back? 👇
 
-#f1 #formula1 #racingline #motorsport #sportsiq
+#americanfootball #nfl #footballiq #runningback #sportsiq
 ```
 
 ### TikTok
 ```
-Slower in, faster out 🏎️ The late apex. #f1 #formula1 #racingline #motorsport #sportsiq
+They all flow? 🏈 Cut back. #americanfootball #nfl #footballiq #runningback #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `Why F1 drivers turn in late 🏎️ #Shorts`
+**Título:** `Outside zone: why he cuts back 🏈 #Shorts`
 
 **Descripción:**
 ```
-Turn in early and you carry speed in, but run wide on exit and wait for full power. Turn in later, clip a late apex, and the exit is straighter: full power earlier, faster all the way down the straight.
+Outside zone stretches the defense sideways. If the running back keeps going wide, he runs into the pursuit. Press the edge, and when everyone flows, plant and cut back into the space they left.
 
-Early apex or late apex: which corner on your track?
+Running backs: bounce it or cut it back?
 
 Simulated example for teaching purposes.
-#f1 #formula1 #racingline
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Sim racers: which corner do you always get wrong? 👇
+Running backs: bounce it or cut it back? 👇
 ```

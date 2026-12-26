@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. F1: why defenders cover the inside
-2. He leaves the racing line on purpose. Why?
+1. Four verticals: four runners, three deep
+2. Three deep defenders. Four receivers. Do the math.
 
 **Description**
-Stay on the racing line and the car behind dives up the inside under braking. Make one move to the inside before the braking zone, and the attacker has to go around the outside, the longer way.
+Cover 3 has three deep defenders. Send only two receivers deep and they cover them easily. Send four and the middle safety can only take one seam: throw to the other.
 
-One move, before braking
-Make him go the long way
+Send four deep
+Throw away from the safety
 
 Simulated example for teaching purposes.
 
-**CTA:** Cover the inside or keep the racing line? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Which seam would you throw? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** OFF THE LINE / *on purpose*
+**Cover text (2 lines):** 3 DEEP v 4 / *do the math*
 
-**Hashtags (5):** #f1 #formula1 #racecraft #motorsport #sportsiq
+**Hashtags (5):** #americanfootball #nfl #footballiq #quarterback #sportsiq
 
 ## Fuentes y atribución
 

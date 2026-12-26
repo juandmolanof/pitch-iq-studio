@@ -1,14 +1,19 @@
-# EP041 — F1: Why Everyone Pits Under the Safety Car · storyboard.md
+# EP041 — Mesh: Why the Receivers Cross So Close · storyboard.md
 
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
-**Coordinates:** normalized 0-100; units: normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit); x: 0 = left edge of the map, 100 = right edge; y: 0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)
+**Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
 
 ```json
 {
- "units": "normalized 0-100 on a SCHEMATIC map (not to scale, not a real circuit)",
- "x": "0 = left edge of the map, 100 = right edge",
- "y": "0 = top edge of the map, 100 = bottom edge (map occupies the top 55% of the frame)"
+ "units": "normalized 0-100 over a 50-yard window of the field",
+ "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+ "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+ "size_m": {
+  "x": 45.72,
+  "y": 48.77
+ },
+ "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
 }
 ```
 
@@ -16,160 +21,190 @@ One master timeline (EN only). Source of truth: `production.json` (this file is 
 
 | ID | Team | ROLE EN | x | y |
 |---|---|---|---|---|
-| CA | TA | Car A: the car that pits (blue) | 25 | 70 |
-| CB | TB | Car B: stays out (orange) | 15 | 70 |
+| O1 | O | Quarterback (shotgun) | 20 | 50 |
+| O2 | O | Running back | 20 | 57 |
+| O3 | O | Left tackle | 29 | 42 |
+| O4 | O | Left guard | 29 | 46 |
+| O5 | O | Center | 29 | 50 |
+| O6 | O | Right guard | 29 | 54 |
+| O7 | O | Right tackle | 29 | 58 |
+| O8 | O | Wide receiver left | 30 | 10 |
+| O9 | O | Wide receiver right | 30 | 90 |
+| O10 | O | Receiver (crosser left) | 29.5 | 36 |
+| O11 | O | Receiver (crosser right) | 29.5 | 64 |
+| D1 | D | Defensive end | 31.5 | 40 |
+| D2 | D | Defensive tackle | 31.5 | 47 |
+| D3 | D | Defensive tackle | 31.5 | 53 |
+| D4 | D | Defensive end | 31.5 | 60 |
+| D5 | D | Linebacker | 40 | 50 |
+| D7 | D | Cornerback on O8 | 36 | 10 |
+| D8 | D | Cornerback on O9 | 36 | 90 |
+| D10 | D | Man on O10 | 35 | 36 |
+| D11 | D | Man on O11 | 35 | 64 |
+| D9 | D | Deep safety | 56 | 50 |
 
-Teams: TA = Car A team (generic) (#2F6BFF); TB = Car B team (generic) (#FF7A1A)
-Initial state: {"positions": "players[].initial_position"}
+Teams: O = Offense (#2F6BFF); D = Defense (#FF7A1A)
+Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m": 1.0}, "positions": "players[].initial_position"}
 
-## S1 · Hook: everyone pits · 00.00–03.50 s
+## S1 · Hook: on purpose · 00.00–03.50 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, static.
+**Camera:** all22_high, target (34,50), FOV 54°, slow push-in 5%.
 
-**Initial state (key actors):** CA (25,70); CB (15,70)
+**Initial state (key actors):** ball holder O5; O10 (29.5,36); O11 (29.5,64); D10 (35,36); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 00.20 | highlight | CA | — | — | 3.3 |  |
+| 00.20 | highlight | O10 | — | — | 3.3 |  |
+| 00.20 | highlight | O11 | — | — | 3.3 |  |
 
 **Overlays:**
-- flag_chip_yellow (screen, 00.60–03.50) → EN: **SAFETY CAR**
+- label_chip_question (screen, 00.60–03.50) → EN: **ON PURPOSE?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
-- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · F1 SAFETY CAR**
+- brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · MESH**
 
-**VO EN:** Safety car out. Why does everyone dive into the pits?  
+**VO EN:** Two receivers almost collide on purpose. Why?  
 
-**Transition:** cut.  **Audio/SFX:** 0.0 s minimal electronic pulse; 3.2 s short riser 0.3 s
+**Transition:** cut.  **Audio/SFX:** 0.0 s stadium ambience; 3.2 s short riser 0.3 s
 
-## S2 · Setup: pit lane · 03.50–07.00 s
+## S2 · Setup: man coverage · 03.50–07.00 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, static.
+**Camera:** all22_high, target (34,50), FOV 54°, static.
 
-**Initial state (key actors):** CA (25,70); CB (15,70)
+**Initial state (key actors):** ball holder O5; O10 (29.5,36); O11 (29.5,64); D10 (35,36); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 03.80 | highlight | CA | — | — | 3.0 |  |
+| 03.80 | highlight | D10 | — | — | 3.0 |  |
 
 **Overlays:**
-- pit_lane_highlight (y 80, 03.50–07.00) → EN: **PIT LANE**
+- man_lines_orange_dashed (D10-O10, D11-O11, 03.80–07.00) → EN: **MAN**
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
-- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · F1 SAFETY CAR**
+- brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · MESH**
 
-**VO EN:** The pit lane has a speed limit. Stops cost time.  
+**VO EN:** Man coverage: every defender follows one receiver.  
 
 **Transition:** cut.  **Audio/SFX:** —
 
-## S3 · A · Green flag · 07.00–14.50 s
+## S3 · A · Far apart · 07.00–13.50 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, static.
+**Camera:** all22_high, target (34,50), FOV 54°, static.
 
-**Initial state (key actors):** CA (25,70); CB (15,70)
+**Initial state (key actors):** ball holder O5; O10 (29.5,36); O11 (29.5,64); D10 (35,36); ball {'x': 29, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 07.20 | pit_entry | CA | — | (25,70) → (30,80) | 0.4 |  |
-| 07.20 | race_speed | CB | — | (15,70) → (95,70) | 3.2 |  |
-| 07.60 | pit_lane_limit | CA | — | (30,80) → (50,80) | 1.2 |  |
-| 08.80 | pit_stop | CA | — | — | 0.6 |  |
-| 09.40 | pit_lane_limit | CA | — | (50,80) → (75,80) | 1.4 |  |
-| 10.80 | pit_exit | CA | — | (75,80) → (80,70) | 0.4 |  |
-| 11.30 | freeze_frame | None | — | — | 3.2 | CA rejoins far behind CB. |
+| 07.20 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 07.30 | go_route | O8 | — | (30,10) → (50,10) | 1.2 |  |
+| 07.30 | trail | D7 | — | (36,10) → (49,11) | 1.2 |  |
+| 07.30 | go_route | O9 | — | (30,90) → (50,90) | 1.2 |  |
+| 07.30 | trail | D8 | — | (36,90) → (49,89) | 1.2 |  |
+| 07.40 | shallow_cross | O10 | — | (29.5,36) → (36,58) | 1.4 |  |
+| 07.40 | trail | D10 | — | (35,36) → (37,56) | 1.4 |  |
+| 07.40 | deep_cross | O11 | — | (29.5,64) → (44,40) | 1.6 |  |
+| 07.40 | trail | D11 | — | (35,64) → (45,42) | 1.6 |  |
+| 07.50 | drop | O1 | — | (20,50) → (18,50) | 0.4 |  |
+| 09.00 | freeze_frame | None | — | — | 4.5 | Both crossers covered. |
 
 **Overlays:**
-- time_lost_bar_red (screen, 07.20–14.50) → EN: **TIME LOST · ILLUSTRATIVE**
-- red_x_icon_and_ring (CA, 11.30–14.50) → EN: **FAR BEHIND**
-- section_chip_top_left_2 (screen, 07.00–14.50) → EN: **A · GREEN FLAG**
-- brand_chip_top_left (screen, 07.00–14.50) → EN: **SPORT IQ · F1 SAFETY CAR**
+- red_x_icon_and_ring (O10, 09.00–13.50) → EN: **COVERED**
+- red_x_icon_and_ring (O11, 09.00–13.50) → EN: **COVERED**
+- section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · FAR APART**
+- brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · MESH**
 
-**VO EN:** Under green flag, he crawls down the pit lane while his rival races. He rejoins far behind.  
+**VO EN:** They cross far apart. Each defender just follows his man. Nobody is open.  
 
-**Transition:** rewind_effect.  **Audio/SFX:** 8.8 s air guns; 11.3 s freeze click + short negative tone
+**Transition:** rewind_effect.  **Audio/SFX:** 7.2 s snap; 9.0 s freeze click + short negative tone
 
-## S4 · Reset: same start · 14.50–16.50 s
+## S4 · Reset: same start · 13.50–15.50 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, ease back to the setup framing.
+**Camera:** all22_high, target (34,50), FOV 54°, ease back to the setup framing.
 
-**Initial state (key actors):** CA (80,70); CB (95,70)
+**Initial state (key actors):** ball holder O1; O10 (36,58); O11 (44,40); D10 (37,56); ball {'x': 18, 'y': 50, 'z_m': 1.0}
 
 **Rewind restore:** ends exactly on `restore_state_at_end` (master time 0.0 s).
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 14.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
+| 13.50 | rewind | None | — | — | 2.0 | Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s). |
 
 **Overlays:**
-- rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START**
-- section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET**
-- brand_chip_top_left (screen, 14.50–16.50) → EN: **SPORT IQ · F1 SAFETY CAR**
+- rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
+- brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · MESH**
 
 **VO EN:** Same start.  
 
-**Transition:** cut.  **Audio/SFX:** 14.5 s rewind whoosh (original/licensed)
+**Transition:** cut.  **Audio/SFX:** 13.5 s rewind whoosh (original/licensed)
 
-## S5 · B · Safety car · 16.50–24.50 s
+## S5 · B · Cross close · 15.50–23.00 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, static.
+**Camera:** all22_high, target (34,50), FOV 54°, static.
 
-**Initial state (key actors):** CA (25,70); CB (15,70)
-
-| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
-|---|---|---|---|---|---|---|
-| 16.70 | pit_entry | CA | — | (25,70) → (30,80) | 0.4 |  |
-| 16.70 | safety_car_speed | CB | — | (15,70) → (72,70) | 4.0 |  |
-| 17.10 | pit_lane_limit | CA | — | (30,80) → (50,80) | 1.2 |  |
-| 18.30 | pit_stop | CA | — | — | 0.6 |  |
-| 18.90 | pit_lane_limit | CA | — | (50,80) → (75,80) | 1.4 |  |
-| 20.30 | pit_exit | CA | — | (75,80) → (80,70) | 0.4 |  |
-| 20.80 | freeze_frame | None | — | — | 3.7 | CA rejoins just ahead of CB (illustrative case). |
-
-**Overlays:**
-- flag_chip_yellow (screen, 16.50–24.50) → EN: **SAFETY CAR**
-- time_lost_bar_green (screen, 16.70–24.50) → EN: **TIME LOST · ILLUSTRATIVE**
-- label_chip_green_check (CA, 20.80–24.50) → EN: **STILL AHEAD**
-- section_chip_top_left_2 (screen, 16.50–24.50) → EN: **B · SAFETY CAR**
-- brand_chip_top_left (screen, 16.50–24.50) → EN: **SPORT IQ · F1 SAFETY CAR**
-
-**VO EN:** Under the safety car, everyone else is slow too. Same stop, much less lost, and here he rejoins ahead.  
-
-**Transition:** flash_to_freeze.  **Audio/SFX:** 18.3 s air guns; 20.8 s freeze click
-
-## S6 · Why: relative time · 24.50–30.50 s
-
-**Camera:** schematic_topdown, target (50,70), FOV 0°, slow 6-degree orbit.
-
-**Initial state (key actors):** CA (80,70); CB (72,70). Freeze of master time 20.7 s.
+**Initial state (key actors):** ball holder O5; O10 (29.5,36); O11 (29.5,64); D10 (35,36); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
 | t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
 |---|---|---|---|---|---|---|
-| 24.70 | highlight | CB | — | — | 5.5 |  |
+| 15.70 | snap | O5 | O1 | (29,50) → (20,50) | 0.3 |  |
+| 15.80 | go_route | O8 | — | (30,10) → (50,10) | 1.2 |  |
+| 15.80 | trail | D7 | — | (36,10) → (49,11) | 1.2 |  |
+| 15.80 | go_route | O9 | — | (30,90) → (50,90) | 1.2 |  |
+| 15.80 | trail | D8 | — | (36,90) → (49,89) | 1.2 |  |
+| 15.90 | mesh_cross | O10 | — | (29.5,36) → (37,62) | 1.4 |  |
+| 15.90 | mesh_cross | O11 | — | (29.5,64) → (37.5,38) | 1.4 |  |
+| 15.90 | trail | D10 | — | (35,36) → (36,48) | 1.0 |  |
+| 15.90 | trail_over_top | D11 | — | (35,64) → (39,42) | 1.4 |  |
+| 16.00 | drop | O1 | — | (20,50) → (18,50) | 0.4 |  |
+| 16.90 | caught_in_traffic | D10 | — | (36,48) → (36,52) | 0.6 |  |
+| 17.00 | throw | O1 | O10 | (18,50) → (37,62) | 0.5 |  |
+| 17.60 | freeze_frame | None | — | — | 5.4 | O10 catches with space. |
 
 **Overlays:**
-- two_bars_compare (screen, 24.70–30.50) → EN: **GREEN vs SAFETY CAR · ILLUSTRATIVE**
-- section_chip_top_left_2 (screen, 24.50–30.50) → EN: **WHY**
-- brand_chip_top_left (screen, 24.50–30.50) → EN: **SPORT IQ · F1 SAFETY CAR**
+- label_chip_white ((37,50), 16.40–17.00) → EN: **TRAFFIC**
+- pass_line_solid_white (O1->O10, 17.00–17.50)
+- label_chip_green_check (O10, 17.60–23.00) → EN: **FREE**
+- section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · THE MESH**
+- brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · MESH**
 
-**VO EN:** The stop takes the same time. What changes is how far everyone else goes meanwhile.  
+**VO EN:** Now they cross shoulder to shoulder. His defender runs into traffic, and the receiver comes out free.  
 
-**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.5 s freeze click + music ducks -12 dB
+**Transition:** flash_to_freeze.  **Audio/SFX:** 15.7 s snap; 17.0 s throw; 17.6 s freeze click
 
-## S7 · Rule card + CTA · 30.50–35.50 s
+## S6 · Why: traffic · 23.00–29.00 s
 
-**Camera:** schematic_topdown, target (50,70), FOV 0°, static; frozen pitch blurred behind 80% dark overlay.
+**Camera:** all22_high, target (34,50), FOV 54°, slow 6-degree orbit.
 
-**Initial state (key actors):** CA (80,70); CB (72,70). Freeze of master time 24.5 s.
+**Initial state (key actors):** ball holder O1; O10 (32.71,47.14); O11 (32.93,52.86); D10 (35.6,43.2); ball {'x': 18, 'y': 50, 'z_m': 1.0}. Freeze of master time 16.5 s.
+
+| t (s) | Event | Actor | Target | From → To | Dur (s) | Notes |
+|---|---|---|---|---|---|---|
+| 23.20 | highlight | D10 | — | — | 5.5 |  |
 
 **Overlays:**
-- title_card (screen, 30.60–35.50) → EN: **SAFETY CAR STOP**
-- rule_line_1 (screen, 31.00–35.50) → EN: **Same time in the pit lane**
-- rule_line_2 (screen, 31.80–35.50) → EN: **Rivals slow = smaller loss**
-- cta_chip (screen, 33.30–35.50) → EN: **Pit or stay out: what would you call?**
-- section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 30.50–35.50) → EN: **SPORT IQ · F1 SAFETY CAR**
+- label_chip_white ((37,50), 23.20–29.00) → EN: **NO BLOCK, JUST A CROSS**
+- section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
+- brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · MESH**
 
-**VO EN:** A stop costs less when everyone else is slow. Pit or stay out?  
+**VO EN:** In man coverage he has to follow his man. Make him run through a crowd to do it.  
 
-**Transition:** end.  **Audio/SFX:** 31.0 s soft UI tick per rule line
+**Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
+
+## S7 · Rule card + CTA · 29.00–34.00 s
+
+**Camera:** all22_high, target (34,50), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
+
+**Initial state (key actors):** ball holder O10; O10 (37,62); O11 (37.5,38); D10 (36,52); ball {'x': 37, 'y': 62, 'z_m': 1.0}. Freeze of master time 23.0 s.
+
+**Overlays:**
+- title_card (screen, 29.10–34.00) → EN: **THE MESH**
+- rule_line_1 (screen, 29.50–34.00) → EN: **Cross shoulder to shoulder**
+- rule_line_2 (screen, 30.30–34.00) → EN: **Never block, just cross**
+- cta_chip (screen, 31.80–34.00) → EN: **Seen this on Sundays? Spot the mesh next time 👇**
+- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · MESH**
+
+**VO EN:** Against man, make them run through traffic. Spot the mesh next time.  
+
+**Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 
 ## Risks per scene
 

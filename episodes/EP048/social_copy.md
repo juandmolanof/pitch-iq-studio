@@ -1,44 +1,44 @@
-# EP048 · Cover Your Hitter: Win the Blocked Ball · social_copy.md
+# EP048 · He Rushed the Net? Go Over Him · social_copy.md
 
 Publicación propuesta (calendario 2027-W05): **sábado 6 feb 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** BLOCKED? / *covered*
+**Texto de portada:** AT THE NET? / *go over*
 
 ### Instagram Reels
 ```
-The spike gets blocked. Point lost? Not if you're ready. 🏐
+He's glued to the net. You keep hitting it at him. Why? 🎾
 
-🔴 Everyone watches the spike → blocked ball drops on your side
-🟢 Close in around the hitter, low, facing the block → dig it and go again
+🔴 Hard drive at him → easy volley
+🟢 Lob over him, deep → he turns and runs back
 
-When your hitter swings, get low around her.
+The closer he comes, the more space behind him.
 
-When your hitter swings: do you watch or cover? 👇
+Against a net rusher: pass or lob? 👇
 
-#volleyball #volleyballtips #volleyballdefense #volleyballcoach #sportsiq
+#tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-Spike blocked? 🏐 Cover your hitter. #volleyball #volleyballtips #volleyballdefense #volleyballcoach #sportsiq
+Glued to the net? 🎾 Go over him. #tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
-**Título:** `Cover your hitter: win the blocked ball 🏐 #Shorts`
+**Título:** `He rushed the net? Go over him 🎾 #Shorts`
 
 **Descripción:**
 ```
-When a teammate attacks and everyone just watches, a blocked ball drops on your side. As the set goes up, close in around the hitter, low and facing the block, and you can dig it and attack again.
+When your opponent closes in tight on the net, a hard drive at him is just an easy volley. Lift it over him, deep: he has to turn and run back.
 
-When your hitter swings: do you watch or cover?
+Against a net rusher: pass or lob?
 
 Simulated example for teaching purposes.
-#volleyball #volleyballtips #volleyballdefense
+#tennis #tennistips #lob
 ```
 
 ### Comentario fijado (todas las plataformas)
 ```
-Tag the teammate who always covers you 👇
+Against a net rusher: pass or lob? 👇
 ```

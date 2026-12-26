@@ -1,33 +1,32 @@
-# EP047 — F1: Why Defenders Cover the Inside · research.md
+# EP047 — Four Verticals: Four Runners, Three Deep · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: multisport-en (SPORT IQ, solo inglés).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2027-W05/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Understand defending into a corner: one move to the inside forces the attacker around the longer outside line
-- **Problema:** The leading car stays on the racing line; the car behind dives up the inside under braking and takes the corner.
-- **Solución:** The leader makes one move to the inside before the braking zone; the attacker has to go around the outside, which is longer, and stays behind.
-- **Regla para recordar:** Cover the inside with one move; make him take the long way round.
-- **Formato:** comparison A/B · duración 34.5 s · nivel beginner
-- **Hook:** EN "He leaves the racing line on purpose. Why?"
-- **CTA:** EN "Cover the inside or keep the racing line?"
+- **Objetivo de aprendizaje:** Against Cover 3, send four receivers deep so the three deep defenders cannot cover them all; throw to the seam the middle safety leaves
+- **Problema:** Only the two outside receivers go deep; three deep defenders cover two routes easily and nothing is open.
+- **Solución:** All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.
+- **Regla para recordar:** Three deep can't cover four: watch the middle safety and throw away from him.
+- **Formato:** error / rewind / solution · duración 34.0 s · nivel intermediate
+- **Hook:** EN "Three defenders deep. Four receivers running at them. Do the math."
+- **CTA:** EN "Which seam would you throw?"
 
 ## 2. Verificación del concepto
 
-- Formula 1, explicación de las Driving Standards Guidelines (fuente 1): citando el Código Deportivo Internacional (Apéndice L, Cap. IV, Art. 2), 'no se permite más de un cambio de dirección para defender una posición'.
-- FIA, Driving Standards Guidelines v4.1 (fuente 2): son guías, no reglamento; incluyen criterios para adelantar por dentro (llegar controlado, sin 'tirarse').
-- Deducción didáctica: por fuera la trayectoria es más larga; defender por dentro sacrifica velocidad de salida a cambio de mantener la posición.
+- BlitzPlaybook, 'Football coverages explained' (fuente 1): en Cover 3 hay tres defensores profundos y cada uno cubre un tercio del campo.
+- Discusión de conceptos de pase (fuente 2): el 'four verts' (cuatro verticales) se usa contra Cover 3, el mesh contra marca personal y el smash contra Cover 2.
+- Deducción didáctica: cuatro rutas profundas contra tres defensores profundos; el safety del medio solo puede tomar una de las dos rutas interiores.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **Formula 1 — Explained: F1's Driving Standards Guidelines** — https://www.formula1.com/en/latest/article/explained-everything-you-need-to-know-about-f1s-driving-standards-guidelines.6VnN5LyImVruJmzaq7kZbh — More than one change of direction to defend a position is not permitted.
-2. **FIA — F1 Driving Standards Guidelines v4.1 (PDF)** — https://www.fia.com/sites/default/files/f1_driving_standards_guidelines_version_4.1_feb_20_2025.pdf — Guidelines, not regulations; overtaking on the inside criteria.
+1. **BlitzPlaybook — Football coverages explained** — https://blitzplaybook.com/coverages — Cover 3: three deep defenders, each covering a third.
+2. **r/MaddenUltimateTeam — Passing concepts vs coverages** — https://www.reddit.com/r/MaddenUltimateTeam/comments/vxpmy7/looking_to_better_understand_what_passing/ — Community summary: four verts against Cover 3 (community source).
 
 ## 4. Supuestos y límites
 
-- Mapa esquemático de una curva a la derecha al final de una recta; no es un circuito real.
-- Dos coches genéricos sin marcas.
+- Cover 3 genérica con dos defensores de zona curl/flat. Sin equipos, logos ni jugadores reales.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -39,10 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario (EN)
 
-- **racing line**: the fastest path through a corner
-- **braking zone**: where drivers brake before a corner
-- **cover the inside**: move to the inside of the corner to block a pass
+- **Cover 3**: zone defense with three deep defenders, each guarding a third
+- **four verticals**: four receivers running straight deep routes
+- **seam**: the gap between two deep zones
 
 ## 7. Hipótesis de la semana
 
-- Racecraft + rule: does showing the 'one move' limit make the clip shareable among F1 fans debating penalties? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- 'Do the math' hooks: does a numbers framing make a coverage concept easy for casual fans? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

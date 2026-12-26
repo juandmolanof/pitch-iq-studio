@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. F1: why everyone pits under the safety car
-2. Safety car out: why does everyone dive into the pits?
+1. Mesh: why the receivers cross so close
+2. Two receivers almost collide on purpose
 
 **Description**
-A pit stop costs roughly the same time in the pit lane. Under green flag, your rivals race at full speed meanwhile; under the safety car, they're slow too. So the stop costs much less relative to the field.
+Against man coverage, crossing routes run far apart are easy to follow. Run them shoulder to shoulder and a chasing defender has to go through traffic, and his receiver comes out free. Receivers cross; they never block.
 
-Same time in the pit lane
-Rivals slow = smaller loss
+Cross shoulder to shoulder
+Never block, just cross
 
 Simulated example for teaching purposes.
 
-**CTA:** Pit or stay out: what would you call? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Seen this on Sundays? Spot the mesh next time 👇 Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** SAFETY CAR / *cheap stop*
+**Cover text (2 lines):** ON PURPOSE / *the mesh*
 
-**Hashtags (5):** #f1 #formula1 #f1strategy #motorsport #sportsiq
+**Hashtags (5):** #americanfootball #nfl #footballiq #playbook #sportsiq
 
 ## Fuentes y atribución
 

@@ -16,13 +16,14 @@ Why do pros run all the way around their backhand? 🎾
 Time on the ball? Your forehand to his backhand.
 
 Do you run around your backhand? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Why run around the backhand? 🎾 #tennis #tennistips #forehand #sportsiq #tenniscoach
+Why run around the backhand? 🎾 Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #forehand #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Why run around the backhand? 🎾 #tennis #tennistips #forehand #sportsiq #tenni
 A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.
 
 Do you run around your backhand?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #forehand
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Do you run around your backhand? 👇
 ```

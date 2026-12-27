@@ -17,13 +17,14 @@ Your back line steps up. One pass, and they're all beaten. Why? 🧱
 Read the ball, not the striker.
 
 Open ball or closed ball: what's your call? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #defending #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Open ball? Drop. 🧱 Closed ball? Step up. #football #soccer #footballtactics #defending #soccercoaching
+Open ball? Drop. 🧱 Closed ball? Step up. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -34,12 +35,14 @@ Open ball? Drop. 🧱 Closed ball? Step up. #football #soccer #footballtactics #
 If the player on the ball has time and his head up, stepping up invites the ball over the top. Read the ball: open ball, drop a few metres; closed ball, step up.
 
 Open ball or closed ball: what's your call?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defenders: who calls the line on your team? 👇
 ```
@@ -59,13 +62,14 @@ Tu defensa sube. Un pase y quedan todos superados. ¿Por qué? 🧱
 Lee el balón, no al delantero.
 
 ¿Balón descubierto o tapado: qué haces? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Descubierto? Atrás. 🧱 ¿Tapado? Arriba. #fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol
+¿Descubierto? Atrás. 🧱 ¿Tapado? Arriba. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -76,12 +80,14 @@ Lee el balón, no al delantero.
 Si el rival con balón tiene tiempo y la cabeza arriba, subir la línea es invitar al balón a la espalda. Lee el balón: descubierto, retrocede unos metros; tapado, sube.
 
 ¿Balón descubierto o tapado: qué haces?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensores: ¿quién ordena la línea en tu equipo? 👇
 ```

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The full-back stays wide; the holding midfielder is alone against two pressing players and the pass into him is cut.
 - **Solución:** The full-back steps inside next to the holding midfielder; the two pressers can't mark both, so one of them is free to receive.
 - **Regla para recordar:** Step inside: two against two in the middle beats one against two.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "A full-back in midfield? He's lost. Or is he?" / ES "¿Un lateral en el medio? Está perdido. ¿O no?"
 - **CTA:** EN "Full-back: wide or inside in build-up?" / ES "Lateral: ¿abierto o por dentro en la salida?"
 

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** After losing the ball, the nearest players turn and jog back; the opponent has time to turn and play forward into a counter-attack.
 - **Solución:** The nearest players press at once, surround the ball and close the forward passing lane while the opponent is still disorganised.
 - **Regla para recordar:** Lose it? Press at once and close the forward pass.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "You lose the ball. The next seconds decide everything." / ES "Pierdes el balón. Los segundos siguientes lo deciden todo."
 - **CTA:** EN "Does your team counter-press or drop?" / ES "¿Tu equipo presiona tras pérdida o repliega?"
 

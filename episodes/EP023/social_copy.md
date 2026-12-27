@@ -17,13 +17,14 @@ Run or pass? The quarterback lets one defender decide. 🏈
 Whatever he picks, take the other.
 
 Which read would you make? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #rpo #sportsiq
 ```
 
 ### TikTok
 ```
-Run or pass? 🏈 One defender decides. #americanfootball #nfl #footballiq #rpo #sportsiq
+Run or pass? 🏈 One defender decides. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #rpo #sportsiq
 ```
 
 ### YouTube Shorts
@@ -34,12 +35,14 @@ Run or pass? 🏈 One defender decides. #americanfootball #nfl #footballiq #rpo 
 In an RPO the quarterback doesn't decide before the snap. He watches one defender who has two jobs: stop the run and cover the short pass. If he steps up, throw behind him. If he drops, hand it off.
 
 Which read would you make?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which read would you make? Run or pass? 👇
 ```

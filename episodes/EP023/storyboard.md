@@ -46,7 +46,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: one defender decides · 00.00–03.50 s
 
-**Camera:** all22_high, target (32,58), FOV 52°, slow push-in 5%.
+**Camera:** all22_high, target (32,58), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O1 (24,50); O2 (24,58); O8 (29.5,72); D6 (38,66); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -55,6 +55,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | D6 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **RUN OR PASS?
+he decides**
 - label_chip_question (D6, 00.60–03.50) → EN: **HE DECIDES**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **RUN OR PASS?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · RPO**
@@ -181,21 +183,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.00–34.00 s
+## S7 · Rule card + CTA · 29.00–37.50 s
 
 **Camera:** all22_high, target (32,58), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O2; O1 (24,50); O2 (36,56); O8 (37,62); D6 (40,63); ball {'x': 36, 'y': 56, 'z_m': 1.0}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **THE RPO**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Read one defender**
-- rule_line_2 (screen, 30.30–34.00) → EN: **He picks one, you take the other**
+- title_card (screen, 29.10–37.50) → EN: **THE RPO**
+- rule_line_1 (screen, 29.50–37.50) → EN: **Read one defender**
+- rule_line_2 (screen, 30.30–37.50) → EN: **He picks one, you take the other**
 - cta_chip (screen, 31.80–34.00) → EN: **Which read would you make?**
-- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · RPO**
+- follow_cta_card (screen, 34.00–37.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.00–37.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–37.50) → EN: **SPORT IQ · RPO**
 
-**VO EN:** Read the defender with two jobs. Which read would you make?  
+**VO EN:** Read the defender with two jobs. Which read would you make? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

@@ -40,7 +40,7 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 
 ## S1 · Hook: just lost it · 00.00–03.50 s
 
-**Camera:** tactical_high, target (64,52), FOV 56°, slow push-in 5%.
+**Camera:** tactical_high, target (64,52), FOV 56°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder B6; A10 (71,50); A8 (64,60); A9 (76,45); B6 (68,47); B9 (50,52); ball {'x': 68, 'y': 47, 'z_m': 0.11}
 
@@ -49,6 +49,9 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 | 00.20 | highlight | B6 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **LOST IT?
+press now** · ES: **¿LA PERDISTE?
+presiona ya**
 - stopwatch_icon (B6, 00.60–03.50)
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **BALL LOST** · ES: **BALÓN PERDIDO**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
@@ -179,22 +182,23 @@ Initial state: {"ball_holder": "B6", "ball_position": {"x": 68, "y": 47, "z_m": 
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** tactical_high, target (64,52), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A8; A10 (69,46); A8 (66,51); A9 (70,44); B6 (68,47); B9 (50,52); ball {'x': 66, 'y': 51, 'z_m': 0.11}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **COUNTER-PRESS** · ES: **PRESIÓN TRAS PÉRDIDA**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Lose it? Press at once** · ES: **¿La pierdes? Presiona ya**
-- rule_line_2 (screen, 31.30–35.00) → EN: **Close the forward pass** · ES: **Cierra el pase adelante**
+- title_card (screen, 30.10–38.50) → EN: **COUNTER-PRESS** · ES: **PRESIÓN TRAS PÉRDIDA**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Lose it? Press at once** · ES: **¿La pierdes? Presiona ya**
+- rule_line_2 (screen, 31.30–38.50) → EN: **Close the forward pass** · ES: **Cierra el pase adelante**
 - cta_chip (screen, 32.80–35.00) → EN: **Does your team counter-press or drop?** · ES: **¿Tu equipo presiona tras pérdida o repliega?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **PITCH IQ · COUNTER-PRESS** · ES: **PITCH IQ · PRESIÓN TRAS PÉRDIDA**
 
-**VO EN:** Lose it, press at once. Does your team counter-press or drop?  
-**VO ES:** ¿La pierdes? Presiona ya. ¿Tu equipo presiona o repliega?  
+**VO EN:** Lose it, press at once. Does your team counter-press or drop? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** ¿La pierdes? Presiona ya. ¿Tu equipo presiona o repliega? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

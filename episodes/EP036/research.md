@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The quarterback throws deep down the sideline; the deep-half safety is already there.
 - **Solución:** The receiver releases outside and settles in the hole between the corner (sitting in the flat) and the safety (deep half); the ball is dropped in over the corner before the safety arrives.
 - **Regla para recordar:** In Cover 2, throw over the corner and in front of the safety.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "Two deep safeties. So where's the open space?"
 - **CTA:** EN "Could you spot the hole before the snap?"
 

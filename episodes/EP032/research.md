@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The striker waits on the penalty spot; the defender steps across in front of him and clears the low cross.
 - **Solución:** Feint toward the far post, then dart to the near post as the crosser lifts his head, getting in front of the defender first.
 - **Regla para recordar:** Don't wait for the cross; attack the near post in front of the defender.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "Great cross. Nobody gets there. Whose fault?" / ES "Gran centro. Nadie llega. ¿De quién es la culpa?"
 - **CTA:** EN "Near post or far post: where do you go?" / ES "¿Primer o segundo palo: adónde vas?"
 

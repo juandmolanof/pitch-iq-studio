@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The help defender sprints all the way out to the shooter; one pump fake and he flies past, and the shooter drives.
 - **Solución:** Sprint the first part, then break down with short choppy steps and one hand high, arriving balanced: contest the shot and still guard the drive.
 - **Regla para recordar:** Sprint, then chop your feet; arrive balanced with a high hand.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "He sprints out to stop the shot. And gets beaten anyway. Why?"
 - **CTA:** EN "Do you fly at shooters or chop your feet?"
 

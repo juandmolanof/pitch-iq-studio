@@ -37,7 +37,7 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 50.6, "y": 50, "z_m
 
 ## S1 · Hook: 4 v 2 fails · 00.00–03.50 s
 
-**Camera:** tactical_high, target (64,50), FOV 60°, slow push-in 5%.
+**Camera:** tactical_high, target (64,50), FOV 60°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A10; A10 (50,50); A7 (45,70); A11 (45,30); D4 (75,45); D5 (75,58); ball {'x': 50.6, 'y': 50, 'z_m': 0.11}
 
@@ -46,6 +46,9 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 50.6, "y": 50, "z_m
 | 00.20 | highlight | A10 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **4 v 2
+and it fails?** · ES: **4 CONTRA 2
+¿y falla?**
 - count_chip_white (screen, 00.60–03.50) → EN: **4 v 2** · ES: **4 contra 2**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?** · ES: **¿POR QUÉ?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
@@ -169,22 +172,23 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 50.6, "y": 50, "z_m
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** tactical_high, target (64,50), FOV 60°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A10; A10 (64,50); A7 (66,82); A11 (66,18); D4 (73,38); D5 (73,64); ball {'x': 64, 'y': 50, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **THE COUNTER** · ES: **EL CONTRAATAQUE**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Runners split wide** · ES: **Los de fuera abren**
-- rule_line_2 (screen, 30.80–34.50) → EN: **The middle opens** · ES: **El centro se abre**
+- title_card (screen, 29.60–38.00) → EN: **THE COUNTER** · ES: **EL CONTRAATAQUE**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Runners split wide** · ES: **Los de fuera abren**
+- rule_line_2 (screen, 30.80–38.00) → EN: **The middle opens** · ES: **El centro se abre**
 - cta_chip (screen, 32.30–34.50) → EN: **On the counter: run wide or straight?** · ES: **En el contraataque: ¿abres o vas recto?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
-**VO EN:** On the counter, the wide runs open the middle. Wide or straight?  
-**VO ES:** En el contraataque, abrir la carrera abre el centro. ¿Abres o vas recto?  
+**VO EN:** On the counter, the wide runs open the middle. Wide or straight? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** En el contraataque, abrir la carrera abre el centro. ¿Abres o vas recto? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

@@ -16,13 +16,14 @@ They pass it around the zone for twenty seconds. Then take a bad shot. 🏀
 Against a zone, get the ball to the middle.
 
 Against a zone: swing it outside or get to the middle? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Stuck against a zone? 🏀 Get to the middle. #basketball #zonedefense #hoops #basketballcoach #sportsiq
+Stuck against a zone? 🏀 Get to the middle. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Stuck against a zone? 🏀 Get to the middle. #basketball #zonedefense #hoops #b
 Passing around the outside of a 2-3 zone just makes it shift. Flash a player into the free-throw line, between its lines: when the middle defender steps up, the baseline opens.
 
 Against a zone: swing it outside or get to the middle?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #zonedefense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Against a zone: swing it or get to the middle? 👇
 ```

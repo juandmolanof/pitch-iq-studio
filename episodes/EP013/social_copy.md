@@ -16,13 +16,14 @@ Five players near the ball. The best option is far away. 🔄
 Overload one side, finish on the other.
 
 Would you switch it or keep it? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #switchofplay #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Overload here, attack there 🔄 The switch of play. #football #soccer #footballtactics #switchofplay #soccercoaching
+Overload here, attack there 🔄 The switch of play. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #switchofplay #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Overload here, attack there 🔄 The switch of play. #football #soccer #football
 Five teammates on one side, five defenders following them. Forcing it there loses the ball. Use the crowd as bait: play back into the middle and switch quickly to the winger who is one against one.
 
 Would you switch it or keep it?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Who's the best switcher of play you've seen? 👇
 ```
@@ -57,13 +60,14 @@ Cinco jugadores junto al balón. La mejor opción está lejos. 🔄
 Carga un lado y termina en el otro.
 
 ¿Cambiarías de frente o insistirías? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Carga aquí, ataca allá 🔄 El cambio de frente. #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur
+Carga aquí, ataca allá 🔄 El cambio de frente. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Carga aquí, ataca allá 🔄 El cambio de frente. #fútbol #tácticadefútbol #
 Cinco compañeros en un lado y cinco rivales siguiéndolos. Si insistes ahí, pierdes el balón. Usa la acumulación como carnada: vuelve al medio y cambia de frente rápido hacia el extremo que está uno contra uno.
 
 ¿Cambiarías de frente o insistirías?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #cambiodefrente
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Quién es el mejor que has visto cambiando de frente? 👇
 ```

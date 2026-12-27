@@ -16,13 +16,14 @@ Eight defenders in the box. And still a gap. How? 🧱
 Ball moves, everyone moves.
 
 Does your team slide together? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #lowblock #defending #footballiq
 ```
 
 ### TikTok
 ```
-8 back and still a gap? 🧱 Slide together. #football #soccer #footballtactics #lowblock #defending
+8 back and still a gap? 🧱 Slide together. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #lowblock #defending
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Does your team slide together? 👇
 When the ball is switched and only the nearest defenders move, the gap between full-back and centre-back opens. Slide the whole block toward the ball together: same distances, no gaps.
 
 Does your team slide together?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Does your team slide together? 👇
 ```
@@ -57,13 +60,14 @@ Ocho defensores atrás. Y aun así un hueco. ¿Cómo? 🧱
 Se mueve el balón, nos movemos todos.
 
 ¿Tu equipo se mueve junto? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #bloquebajo #defensa #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-8 atrás y un hueco 🧱 Muévanse juntos. #fútbol #tácticadefútbol #bloquebajo #defensa #entrenadordefútbol
+8 atrás y un hueco 🧱 Muévanse juntos. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #bloquebajo #defensa #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Se mueve el balón, nos movemos todos.
 Si cambian de frente y solo se mueven los más cercanos, se abre el hueco entre lateral y central. Deslicen todo el bloque hacia el balón a la vez: mismas distancias, sin huecos.
 
 ¿Tu equipo se mueve junto?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #bloquebajo
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Tu equipo bascula junto? 👇
 ```

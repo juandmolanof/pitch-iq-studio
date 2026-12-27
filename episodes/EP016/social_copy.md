@@ -16,13 +16,14 @@ He blitzed. The quarterback held the ball. You know the rest. 🏈
 When he comes, throw where he came from.
 
 Quarterbacks: hold it or throw hot? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### TikTok
 ```
-Blitz coming? 🏈 Throw hot. #americanfootball #nfl #footballiq #quarterback #sportsiq
+Blitz coming? 🏈 Throw hot. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Blitz coming? 🏈 Throw hot. #americanfootball #nfl #footballiq #quarterback #s
 When a linebacker blitzes, the space he leaves is open for a moment. Hold the ball and the extra rusher arrives. Throw the hot route right away, into the space he just left.
 
 Quarterbacks: hold it or throw hot?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Quarterbacks: hold it or throw hot? 👇
 ```

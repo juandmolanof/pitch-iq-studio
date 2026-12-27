@@ -36,7 +36,7 @@ Initial state: {"ball_holder": "B7", "ball_position": {"x": 29.4, "y": 75, "z_m"
 
 ## S1 · Hook: the 1v1 · 00.00–03.50 s
 
-**Camera:** tactical_high, target (22,66), FOV 52°, slow push-in 5%.
+**Camera:** tactical_high, target (22,66), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder B7; A2 (20,70); B7 (30,75); A5 (14,52); ball {'x': 29.4, 'y': 75, 'z_m': 0.11}
 
@@ -45,6 +45,9 @@ Initial state: {"ball_holder": "B7", "ball_position": {"x": 29.4, "y": 75, "z_m"
 | 00.20 | highlight | A2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **DON'T DIVE IN
+be patient** · ES: **NO TE LANCES
+ten paciencia**
 - label_chip_question (A2, 00.60–03.50) → EN: **DIVE IN?** · ES: **¿TE LANZAS?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **1 v 1** · ES: **1 v 1**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · 1v1 DEFENDING** · ES: **PITCH IQ · DEFENDER 1v1**
@@ -170,22 +173,23 @@ Initial state: {"ball_holder": "B7", "ball_position": {"x": 29.4, "y": 75, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.50–35.50 s
+## S7 · Rule card + CTA · 30.50–39.00 s
 
 **Camera:** tactical_high, target (22,66), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder B7; A2 (23,82); B7 (24,86); A5 (17,62); ball {'x': 24, 'y': 86, 'z_m': 0.11}. Freeze of master time 24.5 s.
 
 **Overlays:**
-- title_card (screen, 30.60–35.50) → EN: **DEFENDING 1v1** · ES: **DEFENDER EL 1v1**
-- rule_line_1 (screen, 31.00–35.50) → EN: **Close fast, then slow down** · ES: **Cierra rápido, luego frena**
-- rule_line_2 (screen, 31.80–35.50) → EN: **Side-on: show him away from goal** · ES: **De perfil: lejos del arco**
+- title_card (screen, 30.60–39.00) → EN: **DEFENDING 1v1** · ES: **DEFENDER EL 1v1**
+- rule_line_1 (screen, 31.00–39.00) → EN: **Close fast, then slow down** · ES: **Cierra rápido, luego frena**
+- rule_line_2 (screen, 31.80–39.00) → EN: **Side-on: show him away from goal** · ES: **De perfil: lejos del arco**
 - cta_chip (screen, 33.30–35.50) → EN: **Do you dive in or wait?** · ES: **¿Te lanzas o esperas?**
-- section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · 1v1 DEFENDING** · ES: **PITCH IQ · DEFENDER 1v1**
+- follow_cta_card (screen, 35.50–39.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.50–39.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.50–39.00) → EN: **PITCH IQ · 1v1 DEFENDING** · ES: **PITCH IQ · DEFENDER 1v1**
 
-**VO EN:** Close fast, slow down, side-on. Do you dive in or wait?  
-**VO ES:** Cierra rápido, frena, de perfil. ¿Te lanzas o esperas?  
+**VO EN:** Close fast, slow down, side-on. Do you dive in or wait? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Cierra rápido, frena, de perfil. ¿Te lanzas o esperas? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 31.0 s soft UI tick per rule line
 

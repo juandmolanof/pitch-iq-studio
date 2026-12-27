@@ -16,13 +16,14 @@ Two deep safeties. So where's the open space? 🏈
 In Cover 2, throw over the corner and in front of the safety.
 
 Could you spot the hole before the snap? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #cover2 #sportsiq
 ```
 
 ### TikTok
 ```
-Beat Cover 2 🏈 Find the hole. #americanfootball #nfl #footballiq #cover2 #sportsiq
+Beat Cover 2 🏈 Find the hole. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #cover2 #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Beat Cover 2 🏈 Find the hole. #americanfootball #nfl #footballiq #cover2 #spo
 Against Cover 2, throwing deep down the sideline goes straight to the deep-half safety. The space is in between: behind the corner sitting in the flat and in front of the safety. Drop it in the hole.
 
 Could you spot the hole before the snap?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Could you spot the hole before the snap? 👇
 ```

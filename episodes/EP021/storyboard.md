@@ -37,7 +37,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 60.6, "y": 50, "z_m"
 
 ## S1 · Hook: two passes · 00.00–03.50 s
 
-**Camera:** tactical_high, target (68,52), FOV 52°, slow push-in 5%.
+**Camera:** tactical_high, target (68,52), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A8; A8 (60,50); A9 (70,60); D6 (68,50); ball {'x': 60.6, 'y': 50, 'z_m': 0.11}
 
@@ -46,6 +46,9 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 60.6, "y": 50, "z_m"
 | 00.20 | highlight | D6 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **2 PASSES
+1 defender out** · ES: **2 PASES
+1 defensor afuera**
 - label_chip_question (D6, 00.60–03.50) → EN: **HOW?** · ES: **¿CÓMO?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **TWO PASSES** · ES: **DOS PASES**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · WALL PASS** · ES: **PITCH IQ · LA PARED**
@@ -168,22 +171,23 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 60.6, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** tactical_high, target (68,52), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A8; A8 (76,52); A9 (70,60); D6 (66,51); ball {'x': 76, 'y': 52, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **THE WALL PASS** · ES: **LA PARED**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Draw the defender first** · ES: **Primero atrae al defensor**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Pass, then run past him** · ES: **Pasa y pásalo corriendo**
+- title_card (screen, 29.60–38.00) → EN: **THE WALL PASS** · ES: **LA PARED**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Draw the defender first** · ES: **Primero atrae al defensor**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Pass, then run past him** · ES: **Pasa y pásalo corriendo**
 - cta_chip (screen, 32.30–34.50) → EN: **Who's your go-to wall pass partner?** · ES: **¿Con quién tiras más paredes?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **PITCH IQ · WALL PASS** · ES: **PITCH IQ · LA PARED**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **PITCH IQ · WALL PASS** · ES: **PITCH IQ · LA PARED**
 
-**VO EN:** Draw him, pass, run past. Who's your wall pass partner?  
-**VO ES:** Atráelo, pasa y pásalo. ¿Con quién tiras paredes?  
+**VO EN:** Draw him, pass, run past. Who's your wall pass partner? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Atráelo, pasa y pásalo. ¿Con quién tiras paredes? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

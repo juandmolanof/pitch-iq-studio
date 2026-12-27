@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The opponent closes on the net; the player tries a hard drive at him and hands him an easy volley.
 - **Solución:** He lifts the ball over him, deep; the net player has to turn and run back and loses the net.
 - **Regla para recordar:** The closer he comes, the more space there is behind him.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "He's glued to the net. You keep hitting it at him. Why?"
 - **CTA:** EN "Against a net rusher: pass or lob?"
 

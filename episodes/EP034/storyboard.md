@@ -29,7 +29,7 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 30.5, "y": 40, "z_m"
 
 ## S1 · Hook: still passed · 00.00–03.50 s
 
-**Camera:** behind_baseline_high, target (55,50), FOV 50°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (55,50), FOV 50°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder PA; PA (30,40); PB (90,55); ball {'x': 30.5, 'y': 40, 'z_m': 1.0}
 
@@ -38,6 +38,8 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 30.5, "y": 40, "z_m"
 | 00.20 | highlight | PA | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **STILL PASSED?
+go down the line**
 - label_chip_question (PA, 00.60–03.50) → EN: **WHY?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · APPROACH SHOT**
@@ -157,21 +159,22 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 30.5, "y": 40, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** behind_baseline_high, target (55,50), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder PA; PA (45,38); PB (88,37); ball {'x': 45, 'y': 38, 'z_m': 1.0}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **THE APPROACH**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Approach down the line**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Follow the ball to the net**
+- title_card (screen, 29.60–38.00) → EN: **THE APPROACH**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Approach down the line**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Follow the ball to the net**
 - cta_chip (screen, 32.30–34.50) → EN: **Where do you hit your approach?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · APPROACH SHOT**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · APPROACH SHOT**
 
-**VO EN:** Down the line, follow the ball. Where do you hit your approach?  
+**VO EN:** Down the line, follow the ball. Where do you hit your approach? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

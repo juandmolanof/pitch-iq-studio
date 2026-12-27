@@ -20,13 +20,14 @@ The striker runs away from goal. On purpose. Why? 🚪
 If he follows you, someone else gets his space.
 
 Classic nine or false nine? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #falsenine #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Away from goal, on purpose 🚪 The false nine. #football #soccer #footballtactics #falsenine #soccercoaching
+Away from goal, on purpose 🚪 The false nine. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #falsenine #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -37,12 +38,14 @@ Away from goal, on purpose 🚪 The false nine. #football #soccer #footballtacti
 A striker who stays high between two centre-backs is two against one. Drop into midfield and if a centre-back follows, the space he leaves is attacked by a winger's diagonal run.
 
 Classic nine or false nine?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Classic nine or false nine: which do you prefer? 👇
 ```
@@ -61,13 +64,14 @@ El delantero se aleja del arco. A propósito. ¿Por qué? 🚪
 Si te sigue, otro se queda con su espacio.
 
 ¿Nueve clásico o falso nueve? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Lejos del arco, a propósito 🚪 El falso nueve. #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol
+Lejos del arco, a propósito 🚪 El falso nueve. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -78,12 +82,14 @@ Lejos del arco, a propósito 🚪 El falso nueve. #fútbol #tácticadefútbol #f
 Un delantero que se queda entre dos centrales juega dos contra uno. Si baja al medio y un central lo sigue, el espacio que deja lo ataca un extremo en diagonal.
 
 ¿Nueve clásico o falso nueve?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #falsonueve
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Nueve clásico o falso nueve? 👇
 ```
@@ -108,13 +114,14 @@ Good approach. Perfect position at the net. Still passed. Why? 🎾
 Approach down the line, follow the ball.
 
 Where do you hit your approach? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Still passed at the net? 🎾 Approach down the line. #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
+Still passed at the net? 🎾 Approach down the line. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
@@ -125,12 +132,14 @@ Still passed at the net? 🎾 Approach down the line. #tennis #tennistips #tenni
 Approach cross-court and run to the middle of the net, and the line is wide open for the passing shot. Approach down the line and follow the ball: the line is covered and the cross-court pass is a harder shot.
 
 Where do you hit your approach?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #tennisstrategy
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Where do you hit your approach? 👇
 ```
@@ -155,13 +164,14 @@ Great cross. Nobody gets there. Whose fault? 🎯
 Don't wait for the cross. Attack it.
 
 Near post or far post: where do you go? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #striker #finishing #footballiq
 ```
 
 ### TikTok
 ```
-Don't wait for the cross 🎯 Attack the near post. #football #soccer #footballtactics #striker #finishing
+Don't wait for the cross 🎯 Attack the near post. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #striker #finishing
 ```
 
 ### YouTube Shorts
@@ -172,12 +182,14 @@ Don't wait for the cross 🎯 Attack the near post. #football #soccer #footballt
 Waiting on the penalty spot lets the defender step in front and clear the cross. Feint to the far post, then dart to the near post as the crosser lifts his head, and get there first.
 
 Near post or far post: where do you go?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Near post or far post: where do you go? 👇
 ```
@@ -196,13 +208,14 @@ Gran centro. Nadie llega. ¿De quién es la culpa? 🎯
 No esperes el centro. Atácalo.
 
 ¿Primer o segundo palo: adónde vas? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No esperes el centro 🎯 Ataca el primer palo. #fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol
+No esperes el centro 🎯 Ataca el primer palo. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -213,12 +226,14 @@ No esperes el centro 🎯 Ataca el primer palo. #fútbol #tácticadefútbol #del
 Si esperas en el punto penal, el defensor se cruza por delante y despeja. Amaga al segundo palo y entra al primero cuando el que centra levanta la cabeza: llegas primero.
 
 ¿Primer o segundo palo: adónde vas?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #delantero
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Primer o segundo palo: adónde vas tú? 👇
 ```
@@ -243,13 +258,14 @@ They pass it around the zone for twenty seconds. Then take a bad shot. 🏀
 Against a zone, get the ball to the middle.
 
 Against a zone: swing it outside or get to the middle? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Stuck against a zone? 🏀 Get to the middle. #basketball #zonedefense #hoops #basketballcoach #sportsiq
+Stuck against a zone? 🏀 Get to the middle. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #zonedefense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -260,12 +276,14 @@ Stuck against a zone? 🏀 Get to the middle. #basketball #zonedefense #hoops #b
 Passing around the outside of a 2-3 zone just makes it shift. Flash a player into the free-throw line, between its lines: when the middle defender steps up, the baseline opens.
 
 Against a zone: swing it outside or get to the middle?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #zonedefense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Against a zone: swing it or get to the middle? 👇
 ```
@@ -290,13 +308,14 @@ One dribble beats two defenders. How is that possible? 🛡️
 Behind. At an angle. Never level.
 
 Do you stand level or behind your teammate? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #defending #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Never level 🛡️ Cover your teammate. #football #soccer #footballtactics #defending #soccercoaching
+Never level 🛡️ Cover your teammate. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -307,12 +326,14 @@ Never level 🛡️ Cover your teammate. #football #soccer #footballtactics #def
 If you stand level with your teammate who is pressing, one dribble beats you both. Drop goal-side, at an angle, a few metres behind: if he's beaten, you're already there.
 
 Do you stand level or behind your teammate?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defenders: tag the teammate who always covers you 👇
 ```
@@ -331,13 +352,14 @@ Un regate supera a dos defensores. ¿Cómo es posible? 🛡️
 Detrás. En ángulo. Nunca en línea.
 
 ¿Te pones en línea o detrás de tu compañero? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Nunca en línea 🛡️ Cubre a tu compañero. #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol
+Nunca en línea 🛡️ Cubre a tu compañero. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -348,12 +370,14 @@ Nunca en línea 🛡️ Cubre a tu compañero. #fútbol #tácticadefútbol #defe
 Si te pones en línea con tu compañero que presiona, un regate los supera a los dos. Ubícate detrás, en ángulo y entre el balón y el arco: si lo superan, ya estás ahí.
 
 ¿Te pones en línea o detrás de tu compañero?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensores: etiqueta al compañero que siempre te cubre 👇
 ```
@@ -378,13 +402,14 @@ Two deep safeties. So where's the open space? 🏈
 In Cover 2, throw over the corner and in front of the safety.
 
 Could you spot the hole before the snap? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #cover2 #sportsiq
 ```
 
 ### TikTok
 ```
-Beat Cover 2 🏈 Find the hole. #americanfootball #nfl #footballiq #cover2 #sportsiq
+Beat Cover 2 🏈 Find the hole. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #cover2 #sportsiq
 ```
 
 ### YouTube Shorts
@@ -395,12 +420,14 @@ Beat Cover 2 🏈 Find the hole. #americanfootball #nfl #footballiq #cover2 #spo
 Against Cover 2, throwing deep down the sideline goes straight to the deep-half safety. The space is in between: behind the corner sitting in the flat and in front of the safety. Drop it in the hole.
 
 Could you spot the hole before the snap?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Could you spot the hole before the snap? 👇
 ```

@@ -16,13 +16,14 @@ He comes closer to help. Why does that help nobody? 🤔
 Don't come short. Find the gap.
 
 Where would you ask for the ball? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #betweenthelines #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Stop coming short 🤔 Find the gap between the lines. #football #soccer #footballtactics #betweenthelines #soccercoaching
+Stop coming short 🤔 Find the gap between the lines. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #betweenthelines #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Stop coming short 🤔 Find the gap between the lines. #football #soccer #footba
 Your attacking midfielder drops in front of their midfield to ask for the ball. He receives marked, facing his own goal, and no line is broken. Move up into the gap behind their midfield instead: one pass, one line broken.
 
 Where would you ask for the ball?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which player do you think is the best at finding space between the lines? 👇
 ```
@@ -57,13 +60,14 @@ Se acerca para ayudar. ¿Por qué no ayuda a nadie? 🤔
 No vengas corto. Busca el hueco.
 
 ¿Dónde pedirías el balón? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Deja de venir corto 🤔 Busca el hueco entre líneas. #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol
+Deja de venir corto 🤔 Busca el hueco entre líneas. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Deja de venir corto 🤔 Busca el hueco entre líneas. #fútbol #tácticadefútb
 Tu mediapunta baja por delante del medio rival a pedir el balón. Recibe marcado, de espaldas y sin romper ninguna línea. Mejor sube al hueco detrás de su medio: un pase, una línea rota.
 
 ¿Dónde pedirías el balón?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #entrelíneas
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Quién es para ti el mejor encontrando espacios entre líneas? 👇
 ```

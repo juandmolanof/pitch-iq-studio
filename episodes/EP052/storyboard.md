@@ -33,7 +33,7 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 40.5, "y": 50, "z_m"
 
 ## S1 · Hook: 3 on 2 · 00.00–03.50 s
 
-**Camera:** overhead_tilted, target (62,50), FOV 60°, slow push-in 5%.
+**Camera:** overhead_tilted, target (62,50), FOV 60°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O1; O1 (40,50); O2 (38,40); O3 (38,60); X2 (78,55); ball {'x': 40.5, 'y': 50, 'z_m': 1.0}
 
@@ -42,6 +42,8 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 40.5, "y": 50, "z_m"
 | 00.20 | highlight | O1 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **3 v 2
+and no score?**
 - count_chip_white (screen, 00.60–03.50) → EN: **3 v 2**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · FAST BREAK**
@@ -160,21 +162,22 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 40.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.00–34.00 s
+## S7 · Rule card + CTA · 29.00–37.50 s
 
 **Camera:** overhead_tilted, target (62,50), FOV 60°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O3; O1 (68,50); O2 (78,12); O3 (78,88); X2 (84,40); ball {'x': 78, 'y': 88, 'z_m': 1.0}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **FILL THE LANES**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Wings sprint wide**
-- rule_line_2 (screen, 30.30–34.00) → EN: **Ball stays in the middle**
+- title_card (screen, 29.10–37.50) → EN: **FILL THE LANES**
+- rule_line_1 (screen, 29.50–37.50) → EN: **Wings sprint wide**
+- rule_line_2 (screen, 30.30–37.50) → EN: **Ball stays in the middle**
 - cta_chip (screen, 31.80–34.00) → EN: **On the break: do you run wide or follow the ball?**
-- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · FAST BREAK**
+- follow_cta_card (screen, 34.00–37.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.00–37.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–37.50) → EN: **SPORT IQ · FAST BREAK**
 
-**VO EN:** On the break, run wide. Run wide or follow the ball?  
+**VO EN:** On the break, run wide. Run wide or follow the ball? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

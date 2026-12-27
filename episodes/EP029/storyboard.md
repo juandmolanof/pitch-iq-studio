@@ -46,7 +46,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: everyone one way · 00.00–03.50 s
 
-**Camera:** all22_high, target (32,54), FOV 54°, slow push-in 5%.
+**Camera:** all22_high, target (32,54), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O2 (22,50); D4 (31.5,66); D6 (37,58); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -55,6 +55,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | O2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **THEY ALL FLOW
+cut back**
 - arrow_orange (defense, 00.60–03.50) → EN: **FLOW**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · OUTSIDE ZONE**
@@ -199,21 +201,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** all22_high, target (32,54), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O2; O2 (36,47); D4 (31,72); D6 (35,70); ball {'x': 36, 'y': 47, 'z_m': 1.0}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **CUT IT BACK**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Press the edge first**
-- rule_line_2 (screen, 30.80–34.50) → EN: **They all flow? Cut back**
+- title_card (screen, 29.60–38.00) → EN: **CUT IT BACK**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Press the edge first**
+- rule_line_2 (screen, 30.80–38.00) → EN: **They all flow? Cut back**
 - cta_chip (screen, 32.30–34.50) → EN: **Running backs: bounce it or cut it back?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · OUTSIDE ZONE**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · OUTSIDE ZONE**
 
-**VO EN:** Press the edge, then read the flow. Bounce it or cut it back?  
+**VO EN:** Press the edge, then read the flow. Bounce it or cut it back? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

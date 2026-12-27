@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The direct corner goes into a set, crowded box; the defenders face the ball and head it clear.
 - **Solución:** If only one defender comes out, play short: two against one near the flag, then the return pass gives a new crossing angle with a defender pulled out of the box.
 - **Regla para recordar:** Two against one at the flag: change the angle, then deliver.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel beginner
 - **Hook:** EN "A corner, and they play it short. Waste of time?" / ES "Un córner y lo juegan en corto. ¿Pérdida de tiempo?"
 - **CTA:** EN "Short corner: smart or a waste?" / ES "Córner en corto: ¿inteligente o pérdida de tiempo?"
 

@@ -16,13 +16,14 @@ He's open. So why can't he get the ball? 🔦
 Free isn't enough. Step out of his shadow.
 
 Do you check your angle before asking for it? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #passing #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Open but no ball? 🔦 Get out of his shadow. #football #soccer #footballtactics #passing #soccercoaching
+Open but no ball? 🔦 Get out of his shadow. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #passing #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Open but no ball? 🔦 Get out of his shadow. #football #soccer #footballtactics
 Standing right behind the pressing defender, you look free but the pass is blocked by his body. Two or three steps sideways take you out of his shadow: clear lane, and a triangle with the passer.
 
 Do you check your angle before asking for it?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Coaches: how do you teach cover shadows? 👇
 ```
@@ -57,13 +60,14 @@ Está solo. ¿Por qué no le llega el balón? 🔦
 Estar solo no basta. Sal de su sombra.
 
 ¿Miras tu ángulo antes de pedirla? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Solo y no le llega? 🔦 Sal de su sombra. #fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol
+¿Solo y no le llega? 🔦 Sal de su sombra. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Estar solo no basta. Sal de su sombra.
 Si te quedas justo detrás del defensor que presiona, pareces libre pero su cuerpo tapa el pase. Dos o tres pasos al costado te sacan de su sombra: línea de pase limpia y un triángulo con el que la tiene.
 
 ¿Miras tu ángulo antes de pedirla?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #apoyos
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Entrenadores: ¿cómo enseñan la sombra del defensor? 👇
 ```

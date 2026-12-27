@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The back line steps up while the midfielder on the ball has his head up and no pressure; one ball over the top beats them.
 - **Solución:** When the ball is 'open' (no pressure, head up), the line drops a few metres to protect the space behind; it steps up only when the ball is 'closed'.
 - **Regla para recordar:** Open ball: drop. Closed ball: step up.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "Your back line steps up. One pass, and they're all beaten. Why?" / ES "Tu defensa sube. Un pase y quedan todos superados. ¿Por qué?"
 - **CTA:** EN "Open ball or closed ball: what's your call?" / ES "¿Balón descubierto o tapado: qué haces?"
 

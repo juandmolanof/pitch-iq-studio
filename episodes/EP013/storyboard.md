@@ -47,7 +47,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 
 
 ## S1 · Hook: crowd on one side · 00.00–03.50 s
 
-**Camera:** tactical_high, target (70,50), FOV 64°, slow push-in 3%.
+**Camera:** tactical_high, target (70,50), FOV 64°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 3%.
 
 **Initial state (key actors):** ball holder A8; A8 (62,30); A6 (55,50); A7 (78,92); D2 (79,84); D3 (78,16); ball {'x': 62, 'y': 30, 'z_m': 0.11}
 
@@ -56,6 +56,9 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 
 | 00.20 | highlight | A7 | — | — | 3.3 | Green ring pulses on the isolated A7. |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **OVERLOAD HERE,
+attack there** · ES: **CARGA AQUÍ,
+ataca allá**
 - label_chip_question (A7, 00.60–03.50) → EN: **FAR AWAY?** · ES: **¿LEJOS?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHERE'S THE SPACE?** · ES: **¿DÓNDE ESTÁ EL ESPACIO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
@@ -185,22 +188,23 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 62, "y": 30, "z_m": 
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 25.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 31.00–36.00 s
+## S7 · Rule card + CTA · 31.00–39.50 s
 
 **Camera:** tactical_high, target (70,50), FOV 64°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A7; A8 (62,30); A6 (55,50); A7 (78,92); D2 (80,86); D3 (78,16); ball {'x': 78, 'y': 92, 'z_m': 0.11}. Freeze of master time 25.0 s.
 
 **Overlays:**
-- title_card (screen, 31.10–36.00) → EN: **OVERLOAD TO ISOLATE** · ES: **CARGAR PARA AISLAR**
-- rule_line_1 (screen, 31.50–36.00) → EN: **Overload one side** · ES: **Carga un lado**
-- rule_line_2 (screen, 32.30–36.00) → EN: **Then switch to the free side** · ES: **Luego cambia al lado libre**
+- title_card (screen, 31.10–39.50) → EN: **OVERLOAD TO ISOLATE** · ES: **CARGAR PARA AISLAR**
+- rule_line_1 (screen, 31.50–39.50) → EN: **Overload one side** · ES: **Carga un lado**
+- rule_line_2 (screen, 32.30–39.50) → EN: **Then switch to the free side** · ES: **Luego cambia al lado libre**
 - cta_chip (screen, 33.80–36.00) → EN: **Would you switch it or keep it?** · ES: **¿Cambiarías de frente o insistirías?**
-- section_chip_top_left_2 (screen, 31.00–36.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 31.00–36.00) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
+- follow_cta_card (screen, 36.00–39.50) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 31.00–39.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 31.00–39.50) → EN: **PITCH IQ · SWITCH OF PLAY** · ES: **PITCH IQ · CAMBIO DE FRENTE**
 
-**VO EN:** Overload one side, finish on the other. Would you switch it?  
-**VO ES:** Carga un lado y termina en el otro. ¿Cambiarías de frente?  
+**VO EN:** Overload one side, finish on the other. Would you switch it? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Carga un lado y termina en el otro. ¿Cambiarías de frente? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 31.5 s soft UI tick per rule line
 

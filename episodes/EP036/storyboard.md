@@ -48,7 +48,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: two deep · 00.00–03.50 s
 
-**Camera:** all22_high, target (42,70), FOV 56°, slow push-in 5%.
+**Camera:** all22_high, target (42,70), FOV 56°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O1 (24,50); O9 (30,90); D7 (33,88); D9 (56,72); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -57,6 +57,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | D9 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **2 DEEP?
+find the hole**
 - label_chip_question (screen, 00.60–03.50) → EN: **OPEN?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHERE?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · COVER 2**
@@ -181,21 +183,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** all22_high, target (42,70), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O9; O1 (20,50); O9 (58,93); D7 (36,90); D9 (62,82); ball {'x': 58, 'y': 93, 'z_m': 1.0}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **BEAT COVER 2**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Over the corner**
-- rule_line_2 (screen, 31.30–35.00) → EN: **In front of the safety**
+- title_card (screen, 30.10–38.50) → EN: **BEAT COVER 2**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Over the corner**
+- rule_line_2 (screen, 31.30–38.50) → EN: **In front of the safety**
 - cta_chip (screen, 32.80–35.00) → EN: **Could you spot the hole before the snap?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **SPORT IQ · COVER 2**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **SPORT IQ · COVER 2**
 
-**VO EN:** Over the corner, in front of the safety. Could you spot the hole?  
+**VO EN:** Over the corner, in front of the safety. Could you spot the hole? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

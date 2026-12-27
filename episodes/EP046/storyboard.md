@@ -34,7 +34,7 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 62.5, "y": 50, "z_m"
 
 ## S1 · Hook: loses the rebound · 00.00–03.50 s
 
-**Camera:** overhead_tilted, target (80,40), FOV 50°, slow push-in 5%.
+**Camera:** overhead_tilted, target (80,40), FOV 50°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O1; X4 (80,34); O4 (77.5,31); ball {'x': 62.5, 'y': 50, 'z_m': 1.0}
 
@@ -43,6 +43,8 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 62.5, "y": 50, "z_m"
 | 00.20 | highlight | X4 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **WATCH THE BALL?
+find your man**
 - label_chip_question (X4, 00.60–03.50) → EN: **WHY?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · BOX OUT**
@@ -162,21 +164,22 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 62.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.00–34.00 s
+## S7 · Rule card + CTA · 29.00–37.50 s
 
 **Camera:** overhead_tilted, target (80,40), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder X4; X4 (83,40); O4 (77,31); ball {'x': 83, 'y': 40, 'z_m': 1.0}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **BOX OUT**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Find your man first**
-- rule_line_2 (screen, 30.30–34.00) → EN: **Hold him, then go get it**
+- title_card (screen, 29.10–37.50) → EN: **BOX OUT**
+- rule_line_1 (screen, 29.50–37.50) → EN: **Find your man first**
+- rule_line_2 (screen, 30.30–37.50) → EN: **Hold him, then go get it**
 - cta_chip (screen, 31.80–34.00) → EN: **Do you find your man or chase the ball?**
-- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · BOX OUT**
+- follow_cta_card (screen, 34.00–37.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.00–37.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–37.50) → EN: **SPORT IQ · BOX OUT**
 
-**VO EN:** Find, hit, hold, then the ball. Your man or the ball?  
+**VO EN:** Find, hit, hold, then the ball. Your man or the ball? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

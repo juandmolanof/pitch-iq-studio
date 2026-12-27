@@ -38,7 +38,7 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 97.5, "y": 79.6, "z_
 
 ## S1 · Hook: why not cross? · 00.00–03.50 s
 
-**Camera:** tactical_high, target (90,60), FOV 54°, slow push-in 5%.
+**Camera:** tactical_high, target (90,60), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A7; A7 (97,80); A8 (78,55); D4 (92,50); ball {'x': 97.5, 'y': 79.6, 'z_m': 0.11}
 
@@ -47,6 +47,9 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 97.5, "y": 79.6, "z_
 | 00.20 | highlight | A7 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **DON'T CROSS
+look back** · ES: **NO CENTRES
+mira atrás**
 - label_chip_question (A7, 00.60–03.50) → EN: **CROSS?** · ES: **¿CENTRO?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY NOT?** · ES: **¿POR QUÉ NO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · CUTBACK** · ES: **PITCH IQ · PASE ATRÁS**
@@ -170,22 +173,23 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 97.5, "y": 79.6, "z_
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** tactical_high, target (90,60), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A8; A7 (97,80); A8 (88.5,53); D4 (96,52); ball {'x': 88.5, 'y': 53, 'z_m': 0.11}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **THE CUTBACK** · ES: **EL PASE ATRÁS**
-- rule_line_1 (screen, 30.50–35.00) → EN: **At the byline, look back** · ES: **En la línea de fondo, mira atrás**
-- rule_line_2 (screen, 31.30–35.00) → EN: **Find the runner at the spot** · ES: **Busca al que llega al punto penal**
+- title_card (screen, 30.10–38.50) → EN: **THE CUTBACK** · ES: **EL PASE ATRÁS**
+- rule_line_1 (screen, 30.50–38.50) → EN: **At the byline, look back** · ES: **En la línea de fondo, mira atrás**
+- rule_line_2 (screen, 31.30–38.50) → EN: **Find the runner at the spot** · ES: **Busca al que llega al punto penal**
 - cta_chip (screen, 32.80–35.00) → EN: **Cross or cutback: what do you choose?** · ES: **¿Centro o pase atrás: qué eliges?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **PITCH IQ · CUTBACK** · ES: **PITCH IQ · PASE ATRÁS**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **PITCH IQ · CUTBACK** · ES: **PITCH IQ · PASE ATRÁS**
 
-**VO EN:** At the byline, look back. Cross or cutback?  
-**VO ES:** En la línea de fondo, mira atrás. ¿Centro o pase atrás?  
+**VO EN:** At the byline, look back. Cross or cutback? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** En la línea de fondo, mira atrás. ¿Centro o pase atrás? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

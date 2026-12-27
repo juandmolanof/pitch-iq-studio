@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The striker stays high between two centre-backs: two against one, back to goal, nothing opens.
 - **Solución:** The striker drops into midfield; if a centre-back follows, the space he leaves is attacked by a winger's diagonal run.
 - **Regla para recordar:** If he follows you, someone else gets his space.
-- **Formato:** error / rewind / solution · duración 35.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel intermediate
 - **Hook:** EN "The striker runs away from goal. On purpose. Why?" / ES "El delantero se aleja del arco. A propósito. ¿Por qué?"
 - **CTA:** EN "Classic nine or false nine?" / ES "¿Nueve clásico o falso nueve?"
 

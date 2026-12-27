@@ -38,7 +38,7 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 50.5, "y": 50, "z_m"
 
 ## S1 · Hook: twenty seconds · 00.00–03.50 s
 
-**Camera:** overhead_tilted, target (72,50), FOV 54°, slow push-in 5%.
+**Camera:** overhead_tilted, target (72,50), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O1; O5 (88,76); X4 (82,50); O4 (90,22); ball {'x': 50.5, 'y': 50, 'z_m': 1.0}
 
@@ -47,6 +47,8 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 50.5, "y": 50, "z_m"
 | 00.20 | highlight | O1 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **ZONE?
+get to the middle**
 - label_chip_question (screen, 00.60–03.50) → EN: **THEN WHAT?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · ZONE OFFENSE**
@@ -170,21 +172,22 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 50.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** overhead_tilted, target (72,50), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O4; O5 (62,52); X4 (70,51); O4 (88,34); ball {'x': 88, 'y': 34, 'z_m': 1.0}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **BEAT THE ZONE**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Flash to the free-throw line**
-- rule_line_2 (screen, 31.30–35.00) → EN: **Make the middle step up**
+- title_card (screen, 30.10–38.50) → EN: **BEAT THE ZONE**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Flash to the free-throw line**
+- rule_line_2 (screen, 31.30–38.50) → EN: **Make the middle step up**
 - cta_chip (screen, 32.80–35.00) → EN: **Against a zone: swing it outside or get to the middle?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **SPORT IQ · ZONE OFFENSE**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **SPORT IQ · ZONE OFFENSE**
 
-**VO EN:** Against a zone, get the ball to the middle. Swing it or flash?  
+**VO EN:** Against a zone, get the ball to the middle. Swing it or flash? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

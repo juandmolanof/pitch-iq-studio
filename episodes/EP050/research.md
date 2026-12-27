@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The centre-back has space and no pressure but passes sideways straight away; nothing is gained and the press shifts across.
 - **Solución:** He carries the ball into the space; when a midfielder steps out to stop him, he passes to the teammate that midfielder just left.
 - **Regla para recordar:** Carry until someone comes; then pass to the one he left.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "Space in front, no pressure. And he passes it sideways. Why?" / ES "Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?"
 - **CTA:** EN "Pass early or carry until someone comes?" / ES "¿Pasas rápido o conduces hasta que alguien salga?"
 

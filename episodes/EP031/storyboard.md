@@ -39,7 +39,7 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 58.6, "y": 55, "z_m"
 
 ## S1 · Hook: away from goal · 00.00–03.50 s
 
-**Camera:** tactical_high, target (76,46), FOV 58°, slow push-in 5%.
+**Camera:** tactical_high, target (76,46), FOV 58°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A8; A9 (82,48); A11 (76,22); D4 (84,44); A8 (58,55); ball {'x': 58.6, 'y': 55, 'z_m': 0.11}
 
@@ -48,6 +48,9 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 58.6, "y": 55, "z_m"
 | 00.20 | highlight | A9 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **AWAY FROM GOAL
+on purpose** · ES: **LEJOS DEL ARCO
+a propósito**
 - label_chip_question (A9, 00.60–03.50) → EN: **ON PURPOSE?** · ES: **¿A PROPÓSITO?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?** · ES: **¿POR QUÉ?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · FALSE NINE** · ES: **PITCH IQ · FALSO NUEVE**
@@ -170,22 +173,23 @@ Initial state: {"ball_holder": "A8", "ball_position": {"x": 58.6, "y": 55, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.50–35.50 s
+## S7 · Rule card + CTA · 30.50–39.00 s
 
 **Camera:** tactical_high, target (76,46), FOV 58°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A11; A9 (68,50); A11 (90,40); D4 (73,49); A8 (58,55); ball {'x': 90, 'y': 40, 'z_m': 0.11}. Freeze of master time 24.5 s.
 
 **Overlays:**
-- title_card (screen, 30.60–35.50) → EN: **FALSE NINE** · ES: **FALSO NUEVE**
-- rule_line_1 (screen, 31.00–35.50) → EN: **Drop into midfield** · ES: **Baja al medio**
-- rule_line_2 (screen, 31.80–35.50) → EN: **A runner takes his space** · ES: **Otro ataca su espacio**
+- title_card (screen, 30.60–39.00) → EN: **FALSE NINE** · ES: **FALSO NUEVE**
+- rule_line_1 (screen, 31.00–39.00) → EN: **Drop into midfield** · ES: **Baja al medio**
+- rule_line_2 (screen, 31.80–39.00) → EN: **A runner takes his space** · ES: **Otro ataca su espacio**
 - cta_chip (screen, 33.30–35.50) → EN: **Classic nine or false nine?** · ES: **¿Nueve clásico o falso nueve?**
-- section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · FALSE NINE** · ES: **PITCH IQ · FALSO NUEVE**
+- follow_cta_card (screen, 35.50–39.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.50–39.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.50–39.00) → EN: **PITCH IQ · FALSE NINE** · ES: **PITCH IQ · FALSO NUEVE**
 
-**VO EN:** If he follows you, someone gets his space. Classic or false nine?  
-**VO ES:** Si te sigue, otro gana su espacio. ¿Nueve clásico o falso?  
+**VO EN:** If he follows you, someone gets his space. Classic or false nine? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Si te sigue, otro gana su espacio. ¿Nueve clásico o falso? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 31.0 s soft UI tick per rule line
 

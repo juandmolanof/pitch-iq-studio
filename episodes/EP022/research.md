@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** After a miss, every defender runs to find his own man; nobody stops the ball handler and he goes straight to the rim.
 - **Solución:** The first defender back sprints to the paint and steps up to stop the ball; the others match up behind him.
 - **Regla para recordar:** In transition: rim first, ball second, your man third.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "Everyone found their man. Nobody stopped the ball."
 - **CTA:** EN "Getting back on defense: find your man or stop the ball?"
 

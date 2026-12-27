@@ -38,7 +38,7 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 22.6, "y": 40, "z_m"
 
 ## S1 · Hook: lost? · 00.00–03.50 s
 
-**Camera:** tactical_high, target (34,60), FOV 58°, slow push-in 5%.
+**Camera:** tactical_high, target (34,60), FOV 58°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A4; A2 (35,90); A6 (36,52); A4 (22,40); D9 (40,48); D10 (42,58); ball {'x': 22.6, 'y': 40, 'z_m': 0.11}
 
@@ -47,6 +47,9 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 22.6, "y": 40, "z_m"
 | 00.20 | highlight | A2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **LOST?
+on purpose** · ES: **¿PERDIDO?
+a propósito**
 - label_chip_question (A2, 00.60–03.50) → EN: **LOST?** · ES: **¿PERDIDO?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **LOST?** · ES: **¿PERDIDO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
@@ -170,22 +173,23 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 22.6, "y": 40, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** tactical_high, target (34,60), FOV 58°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A2; A2 (36,64); A6 (36,52); A4 (22,40); D9 (30,44); D10 (38,54); ball {'x': 36, 'y': 64, 'z_m': 0.11}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **INVERTED FULL-BACK** · ES: **LATERAL POR DENTRO**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Step inside next to the six** · ES: **Métete junto al volante**
-- rule_line_2 (screen, 31.30–35.00) → EN: **Two v two beats one v two** · ES: **Dos contra dos gana a uno contra dos**
+- title_card (screen, 30.10–38.50) → EN: **INVERTED FULL-BACK** · ES: **LATERAL POR DENTRO**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Step inside next to the six** · ES: **Métete junto al volante**
+- rule_line_2 (screen, 31.30–38.50) → EN: **Two v two beats one v two** · ES: **Dos contra dos gana a uno contra dos**
 - cta_chip (screen, 32.80–35.00) → EN: **Full-back: wide or inside in build-up?** · ES: **Lateral: ¿abierto o por dentro en la salida?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
-**VO EN:** Step inside, win the middle. Wide or inside?  
-**VO ES:** Por dentro ganas el medio. ¿Abierto o por dentro?  
+**VO EN:** Step inside, win the middle. Wide or inside? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Por dentro ganas el medio. ¿Abierto o por dentro? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

@@ -16,13 +16,14 @@ You lose the ball. The next seconds decide everything. ⏱️
 Right after losing it, they aren't organised yet.
 
 Does your team counter-press or drop? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #gegenpressing #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Lost it? Press now ⏱️ The counter-press. #football #soccer #footballtactics #gegenpressing #soccercoaching
+Lost it? Press now ⏱️ The counter-press. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #gegenpressing #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Lost it? Press now ⏱️ The counter-press. #football #soccer #footballtactics 
 You lose the ball. If the nearest players jog back, the opponent turns and plays forward. If they press at once, surround the ball and close the forward pass, the opponent is caught still disorganised.
 
 Does your team counter-press or drop?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Does your team counter-press or drop after losing the ball? 👇
 ```
@@ -57,13 +60,14 @@ Pierdes el balón. Los segundos siguientes lo deciden todo. ⏱️
 Justo después de perderlo, el rival todavía no está ordenado.
 
 ¿Tu equipo presiona tras pérdida o repliega? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿La perdiste? Presiona ya ⏱️ Presión tras pérdida. #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol
+¿La perdiste? Presiona ya ⏱️ Presión tras pérdida. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Justo después de perderlo, el rival todavía no está ordenado.
 Pierdes el balón. Si los más cercanos trotan hacia atrás, el rival gira y juega vertical. Si presionan de inmediato, rodean el balón y cierran el pase adelante, al rival lo agarran todavía desordenado.
 
 ¿Tu equipo presiona tras pérdida o repliega?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #presión
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Tu equipo presiona tras pérdida o repliega? 👇
 ```

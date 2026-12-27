@@ -43,7 +43,7 @@ Initial state: {"ball_holder": "A1", "ball_position": {"x": 5.6, "y": 50, "z_m":
 
 ## S1 · Hook: free time · 00.00–03.50 s
 
-**Camera:** tactical_high, target (20,52), FOV 58°, slow push-in 5%.
+**Camera:** tactical_high, target (20,52), FOV 58°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A1; A1 (5,50); A4 (8,30); A5 (8,70); A2 (22,92); B9 (19,42); B10 (19,58); ball {'x': 5.6, 'y': 50, 'z_m': 0.11}
 
@@ -52,6 +52,9 @@ Initial state: {"ball_holder": "A1", "ball_position": {"x": 5.6, "y": 50, "z_m":
 | 00.20 | highlight | A1 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **FREE TIME
+from the rulebook** · ES: **TIEMPO GRATIS
+del reglamento**
 - box_outline_white (penalty area, 00.60–03.50)
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **FREE TIME?** · ES: **¿TIEMPO GRATIS?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · GOAL KICK** · ES: **PITCH IQ · SAQUE DE META**
@@ -178,22 +181,23 @@ Initial state: {"ball_holder": "A1", "ball_position": {"x": 5.6, "y": 50, "z_m":
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.50–35.50 s
+## S7 · Rule card + CTA · 30.50–39.00 s
 
 **Camera:** tactical_high, target (20,52), FOV 58°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A2; A1 (5,50); A4 (8,30); A5 (8,70); A2 (22,92); B9 (14,50); B10 (13,64); ball {'x': 22, 'y': 92, 'z_m': 0.11}. Freeze of master time 24.5 s.
 
 **Overlays:**
-- title_card (screen, 30.60–35.50) → EN: **USE THE BOX** · ES: **USA EL ÁREA**
-- rule_line_1 (screen, 31.00–35.50) → EN: **Split wide inside the box** · ES: **Ábranse dentro del área**
-- rule_line_2 (screen, 31.80–35.50) → EN: **They wait outside: use the time** · ES: **Ellos esperan afuera: usa el tiempo**
+- title_card (screen, 30.60–39.00) → EN: **USE THE BOX** · ES: **USA EL ÁREA**
+- rule_line_1 (screen, 31.00–39.00) → EN: **Split wide inside the box** · ES: **Ábranse dentro del área**
+- rule_line_2 (screen, 31.80–39.00) → EN: **They wait outside: use the time** · ES: **Ellos esperan afuera: usa el tiempo**
 - cta_chip (screen, 33.30–35.50) → EN: **Short or long: what does your team do?** · ES: **¿Corto o largo: qué hace tu equipo?**
-- section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · GOAL KICK** · ES: **PITCH IQ · SAQUE DE META**
+- follow_cta_card (screen, 35.50–39.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.50–39.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.50–39.00) → EN: **PITCH IQ · GOAL KICK** · ES: **PITCH IQ · SAQUE DE META**
 
-**VO EN:** Split wide inside the box. Short or long: what does your team do?  
-**VO ES:** Ábranse dentro del área. ¿Corto o largo: qué hace tu equipo?  
+**VO EN:** Split wide inside the box. Short or long: what does your team do? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Ábranse dentro del área. ¿Corto o largo: qué hace tu equipo? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 31.0 s soft UI tick per rule line
 

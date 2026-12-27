@@ -41,7 +41,7 @@ Initial state: {"ball_holder": "A5", "ball_position": {"x": 40.6, "y": 60, "z_m"
 
 ## S1 · Hook: coming closer · 00.00–03.50 s
 
-**Camera:** tactical_high, target (58,52), FOV 56°, slow push-in 5%.
+**Camera:** tactical_high, target (58,52), FOV 56°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A5; A5 (40,60); A10 (55,52); D6 (58,42); D8 (58,60); D4 (74,44); D5 (74,58); ball {'x': 40.6, 'y': 60, 'z_m': 0.11}
 
@@ -50,6 +50,9 @@ Initial state: {"ball_holder": "A5", "ball_position": {"x": 40.6, "y": 60, "z_m"
 | 00.20 | highlight | A10 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **STOP COMING SHORT
+find the gap** · ES: **NO VENGAS CORTO
+busca el hueco**
 - label_chip_question (A10, 00.60–03.50) → EN: **HELPING?** · ES: **¿AYUDA?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY NOT?** · ES: **¿POR QUÉ NO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · BETWEEN THE LINES** · ES: **PITCH IQ · ENTRE LÍNEAS**
@@ -171,22 +174,23 @@ Initial state: {"ball_holder": "A5", "ball_position": {"x": 40.6, "y": 60, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.50–35.50 s
+## S7 · Rule card + CTA · 30.50–39.00 s
 
 **Camera:** tactical_high, target (58,52), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A10; A5 (40,60); A10 (65,50); D6 (58,42); D8 (58,60); D4 (74,44); D5 (71,55); ball {'x': 65, 'y': 50, 'z_m': 0.11}. Freeze of master time 24.5 s.
 
 **Overlays:**
-- title_card (screen, 30.60–35.50) → EN: **BETWEEN THE LINES** · ES: **ENTRE LÍNEAS**
-- rule_line_1 (screen, 31.00–35.50) → EN: **Don't come short in front** · ES: **No vengas corto por delante**
-- rule_line_2 (screen, 31.80–35.50) → EN: **Find the gap behind their midfield** · ES: **Busca el hueco detrás de su medio**
+- title_card (screen, 30.60–39.00) → EN: **BETWEEN THE LINES** · ES: **ENTRE LÍNEAS**
+- rule_line_1 (screen, 31.00–39.00) → EN: **Don't come short in front** · ES: **No vengas corto por delante**
+- rule_line_2 (screen, 31.80–39.00) → EN: **Find the gap behind their midfield** · ES: **Busca el hueco detrás de su medio**
 - cta_chip (screen, 33.30–35.50) → EN: **Where would you ask for the ball?** · ES: **¿Dónde pedirías el balón?**
-- section_chip_top_left_2 (screen, 30.50–35.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.50–35.50) → EN: **PITCH IQ · BETWEEN THE LINES** · ES: **PITCH IQ · ENTRE LÍNEAS**
+- follow_cta_card (screen, 35.50–39.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.50–39.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.50–39.00) → EN: **PITCH IQ · BETWEEN THE LINES** · ES: **PITCH IQ · ENTRE LÍNEAS**
 
-**VO EN:** Don't come short. Find the gap. Where would you ask for it?  
-**VO ES:** No vengas corto. Busca el hueco. ¿Dónde la pedirías?  
+**VO EN:** Don't come short. Find the gap. Where would you ask for it? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** No vengas corto. Busca el hueco. ¿Dónde la pedirías? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 31.0 s soft UI tick per rule line
 

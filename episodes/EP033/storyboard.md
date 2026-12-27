@@ -37,7 +37,7 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 62.6, "y": 50, "z_m
 
 ## S1 · Hook: two beaten · 00.00–03.50 s
 
-**Camera:** tactical_high, target (70,55), FOV 52°, slow push-in 5%.
+**Camera:** tactical_high, target (70,55), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A10; D6 (66,50); D8 (66,60); A10 (62,50); ball {'x': 62.6, 'y': 50, 'z_m': 0.11}
 
@@ -46,6 +46,9 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 62.6, "y": 50, "z_m
 | 00.20 | highlight | D8 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **NEVER LEVEL
+cover him** · ES: **NUNCA EN LÍNEA
+cúbrelo**
 - label_chip_question (D8, 00.60–03.50) → EN: **YOU** · ES: **TÚ**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **HOW?** · ES: **¿CÓMO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · COVER** · ES: **PITCH IQ · COBERTURA**
@@ -168,22 +171,23 @@ Initial state: {"ball_holder": "A10", "ball_position": {"x": 62.6, "y": 50, "z_m
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** tactical_high, target (70,55), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A10; D6 (66,47); D8 (73,48); A10 (70,47); ball {'x': 70, 'y': 47, 'z_m': 0.11}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **THE SECOND DEFENDER** · ES: **EL SEGUNDO DEFENSOR**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Behind your teammate** · ES: **Detrás de tu compañero**
-- rule_line_2 (screen, 31.30–35.00) → EN: **At an angle, never level** · ES: **En ángulo, nunca en línea**
+- title_card (screen, 30.10–38.50) → EN: **THE SECOND DEFENDER** · ES: **EL SEGUNDO DEFENSOR**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Behind your teammate** · ES: **Detrás de tu compañero**
+- rule_line_2 (screen, 31.30–38.50) → EN: **At an angle, never level** · ES: **En ángulo, nunca en línea**
 - cta_chip (screen, 32.80–35.00) → EN: **Do you stand level or behind your teammate?** · ES: **¿Te pones en línea o detrás de tu compañero?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **PITCH IQ · COVER** · ES: **PITCH IQ · COBERTURA**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **PITCH IQ · COVER** · ES: **PITCH IQ · COBERTURA**
 
-**VO EN:** Behind, at an angle, never level. Where do you stand?  
-**VO ES:** Detrás, en ángulo, nunca en línea. ¿Dónde te pones?  
+**VO EN:** Behind, at an angle, never level. Where do you stand? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Detrás, en ángulo, nunca en línea. ¿Dónde te pones? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

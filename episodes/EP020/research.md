@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The goalkeeper kicks long by default; the ball becomes a 50/50 contest in midfield.
 - **Solución:** Centre-backs split wide inside the box; opponents must start outside the box until the kick, so the short pass gives the centre-back time to play out.
 - **Regla para recordar:** Split wide inside the box; they must wait outside, so use the time.
-- **Formato:** error / rewind / solution · duración 35.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel beginner
 - **Hook:** EN "Goal kicks give you free time. Do you use it?" / ES "El saque de meta te regala tiempo. ¿Lo usas?"
 - **CTA:** EN "Short or long: what does your team do?" / ES "¿Corto o largo: qué hace tu equipo?"
 

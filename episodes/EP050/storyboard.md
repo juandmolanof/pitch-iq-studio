@@ -37,7 +37,7 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 30.6, "y": 40, "z_m"
 
 ## S1 · Hook: sideways · 00.00–03.50 s
 
-**Camera:** tactical_high, target (42,44), FOV 56°, slow push-in 5%.
+**Camera:** tactical_high, target (42,44), FOV 56°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A4; A4 (30,40); D8 (56,38); A8 (52,34); ball {'x': 30.6, 'y': 40, 'z_m': 0.11}
 
@@ -46,6 +46,9 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 30.6, "y": 40, "z_m"
 | 00.20 | highlight | A4 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **NO PRESSURE?
+carry it** · ES: **¿SIN PRESIÓN?
+conduce**
 - ground_zone_neutral (polygon:(32,30)(46,30)(46,46)(32,46), 00.60–03.50) → EN: **SPACE** · ES: **ESPACIO**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?** · ES: **¿POR QUÉ?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · CARRY** · ES: **PITCH IQ · CONDUCCIÓN**
@@ -167,22 +170,23 @@ Initial state: {"ball_holder": "A4", "ball_position": {"x": 30.6, "y": 40, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** tactical_high, target (42,44), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A8; A4 (42,38); D8 (48,39); A8 (55,30); ball {'x': 55, 'y': 30, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **CARRY IT** · ES: **CONDUCE**
-- rule_line_1 (screen, 30.00–34.50) → EN: **No pressure? Carry it** · ES: **¿Sin presión? Conduce**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Pass to the one he left** · ES: **Pasa al que dejó libre**
+- title_card (screen, 29.60–38.00) → EN: **CARRY IT** · ES: **CONDUCE**
+- rule_line_1 (screen, 30.00–38.00) → EN: **No pressure? Carry it** · ES: **¿Sin presión? Conduce**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Pass to the one he left** · ES: **Pasa al que dejó libre**
 - cta_chip (screen, 32.30–34.50) → EN: **Pass early or carry until someone comes?** · ES: **¿Pasas rápido o conduces hasta que alguien salga?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **PITCH IQ · CARRY** · ES: **PITCH IQ · CONDUCCIÓN**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **PITCH IQ · CARRY** · ES: **PITCH IQ · CONDUCCIÓN**
 
-**VO EN:** Carry until someone comes, then pass to the one he left. Your call?  
-**VO ES:** Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces?  
+**VO EN:** Carry until someone comes, then pass to the one he left. Your call? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

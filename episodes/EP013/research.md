@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The team keeps forcing passes on the crowded side, where the defenders are, and loses the ball.
 - **Solución:** Keep the overload as bait, play back into the middle and switch quickly to the isolated winger before the defence slides.
 - **Regla para recordar:** Overload one side; finish on the other.
-- **Formato:** error / rewind / solution · duración 36.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 39.5 s · nivel intermediate
 - **Hook:** EN "Five players near the ball. The best option is far away." / ES "Cinco jugadores junto al balón. La mejor opción está lejos."
 - **CTA:** EN "Would you switch it or keep it?" / ES "¿Cambiarías de frente o insistirías?"
 

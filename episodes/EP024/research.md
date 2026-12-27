@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The player is still walking back to the middle when the opponent hits, so the first step toward the ball starts late.
 - **Solución:** Recover, then do a small split step just before the opponent makes contact, landing ready to push off toward the ball.
 - **Regla para recordar:** Split step just before they hit; land ready to go either way.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "You're fast. So why are you always late to the ball?"
 - **CTA:** EN "Do you split step on every shot?"
 

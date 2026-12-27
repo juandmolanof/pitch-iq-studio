@@ -16,13 +16,14 @@ Three defenders deep. Four receivers running at them. Do the math. 🏈
 Three can't cover four.
 
 Which seam would you throw? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### TikTok
 ```
-3 deep v 4 receivers 🏈 Do the math. #americanfootball #nfl #footballiq #quarterback #sportsiq
+3 deep v 4 receivers 🏈 Do the math. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Which seam would you throw? 👇
 Cover 3 has three deep defenders. Send only two receivers deep and they cover them easily. Send four and the middle safety can only take one seam: throw to the other.
 
 Which seam would you throw?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which seam would you throw? 👇
 ```

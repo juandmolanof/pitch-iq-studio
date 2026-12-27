@@ -16,13 +16,14 @@ Two players, one ball. Who takes it? 🎾
 In doubles, the middle asks them a question.
 
 In doubles, who takes the middle ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sportsiq #tennisstrategy
+Two players, one ball 🎾 Down the middle. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sports
 In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.
 
 In doubles, who takes the middle ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #doubles #tennistips
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 In doubles, who takes the middle ball? 👇
 ```

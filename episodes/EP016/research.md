@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** A linebacker blitzes; the quarterback keeps looking deep and holds the ball, and the extra rusher is unblocked.
 - **Solución:** The quarterback sees the blitz and throws at once to the quick route in the space the blitzer vacated.
 - **Regla para recordar:** When he comes, throw where he came from.
-- **Formato:** error / rewind / solution · duración 33.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.0 s · nivel beginner
 - **Hook:** EN "He blitzed. The quarterback held the ball. You know the rest."
 - **CTA:** EN "Quarterbacks: hold it or throw hot?"
 

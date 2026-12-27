@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The striker sprints straight in behind before the pass is played and is in an offside position at the moment of the pass.
 - **Solución:** Run across, along the defensive line, and bend the run forward only as the pass is played, so he is level or behind and already moving.
 - **Regla para recordar:** Run along the line, then bend it forward when the pass is played.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel beginner
 - **Hook:** EN "Fastest player on the pitch. Flagged every time. Why?" / ES "El más rápido de la cancha. Siempre en fuera de juego. ¿Por qué?"
 - **CTA:** EN "Do you run straight or curve your run?" / ES "¿Corres recto o curvas tu desmarque?"
 

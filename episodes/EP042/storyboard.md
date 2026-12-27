@@ -31,7 +31,7 @@ Initial state: {"ball_holder": "B1", "ball_position": {"x": 88.5, "y": 64, "z_m"
 
 ## S1 · Hook: who takes it? · 00.00–03.50 s
 
-**Camera:** behind_baseline_high, target (50,50), FOV 54°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (50,50), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder B1; A1 (10,40); B1 (89,64); B2 (62,38); ball {'x': 88.5, 'y': 64, 'z_m': 1.0}
 
@@ -41,6 +41,8 @@ Initial state: {"ball_holder": "B1", "ball_position": {"x": 88.5, "y": 64, "z_m"
 | 00.20 | highlight | B2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **WHO TAKES IT?
+down the middle**
 - label_chip_question (screen, 00.60–03.50) → EN: **WHO?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHO?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · DOUBLES**
@@ -159,21 +161,22 @@ Initial state: {"ball_holder": "B1", "ball_position": {"x": 88.5, "y": 64, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** behind_baseline_high, target (50,50), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder None; A1 (12,38); B1 (84,55); B2 (66,46); ball {'x': 80, 'y': 50, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **DOWN THE MIDDLE**
-- rule_line_1 (screen, 30.00–34.50) → EN: **No angle for them**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Make them decide**
+- title_card (screen, 29.60–38.00) → EN: **DOWN THE MIDDLE**
+- rule_line_1 (screen, 30.00–38.00) → EN: **No angle for them**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Make them decide**
 - cta_chip (screen, 32.30–34.50) → EN: **In doubles, who takes the middle ball?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · DOUBLES**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · DOUBLES**
 
-**VO EN:** In doubles, go down the middle. Who takes that ball on your team?  
+**VO EN:** In doubles, go down the middle. Who takes that ball on your team? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

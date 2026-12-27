@@ -16,13 +16,14 @@ Want to lose a one-on-one? Dive in. 🛑
 Patience wins the 1v1.
 
 Do you dive in or wait? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #defending #footballtactics #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Don't dive in 🛑 Close fast, slow down, side-on. #football #soccer #defending #footballtactics #soccercoaching
+Don't dive in 🛑 Close fast, slow down, side-on. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #defending #footballtactics #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Don't dive in 🛑 Close fast, slow down, side-on. #football #soccer #defending 
 Sprint in and lunge, and one touch takes the attacker past you and toward goal. Instead: close fast, slow down, get side-on and show him toward the touchline. Every second you delay him, your team gets back.
 
 Do you dive in or wait?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #defending
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defenders: what's the hardest attacker type to face 1v1? 👇
 ```
@@ -57,13 +60,14 @@ Defenders: what's the hardest attacker type to face 1v1? 👇
 La paciencia gana el uno contra uno.
 
 ¿Te lanzas o esperas? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No te lances 🛑 Cierra rápido, frena, de perfil. #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol
+No te lances 🛑 Cierra rápido, frena, de perfil. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ No te lances 🛑 Cierra rápido, frena, de perfil. #fútbol #tácticadefútbol 
 Si llegas corriendo y te lanzas, un toque basta para que el atacante te supere rumbo al arco. Mejor: cierra rápido, frena, ponte de perfil y llévalo hacia la banda. Cada segundo que lo frenas, tu equipo vuelve.
 
 ¿Te lanzas o esperas?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensores: ¿qué tipo de atacante les cuesta más en el uno contra uno? 👇
 ```

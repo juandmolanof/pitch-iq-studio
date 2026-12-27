@@ -47,7 +47,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: wrong guy · 00.00–03.50 s
 
-**Camera:** all22_high, target (30,44), FOV 54°, slow push-in 5%.
+**Camera:** all22_high, target (30,44), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O1 (27,50); O2 (22,50); D1 (31.5,36); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -56,6 +56,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | D1 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **WRONG GUY
+keep contain**
 - label_chip_question (D1, 00.60–03.50) → EN: **WHO HAS IT?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WRONG GUY**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · BOOTLEG**
@@ -178,21 +180,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** all22_high, target (30,44), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O1; O1 (25,38); O2 (27,58); D1 (25.5,35.5); ball {'x': 25, 'y': 38, 'z_m': 1.0}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **KEEP CONTAIN**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Squeeze the run**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Never give up the outside**
+- title_card (screen, 29.60–38.00) → EN: **KEEP CONTAIN**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Squeeze the run**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Never give up the outside**
 - cta_chip (screen, 32.30–34.50) → EN: **Defensive ends: crash or keep contain?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · BOOTLEG**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · BOOTLEG**
 
-**VO EN:** Squeeze, but never give up the outside. Crash or contain?  
+**VO EN:** Squeeze, but never give up the outside. Crash or contain? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

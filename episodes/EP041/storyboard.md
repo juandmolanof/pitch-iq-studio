@@ -48,7 +48,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: on purpose · 00.00–03.50 s
 
-**Camera:** all22_high, target (34,50), FOV 54°, slow push-in 5%.
+**Camera:** all22_high, target (34,50), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O10 (29.5,36); O11 (29.5,64); D10 (35,36); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -58,6 +58,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | O11 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **ON PURPOSE
+the mesh**
 - label_chip_question (screen, 00.60–03.50) → EN: **ON PURPOSE?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · MESH**
@@ -188,21 +190,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.00–34.00 s
+## S7 · Rule card + CTA · 29.00–37.50 s
 
 **Camera:** all22_high, target (34,50), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O10; O10 (37,62); O11 (37.5,38); D10 (36,52); ball {'x': 37, 'y': 62, 'z_m': 1.0}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **THE MESH**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Cross shoulder to shoulder**
-- rule_line_2 (screen, 30.30–34.00) → EN: **Never block, just cross**
+- title_card (screen, 29.10–37.50) → EN: **THE MESH**
+- rule_line_1 (screen, 29.50–37.50) → EN: **Cross shoulder to shoulder**
+- rule_line_2 (screen, 30.30–37.50) → EN: **Never block, just cross**
 - cta_chip (screen, 31.80–34.00) → EN: **Seen this on Sundays? Spot the mesh next time 👇**
-- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · MESH**
+- follow_cta_card (screen, 34.00–37.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.00–37.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–37.50) → EN: **SPORT IQ · MESH**
 
-**VO EN:** Against man, make them run through traffic. Spot the mesh next time.  
+**VO EN:** Against man, make them run through traffic. Spot the mesh next time. Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

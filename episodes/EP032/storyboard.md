@@ -37,7 +37,7 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 94.6, "y": 87.5, "z_
 
 ## S1 · Hook: nobody gets there · 00.00–03.50 s
 
-**Camera:** tactical_high, target (92,55), FOV 52°, slow push-in 5%.
+**Camera:** tactical_high, target (92,55), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A7; A9 (87,48); A7 (94,88); D4 (90,52); ball {'x': 94.6, 'y': 87.5, 'z_m': 0.11}
 
@@ -46,6 +46,9 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 94.6, "y": 87.5, "z_
 | 00.20 | highlight | A9 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **DON'T WAIT
+attack the near post** · ES: **NO ESPERES
+ataca el primer palo**
 - label_chip_question (A9, 00.60–03.50) → EN: **?** · ES: **?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHOSE FAULT?** · ES: **¿DE QUIÉN?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · NEAR POST** · ES: **PITCH IQ · PRIMER PALO**
@@ -169,22 +172,23 @@ Initial state: {"ball_holder": "A7", "ball_position": {"x": 94.6, "y": 87.5, "z_
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** tactical_high, target (92,55), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A9; A9 (95,56); A7 (94,88); D4 (92,53); ball {'x': 95, 'y': 56, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **NEAR POST** · ES: **PRIMER PALO**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Feint far, then go near** · ES: **Amaga al segundo, entra al primero**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Get in front of the defender** · ES: **Ponte por delante del defensor**
+- title_card (screen, 29.60–38.00) → EN: **NEAR POST** · ES: **PRIMER PALO**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Feint far, then go near** · ES: **Amaga al segundo, entra al primero**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Get in front of the defender** · ES: **Ponte por delante del defensor**
 - cta_chip (screen, 32.30–34.50) → EN: **Near post or far post: where do you go?** · ES: **¿Primer o segundo palo: adónde vas?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **PITCH IQ · NEAR POST** · ES: **PITCH IQ · PRIMER PALO**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **PITCH IQ · NEAR POST** · ES: **PITCH IQ · PRIMER PALO**
 
-**VO EN:** Don't wait for the cross, attack the near post. Where do you go?  
-**VO ES:** No esperes el centro, ataca el primer palo. ¿Adónde vas?  
+**VO EN:** Don't wait for the cross, attack the near post. Where do you go? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** No esperes el centro, ataca el primer palo. ¿Adónde vas? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

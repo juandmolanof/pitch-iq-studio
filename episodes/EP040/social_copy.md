@@ -16,13 +16,14 @@ Same drive, same pass. One shot is open, one isn't. Why? 🏀
 When a teammate drives, get wide.
 
 Where do you stand when a teammate drives? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #hoops #basketballiq #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Same drive, same pass 🏀 Spacing is the difference. #basketball #hoops #basketballiq #basketballcoach #sportsiq
+Same drive, same pass 🏀 Spacing is the difference. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #hoops #basketballiq #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Same drive, same pass 🏀 Spacing is the difference. #basketball #hoops #basket
 If the shooter stands near the paint, his defender can help on the drive and still recover in one step. Space to the corner three: when the defender helps, the kick-out leaves him too far away.
 
 Where do you stand when a teammate drives?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #hoops #basketballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Where do you stand when a teammate drives? 👇
 ```

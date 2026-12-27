@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The defender chases the ball from behind; the attacker simply cuts inside and the defender can never get in front.
 - **Solución:** Sprint on a line toward your own goal, get goal-side of the attacker, then slow down and engage.
 - **Regla para recordar:** Recover toward your goal first, then toward the ball.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "He sprints his hardest. And it doesn't help. Why?" / ES "Corre con todo. Y no sirve de nada. ¿Por qué?"
 - **CTA:** EN "When you lose it: chase the ball or run to your goal?" / ES "Cuando la pierdes: ¿persigues el balón o corres a tu arco?"
 

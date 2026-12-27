@@ -16,13 +16,14 @@ The striker runs away from goal. On purpose. Why? 🚪
 If he follows you, someone else gets his space.
 
 Classic nine or false nine? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #falsenine #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Away from goal, on purpose 🚪 The false nine. #football #soccer #footballtactics #falsenine #soccercoaching
+Away from goal, on purpose 🚪 The false nine. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #falsenine #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Away from goal, on purpose 🚪 The false nine. #football #soccer #footballtacti
 A striker who stays high between two centre-backs is two against one. Drop into midfield and if a centre-back follows, the space he leaves is attacked by a winger's diagonal run.
 
 Classic nine or false nine?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Classic nine or false nine: which do you prefer? 👇
 ```
@@ -57,13 +60,14 @@ El delantero se aleja del arco. A propósito. ¿Por qué? 🚪
 Si te sigue, otro se queda con su espacio.
 
 ¿Nueve clásico o falso nueve? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Lejos del arco, a propósito 🚪 El falso nueve. #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol
+Lejos del arco, a propósito 🚪 El falso nueve. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #falsonueve #delantero #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Lejos del arco, a propósito 🚪 El falso nueve. #fútbol #tácticadefútbol #f
 Un delantero que se queda entre dos centrales juega dos contra uno. Si baja al medio y un central lo sigue, el espacio que deja lo ataca un extremo en diagonal.
 
 ¿Nueve clásico o falso nueve?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #falsonueve
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Nueve clásico o falso nueve? 👇
 ```

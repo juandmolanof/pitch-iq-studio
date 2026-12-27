@@ -48,7 +48,7 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 ## S1 · Hook: you know the rest · 00.00–03.50 s
 
-**Camera:** all22_high, target (30,58), FOV 54°, slow push-in 5%.
+**Camera:** all22_high, target (30,58), FOV 54°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O5; O1 (20,50); O10 (29.5,76); D6 (37,66); ball {'x': 29.5, 'y': 50, 'z_m': 1.0}
 
@@ -57,6 +57,8 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 | 00.20 | highlight | D6 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **BLITZ
+throw hot**
 - label_chip_orange_ring (D6, 00.60–03.50) → EN: **BLITZ**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **BLITZ**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · HOT ROUTE**
@@ -177,21 +179,22 @@ Initial state: {"ball_holder": "O5", "ball_position": {"x": 29.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 22.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 28.50–33.50 s
+## S7 · Rule card + CTA · 28.50–37.00 s
 
 **Camera:** all22_high, target (30,58), FOV 54°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O10; O1 (18,50); O10 (36,64); D6 (22,54); ball {'x': 36, 'y': 64, 'z_m': 1.0}. Freeze of master time 22.5 s.
 
 **Overlays:**
-- title_card (screen, 28.60–33.50) → EN: **THROW HOT**
-- rule_line_1 (screen, 29.00–33.50) → EN: **See the blitz early**
-- rule_line_2 (screen, 29.80–33.50) → EN: **Throw where he left**
+- title_card (screen, 28.60–37.00) → EN: **THROW HOT**
+- rule_line_1 (screen, 29.00–37.00) → EN: **See the blitz early**
+- rule_line_2 (screen, 29.80–37.00) → EN: **Throw where he left**
 - cta_chip (screen, 31.30–33.50) → EN: **Quarterbacks: hold it or throw hot?**
-- section_chip_top_left_2 (screen, 28.50–33.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 28.50–33.50) → EN: **SPORT IQ · HOT ROUTE**
+- follow_cta_card (screen, 33.50–37.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 28.50–37.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 28.50–37.00) → EN: **SPORT IQ · HOT ROUTE**
 
-**VO EN:** When he comes, throw where he came from. Hold it or throw hot?  
+**VO EN:** When he comes, throw where he came from. Hold it or throw hot? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.0 s soft UI tick per rule line
 

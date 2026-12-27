@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** One linebacker is responsible for both the run and the short pass zone behind him.
 - **Solución:** RPO: the offense runs inside zone and a quick slant together; the quarterback watches that linebacker and does the opposite of what he does.
 - **Regla para recordar:** Read the defender with two jobs; whatever he picks, take the other.
-- **Formato:** two branches (rewind) · duración 34.0 s · nivel intermediate
+- **Formato:** two branches (rewind) · duración 37.5 s · nivel intermediate
 - **Hook:** EN "Run or pass? The quarterback lets one defender decide."
 - **CTA:** EN "Which read would you make?"
 

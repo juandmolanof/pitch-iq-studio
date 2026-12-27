@@ -29,7 +29,7 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 10.5, "y": 53, "z_m"
 
 ## S1 · Hook: right back to him · 00.00–03.50 s
 
-**Camera:** behind_baseline_high, target (50,50), FOV 50°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (50,50), FOV 50°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder PA; PA (10,53); PB (89,35); ball {'x': 10.5, 'y': 53, 'z_m': 1.0}
 
@@ -38,6 +38,8 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 10.5, "y": 53, "z_m"
 | 00.20 | highlight | PA | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **GREAT SERVE
+then what?**
 - label_chip_question (PA, 00.60–03.50) → EN: **THEN WHAT?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · SERVE +1**
@@ -159,21 +161,22 @@ Initial state: {"ball_holder": "PA", "ball_position": {"x": 10.5, "y": 53, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** behind_baseline_high, target (50,50), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder None; PA (12,50); PB (84,58); ball {'x': 80, 'y': 74, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **SERVE +1**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Serve to open the court**
-- rule_line_2 (screen, 30.80–34.50) → EN: **+1 where he isn't**
+- title_card (screen, 29.60–38.00) → EN: **SERVE +1**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Serve to open the court**
+- rule_line_2 (screen, 30.80–38.00) → EN: **+1 where he isn't**
 - cta_chip (screen, 32.30–34.50) → EN: **Do you plan your next shot before you serve?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · SERVE +1**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · SERVE +1**
 
-**VO EN:** The serve opens it, the plus one goes where he isn't. Do you plan it?  
+**VO EN:** The serve opens it, the plus one goes where he isn't. Do you plan it? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

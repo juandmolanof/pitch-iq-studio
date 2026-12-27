@@ -38,7 +38,7 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 36.6, "y": 50, "z_m"
 
 ## S1 · Hook: denied · 00.00–03.50 s
 
-**Camera:** overhead_tilted, target (64,60), FOV 50°, slow push-in 5%.
+**Camera:** overhead_tilted, target (64,60), FOV 50°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O1; O1 (36,50); O2 (60,84); X2 (58,78); ball {'x': 36.6, 'y': 50, 'z_m': 1.0}
 
@@ -47,6 +47,8 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 36.6, "y": 50, "z_m"
 | 00.20 | highlight | X2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **DENIED?
+go behind him**
 - label_chip_question (O2, 00.60–03.50) → EN: **STOP FIGHTING?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **DENIED**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · BACKDOOR CUT**
@@ -165,21 +167,22 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 36.6, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 24.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 30.00–35.00 s
+## S7 · Rule card + CTA · 30.00–38.50 s
 
 **Camera:** overhead_tilted, target (64,60), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O2; O1 (36,50); O2 (84,60); X2 (66,74); ball {'x': 84, 'y': 60, 'z_m': 1.0}. Freeze of master time 24.0 s.
 
 **Overlays:**
-- title_card (screen, 30.10–35.00) → EN: **BACKDOOR CUT**
-- rule_line_1 (screen, 30.50–35.00) → EN: **Overplayed? Go backdoor**
-- rule_line_2 (screen, 31.30–35.00) → EN: **Step out, then cut behind**
+- title_card (screen, 30.10–38.50) → EN: **BACKDOOR CUT**
+- rule_line_1 (screen, 30.50–38.50) → EN: **Overplayed? Go backdoor**
+- rule_line_2 (screen, 31.30–38.50) → EN: **Step out, then cut behind**
 - cta_chip (screen, 32.80–35.00) → EN: **Fight for the ball or go backdoor?**
-- section_chip_top_left_2 (screen, 30.00–35.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 30.00–35.00) → EN: **SPORT IQ · BACKDOOR CUT**
+- follow_cta_card (screen, 35.00–38.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 30.00–38.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 30.00–38.50) → EN: **SPORT IQ · BACKDOOR CUT**
 
-**VO EN:** Overplayed? Go backdoor. Would you fight for the ball, or go behind him?  
+**VO EN:** Overplayed? Go backdoor. Would you fight for the ball, or go behind him? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.5 s soft UI tick per rule line
 

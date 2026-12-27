@@ -36,7 +36,7 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 55.5, "y": 50, "z_m"
 
 ## S1 · Hook: one open, one not · 00.00–03.50 s
 
-**Camera:** overhead_tilted, target (76,38), FOV 52°, slow push-in 5%.
+**Camera:** overhead_tilted, target (76,38), FOV 52°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder O1; O1 (55,50); O3 (82,30); X3 (79,34); ball {'x': 55.5, 'y': 50, 'z_m': 1.0}
 
@@ -45,6 +45,8 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 55.5, "y": 50, "z_m"
 | 00.20 | highlight | O3 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **GET WIDE
+get open**
 - label_chip_question (O3, 00.60–03.50) → EN: **OPEN?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · DRIVE & KICK**
@@ -165,21 +167,22 @@ Initial state: {"ball_holder": "O1", "ball_position": {"x": 55.5, "y": 50, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** overhead_tilted, target (76,38), FOV 52°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder O3; O1 (76,44); O3 (90,6); X3 (86,14); ball {'x': 90, 'y': 6, 'z_m': 1.0}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **DRIVE AND KICK**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Space to the corner**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Make the help travel**
+- title_card (screen, 29.60–38.00) → EN: **DRIVE AND KICK**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Space to the corner**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Make the help travel**
 - cta_chip (screen, 32.30–34.50) → EN: **Where do you stand when a teammate drives?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **SPORT IQ · DRIVE & KICK**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **SPORT IQ · DRIVE & KICK**
 
-**VO EN:** When a teammate drives, get wide. Where do you stand?  
+**VO EN:** When a teammate drives, get wide. Where do you stand? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

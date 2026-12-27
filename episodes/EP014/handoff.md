@@ -14,7 +14,7 @@
 
 ## Instrucciones de producción
 
-1. Una animación maestra de 35.5 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
+1. Una animación maestra de 39.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
 2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.
 3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.
 4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos.
@@ -22,6 +22,10 @@
 6. S3: A2 se lanza (pierna estirada) y queda desequilibrado; B7 lo supera hacia adentro. Sin contacto, sin falta.
 7. S5: A2 cierra rápido, frena a ~2 m, perfil con el pie derecho adelantado, cuerpo bloqueando el camino hacia adentro. B7 termina cerca de la banda.
 8. Congelar antes de cualquier robo o regate final.
+9. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
+10. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
+11. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
+12. **Cada versión solo en su idioma:** la versión ES lleva rótulos, subtítulos, titular, portada y textos de plataforma solo en español (TikTok ES incluido); la EN, solo en inglés.
 
 ## Dependencias y licencias (bloquean el render final)
 
@@ -43,6 +47,10 @@
 - EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language
 - Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render
 - Blue/orange team pair; green/red meanings always also carried by icon and text
+- S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view
+- Final ends on the follow card: spoken + on-screen follow line with the publish days
+- Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
+- Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
 
 ## Aprobación
 

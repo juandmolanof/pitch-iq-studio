@@ -29,7 +29,7 @@ Initial state: {"ball_holder": "PB", "ball_position": {"x": 87.5, "y": 41, "z_m"
 
 ## S1 · Hook: always late · 00.00–03.50 s
 
-**Camera:** behind_baseline_high, target (40,50), FOV 50°, slow push-in 5%.
+**Camera:** behind_baseline_high, target (40,50), FOV 50°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder PB; PA (12,36); PB (88,40); ball {'x': 87.5, 'y': 41, 'z_m': 1.0}
 
@@ -38,6 +38,8 @@ Initial state: {"ball_holder": "PB", "ball_position": {"x": 87.5, "y": 41, "z_m"
 | 00.20 | highlight | PA | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **NOT SLOW
+just late**
 - label_chip_question (PA, 00.60–03.50) → EN: **LATE?**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY LATE?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **SPORT IQ · SPLIT STEP**
@@ -152,21 +154,22 @@ Initial state: {"ball_holder": "PB", "ball_position": {"x": 87.5, "y": 41, "z_m"
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.0 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.00–34.00 s
+## S7 · Rule card + CTA · 29.00–37.50 s
 
 **Camera:** behind_baseline_high, target (40,50), FOV 50°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder PA; PA (14,70); PB (88,40); ball {'x': 14, 'y': 70, 'z_m': 1.0}. Freeze of master time 23.0 s.
 
 **Overlays:**
-- title_card (screen, 29.10–34.00) → EN: **THE SPLIT STEP**
-- rule_line_1 (screen, 29.50–34.00) → EN: **Recover first**
-- rule_line_2 (screen, 30.30–34.00) → EN: **Split step just before they hit**
+- title_card (screen, 29.10–37.50) → EN: **THE SPLIT STEP**
+- rule_line_1 (screen, 29.50–37.50) → EN: **Recover first**
+- rule_line_2 (screen, 30.30–37.50) → EN: **Split step just before they hit**
 - cta_chip (screen, 31.80–34.00) → EN: **Do you split step on every shot?**
-- section_chip_top_left_2 (screen, 29.00–34.00) → EN: **KEY PRINCIPLE**
-- brand_chip_top_left (screen, 29.00–34.00) → EN: **SPORT IQ · SPLIT STEP**
+- follow_cta_card (screen, 34.00–37.50) → EN: **FOLLOW · NEW PLAY TUE · THU · SAT**
+- section_chip_top_left_2 (screen, 29.00–37.50) → EN: **KEY PRINCIPLE**
+- brand_chip_top_left (screen, 29.00–37.50) → EN: **SPORT IQ · SPLIT STEP**
 
-**VO EN:** Split step just before they hit. Do you do it on every shot?  
+**VO EN:** Split step just before they hit. Do you do it on every shot? Follow for a new play every Tuesday, Thursday and Saturday.  
 
 **Transition:** end.  **Audio/SFX:** 29.5 s soft UI tick per rule line
 

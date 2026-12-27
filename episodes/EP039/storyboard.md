@@ -36,7 +36,7 @@ Initial state: {"ball_holder": "A11", "ball_position": {"x": 62.6, "y": 20, "z_m
 
 ## S1 · Hook: doesn't help · 00.00–03.50 s
 
-**Camera:** tactical_high, target (74,32), FOV 56°, slow push-in 5%.
+**Camera:** tactical_high, target (74,32), FOV 56°, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%.
 
 **Initial state (key actors):** ball holder A11; D2 (60,30); A11 (62,20); ball {'x': 62.6, 'y': 20, 'z_m': 0.11}
 
@@ -45,6 +45,9 @@ Initial state: {"ball_holder": "A11", "ball_position": {"x": 62.6, "y": 20, "z_m
 | 00.20 | highlight | D2 | — | — | 3.3 |  |
 
 **Overlays:**
+- hook_headline_xl (screen, 00.00–02.50) → EN: **DON'T CHASE
+recover** · ES: **NO PERSIGAS
+repliega**
 - label_chip_question (D2, 00.60–03.50) → EN: **YOU** · ES: **TÚ**
 - section_chip_top_left_2 (screen, 00.00–03.50) → EN: **WHY?** · ES: **¿POR QUÉ?**
 - brand_chip_top_left (screen, 00.00–03.50) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
@@ -167,22 +170,23 @@ Initial state: {"ball_holder": "A11", "ball_position": {"x": 62.6, "y": 20, "z_m
 
 **Transition:** dark_dissolve_0.4s.  **Audio/SFX:** 23.5 s freeze click + ambience ducks -12 dB
 
-## S7 · Rule card + CTA · 29.50–34.50 s
+## S7 · Rule card + CTA · 29.50–38.00 s
 
 **Camera:** tactical_high, target (74,32), FOV 56°, static; frozen pitch blurred behind 80% dark overlay.
 
 **Initial state (key actors):** ball holder A11; D2 (77.5,29); A11 (76,26); ball {'x': 76, 'y': 26, 'z_m': 0.11}. Freeze of master time 23.5 s.
 
 **Overlays:**
-- title_card (screen, 29.60–34.50) → EN: **RECOVERY RUN** · ES: **REPLIEGUE**
-- rule_line_1 (screen, 30.00–34.50) → EN: **Sprint toward your goal** · ES: **Corre hacia tu arco**
-- rule_line_2 (screen, 30.80–34.50) → EN: **Get goal-side, then engage** · ES: **Ponte delante, después encara**
+- title_card (screen, 29.60–38.00) → EN: **RECOVERY RUN** · ES: **REPLIEGUE**
+- rule_line_1 (screen, 30.00–38.00) → EN: **Sprint toward your goal** · ES: **Corre hacia tu arco**
+- rule_line_2 (screen, 30.80–38.00) → EN: **Get goal-side, then engage** · ES: **Ponte delante, después encara**
 - cta_chip (screen, 32.30–34.50) → EN: **When you lose it: chase the ball or run to your goal?** · ES: **Cuando la pierdes: ¿persigues el balón o corres a tu arco?**
-- section_chip_top_left_2 (screen, 29.50–34.50) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
-- brand_chip_top_left (screen, 29.50–34.50) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
+- follow_cta_card (screen, 34.50–38.00) → EN: **FOLLOW · NEW PLAY MON · WED · FRI** · ES: **SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE**
+- section_chip_top_left_2 (screen, 29.50–38.00) → EN: **KEY PRINCIPLE** · ES: **PRINCIPIO CLAVE**
+- brand_chip_top_left (screen, 29.50–38.00) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
-**VO EN:** Recover to your goal, then to the ball. Chase or recover?  
-**VO ES:** Repliega a tu arco, después al balón. ¿Persigues o repliegas?  
+**VO EN:** Recover to your goal, then to the ball. Chase or recover? Follow for a new play every Monday, Wednesday and Friday.  
+**VO ES:** Repliega a tu arco, después al balón. ¿Persigues o repliegas? Síguenos: una jugada nueva cada lunes, miércoles y viernes.  
 
 **Transition:** end.  **Audio/SFX:** 30.0 s soft UI tick per rule line
 

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The midfielder stands right behind the pressing defender; he looks free but the pass is blocked by the defender's body.
 - **Solución:** Two or three steps sideways take him out of the cover shadow; now there is a clear passing lane and a triangle with the passer.
 - **Regla para recordar:** Free isn't enough; step out of his shadow.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "He's open. So why can't he get the ball?" / ES "Está solo. ¿Por qué no le llega el balón?"
 - **CTA:** EN "Do you check your angle before asking for it?" / ES "¿Miras tu ángulo antes de pedirla?"
 

@@ -16,13 +16,14 @@ You're fast. So why are you always late to the ball? 🎾
 It's not speed. It's timing.
 
 Do you split step on every shot? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #tennistraining #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Not slow, just late 🎾 The split step. #tennis #tennistips #tennistraining #sportsiq #tenniscoach
+Not slow, just late 🎾 The split step. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #tennistraining #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Not slow, just late 🎾 The split step. #tennis #tennistips #tennistraining #sp
 Being late to the ball is often a timing problem, not a speed problem. Recover, then do a small split step just before your opponent hits, and land ready to push off either way.
 
 Do you split step on every shot?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #tennistraining
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Honest answer: do you split step on every shot? 👇
 ```

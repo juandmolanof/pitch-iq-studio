@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The offense passes the ball around the outside; the zone just shifts with every pass and nothing opens.
 - **Solución:** A player flashes into the free-throw line between the zone's lines; when the middle defender steps up, the baseline opens.
 - **Regla para recordar:** Against a zone, the ball in the middle makes everyone move.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "They pass it around the zone for twenty seconds. Then take a bad shot."
 - **CTA:** EN "Against a zone: swing it outside or get to the middle?"
 

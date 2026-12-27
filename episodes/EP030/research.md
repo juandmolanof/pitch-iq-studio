@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.
 - **Solución:** He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.
 - **Regla para recordar:** Time on the ball? Run around it and send your forehand to his backhand.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "Why do pros run all the way around their backhand?"
 - **CTA:** EN "Do you run around your backhand?"
 

@@ -25,6 +25,28 @@
 9. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 10. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Wait, then lift it**. Fotograma 0 = 15.5 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 6–15 | O5 snap → O1 |
+| 9–51 | D3 rush upfield |
+| 9–51 | D2 rush upfield |
+| 9–51 | D1 rush |
+| 9–51 | D4 rush |
+| 15–42 | O1 sell deep drop |
+| 30–54 | O5 release lead |
+| 30–54 | O4 release lead |
+| 30–54 | O6 release lead |
+| 36–54 | O2 delay and settle |
+| 54–69 | O1 throw → O2 |
+| 72–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 15** (O1 receives (snap)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -49,6 +71,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at O1's starting spot (20,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only the timing of the screen (quarterback and back): throw at once or wait; snap, camera, the four rushers and the linemen are identical
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'Their rush is coming hard. What if you let them in?' → expected: 'Patience creates the screen: let them rush, then lift it over.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

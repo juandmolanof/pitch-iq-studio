@@ -1,5 +1,27 @@
 # EP050 — The Blind-Side Run / La carrera a la espalda · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** Wait until the defender watches the ball, then run around his back (blind side) into the space behind him; start level with him so you are onside when the pass is played.
+- **Fixed reference (the ladder):** White ground mark at A9's starting spot (82,58) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what YOU (striker) (A9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play.  
+  ES: Solo cambia lo que hace TÚ (delantero) (A9); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0.2 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. A9 (YOU (striker)) at (82,58); B5 (Their centre-back (YOUR MARKER)) at (84,55); A10 (Your attacking midfielder (ON THE BALL)) at (65,40). Headline on screen from frame 0. | Want to get behind him? Go where he can't see you. | ¿Quieres ganarle la espalda? Ve donde no te ve. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: A9 (YOU (striker)) at (77,52); B5 (Their centre-back (YOUR MARKER)) at (78.5,51); A10 (Your attacking midfielder (ON THE BALL)) at (65,40). Movement: A9 come to ball → (77,52); B5 step in to intercept → (78.5,51); A10 pass ground → (77,52). | You come in front of him. He sees you, and steps in to cut it out. | Te pones delante de él. Te ve, y se adelanta para cortar. |
+| 3. The proof | B, frozen on the answer: A9 (YOU (striker)) at (93,50); B5 (Their centre-back (YOUR MARKER)) at (88,53); A10 (Your attacking midfielder (ON THE BALL)) at (65,40). Movement: A9 drift blind side → (83,63); A9 blind side run in behind → (93,50); A10 pass ground → (91.67,51.73); B5 late turn → (88,53). | Now, while he watches the ball, you run around his back, starting level with him. | Ahora, mientras él mira el balón, corres por su espalda, saliendo en línea con él. |
+
+**Sources:** [FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php); [IFAB — Law 11: Offside](https://www.theifab.com/laws/latest/offside/)
+  
+**Simplifications:** FIFA coaching point paraphrased (outside the marker's vision → blind-side run to attack the space behind the defender). Offside: A9 is level with the second-last defender when the pass is played (Law 11); clear, not marginal.
+  
+**Hardest shot:** S5 B · Around his back: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -74,6 +96,7 @@ ve a su espalda**
 **Overlays:**
 - player_tag_you (A9, 03.50–07.50) → EN: **YOU** · ES: **TÚ**
 - vision_cone_orange (B5, 03.80–07.50) → EN: **HE SEES** · ES: **LO QUE VE**
+- fixed_reference_ground_mark ((82,58), 03.50–07.50)
 - section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -98,8 +121,9 @@ ve a su espalda**
 **Overlays:**
 - player_tag_you (A9, 07.50–14.50) → EN: **YOU** · ES: **TÚ**
 - vision_cone_orange (B5, 07.50–09.10)
-- pass_line_solid_white (A10->A9, 08.40–09.10)
+- pass_line_solid_white (A10->A9, 09.10–14.50)
 - red_x_icon_and_ring (A9, 09.10–14.50) → EN: **HE SEES YOU** · ES: **TE VE**
+- fixed_reference_ground_mark ((82,58), 07.50–14.50)
 - section_chip_top_left_2 (screen, 07.50–14.50) → EN: **A · IN FRONT** · ES: **A · DELANTE**
 - brand_chip_top_left (screen, 07.50–14.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -122,6 +146,7 @@ ve a su espalda**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((82,58), 14.50–16.50)
 - section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.50–16.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -148,8 +173,9 @@ ve a su espalda**
 - player_tag_you (A9, 16.50–24.50) → EN: **YOU** · ES: **TÚ**
 - vision_cone_orange (B5, 16.50–18.00)
 - offside_line_dashed_white (x=84, 17.50–18.10) → EN: **ONSIDE** · ES: **HABILITADO**
-- pass_line_solid_white (A10->A9, 17.60–18.80)
+- pass_line_solid_white (A10->A9, 19.10–24.50)
 - label_chip_green_check (A9, 19.10–24.50) → EN: **IN BEHIND** · ES: **A SU ESPALDA**
+- fixed_reference_ground_mark ((82,58), 16.50–24.50)
 - section_chip_top_left_2 (screen, 16.50–24.50) → EN: **B · BLIND SIDE** · ES: **B · LADO CIEGO**
 - brand_chip_top_left (screen, 16.50–24.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -173,6 +199,7 @@ ve a su espalda**
 - vision_cone_orange (B5, 24.70–30.50)
 - offside_line_dashed_white (x=84, 25.10–30.50) → EN: **LEVEL = ONSIDE** · ES: **EN LÍNEA = HABILITADO**
 - source_chip_small (screen, 26.10–30.50) → EN: **FIFA TC · IFAB Law 11** · ES: **FIFA TC · Regla 11 IFAB**
+- fixed_reference_ground_mark ((82,58), 24.50–30.50)
 - section_chip_top_left_2 (screen, 24.50–30.50) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.50–30.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -204,3 +231,17 @@ ve a su espalda**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 4.0 s | tactical_high, static | B5 → B5 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | A9 → A9 | A10, A9, B5 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 8.0 s | tactical_high, static | A9 → B5 | A10, A9, B5 | ground mark + lines; freeze at the end | sneaker burst; through pass; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | B5 → B5 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

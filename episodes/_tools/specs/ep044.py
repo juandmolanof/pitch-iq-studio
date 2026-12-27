@@ -63,7 +63,7 @@ def build():
     E.rewind(risk="Must end in the exact S2 state.")
     E.scene("B · Touch past him", 8.0, ("B · TOUCH PAST", "B · TOCA Y PASA"),
             ("Now your first touch goes into the space beside him. One touch, and you're past.", "Ahora tu primer toque va al espacio a su lado. Un toque, y ya lo pasaste."),
-            [ball(0.3, "A6", "pass_ground", "A7", 0.8), mv(0.5, "B3", (72, 31), 0.9, "press"),
+            [ball(0.3, "A6", "pass_ground", "A7", 0.8), mv(0.5, "B3", (70.5, 31), 1.2, "press"),
              mv(1.1, "A7", (74, 24), 0.9, "directional_first_touch_past", "Touch away from B3's run, into the space on his outside."),
              freeze_at(2.1, 5.9, "Freeze: A7 level with/past B3, ball ahead.")],
             [o(0.0, 8.0, "player_tag_you", "YOU", "TÚ", "A7"), o(0.3, 1.1, "pass_line_solid_white", "", "", "A6->A7"), o(1.1, 2.0, "touch_arrow_green", "", "", "A7 path"),

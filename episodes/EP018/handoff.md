@@ -26,6 +26,22 @@
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 11. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Step out, then backdoor**. Fotograma 0 = 16 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 0–15 | O2 jab step out |
+| 3–18 | X2 jump the lane |
+| 21–57 | O2 backdoor cut |
+| 27–57 | X2 turn and chase |
+| 39–57 | O1 bounce pass → O2 |
+| 60–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 57** (O2 receives (bounce pass)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -50,6 +66,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at O1's starting spot (36,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what Right wing (DENIED) (O2) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'He's denied every time. So stop fighting for the ball.' → expected: 'The harder he denies, the more space he leaves behind him.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

@@ -1,5 +1,27 @@
 # EP043 — Counterattack: Run Wide, Open the Middle / Contraataque: abre la carrera, abre el centro · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The wide runners split toward the touchlines; the two defenders have to spread, and the lane opens in the middle for the ball carrier.
+- **Fixed reference (the ladder):** White ground mark at A10's starting spot (50,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Ball carrier (A10) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play.  
+  ES: Solo cambia lo que hace El que lleva el balón (A10); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. A10 (Ball carrier) at (50,50); A7 (Right runner) at (45,70); A11 (Left runner) at (45,30). Headline on screen from frame 0. | Four attackers against two defenders. Why does it fail? | Cuatro contra dos. ¿Por qué falla? |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: A10 (Ball carrier) at (62,50); A7 (Right runner) at (65,56); A11 (Left runner) at (65,44). Movement: A10 carry → (62,50); A7 run straight → (65,56); A11 run straight → (65,44); A9 run straight → (68,52). | Everyone sprints down the middle. Two defenders can cover all of them. | Todos corren por el centro. Dos defensores los tapan a todos. |
+| 3. The proof | B, frozen on the answer: A10 (Ball carrier) at (64,50); A7 (Right runner) at (66,82); A11 (Left runner) at (66,18). Movement: A10 carry → (64,50); A7 run wide → (66,82); A11 run wide → (66,18); A9 run → (70,56). | Now the runners split wide. The defenders have to spread, and the middle opens for the ball. | Ahora los de fuera abren. Los defensores se separan, y el centro se abre para el balón. |
+
+**Sources:** [Sport Session Planner — 2014 P2: Creating space](https://www.sportsessionplanner.com/s/pZb8i/2014-P2-Creating-Space.html?interface=en); [Sport Session Planner — Condensing the space in the centre](https://www.sportsessionplanner.com/s/T0LHh/Condensing-the-space-in-the-centre-and-blocking-the-direct-path-to-goal.html?interface=en)
+  
+**Simplifications:** No passes in the clip, so no offside question. Freeze before the shot.
+  
+**Hardest shot:** S5 B · Run wide: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -70,6 +92,7 @@ and it fails?** · ES: **4 CONTRA 2
 
 **Overlays:**
 - arrow_orange (D4, D5, 03.90–07.00) → EN: **RETREATING** · ES: **EN REPLIEGUE**
+- fixed_reference_ground_mark ((50,50), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
@@ -96,6 +119,7 @@ and it fails?** · ES: **4 CONTRA 2
 
 **Overlays:**
 - ground_zone_red_translucent (polygon:(60,42)(74,42)(74,58)(60,58), 09.90–14.00) → EN: **ONE LANE** · ES: **UN CARRIL**
+- fixed_reference_ground_mark ((50,50), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · MIDDLE** · ES: **A · CENTRO**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
@@ -118,6 +142,7 @@ and it fails?** · ES: **4 CONTRA 2
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((50,50), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
@@ -144,6 +169,7 @@ and it fails?** · ES: **4 CONTRA 2
 
 **Overlays:**
 - lane_green (A10->(80,50), 18.90–23.50) → EN: **MIDDLE OPEN** · ES: **CENTRO ABIERTO**
+- fixed_reference_ground_mark ((50,50), 16.00–23.50)
 - section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · WIDE** · ES: **B · ABIERTOS**
 - brand_chip_top_left (screen, 16.00–23.50) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
@@ -164,6 +190,7 @@ and it fails?** · ES: **4 CONTRA 2
 
 **Overlays:**
 - gap_bracket_green (D4-D5, 23.70–29.50) → EN: **THE GAP** · ES: **EL HUECO**
+- fixed_reference_ground_mark ((50,50), 23.50–29.50)
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 23.50–29.50) → EN: **PITCH IQ · COUNTER** · ES: **PITCH IQ · CONTRAATAQUE**
 
@@ -195,3 +222,17 @@ and it fails?** · ES: **4 CONTRA 2
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | tactical_high, static | D4 → D4 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | A10 → D5 | A10, A11, A7, A9, D4, D5 | ground mark + lines; freeze at the end | freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | tactical_high, static | A10 → D5 | A10, A11, A7, A9, D4, D5 | ground mark + lines; freeze at the end | freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | D4 → D4 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

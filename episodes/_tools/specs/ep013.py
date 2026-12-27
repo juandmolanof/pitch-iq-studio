@@ -79,7 +79,7 @@ def build():
     E.scene("B · Back, then switch", 8.5, ("B · SWITCH", "B · CAMBIO"),
             ("Now the crowd stays on one side, and the ball goes to the other. Your winger is one against one, with space.",
              "Ahora la gente se queda en un lado y el balón va al otro. Tu extremo queda uno contra uno, con espacio."),
-            [mv(0.3, "D11", (60, 33), 0.6, "close_down"),
+            [mv(0.3, "D3", (74, 15), 0.6, "step_in_lane", "Same read as in A: D3 steps in."), mv(0.3, "D11", (60, 33), 0.6, "close_down"),
              ball(0.4, "A8", "pass_ground", "A6", 0.8, notes="Back into the middle."),
              ball(1.4, "A6", "switch_pass", "A7", 1.6, notes="Long diagonal switch, ~37 m, lofted (z up to ~6 m)."),
              mv(1.6, "D5", (83, 56), 1.6, "slide_late"), mv(1.6, "D8", (70, 54), 1.6, "slide_late"),

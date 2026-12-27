@@ -397,6 +397,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(70,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -520,10 +528,10 @@
             "y": 50
           },
           "to": {
-            "x": 72.5,
-            "y": 49
+            "x": 75,
+            "y": 49.5
           },
-          "duration_sec": 1.2,
+          "duration_sec": 0.8,
           "notes": ""
         },
         {
@@ -541,6 +549,21 @@
           },
           "duration_sec": 0.8,
           "notes": "A10 receives facing his own goal."
+        },
+        {
+          "time_sec": 8.6,
+          "type": "close_down",
+          "actor_id": "B4",
+          "from": {
+            "x": 75,
+            "y": 49.5
+          },
+          "to": {
+            "x": 72.5,
+            "y": 49
+          },
+          "duration_sec": 0.6,
+          "notes": "Keeps closing: you waited."
         },
         {
           "time_sec": 9.5,
@@ -576,16 +599,16 @@
           "text_es": "TÚ"
         },
         {
-          "start_sec": 7.8,
-          "end_sec": 8.6,
+          "start_sec": 10.4,
+          "end_sec": 14.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A6->A10",
           "text_es": ""
         },
         {
-          "start_sec": 9.5,
-          "end_sec": 10.3,
+          "start_sec": 10.4,
+          "end_sec": 14.5,
           "type": "pass_line_back_red",
           "text_en": "",
           "target": "A10->A6",
@@ -598,6 +621,14 @@
           "text_en": "PLAYED BACK",
           "target": "A10",
           "text_es": "DEVUELTA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(70,48)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -795,6 +826,14 @@
         {
           "start_sec": 14.5,
           "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(70,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -908,6 +947,21 @@
         },
         {
           "time_sec": 16.8,
+          "type": "close_down",
+          "actor_id": "B4",
+          "from": {
+            "x": 77,
+            "y": 50
+          },
+          "to": {
+            "x": 75,
+            "y": 49.5
+          },
+          "duration_sec": 0.8,
+          "notes": "Same run as in A until your touch."
+        },
+        {
+          "time_sec": 16.8,
           "type": "pass_ground",
           "actor_id": "A6",
           "target_id": "A10",
@@ -920,21 +974,6 @@
             "y": 48
           },
           "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 17.1,
-          "type": "step_up",
-          "actor_id": "B4",
-          "from": {
-            "x": 77,
-            "y": 50
-          },
-          "to": {
-            "x": 76.5,
-            "y": 48.5
-          },
-          "duration_sec": 1.0,
           "notes": ""
         },
         {
@@ -951,6 +990,21 @@
           },
           "duration_sec": 0.8,
           "notes": "Front-foot touch forward, body opens to face B4."
+        },
+        {
+          "time_sec": 17.6,
+          "type": "react_jockey",
+          "actor_id": "B4",
+          "from": {
+            "x": 75,
+            "y": 49.5
+          },
+          "to": {
+            "x": 76,
+            "y": 47.5
+          },
+          "duration_sec": 0.6,
+          "notes": ""
         },
         {
           "time_sec": 18.5,
@@ -978,8 +1032,8 @@
           "text_es": "LEJOS"
         },
         {
-          "start_sec": 16.8,
-          "end_sec": 17.6,
+          "start_sec": 18.5,
+          "end_sec": 24.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A6->A10",
@@ -992,6 +1046,14 @@
           "text_en": "FACE HIM",
           "target": "A10",
           "text_es": "ENCÁRALO"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(70,48)",
+          "text_es": ""
         },
         {
           "start_sec": 16.5,
@@ -1110,8 +1172,8 @@
             "y": 45
           },
           "B4": {
-            "x": 76.5,
-            "y": 48.5
+            "x": 76,
+            "y": 47.5
           },
           "B5": {
             "x": 88,
@@ -1171,6 +1233,14 @@
           "text_en": "FIFA Training Centre",
           "target": "screen",
           "text_es": "FIFA Training Centre"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(70,48)",
+          "text_es": ""
         },
         {
           "start_sec": 24.5,
@@ -1266,8 +1336,8 @@
             "y": 45
           },
           "B4": {
-            "x": 76.5,
-            "y": 48.5
+            "x": 76,
+            "y": 47.5
           },
           "B5": {
             "x": 88,
@@ -1478,7 +1548,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark where you receive (70,48) plus the mowing stripes; anchored to the ground, in frame from the setup through the explanation",
+    "Single variable between A and B: Only whether you check your shoulder before the pass, and so your first touch; the pass, the camera and the defender's run are identical until your touch",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Your back to goal. Do you turn, or play it back?' → expected: 'Tight: protect it on the safe side. Loose: first touch forward and face him.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A6",

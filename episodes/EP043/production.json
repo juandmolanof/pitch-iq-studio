@@ -327,6 +327,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(50,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -534,6 +542,14 @@
         {
           "start_sec": 7.0,
           "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(50,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
           "type": "section_chip_top_left_2",
           "text_en": "A · MIDDLE",
           "target": "screen",
@@ -691,6 +707,14 @@
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(50,50)",
+          "text_es": ""
         },
         {
           "start_sec": 14.0,
@@ -897,6 +921,14 @@
         {
           "start_sec": 16.0,
           "end_sec": 23.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(50,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
           "type": "section_chip_top_left_2",
           "text_en": "B · WIDE",
           "target": "screen",
@@ -1037,6 +1069,14 @@
           "text_en": "THE GAP",
           "target": "D4-D5",
           "text_es": "EL HUECO"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(50,50)",
+          "text_es": ""
         },
         {
           "start_sec": 23.5,
@@ -1347,7 +1387,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A10's starting spot (50,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Ball carrier (A10) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Four attackers against two defenders. Why does it fail?' → expected: 'On the counter, the wide runs open the middle.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A10",

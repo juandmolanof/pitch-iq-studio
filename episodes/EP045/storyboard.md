@@ -1,5 +1,27 @@
 # EP045 — The Inverted Full-Back: Why He Steps Inside / El lateral por dentro: por qué se mete al medio · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The full-back steps inside next to the holding midfielder; the two pressers can't mark both, so one of them is free to receive.
+- **Fixed reference (the ladder):** White ground mark at A2's starting spot (35,90) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Right-back (THE INVERTED FULL-BACK) (A2) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play.  
+  ES: Solo cambia lo que hace Lateral derecho (EL QUE SE METE) (A2); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. A2 (Right-back (THE INVERTED FULL-BACK)) at (35,90); A6 (Holding midfielder) at (36,52); A4 (Centre-back (ON THE BALL)) at (22,40). Headline on screen from frame 0. | A full-back in midfield? He's lost. Or is he? | ¿Un lateral en el medio? Está perdido. ¿O no? |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: A2 (Right-back (THE INVERTED FULL-BACK)) at (35,90); A6 (Holding midfielder) at (36,52); A4 (Centre-back (ON THE BALL)) at (22,40). Movement: D10 close → (38,54); D9 close → (37,49); A4 pass ground → (38,54). | He stays wide. The holding midfielder is alone against two, and the pass is cut. | Se queda abierto. El volante está solo contra dos, y le cortan el pase. |
+| 3. The proof | B, frozen on the answer: A2 (Right-back (THE INVERTED FULL-BACK)) at (36,64); A6 (Holding midfielder) at (36,52); A4 (Centre-back (ON THE BALL)) at (22,40). Movement: A2 invert → (36,64); D10 stay on A6 → (38,54); D9 press ball → (30,44); A4 pass ground → (36,64). | Now he steps inside next to him. Two against two, they can't mark both, and he's free. | Ahora se mete a su lado. Dos contra dos, no pueden marcar a ambos, y queda libre. |
+
+**Sources:** [Coaches' Voice — Inverted full-backs: football tactics explained](https://learning.coachesvoice.com/cv/inverted-full-backs-guardiola-cancelo-trent-alexander-arnold-lahm-football-tactics/); [Decoding Soccer (Mark Caron) — Inverted fullback training session](https://decoding-soccer.medium.com/inverted-fullback-training-session-391b272b2446)
+  
+**Simplifications:** Real players or coaches are not named. Inverting leaves the flank to the winger; mentioned in the still. No turnover consequence beyond the freeze.
+  
+**Hardest shot:** S5 B · Steps inside: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -71,6 +93,7 @@ a propósito**
 
 **Overlays:**
 - count_chip_orange (A6, 03.90–07.00) → EN: **1 v 2** · ES: **1 contra 2**
+- fixed_reference_ground_mark ((35,90), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
@@ -95,6 +118,7 @@ a propósito**
 **Overlays:**
 - count_chip_orange (A6, 07.00–14.00) → EN: **1 v 2** · ES: **1 contra 2**
 - red_x_icon_and_ring (D10, 08.60–14.00) → EN: **CUT OUT** · ES: **CORTADO**
+- fixed_reference_ground_mark ((35,90), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · WIDE** · ES: **A · ABIERTO**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
@@ -117,6 +141,7 @@ a propósito**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((35,90), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
@@ -141,8 +166,9 @@ a propósito**
 
 **Overlays:**
 - count_chip_white (A2, A6, 16.00–24.00) → EN: **2 v 2** · ES: **2 contra 2**
-- pass_line_solid_white (A4->A2, 18.20–19.00)
+- pass_line_solid_white (A4->A2, 19.10–24.00)
 - label_chip_green_check (A2, 19.10–24.00) → EN: **FREE** · ES: **LIBRE**
+- fixed_reference_ground_mark ((35,90), 16.00–24.00)
 - section_chip_top_left_2 (screen, 16.00–24.00) → EN: **B · INSIDE** · ES: **B · POR DENTRO**
 - brand_chip_top_left (screen, 16.00–24.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
@@ -165,6 +191,7 @@ a propósito**
 **Overlays:**
 - count_chip_white (A2, 24.20–30.00) → EN: **+1 IN THE MIDDLE** · ES: **+1 EN EL MEDIO**
 - label_chip_white (A7, 27.00–30.00) → EN: **WIDTH** · ES: **AMPLITUD**
+- fixed_reference_ground_mark ((35,90), 24.00–30.00)
 - section_chip_top_left_2 (screen, 24.00–30.00) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.00–30.00) → EN: **PITCH IQ · INVERTED FULL-BACK** · ES: **PITCH IQ · LATERAL POR DENTRO**
 
@@ -196,3 +223,17 @@ a propósito**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | A2 → A2 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | tactical_high, static | A6 → A6 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | D10 → D10 | A4, D10, D9 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | D10 → D10 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 8.0 s | tactical_high, static | A2 → A2 | A2, A4, D10, D9 | ground mark + lines; freeze at the end | pass; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | A2 → A2 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A2 → A2 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

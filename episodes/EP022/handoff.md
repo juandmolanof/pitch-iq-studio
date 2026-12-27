@@ -26,6 +26,22 @@
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 11. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Stop the ball**. Fotograma 0 = 15.5 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 0–54 | O2 run wide lane |
+| 0–54 | O3 run wide lane |
+| 0–48 | O1 dribble push |
+| 0–30 | X1 sprint to paint |
+| 6–54 | X2 match up |
+| 9–57 | X3 match up |
+| 30–48 | X1 step up stop ball |
+| 54–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -50,6 +66,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at X1's starting spot (60,48) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what First defender back (YOU) (X1) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'Everyone found their man. Nobody stopped the ball.' → expected: 'In transition: rim first, ball second, your man third.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

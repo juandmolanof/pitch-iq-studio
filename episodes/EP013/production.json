@@ -523,6 +523,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -723,8 +731,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 8.1,
-          "end_sec": 8.9,
+          "start_sec": 9.1,
+          "end_sec": 14.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A8->A11 (cut by D3)",
@@ -737,6 +745,14 @@
           "text_en": "TOO CROWDED",
           "target": "D3",
           "text_es": "DEMASIADA GENTE"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,30)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -1000,6 +1016,14 @@
         {
           "start_sec": 14.5,
           "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -1134,6 +1158,21 @@
       "events": [
         {
           "time_sec": 16.8,
+          "type": "step_in_lane",
+          "actor_id": "D3",
+          "from": {
+            "x": 78,
+            "y": 16
+          },
+          "to": {
+            "x": 74,
+            "y": 15
+          },
+          "duration_sec": 0.6,
+          "notes": "Same read as in A: D3 steps in."
+        },
+        {
+          "time_sec": 16.8,
           "type": "close_down",
           "actor_id": "D11",
           "from": {
@@ -1234,16 +1273,16 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.9,
-          "end_sec": 17.7,
+          "start_sec": 19.7,
+          "end_sec": 25.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A8->A6",
           "text_es": ""
         },
         {
-          "start_sec": 17.9,
-          "end_sec": 19.5,
+          "start_sec": 19.7,
+          "end_sec": 25.0,
           "type": "pass_arc_white",
           "text_en": "",
           "target": "A6->A7",
@@ -1264,6 +1303,14 @@
           "text_en": "FAR SIDE",
           "target": "inset: A7 vs D2 close-up",
           "text_es": "LADO DÉBIL"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 25.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,30)",
+          "text_es": ""
         },
         {
           "start_sec": 16.5,
@@ -1394,8 +1441,8 @@
             "y": 80
           },
           "D3": {
-            "x": 78,
-            "y": 16
+            "x": 74,
+            "y": 15
           },
           "D7": {
             "x": 68,
@@ -1470,6 +1517,14 @@
           "type": "pass_arc_white_dashed",
           "text_en": "",
           "target": "A6->A7",
+          "text_es": ""
+        },
+        {
+          "start_sec": 25.0,
+          "end_sec": 31.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,30)",
           "text_es": ""
         },
         {
@@ -1578,8 +1633,8 @@
             "y": 80
           },
           "D3": {
-            "x": 78,
-            "y": 16
+            "x": 74,
+            "y": 15
           },
           "D7": {
             "x": 68,
@@ -1807,7 +1862,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A8's starting spot (62,30) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Left central midfielder (ON THE BALL) (A8) does changes; camera, scale, start, every other actor's path and speed are identical until +0.4 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Five players near the ball. The best option is far away.' → expected: 'Overload one side; finish on the other.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A8",

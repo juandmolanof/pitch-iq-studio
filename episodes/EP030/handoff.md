@@ -25,6 +25,22 @@
 9. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 10. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Read it, then drive**. Fotograma 0 = 15.5 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 0–12 | O3 scan head turn |
+| 6–24 | X3 hard closeout |
+| 6–24 | O1 skip pass → O3 |
+| 24–36 | X3 fly by |
+| 26–50 | O3 baseline drive on catch |
+| 54–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 24** (O3 receives (skip pass)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -49,6 +65,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at O3's starting spot (90,8) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what YOU (corner) (O3) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'You catch it wide open. Two seconds later, you're not.' → expected: 'You're most open on the catch: short closeout, shoot; hard closeout, drive.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

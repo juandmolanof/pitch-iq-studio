@@ -379,6 +379,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -556,8 +564,8 @@
           "text_es": ""
         },
         {
-          "start_sec": 8.4,
-          "end_sec": 9.1,
+          "start_sec": 9.1,
+          "end_sec": 14.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A10->A9",
@@ -570,6 +578,14 @@
           "text_en": "HE SEES YOU",
           "target": "A9",
           "text_es": "TE VE"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -751,6 +767,14 @@
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
         },
         {
           "start_sec": 14.5,
@@ -950,8 +974,8 @@
           "text_es": "HABILITADO"
         },
         {
-          "start_sec": 17.6,
-          "end_sec": 18.8,
+          "start_sec": 19.1,
+          "end_sec": 24.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A10->A9",
@@ -964,6 +988,14 @@
           "text_en": "IN BEHIND",
           "target": "A9",
           "text_es": "A SU ESPALDA"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
         },
         {
           "start_sec": 16.5,
@@ -1137,6 +1169,14 @@
           "text_en": "FIFA TC · IFAB Law 11",
           "target": "screen",
           "text_es": "FIFA TC · Regla 11 IFAB"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
         },
         {
           "start_sec": 24.5,
@@ -1440,7 +1480,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A9's starting spot (82,58) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (striker) (A9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Want to get behind him? Go where he can't see you.' → expected: 'Run where he can't see you, and start level to stay onside.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A10",

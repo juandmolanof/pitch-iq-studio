@@ -335,6 +335,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(66,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -501,6 +509,14 @@
           "text_en": "BOTH BEATEN",
           "target": "D8",
           "text_es": "LOS DOS SUPERADOS"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(66,50)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -675,6 +691,14 @@
         {
           "start_sec": 14.0,
           "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(66,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -798,7 +822,7 @@
           "notes": ""
         },
         {
-          "time_sec": 17.0,
+          "time_sec": 16.6,
           "type": "beat_presser",
           "actor_id": "A10",
           "from": {
@@ -806,14 +830,14 @@
             "y": 50
           },
           "to": {
-            "x": 70,
-            "y": 47
+            "x": 73,
+            "y": 45
           },
-          "duration_sec": 1.2,
+          "duration_sec": 1.5,
           "notes": ""
         },
         {
-          "time_sec": 17.2,
+          "time_sec": 16.8,
           "type": "turn",
           "actor_id": "D6",
           "from": {
@@ -837,7 +861,7 @@
           },
           "to": {
             "x": 73,
-            "y": 48
+            "y": 47
           },
           "duration_sec": 0.8,
           "notes": ""
@@ -866,6 +890,14 @@
           "text_en": "ALREADY THERE",
           "target": "D8",
           "text_es": "YA ESTÁS AHÍ"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(66,50)",
+          "text_es": ""
         },
         {
           "start_sec": 16.0,
@@ -940,8 +972,8 @@
       "initial_state": {
         "positions": {
           "A10": {
-            "x": 62,
-            "y": 50
+            "x": 63.47,
+            "y": 49.33
           },
           "A9": {
             "x": 82,
@@ -970,8 +1002,8 @@
         },
         "ball_holder": "A10",
         "ball_position": {
-          "x": 62,
-          "y": 50,
+          "x": 63.47,
+          "y": 49.33,
           "z_m": 0.11
         },
         "freeze_of_master_time_sec": 16.8,
@@ -1000,6 +1032,14 @@
           "text_en": "BEHIND · ANGLE",
           "target": "D6-D8",
           "text_es": "DETRÁS · ÁNGULO"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(66,50)",
+          "text_es": ""
         },
         {
           "start_sec": 24.0,
@@ -1080,8 +1120,8 @@
       "initial_state": {
         "positions": {
           "A10": {
-            "x": 70,
-            "y": 47
+            "x": 73,
+            "y": 45
           },
           "A9": {
             "x": 82,
@@ -1097,7 +1137,7 @@
           },
           "D8": {
             "x": 73,
-            "y": 48
+            "y": 47
           },
           "D4": {
             "x": 84,
@@ -1110,8 +1150,8 @@
         },
         "ball_holder": "A10",
         "ball_position": {
-          "x": 70,
-          "y": 47,
+          "x": 73,
+          "y": 45,
           "z_m": 0.11
         },
         "freeze_of_master_time_sec": 24.0
@@ -1300,7 +1340,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at D6's starting spot (66,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Our midfielder (YOU: THE COVER) (D8) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'One dribble beats two defenders. How is that possible?' → expected: 'Second defender: behind, at an angle, never level.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A10",

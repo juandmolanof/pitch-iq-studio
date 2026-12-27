@@ -1,5 +1,26 @@
 # EP047 — Four Verticals: Four Runners, Three Deep · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.
+- **Fixed reference (the ladder):** White ground mark at O10's starting spot (29.5,72) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Slot right (O10) does changes; camera, scale, start, every other actor's path and speed are identical until +0.3 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. O10 (Slot right) at (29.5,72); D9 (Safety (deep middle third)) at (55,50); O1 (Quarterback (shotgun)) at (20,50). Headline on screen from frame 0. | Three defenders deep. Four receivers running at them. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: O10 (Slot right) at (40,82); D9 (Safety (deep middle third)) at (58,50); O1 (Quarterback (shotgun)) at (16,50). Movement: O5 snap → (20,50); O8 go route → (60,10); O9 go route → (60,90); D7 bail deep third → (62,12). | Only two receivers go deep. Three defenders cover them easily. |
+| 3. The proof | B, frozen on the answer: O10 (Slot right) at (62,70); D9 (Safety (deep middle third)) at (60,40); O1 (Quarterback (shotgun)) at (16,50). Movement: O5 snap → (20,50); O8 go route → (60,10); O9 go route → (60,90); D7 bail deep third → (62,12). | Now all four go deep. The middle safety can only take one seam, so the ball goes to the other. |
+
+**Sources:** [BlitzPlaybook — Football coverages explained](https://blitzplaybook.com/coverages); [r/MaddenUltimateTeam — Passing concepts vs coverages](https://www.reddit.com/r/MaddenUltimateTeam/comments/vxpmy7/looking_to_better_understand_what_passing/)
+  
+**Simplifications:** Freeze as the ball arrives; no catch-and-hit or touchdown shown.
+  
+**Hardest shot:** S5 B · Four deep: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
@@ -79,6 +100,7 @@ do the math**
 
 **Overlays:**
 - deep_thirds_orange (x 55-80, 03.50–07.00) → EN: **THIRD · THIRD · THIRD**
+- fixed_reference_ground_mark ((29.5,72), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · FOUR VERTS**
 
@@ -109,6 +131,7 @@ do the math**
 
 **Overlays:**
 - red_x_icon_and_ring (screen, 09.20–13.50) → EN: **ALL COVERED**
+- fixed_reference_ground_mark ((29.5,72), 07.00–13.50)
 - section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · TWO DEEP**
 - brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · FOUR VERTS**
 
@@ -130,6 +153,7 @@ do the math**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- fixed_reference_ground_mark ((29.5,72), 13.50–15.50)
 - section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
 - brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · FOUR VERTS**
 
@@ -161,8 +185,9 @@ do the math**
 
 **Overlays:**
 - deep_thirds_orange (x 55-80, 16.50–23.00)
-- pass_arc_white (O1->O10, 17.40–18.40)
+- pass_arc_white (O1->O10, 18.20–23.00)
 - label_chip_green_check (O10, 18.20–23.00) → EN: **OPEN SEAM**
+- fixed_reference_ground_mark ((29.5,72), 15.50–23.00)
 - section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · FOUR DEEP**
 - brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · FOUR VERTS**
 
@@ -182,6 +207,7 @@ do the math**
 
 **Overlays:**
 - split_arrows_orange (D9, 23.20–29.00) → EN: **ONE SEAM ONLY**
+- fixed_reference_ground_mark ((29.5,72), 23.00–29.00)
 - section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
 - brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · FOUR VERTS**
 
@@ -211,3 +237,17 @@ do the math**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | all22_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | D9 → D9 | nothing (still) | ground mark + lines; whole frame (still) | stadium ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | all22_high, static | D9 → D9 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 6.5 s | all22_high, static | O5 → O1 | D10, D11, D7, D8, D9, O1, O10, O11, O5, O8, O9 | ground mark + lines; freeze at the end | snap; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | all22_high, ease back to the setup framing | O1 → O1 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | all22_high, static | O5 → O10 | D10, D11, D7, D8, D9, O1, O10, O11, O5, O8, O9 | ground mark + lines; freeze at the end | snap; throw; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | all22_high, slow 6-degree orbit | D9 → D9 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | all22_high, static; frozen pitch blurred behind 80% dark overlay | O10 → O10 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

@@ -25,6 +25,23 @@
 9. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 10. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Find, hit, hold**. Fotograma 0 = 15.5 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 12–39 | O1 jump shot |
+| 15–24 | X4 find man |
+| 24–36 | O4 held out |
+| 24–48 | X4 box out contact |
+| 39–60 | None rim miss → X4 |
+| 48–60 | X4 go get it |
+| 63–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 60** (X4 receives (rim miss)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -49,6 +66,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at X4's starting spot (80,34) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what Guards O4 (YOU) (X4) does changes; camera, scale, start, every other actor's path and speed are identical until +0.5 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'He's taller, he jumps higher. And he loses the rebound. Why?' → expected: 'Find, hit, hold: then go get the ball.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

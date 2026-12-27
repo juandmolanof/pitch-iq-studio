@@ -369,6 +369,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(74,82)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -524,6 +532,14 @@
           "text_en": "PUSHED WIDE",
           "target": "A7",
           "text_es": "CONTRA LA LÍNEA"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(74,82)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -701,6 +717,14 @@
         {
           "start_sec": 14.5,
           "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(74,82)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -860,8 +884,8 @@
           "text_es": "TÚ"
         },
         {
-          "start_sec": 16.9,
-          "end_sec": 18.4,
+          "start_sec": 18.5,
+          "end_sec": 24.5,
           "type": "arrow_blue_dribble",
           "text_en": "",
           "target": "A7 path",
@@ -874,6 +898,14 @@
           "text_en": "SHOT OR PASS",
           "target": "A7->goal",
           "text_es": "TIRO O PASE"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(74,82)",
+          "text_es": ""
         },
         {
           "start_sec": 16.5,
@@ -1029,6 +1061,14 @@
           "text_en": "FIFA Training Centre",
           "target": "screen",
           "text_es": "FIFA Training Centre"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(74,82)",
+          "text_es": ""
         },
         {
           "start_sec": 24.5,
@@ -1333,7 +1373,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A7's starting spot (74,82) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (right winger, on the ball) (A7) does changes; camera, scale, start, every other actor's path and speed are identical until +0.3 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'One v one on the wing. Outside or inside?' → expected: 'Take the side he leaves open: he blocks outside, you go inside.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A7",

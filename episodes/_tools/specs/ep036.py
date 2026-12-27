@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP036", "american_football", "2027-W03", "2027-01-23",
+    E = Ep("EP036", "american_football", "2027-W03", "2027-01-23", variable=dict(actors=["O9"]),
       title=("Beat Cover 2: Drop It in the Hole",),
       brand="SPORT IQ · COVER 2",
       hook=("Two deep safeties. So where's the open space?",),
@@ -54,7 +54,7 @@ def build():
     E.rewind(risk="Must end in the exact S2 state.")
     E.scene("B · The hole", 8.0, "B · THE HOLE", ("Now he settles behind the corner, in front of the safety. The ball drops in over the corner.",),
             [ball(0.2, "O5", "snap", "O1", 0.3), mv(0.4, "O1", (20, 50), 0.6, "dropback"), mv(0.4, "O9", (58, 93), 1.6, "hole_shot"),
-             mv(0.4, "D7", (36, 90), 0.8, "sit_in_flat"), mv(0.6, "D9", (62, 82), 1.4, "widen_late"),
+             mv(0.4, "D7", (38, 90), 0.8, "sit_in_flat"), mv(0.6, "D9", (62, 82), 1.4, "widen_late"),
              ball(1.0, "O1", "throw", "O9", 1.0), freeze_at(2.1, 5.9, "Freeze on the catch, no tackle or touchdown.")],
             [o(0.4, 8.0, "zone_shade_green", "THE HOLE", "", "polygon:(48,84)(64,84)(64,98)(48,98)"), o(1.0, 2.0, "pass_arc_white", "", "", "O1->O9"),
              o(2.1, 8.0, "label_chip_green_check", "IN THE HOLE", "", "O9")],

@@ -309,6 +309,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(99,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -472,8 +480,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 8.3,
-          "end_sec": 9.7,
+          "start_sec": 10.2,
+          "end_sec": 14.0,
           "type": "pass_arc_white",
           "text_en": "",
           "target": "A8->(82,48)",
@@ -486,6 +494,14 @@
           "text_en": "ALONE",
           "target": "A9",
           "text_es": "SOLO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(99,50)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -653,6 +669,14 @@
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(99,50)",
+          "text_es": ""
         },
         {
           "start_sec": 14.0,
@@ -831,16 +855,16 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.0,
-          "end_sec": 17.6,
+          "start_sec": 18.7,
+          "end_sec": 24.0,
           "type": "arrow_orange",
           "text_en": "STEP UP",
           "target": "D1",
           "text_es": "ADELÁNTATE"
         },
         {
-          "start_sec": 16.8,
-          "end_sec": 18.4,
+          "start_sec": 18.7,
+          "end_sec": 24.0,
           "type": "pass_arc_white",
           "text_en": "",
           "target": "A8->D1",
@@ -853,6 +877,14 @@
           "text_en": "FIRST TO IT",
           "target": "D1",
           "text_es": "LLEGA PRIMERO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(99,50)",
+          "text_es": ""
         },
         {
           "start_sec": 16.0,
@@ -1007,6 +1039,14 @@
           "text_en": "HIS SPACE",
           "target": "polygon:(66,30)(90,30)(90,70)(66,70)",
           "text_es": "SU ESPACIO"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(99,50)",
+          "text_es": ""
         },
         {
           "start_sec": 24.0,
@@ -1303,7 +1343,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at D1's starting spot (99,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Our goalkeeper (YOU) (D1) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Great high line. One ball over the top and it's over. Whose job was it?' → expected: 'A high line needs a high keeper; someone has to own the space behind.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A8",

@@ -1,5 +1,26 @@
 # EP016 — The Blitz: Throw Where He Came From · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The quarterback sees the blitz and throws at once to the quick route in the space the blitzer vacated.
+- **Fixed reference (the ladder):** White ground mark at O1's starting spot (20,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Quarterback (shotgun) (O1) does changes; camera, scale, start, every other actor's path and speed are identical until +0.9 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. O1 (Quarterback (shotgun)) at (20,50); O10 (Slot right (HOT)) at (29.5,76); D6 (Linebacker (BLITZ)) at (37,66). Headline on screen from frame 0. | He blitzed. The quarterback held the ball. You know the rest. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: O1 (Quarterback (shotgun)) at (18,50); O10 (Slot right (HOT)) at (36,64); D6 (Linebacker (BLITZ)) at (22,54). Movement: O5 snap → (20,50); D6 blitz → (22,54); O10 quick slant → (36,64); O9 go route → (50,90). | He looks deep and holds the ball. The blitzer is free. |
+| 3. The proof | B, frozen on the answer: O1 (Quarterback (shotgun)) at (18,50); O10 (Slot right (HOT)) at (36,64); D6 (Linebacker (BLITZ)) at (22,54). Movement: O5 snap → (20,50); D6 blitz → (22,54); O10 quick slant → (36,64); O9 go route → (50,90). | Now he sees the blitz and throws right away, into the space the blitzer just left. |
+
+**Sources:** [Tampa Bay Buccaneers — RED Chalk Talk: Audible/Hot Route](https://www.buccaneers.com/news/red-chalk-talk-audible-hot-route-16047899); [Hot throw vs sight adjustment explained (QB coaching video)](https://www.facebook.com/Wood7Walker/videos/whats-the-difference-between-a-hit-and-a-sight-adjustment-qs/1152033610761276/)
+  
+**Simplifications:** No sack or hit shown: freeze before contact. Generic teams, no logos.
+  
+**Hardest shot:** S5 B · Throw hot: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
@@ -79,6 +100,7 @@ throw hot**
 
 **Overlays:**
 - count_chip_white (screen, 03.80–07.00) → EN: **5 v 6**
+- fixed_reference_ground_mark ((20,50), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · HOT ROUTE**
 
@@ -103,9 +125,10 @@ throw hot**
 | 08.60 | freeze_frame | None | — | — | 4.9 | D6 unblocked, before contact. |
 
 **Overlays:**
-- arrow_orange (D6 path, 07.30–08.50)
+- arrow_orange (D6 path, 08.60–13.50)
 - red_x_icon_and_ring (D6, 08.60–13.50) → EN: **UNBLOCKED**
 - ground_zone_neutral (polygon:(33,58)(40,58)(40,70)(33,70), 08.60–13.50) → EN: **EMPTY**
+- fixed_reference_ground_mark ((20,50), 07.00–13.50)
 - section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · HOLDS IT**
 - brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · HOT ROUTE**
 
@@ -127,6 +150,7 @@ throw hot**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- fixed_reference_ground_mark ((20,50), 13.50–15.50)
 - section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
 - brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · HOT ROUTE**
 
@@ -151,8 +175,9 @@ throw hot**
 | 17.00 | freeze_frame | None | — | — | 5.5 | O10 catches in the vacated space. |
 
 **Overlays:**
-- pass_line_solid_white (O1->O10, 16.40–16.90)
+- pass_line_solid_white (O1->O10, 17.00–22.50)
 - label_chip_green_check (O10, 17.00–22.50) → EN: **WHERE HE CAME FROM**
+- fixed_reference_ground_mark ((20,50), 15.50–22.50)
 - section_chip_top_left_2 (screen, 15.50–22.50) → EN: **B · THROW HOT**
 - brand_chip_top_left (screen, 15.50–22.50) → EN: **SPORT IQ · HOT ROUTE**
 
@@ -172,6 +197,7 @@ throw hot**
 
 **Overlays:**
 - ground_zone_green_translucent (polygon:(33,58)(40,58)(40,72)(33,72), 22.70–28.50) → EN: **HIS SPOT**
+- fixed_reference_ground_mark ((20,50), 22.50–28.50)
 - section_chip_top_left_2 (screen, 22.50–28.50) → EN: **WHY**
 - brand_chip_top_left (screen, 22.50–28.50) → EN: **SPORT IQ · HOT ROUTE**
 
@@ -201,3 +227,17 @@ throw hot**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | all22_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | D6 → D6 | nothing (still) | ground mark + lines; whole frame (still) | stadium ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | all22_high, static | D6 → D6 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 6.5 s | all22_high, static | O9 → O1 | D6, O1, O10, O5, O9 | ground mark + lines; freeze at the end | snap; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | all22_high, ease back to the setup framing | O1 → O1 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.0 s | all22_high, static | O5 → O10 | D6, O1, O10, O5, O9 | ground mark + lines; freeze at the end | snap; throw; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | all22_high, slow 6-degree orbit | D6 → D6 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | all22_high, static; frozen pitch blurred behind 80% dark overlay | O10 → O10 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

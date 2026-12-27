@@ -1,5 +1,26 @@
 # EP053 — The Bootleg: Why the End Must Stay Outside · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The end squeezes down but keeps outside leverage; when the quarterback bootlegs, he runs straight into him.
+- **Fixed reference (the ladder):** White ground mark at O1's starting spot (27,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Backside defensive end (CONTAIN) (D1) does changes; camera, scale, start, every other actor's path and speed are identical until +0.3 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. O1 (Quarterback (under center)) at (27,50); O2 (Running back (THE FAKE)) at (22,50); D1 (Backside defensive end (CONTAIN)) at (31.5,36). Headline on screen from frame 0. | He chased the running back. The quarterback had the ball. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: O1 (Quarterback (under center)) at (24,30); O2 (Running back (THE FAKE)) at (27,58); D1 (Backside defensive end (CONTAIN)) at (28,42). Movement: O5 snap → (27,50); O2 run fake right → (27,58); D1 crash down → (30,50); O11 drag → (33,32). | He crashes inside on the run fake. The quarterback keeps it and runs outside. Nobody's there. |
+| 3. The proof | B, frozen on the answer: O1 (Quarterback (under center)) at (25,38); O2 (Running back (THE FAKE)) at (27,58); D1 (Backside defensive end (CONTAIN)) at (25.5,35.5). Movement: O5 snap → (27,50); O2 run fake right → (27,58); D1 squeeze keep contain → (28,40); O11 drag → (33,32). | Now he squeezes, but stays outside. The quarterback rolls out, straight into him. |
+
+**Sources:** [The Key Play — Bread and butter: the bootleg](https://www.thekeyplay.com/content/2013/may/14/bread-and-butter-bootleg); [CoachYouths — Cutback control](https://www.footballplaybookdesigner.com/library/article/cutback-control)
+  
+**Simplifications:** No sack, hit or touchdown shown; freeze on the confrontation. Linemen stay behind the line of scrimmage.
+  
+**Hardest shot:** S5 B · Keep contain: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)
@@ -79,6 +100,7 @@ keep contain**
 **Overlays:**
 - label_chip_orange_ring (D1, 03.50–07.00) → EN: **CONTAIN**
 - zone_shade_orange_light (polygon:(26,20)(34,20)(34,36)(26,36), 04.10–07.00) → EN: **OUTSIDE**
+- fixed_reference_ground_mark ((27,50), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · BOOTLEG**
 
@@ -104,8 +126,9 @@ keep contain**
 | 09.20 | freeze_frame | None | — | — | 4.8 | QB outside, edge empty. |
 
 **Overlays:**
-- arrow_orange (D1 -> inside, 07.30–08.10)
+- arrow_orange (D1 -> inside, 09.20–14.00)
 - red_x_icon_and_ring (O1, 09.20–14.00) → EN: **EDGE OPEN**
+- fixed_reference_ground_mark ((27,50), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · CRASH**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · BOOTLEG**
 
@@ -127,6 +150,7 @@ keep contain**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
+- fixed_reference_ground_mark ((27,50), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · BOOTLEG**
 
@@ -152,8 +176,9 @@ keep contain**
 | 17.80 | freeze_frame | None | — | — | 5.7 | QB meets D1; no contact shown. |
 
 **Overlays:**
-- arrow_orange (D1 squeeze, 16.30–17.10)
+- arrow_orange (D1 squeeze, 17.80–23.50)
 - label_chip_green_check (D1, 17.80–23.50) → EN: **CONTAINED**
+- fixed_reference_ground_mark ((27,50), 16.00–23.50)
 - section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · CONTAIN**
 - brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · BOOTLEG**
 
@@ -173,6 +198,7 @@ keep contain**
 
 **Overlays:**
 - zone_shade_orange (polygon:(22,28)(32,28)(32,40)(22,40), 23.70–29.50) → EN: **HIS EDGE**
+- fixed_reference_ground_mark ((27,50), 23.50–29.50)
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
 - brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · BOOTLEG**
 
@@ -202,3 +228,17 @@ keep contain**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | all22_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | stadium ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | all22_high, static | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | all22_high, static | O5 → D1 | D1, O1, O11, O2, O5 | ground mark + lines; freeze at the end | snap; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | all22_high, ease back to the setup framing | O1 → O1 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | all22_high, static | O5 → D1 | D1, O1, O11, O2, O5 | ground mark + lines; freeze at the end | snap; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | all22_high, slow 6-degree orbit | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | all22_high, static; frozen pitch blurred behind 80% dark overlay | O1 → O1 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

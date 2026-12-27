@@ -1,5 +1,26 @@
 # EP034 — Approach Down the Line, Not Cross-Court · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** Approach down the line and follow the ball to the net, slightly to that side: the line is covered and the cross-court pass is a harder, longer shot.
+- **Fixed reference (the ladder):** White ground mark at PA's starting spot (30,40) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Our player (ON THE BALL, inside the court) (PA) does changes; camera, scale, start, every other actor's path and speed are identical until +0.3 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. PA (Our player (ON THE BALL, inside the court)) at (30,40); PB (Opponent) at (90,55). Headline on screen from frame 0. | Good approach. Perfect net position. Still passed. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: PA (Our player (ON THE BALL, inside the court)) at (43,50); PB (Opponent) at (87,72). Movement: PB move to ball → (87,72); PA approach shot → (87,72); PA approach to net → (43,50); PB passing shot → (20,76). | You go cross-court and run to the middle. The line is wide open for his pass. |
+| 3. The proof | B, frozen on the answer: PA (Our player (ON THE BALL, inside the court)) at (45,38); PB (Opponent) at (88,37). Movement: PB move to ball → (88,37); PA approach shot → (88,37); PA follow the ball → (43,42); PB passing shot → (45,38). | Now you go down the line and follow the ball. His pass comes straight to your volley. |
+
+**Sources:** [Essential Tennis — Approach shot strategy: cross court vs down the line (post)](https://www.facebook.com/essentialtennis/posts/the-target-you-pick-on-an-approach-is-not-free-go-cross-court-and-the-correct-ne/1749963120507005/); [How to approach the net in tennis: cross vs down the line (video)](https://www.youtube.com/watch?v=vZ5aWXoSStE)
+  
+**Simplifications:** A general guideline, not an absolute rule (cross-court approaches exist). No point won or lost shown.
+  
+**Hardest shot:** S5 B · Down the line: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)
@@ -60,6 +81,7 @@ go down the line**
 
 **Overlays:**
 - label_chip_white (PA, 03.50–07.00) → EN: **APPROACH**
+- fixed_reference_ground_mark ((30,40), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · APPROACH SHOT**
 
@@ -82,9 +104,10 @@ go down the line**
 | 09.00 | freeze_frame | None | — | — | 5.0 | Ball past PA down the line. |
 
 **Overlays:**
-- shot_line_white (PA->PB, 07.30–08.30)
+- shot_line_white (PA->PB, 09.00–14.00)
 - lane_red (PB->(20,76), 08.40–14.00) → EN: **OPEN LANE**
 - red_x_icon_and_ring (PA, 09.00–14.00) → EN: **PASSED**
+- fixed_reference_ground_mark ((30,40), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · CROSS**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · APPROACH SHOT**
 
@@ -106,6 +129,7 @@ go down the line**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
+- fixed_reference_ground_mark ((30,40), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · APPROACH SHOT**
 
@@ -129,9 +153,10 @@ go down the line**
 | 18.00 | freeze_frame | None | — | — | 5.5 | PA set to volley, no point shown. |
 
 **Overlays:**
-- shot_line_white (PA->PB, 16.30–17.30)
+- shot_line_white (PA->PB, 18.00–23.50)
 - lane_green (PB->PA, 17.40–23.50) → EN: **COVERED**
 - label_chip_green_check (PA, 18.00–23.50) → EN: **IN THE WAY**
+- fixed_reference_ground_mark ((30,40), 16.00–23.50)
 - section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · DOWN THE LINE**
 - brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · APPROACH SHOT**
 
@@ -152,6 +177,7 @@ go down the line**
 **Overlays:**
 - lane_green (PB->(20,30), 23.70–29.50) → EN: **LINE COVERED**
 - lane_orange_thin (PB->(35,80), 24.70–29.50) → EN: **HARD ANGLE**
+- fixed_reference_ground_mark ((30,40), 23.50–29.50)
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
 - brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · APPROACH SHOT**
 
@@ -181,3 +207,17 @@ go down the line**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | behind_baseline_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | PA → PA | nothing (still) | ground mark + lines; whole frame (still) | court ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | behind_baseline_high, static | PA → PA | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | behind_baseline_high, static | PB → PB | PA, PB | ground mark + lines; freeze at the end | racquet hit; racquet hit; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | behind_baseline_high, ease back to the setup framing | centre → centre | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | behind_baseline_high, static | PB → PA | PA, PB | ground mark + lines; freeze at the end | racquet hit; racquet hit; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | behind_baseline_high, slow 6-degree orbit | PA → PA | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | behind_baseline_high, static; frozen pitch blurred behind 80% dark overlay | PA → PA | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

@@ -1,5 +1,27 @@
 # EP039 — Recovery Run: Run to Your Goal, Not the Ball / Repliegue: corre a tu arco, no al balón · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** Sprint on a line toward your own goal, get goal-side of the attacker, then slow down and engage.
+- **Fixed reference (the ladder):** White ground mark at D2's starting spot (60,30) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Our right-back (YOU) (D2) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play.  
+  ES: Solo cambia lo que hace Nuestro lateral derecho (TÚ) (D2); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0.2 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. D2 (Our right-back (YOU)) at (60,30); A11 (Their winger (ON THE BALL)) at (62,20). Headline on screen from frame 0. | He sprints his hardest. And it doesn't help. | Corre con todo. Y no sirve de nada. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: D2 (Our right-back (YOU)) at (75,30); A11 (Their winger (ON THE BALL)) at (80,36). Movement: A11 dribble → (74,24); D2 chase ball → (71,23); A11 cut inside → (80,36); D2 chase ball → (75,30). | You chase the ball from behind. He just cuts inside, and you never get in front. | Persigues el balón por detrás. Él se mete hacia adentro, y nunca llegas por delante. |
+| 3. The proof | B, frozen on the answer: D2 (Our right-back (YOU)) at (77.5,29); A11 (Their winger (ON THE BALL)) at (76,26). Movement: A11 dribble → (74,24); D2 recovery run to goal → (76,32); A11 slow down → (76,26); D2 engage → (77.5,29). | Now you sprint toward your own goal. You get goal-side, then slow down and face him. | Ahora corres hacia tu propio arco. Te pones entre él y el arco, y después frenas y lo encaras. |
+
+**Sources:** [Sport Session Planner — Defending in the initial 3rd: recovery runs](https://www.sportsessionplanner.com/s/Q5v3i/Defending-in-the-initial-3rd---Recovery-Runs.html?interface=en); [Women's Soccer Coaching — Defensive recovery runs](https://www.womenssoccercoaching.com/soccer-drills-games/full-sessions/defensive-recovery-runs)
+  
+**Simplifications:** No foul or tackle from behind shown. Freeze when the defender is goal-side.
+  
+**Hardest shot:** S5 B · Run to your goal: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -69,6 +91,7 @@ repliega**
 
 **Overlays:**
 - goal_line_marker ((100,50), 04.10–07.00) → EN: **YOUR GOAL** · ES: **TU ARCO**
+- fixed_reference_ground_mark ((60,30), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
@@ -92,8 +115,9 @@ repliega**
 | 10.00 | freeze_frame | None | — | — | 4.0 | A11 free inside, D2 behind. |
 
 **Overlays:**
-- run_line_dashed_red (D2 path, 07.20–08.80)
+- run_line_dashed_red (D2 path, 10.00–14.00)
 - red_x_icon_and_ring (D2, 10.00–14.00) → EN: **STILL BEHIND** · ES: **SIGUES DETRÁS**
+- fixed_reference_ground_mark ((60,30), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · CHASE** · ES: **A · PERSEGUIR**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
@@ -116,6 +140,7 @@ repliega**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((60,30), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
@@ -139,9 +164,10 @@ repliega**
 | 18.70 | freeze_frame | None | — | — | 4.8 | D2 goal-side, facing A11. |
 
 **Overlays:**
-- run_line_dashed_green (D2 path, 16.20–18.10)
+- run_line_dashed_green (D2 path, 18.70–23.50)
 - goal_line_dotted (D2->(100,50), 16.20–23.50)
 - label_chip_green_check (D2, 18.70–23.50) → EN: **GOAL-SIDE** · ES: **ENTRE BALÓN Y ARCO**
+- fixed_reference_ground_mark ((60,30), 16.00–23.50)
 - section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · RECOVER** · ES: **B · REPLIEGA**
 - brand_chip_top_left (screen, 16.00–23.50) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
@@ -162,6 +188,7 @@ repliega**
 
 **Overlays:**
 - goal_line_dotted (D2->(100,50), 23.70–29.50) → EN: **GOAL FIRST** · ES: **PRIMERO EL ARCO**
+- fixed_reference_ground_mark ((60,30), 23.50–29.50)
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **THE RULE** · ES: **LA REGLA**
 - brand_chip_top_left (screen, 23.50–29.50) → EN: **PITCH IQ · RECOVERY RUN** · ES: **PITCH IQ · REPLIEGUE**
 
@@ -193,3 +220,17 @@ repliega**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | D2 → D2 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | tactical_high, static | A11 → A11 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | A11 → D2 | A11, D2 | ground mark + lines; freeze at the end | freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | A11 → A11 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | tactical_high, static | A11 → D2 | A11, D2 | ground mark + lines; freeze at the end | freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | D2 → D2 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A11 → A11 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

@@ -22,7 +22,7 @@ You wait for the ball. And the defender gets there first. The pass is coming to 
 |---|---|---|---|---|
 | S1 Hook: he gets there first | 00.00–03.50 | You wait for the ball. And the defender gets there first. | **DON'T WAIT
 meet the ball** (screen)<br>**YOU** (A9)<br>**WAITING?** (A9) | 00.15–01.47 You wait for the ball.<br>01.47–03.35 And the defender gets there first. |
-| S2 Setup: the pass is coming | 03.50–07.50 | The pass is coming to you on the edge of the box. | **YOU** (A9) | 03.65–05.56 The pass is coming to you<br>05.56–07.35 on the edge of the box. |
+| S2 Setup: the pass is coming | 03.50–07.50 | The pass is coming to you on the edge of the box. | **YOU** (A9)<br>**OPTION** (A8->A9) | 03.65–05.56 The pass is coming to you<br>05.56–07.35 on the edge of the box. |
 | S3 A · Standing still | 07.50–14.50 | You stand still and wait. He steps in tight before the ball arrives. | **YOU** (A9)<br>**HE DECIDES** (B4) | 07.65–10.28 You stand still and wait.<br>10.28–14.35 He steps in tight before the ball arrives. |
 | S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
 | S5 B · Meet the ball | 16.50–24.50 | Now you move onto the pass. You meet it first, and you're already running at him. | **YOU** (A9)<br>**YOU DECIDE** (A9) | 16.65–19.27 Now you move onto the pass.<br>19.27–21.18 You meet it first,<br>21.18–24.35 and you're already running at him. |

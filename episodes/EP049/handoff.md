@@ -26,6 +26,27 @@
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 11. **Cada versión solo en su idioma:** la versión ES lleva rótulos, subtítulos, titular, portada y textos de plataforma solo en español (TikTok ES incluido); la EN, solo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Slide together**. Fotograma 0 = 16 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 12–48 | D3 slide |
+| 12–48 | D4 slide |
+| 12–48 | D5 slide |
+| 12–48 | D2 slide |
+| 12–48 | D11 slide |
+| 12–48 | D6 slide |
+| 12–48 | D8 slide |
+| 12–48 | D7 slide |
+| 12–48 | A6 switch pass → A2 |
+| 24–60 | A8 look for gap |
+| 66–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 48** (A2 receives (switch pass)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN/ES, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -49,6 +70,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at D5's starting spot (86,58) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what Our centre-back (D5) does changes; camera, scale, start, every other actor's path and speed are identical until +0.4 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'Eight defenders in the box. And still a gap. How?' → expected: 'When the ball moves, everyone moves: same distances, no gaps.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

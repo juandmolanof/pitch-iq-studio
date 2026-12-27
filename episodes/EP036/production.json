@@ -542,6 +542,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(24,50)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -786,7 +793,7 @@
       ],
       "overlays": [
         {
-          "start_sec": 9.1,
+          "start_sec": 9.7,
           "end_sec": 14.0,
           "type": "pass_arc_white",
           "text_en": "",
@@ -798,6 +805,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "SAFETY'S BALL",
           "target": "D9"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(24,50)"
         },
         {
           "start_sec": 7.5,
@@ -1067,6 +1081,13 @@
         {
           "start_sec": 14.0,
           "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(24,50)"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen"
@@ -1260,7 +1281,7 @@
             "y": 88
           },
           "to": {
-            "x": 36,
+            "x": 38,
             "y": 90
           },
           "duration_sec": 0.8,
@@ -1314,8 +1335,8 @@
           "target": "polygon:(48,84)(64,84)(64,98)(48,98)"
         },
         {
-          "start_sec": 17.0,
-          "end_sec": 18.0,
+          "start_sec": 18.1,
+          "end_sec": 24.0,
           "type": "pass_arc_white",
           "text_en": "",
           "target": "O1->O9"
@@ -1326,6 +1347,13 @@
           "type": "label_chip_green_check",
           "text_en": "IN THE HOLE",
           "target": "O9"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(24,50)"
         },
         {
           "start_sec": 16.0,
@@ -1462,7 +1490,7 @@
             "y": 60
           },
           "D7": {
-            "x": 35.25,
+            "x": 36.75,
             "y": 89.5
           },
           "D8": {
@@ -1523,6 +1551,13 @@
           "type": "zone_shade_green",
           "text_en": "NOBODY'S",
           "target": "polygon:(48,84)(64,84)(64,98)(48,98)"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(24,50)"
         },
         {
           "start_sec": 24.0,
@@ -1651,7 +1686,7 @@
             "y": 60
           },
           "D7": {
-            "x": 36,
+            "x": 38,
             "y": 90
           },
           "D8": {
@@ -1822,7 +1857,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O1's starting spot (24,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Wide receiver right (THE HOLE) (O9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.4 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Two deep safeties. So where's the open space?' → expected: 'In Cover 2, throw over the corner and in front of the safety.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O5",

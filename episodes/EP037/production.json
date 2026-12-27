@@ -345,6 +345,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(97,80)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -447,6 +455,36 @@
       },
       "events": [
         {
+          "time_sec": 7.5,
+          "type": "late_run_to_spot",
+          "actor_id": "A8",
+          "from": {
+            "x": 78,
+            "y": 55
+          },
+          "to": {
+            "x": 88.5,
+            "y": 53
+          },
+          "duration_sec": 1.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.5,
+          "type": "attack_six_yard_box",
+          "actor_id": "A9",
+          "from": {
+            "x": 93,
+            "y": 52
+          },
+          "to": {
+            "x": 95,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": "Drags D4 deeper."
+        },
+        {
           "time_sec": 7.7,
           "type": "retreat",
           "actor_id": "D4",
@@ -517,8 +555,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 8.1,
-          "end_sec": 9.1,
+          "start_sec": 9.3,
+          "end_sec": 14.0,
           "type": "pass_arc_white",
           "text_en": "",
           "target": "A7->D4",
@@ -531,6 +569,14 @@
           "text_en": "CLEARED",
           "target": "D4",
           "text_es": "DESPEJADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(97,80)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -661,12 +707,12 @@
             "y": 80
           },
           "A9": {
-            "x": 93,
-            "y": 52
+            "x": 95,
+            "y": 50
           },
           "A8": {
-            "x": 78,
-            "y": 55
+            "x": 88.5,
+            "y": 53
           },
           "D4": {
             "x": 95,
@@ -713,6 +759,14 @@
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(97,80)",
+          "text_es": ""
         },
         {
           "start_sec": 14.0,
@@ -852,10 +906,10 @@
             "y": 50
           },
           "to": {
-            "x": 96,
+            "x": 95,
             "y": 52
           },
-          "duration_sec": 1.0,
+          "duration_sec": 0.8,
           "notes": ""
         },
         {
@@ -867,10 +921,10 @@
             "y": 60
           },
           "to": {
-            "x": 96,
+            "x": 95,
             "y": 60
           },
-          "duration_sec": 1.0,
+          "duration_sec": 0.8,
           "notes": ""
         },
         {
@@ -899,8 +953,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 17.2,
-          "end_sec": 17.9,
+          "start_sec": 18.0,
+          "end_sec": 24.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A7->A8",
@@ -921,6 +975,14 @@
           "text_en": "FACING GOAL",
           "target": "A8",
           "text_es": "DE FRENTE"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(97,80)",
+          "text_es": ""
         },
         {
           "start_sec": 16.0,
@@ -1017,11 +1079,11 @@
             "y": 53
           },
           "D4": {
-            "x": 96,
+            "x": 95,
             "y": 52
           },
           "D5": {
-            "x": 96,
+            "x": 95,
             "y": 60
           },
           "D2": {
@@ -1062,6 +1124,14 @@
           "text_en": "FACING GOAL vs FACING BACK",
           "target": "A8, D4, D5",
           "text_es": "DE FRENTE vs DE ESPALDAS"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(97,80)",
+          "text_es": ""
         },
         {
           "start_sec": 24.0,
@@ -1154,11 +1224,11 @@
             "y": 53
           },
           "D4": {
-            "x": 96,
+            "x": 95,
             "y": 52
           },
           "D5": {
-            "x": 96,
+            "x": 95,
             "y": 60
           },
           "D2": {
@@ -1365,7 +1435,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A7's starting spot (97,80) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Right winger (ON THE BALL, at the byline) (A7) does changes; camera, scale, start, every other actor's path and speed are identical until +0.6 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'He reaches the byline. Why not just cross it?' → expected: 'At the byline, look back: the late runner at the spot is facing goal.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A7",

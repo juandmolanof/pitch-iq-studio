@@ -1,5 +1,27 @@
 # EP038 — Move Onto the Pass / Ataca el pase · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** Move onto the pass: meet the ball first, already running, so the defender has to react to you.
+- **Fixed reference (the ladder):** White ground mark at A9's starting spot (80,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what YOU (striker) (A9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.1 s into the play.  
+  ES: Solo cambia lo que hace TÚ (delantero) (A9); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0.1 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. A9 (YOU (striker)) at (80,50); B4 (Their centre-back (ON YOU)) at (84.5,52); A8 (Your midfielder (PASSER)) at (64,36). Headline on screen from frame 0. | You wait for the ball. And the defender gets there first. | Esperas el balón. Y el defensor llega primero. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: A9 (YOU (striker)) at (80,50); B4 (Their centre-back (ON YOU)) at (81.5,50.5); A8 (Your midfielder (PASSER)) at (64,36). Movement: B4 step in tight → (81.5,50.5); A8 pass ground → (80,50). | You stand still and wait. He steps in tight before the ball arrives. | Te quedas quieto y esperas. Él se te pega antes de que llegue el balón. |
+| 3. The proof | B, frozen on the answer: A9 (YOU (striker)) at (80,44); B4 (Their centre-back (ON YOU)) at (83,48); A8 (Your midfielder (PASSER)) at (64,36). Movement: A9 move onto pass → (75,45); A8 pass ground → (75,45); B4 react and turn → (83,48); A9 carry with momentum → (80,44). | Now you move onto the pass. You meet it first, and you're already running at him. | Ahora atacas el pase. Llegas primero, y ya vas corriendo hacia él. |
+
+**Sources:** [FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php); [FIFA Training Centre — Finishing: Offering to receive and score (06-4)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php)
+  
+**Simplifications:** FIFA wording paraphrased: 'move onto the pass to gain momentum and an advantage over the defender'. No interception or goal shown.
+  
+**Hardest shot:** S5 B · Meet the ball: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -72,7 +94,8 @@ ve al balón**
 
 **Overlays:**
 - player_tag_you (A9, 03.50–07.50) → EN: **YOU** · ES: **TÚ**
-- pass_option_dashed_white (A8->A9, 04.10–07.50)
+- pass_option_dashed_white (A8->A9, 04.10–07.50) → EN: **OPTION** · ES: **OPCIÓN**
+- fixed_reference_ground_mark ((80,50), 03.50–07.50)
 - section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -95,8 +118,9 @@ ve al balón**
 
 **Overlays:**
 - player_tag_you (A9, 07.50–14.50) → EN: **YOU** · ES: **TÚ**
-- pass_line_solid_white (A8->A9, 07.80–08.80)
+- pass_line_solid_white (A8->A9, 08.90–14.50)
 - red_x_icon_and_ring (B4, 08.90–14.50) → EN: **HE DECIDES** · ES: **DECIDE ÉL**
+- fixed_reference_ground_mark ((80,50), 07.50–14.50)
 - section_chip_top_left_2 (screen, 07.50–14.50) → EN: **A · WAITING** · ES: **A · ESPERANDO**
 - brand_chip_top_left (screen, 07.50–14.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -119,6 +143,7 @@ ve al balón**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((80,50), 14.50–16.50)
 - section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.50–16.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -143,9 +168,10 @@ ve al balón**
 
 **Overlays:**
 - player_tag_you (A9, 16.50–24.50) → EN: **YOU** · ES: **TÚ**
-- run_arrow_blue (A9 path, 16.60–17.50)
-- pass_line_solid_white (A8->A9, 16.80–17.50)
+- run_arrow_blue (A9 path, 18.60–24.50)
+- pass_line_solid_white (A8->A9, 18.60–24.50)
 - label_chip_green_check (A9, 18.60–24.50) → EN: **YOU DECIDE** · ES: **DECIDES TÚ**
+- fixed_reference_ground_mark ((80,50), 16.50–24.50)
 - section_chip_top_left_2 (screen, 16.50–24.50) → EN: **B · ATTACK THE PASS** · ES: **B · ATACA EL PASE**
 - brand_chip_top_left (screen, 16.50–24.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -168,6 +194,7 @@ ve al balón**
 - player_tag_you (A9, 24.50–30.50) → EN: **YOU** · ES: **TÚ**
 - momentum_arrow_green (A9, 24.90–30.50) → EN: **MOMENTUM** · ES: **IMPULSO**
 - source_chip_small (screen, 26.10–30.50) → EN: **FIFA Training Centre** · ES: **FIFA Training Centre**
+- fixed_reference_ground_mark ((80,50), 24.50–30.50)
 - section_chip_top_left_2 (screen, 24.50–30.50) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.50–30.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -199,3 +226,17 @@ ve al balón**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 4.0 s | tactical_high, static | A8 → A8 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | B4 → A9 | A8, B4 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 8.0 s | tactical_high, static | A9 → A9 | A8, A9, B4 | ground mark + lines; freeze at the end | pass; first touch on the run; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A9 → A9 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

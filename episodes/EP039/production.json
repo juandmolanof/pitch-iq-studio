@@ -309,6 +309,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -472,8 +480,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 7.2,
-          "end_sec": 8.8,
+          "start_sec": 10.0,
+          "end_sec": 14.0,
           "type": "run_line_dashed_red",
           "text_en": "",
           "target": "D2 path",
@@ -486,6 +494,14 @@
           "text_en": "STILL BEHIND",
           "target": "D2",
           "text_es": "SIGUES DETRÁS"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,30)",
+          "text_es": ""
         },
         {
           "start_sec": 7.0,
@@ -653,6 +669,14 @@
         {
           "start_sec": 14.0,
           "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -811,8 +835,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.2,
-          "end_sec": 18.1,
+          "start_sec": 18.7,
+          "end_sec": 23.5,
           "type": "run_line_dashed_green",
           "text_en": "",
           "target": "D2 path",
@@ -833,6 +857,14 @@
           "text_en": "GOAL-SIDE",
           "target": "D2",
           "text_es": "ENTRE BALÓN Y ARCO"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,30)",
+          "text_es": ""
         },
         {
           "start_sec": 16.0,
@@ -969,6 +1001,14 @@
           "text_en": "GOAL FIRST",
           "target": "D2->(100,50)",
           "text_es": "PRIMERO EL ARCO"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,30)",
+          "text_es": ""
         },
         {
           "start_sec": 23.5,
@@ -1264,7 +1304,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at D2's starting spot (60,30) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Our right-back (YOU) (D2) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'He sprints his hardest. And it doesn't help. Why?' → expected: 'Recover toward your goal first, then toward the ball.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A11",

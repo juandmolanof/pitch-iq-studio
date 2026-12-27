@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP023", "american_football", "2027-W01", "2027-01-07",
+    E = Ep("EP023", "american_football", "2027-W01", "2027-01-07", variable=dict(actors=["D6"]),
       title=("The RPO: One Defender, Two Jobs",),
       brand="SPORT IQ · RPO",
       hook=("Run or pass? The quarterback lets one defender decide.",),
@@ -52,7 +52,7 @@ def build():
     E.scene("A · He steps up", 6.5, "A · HE STEPS UP", ("He steps up to stop the run. So the quarterback pulls it and throws behind him.",),
             [ball(0.2, "O5", "snap", "O1", 0.3), mv(0.3, "O2", (25, 52), 0.6, "mesh"), mv(0.3, "D6", (34, 58), 0.7, "fill_run"),
              mv(0.4, "O8", (37, 62), 1.2, "slant"), mv(0.9, "O2", (30, 47), 0.8, "fake_run", "No ball: the QB pulled it."),
-             mv(0.4, "O6", (30.5, 54), 0.6, "run_block"), mv(0.4, "O7", (30.5, 58), 0.6, "run_block"),
+             mv(0.4, "O6", (31.5, 54), 1.0, "run_block"), mv(0.4, "O7", (31.5, 58), 1.0, "run_block"), mv(0.4, "D3", (31, 53), 0.6, "engage"),
              ball(1.2, "O1", "throw", "O8", 0.4, notes="Quick throw behind D6."), freeze_at(1.8, 4.7, "Freeze on the catch, no tackle.")],
             [o(0.3, 1.0, "arrow_orange", "", "", "D6 -> run"), o(1.2, 1.6, "pass_line_solid_white", "", "", "O1->O8"),
              o(1.8, 6.5, "label_chip_green_check", "THROW BEHIND HIM", "", "O8")],

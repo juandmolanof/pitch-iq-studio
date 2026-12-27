@@ -215,6 +215,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(30,40)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -348,8 +355,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 7.3,
-          "end_sec": 8.3,
+          "start_sec": 9.0,
+          "end_sec": 14.0,
           "type": "shot_line_white",
           "text_en": "",
           "target": "PA->PB"
@@ -367,6 +374,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "PASSED",
           "target": "PA"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(30,40)"
         },
         {
           "start_sec": 7.0,
@@ -480,6 +494,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(30,40)"
         },
         {
           "start_sec": 14.0,
@@ -633,8 +654,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.3,
-          "end_sec": 17.3,
+          "start_sec": 18.0,
+          "end_sec": 23.5,
           "type": "shot_line_white",
           "text_en": "",
           "target": "PA->PB"
@@ -652,6 +673,13 @@
           "type": "label_chip_green_check",
           "text_en": "IN THE WAY",
           "target": "PA"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(30,40)"
         },
         {
           "start_sec": 16.0,
@@ -766,6 +794,13 @@
           "type": "lane_orange_thin",
           "text_en": "HARD ANGLE",
           "target": "PB->(35,80)"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(30,40)"
         },
         {
           "start_sec": 23.5,
@@ -984,7 +1019,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at PA's starting spot (30,40) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Our player (ON THE BALL, inside the court) (PA) does changes; camera, scale, start, every other actor's path and speed are identical until +0.3 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Good approach. Perfect position at the net. Still passed. Why?' → expected: 'Approach down the line, and follow the ball to the net.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "PA",

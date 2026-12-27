@@ -280,6 +280,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,48)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -474,6 +481,13 @@
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,48)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
           "type": "section_chip_top_left_2",
           "text_en": "A · YOUR MAN",
           "target": "screen"
@@ -607,6 +621,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,48)"
         },
         {
           "start_sec": 13.5,
@@ -820,6 +841,13 @@
         {
           "start_sec": 15.5,
           "end_sec": 23.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,48)"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
           "type": "section_chip_top_left_2",
           "text_en": "B · STOP IT",
           "target": "screen"
@@ -936,6 +964,13 @@
           "type": "label_chip_white",
           "text_en": "RIM → BALL → MAN",
           "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(60,48)"
         },
         {
           "start_sec": 23.0,
@@ -1175,7 +1210,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at X1's starting spot (60,48) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what First defender back (YOU) (X1) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Everyone found their man. Nobody stopped the ball.' → expected: 'In transition: rim first, ball second, your man third.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

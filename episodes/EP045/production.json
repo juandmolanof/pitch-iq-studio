@@ -350,6 +350,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(35,90)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -521,6 +529,14 @@
           "text_en": "CUT OUT",
           "target": "D10",
           "text_es": "CORTADO"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(35,90)",
+          "text_es": ""
         },
         {
           "start_sec": 7.0,
@@ -708,6 +724,14 @@
         {
           "start_sec": 14.0,
           "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(35,90)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -883,8 +907,8 @@
           "text_es": "2 contra 2"
         },
         {
-          "start_sec": 18.2,
-          "end_sec": 19.0,
+          "start_sec": 19.1,
+          "end_sec": 24.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A4->A2",
@@ -897,6 +921,14 @@
           "text_en": "FREE",
           "target": "A2",
           "text_es": "LIBRE"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(35,90)",
+          "text_es": ""
         },
         {
           "start_sec": 16.0,
@@ -1053,6 +1085,14 @@
           "text_en": "WIDTH",
           "target": "A7",
           "text_es": "AMPLITUD"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(35,90)",
+          "text_es": ""
         },
         {
           "start_sec": 24.0,
@@ -1357,7 +1397,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A2's starting spot (35,90) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Right-back (THE INVERTED FULL-BACK) (A2) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'A full-back in midfield? He's lost. Or is he?' → expected: 'Step inside: two against two in the middle beats one against two.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A4",

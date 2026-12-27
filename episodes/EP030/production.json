@@ -328,6 +328,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -464,8 +471,8 @@
           "target": "O3"
         },
         {
-          "start_sec": 7.2,
-          "end_sec": 7.8,
+          "start_sec": 8.8,
+          "end_sec": 13.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O3"
@@ -476,6 +483,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "ADVANTAGE GONE",
           "target": "O3"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
         },
         {
           "start_sec": 7.0,
@@ -633,6 +647,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
         },
         {
           "start_sec": 13.5,
@@ -808,15 +829,15 @@
           "target": "O3"
         },
         {
-          "start_sec": 15.7,
-          "end_sec": 16.3,
+          "start_sec": 17.3,
+          "end_sec": 23.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O3"
         },
         {
-          "start_sec": 16.35,
-          "end_sec": 17.2,
+          "start_sec": 17.3,
+          "end_sec": 23.0,
           "type": "arrow_blue_dribble",
           "text_en": "",
           "target": "O3 path"
@@ -827,6 +848,13 @@
           "type": "label_chip_green_check",
           "text_en": "ATTACK ON THE CATCH",
           "target": "O3"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
         },
         {
           "start_sec": 15.5,
@@ -965,6 +993,13 @@
           "type": "source_chip_small",
           "text_en": "Breakthrough Basketball",
           "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
         },
         {
           "start_sec": 23.0,
@@ -1217,7 +1252,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O3's starting spot (90,8) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (corner) (O3) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'You catch it wide open. Two seconds later, you're not.' → expected: 'You're most open on the catch: short closeout, shoot; hard closeout, drive.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

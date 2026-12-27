@@ -1,5 +1,26 @@
 # EP030 — Attack the Closeout: Read It Before the Catch · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** Scan before the catch. If the defender closes out short, shoot; if he flies at you, drive past him on the catch.
+- **Fixed reference (the ladder):** White ground mark at O3's starting spot (90,8) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what YOU (corner) (O3) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. O3 (YOU (corner)) at (90,8); X3 (Help defender (CLOSES OUT)) at (80,36). Headline on screen from frame 0. | You catch it wide open. Two seconds later, you're not. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: O3 (YOU (corner)) at (90,8); X3 (Help defender (CLOSES OUT)) at (87.5,13). Movement: X3 controlled closeout → (87.5,13); O1 skip pass → (90,8). | You catch and hold. He closes out, no problem. |
+| 3. The proof | B, frozen on the answer: O3 (YOU (corner)) at (88,30); X3 (Help defender (CLOSES OUT)) at (93,4). Movement: X3 hard closeout → (88,11); O1 skip pass → (90,8); X3 fly by → (93,4); O3 baseline drive on catch → (88,30). | Now you read him before the catch. He's flying at you, so you drive on the catch. |
+
+**Sources:** [Breakthrough Basketball — Attacking Closeouts](https://www.breakthroughbasketball.com/coaching/youth-attack-closeouts); [Breakthrough Basketball — 1v1 fill cut drill](https://www.breakthroughbasketball.com/drills/1v1-fill-cut)
+  
+**Simplifications:** Billy Donovan's view is reported by Breakthrough Basketball, not quoted from a primary source; the video does not name him. No shot result or foul shown.
+  
+**Hardest shot:** S5 B · Read it, then drive: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524
@@ -69,6 +90,7 @@ not for long**
 **Overlays:**
 - player_tag_you (O3, 03.50–07.00) → EN: **YOU**
 - distance_bar_neutral (X3->O3, 04.10–07.00)
+- fixed_reference_ground_mark ((90,8), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · CLOSEOUT**
 
@@ -91,8 +113,9 @@ not for long**
 
 **Overlays:**
 - player_tag_you (O3, 07.00–13.50) → EN: **YOU**
-- pass_line_solid_white (O1->O3, 07.20–07.80)
+- pass_line_solid_white (O1->O3, 08.80–13.50)
 - red_x_icon_and_ring (O3, 08.80–13.50) → EN: **ADVANTAGE GONE**
+- fixed_reference_ground_mark ((90,8), 07.00–13.50)
 - section_chip_top_left_2 (screen, 07.00–13.50) → EN: **A · HOLD**
 - brand_chip_top_left (screen, 07.00–13.50) → EN: **SPORT IQ · CLOSEOUT**
 
@@ -114,6 +137,7 @@ not for long**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 13.50–15.50) → EN: **SAME START**
+- fixed_reference_ground_mark ((90,8), 13.50–15.50)
 - section_chip_top_left_2 (screen, 13.50–15.50) → EN: **RESET**
 - brand_chip_top_left (screen, 13.50–15.50) → EN: **SPORT IQ · CLOSEOUT**
 
@@ -138,9 +162,10 @@ not for long**
 
 **Overlays:**
 - player_tag_you (O3, 15.50–23.00) → EN: **YOU**
-- pass_line_solid_white (O1->O3, 15.70–16.30)
-- arrow_blue_dribble (O3 path, 16.35–17.20)
+- pass_line_solid_white (O1->O3, 17.30–23.00)
+- arrow_blue_dribble (O3 path, 17.30–23.00)
 - label_chip_green_check (O3, 17.30–23.00) → EN: **ATTACK ON THE CATCH**
+- fixed_reference_ground_mark ((90,8), 15.50–23.00)
 - section_chip_top_left_2 (screen, 15.50–23.00) → EN: **B · ATTACK**
 - brand_chip_top_left (screen, 15.50–23.00) → EN: **SPORT IQ · CLOSEOUT**
 
@@ -162,6 +187,7 @@ not for long**
 - player_tag_you (O3, 23.00–29.00) → EN: **YOU**
 - split_card_two_cases (screen, 23.40–29.00) → EN: **SHORT → SHOOT | HARD → DRIVE**
 - source_chip_small (screen, 24.60–29.00) → EN: **Breakthrough Basketball**
+- fixed_reference_ground_mark ((90,8), 23.00–29.00)
 - section_chip_top_left_2 (screen, 23.00–29.00) → EN: **WHY**
 - brand_chip_top_left (screen, 23.00–29.00) → EN: **SPORT IQ · CLOSEOUT**
 
@@ -191,3 +217,17 @@ not for long**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | overhead_tilted, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | gym ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | overhead_tilted, static | X3 → X3 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 6.5 s | overhead_tilted, static | X3 → O3 | O1, X3 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | overhead_tilted, ease back to the setup framing | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | overhead_tilted, static | O3 → O3 | O1, O3, X3 | ground mark + lines; freeze at the end | pass; dribble; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | overhead_tilted, slow 6-degree orbit | X3 → X3 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | overhead_tilted, static; frozen pitch blurred behind 80% dark overlay | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

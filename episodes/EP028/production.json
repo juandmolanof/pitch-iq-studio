@@ -321,6 +321,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,36)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -485,8 +492,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 7.2,
-          "end_sec": 7.8,
+          "start_sec": 9.2,
+          "end_sec": 13.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O3"
@@ -497,6 +504,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "OUT OF THE PLAY",
           "target": "X3"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,36)"
         },
         {
           "start_sec": 7.0,
@@ -667,6 +681,13 @@
         {
           "start_sec": 13.5,
           "end_sec": 15.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,36)"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen"
@@ -816,8 +837,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 15.7,
-          "end_sec": 16.3,
+          "start_sec": 17.3,
+          "end_sec": 23.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O3"
@@ -835,6 +856,13 @@
           "type": "label_chip_green_check",
           "text_en": "BALANCED",
           "target": "X3"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,36)"
         },
         {
           "start_sec": 15.5,
@@ -971,6 +999,13 @@
           "type": "two_arrow_icon_green",
           "text_en": "SHOT + DRIVE COVERED",
           "target": "X3"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,36)"
         },
         {
           "start_sec": 23.0,
@@ -1213,7 +1248,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at X3's starting spot (80,36) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Help defender (THE CLOSEOUT) (X3) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'He sprints out to stop the shot. And gets beaten anyway. Why?' → expected: 'Sprint, then chop your feet; arrive balanced with a high hand.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

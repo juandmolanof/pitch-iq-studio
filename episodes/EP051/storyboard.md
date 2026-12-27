@@ -1,5 +1,27 @@
 # EP051 — High Line? Your Keeper Starts High / ¿Línea alta? Tu arquero arranca adelantado · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The goalkeeper starts high, near the edge of his box, reads the pass early and gets to the ball first, clearing it with his feet.
+- **Fixed reference (the ladder):** White ground mark at D1's starting spot (99,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Our goalkeeper (YOU) (D1) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play.  
+  ES: Solo cambia lo que hace Nuestro arquero (TÚ) (D1); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. D1 (Our goalkeeper (YOU)) at (99,50); A9 (Their striker) at (66,48); D4 (Our centre-back (high line)) at (66,44). Headline on screen from frame 0. | One ball over the top. Whose job was it? | Un balón a la espalda y se acabó. ¿De quién era? |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: D1 (Our goalkeeper (YOU)) at (93,49); A9 (Their striker) at (82,48); D4 (Our centre-back (high line)) at (74,46). Movement: A9 run in behind → (82,48); A8 through pass → (82,48); D4 turn and chase → (74,46); D1 late start → (93,49). | The keeper stays on his line. Ball over the top, and the striker is alone. | El arquero se queda en su línea. Balón a la espalda, y el delantero queda solo. |
+| 3. The proof | B, frozen on the answer: D1 (Our goalkeeper (YOU)) at (81,48); A9 (Their striker) at (77,48); D4 (Our centre-back (high line)) at (66,44). Movement: D1 step up with line → (86,50); A9 run in behind → (77,48); A8 through pass → (81.56,48.22); D1 sweep → (81,48). | Now the keeper starts high, near the edge of his box. He reads it early and clears it first, with his feet. | Ahora el arquero arranca alto, cerca del borde del área. Lo lee pronto y despeja primero, con el pie. |
+
+**Sources:** [Elite GK Academy — What is a sweeper keeper?](https://elitegkacademy.com/what-is-a-sweeper-keeper/); [Sparkle Soccer Academy — Sweeper keeper explained simply](https://www.sparklesocceracademy.com/sweeper-keeper-explained/)
+  
+**Simplifications:** Outside his area the goalkeeper can't handle the ball: he clears with his feet. No goal shown.
+  
+**Hardest shot:** S5 B · Starts high: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -69,6 +91,7 @@ arquero adelantado**
 
 **Overlays:**
 - ground_zone_neutral (polygon:(66,30)(99,30)(99,70)(66,70), 03.80–07.50) → EN: **SPACE BEHIND** · ES: **ESPACIO A LA ESPALDA**
+- fixed_reference_ground_mark ((99,50), 03.50–07.50)
 - section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · SWEEPER KEEPER** · ES: **PITCH IQ · ARQUERO LÍBERO**
 
@@ -92,8 +115,9 @@ arquero adelantado**
 | 10.20 | freeze_frame | None | — | — | 3.8 | A9 alone, before the shot. |
 
 **Overlays:**
-- pass_arc_white (A8->(82,48), 08.30–09.70)
+- pass_arc_white (A8->(82,48), 10.20–14.00)
 - red_x_icon_and_ring (A9, 10.20–14.00) → EN: **ALONE** · ES: **SOLO**
+- fixed_reference_ground_mark ((99,50), 07.50–14.00)
 - section_chip_top_left_2 (screen, 07.50–14.00) → EN: **A · ON THE LINE** · ES: **A · EN LA LÍNEA**
 - brand_chip_top_left (screen, 07.50–14.00) → EN: **PITCH IQ · SWEEPER KEEPER** · ES: **PITCH IQ · ARQUERO LÍBERO**
 
@@ -116,6 +140,7 @@ arquero adelantado**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((99,50), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **PITCH IQ · SWEEPER KEEPER** · ES: **PITCH IQ · ARQUERO LÍBERO**
 
@@ -140,9 +165,10 @@ arquero adelantado**
 | 18.70 | freeze_frame | None | — | — | 5.3 | D1 clears with his feet outside the box. |
 
 **Overlays:**
-- arrow_orange (D1, 16.00–17.60) → EN: **STEP UP** · ES: **ADELÁNTATE**
-- pass_arc_white (A8->D1, 16.80–18.40)
+- arrow_orange (D1, 18.70–24.00) → EN: **STEP UP** · ES: **ADELÁNTATE**
+- pass_arc_white (A8->D1, 18.70–24.00)
 - label_chip_green_check (D1, 18.70–24.00) → EN: **FIRST TO IT** · ES: **LLEGA PRIMERO**
+- fixed_reference_ground_mark ((99,50), 16.00–24.00)
 - section_chip_top_left_2 (screen, 16.00–24.00) → EN: **B · START HIGH** · ES: **B · ADELANTADO**
 - brand_chip_top_left (screen, 16.00–24.00) → EN: **PITCH IQ · SWEEPER KEEPER** · ES: **PITCH IQ · ARQUERO LÍBERO**
 
@@ -163,6 +189,7 @@ arquero adelantado**
 
 **Overlays:**
 - ground_zone_green_translucent (polygon:(66,30)(90,30)(90,70)(66,70), 24.20–30.00) → EN: **HIS SPACE** · ES: **SU ESPACIO**
+- fixed_reference_ground_mark ((99,50), 24.00–30.00)
 - section_chip_top_left_2 (screen, 24.00–30.00) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.00–30.00) → EN: **PITCH IQ · SWEEPER KEEPER** · ES: **PITCH IQ · ARQUERO LÍBERO**
 
@@ -194,3 +221,17 @@ arquero adelantado**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 4.0 s | tactical_high, static | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 6.5 s | tactical_high, static | A9 → D1 | A8, A9, D1, D4 | ground mark + lines; freeze at the end | long pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | centre → centre | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 8.0 s | tactical_high, static | D1 → D1 | A8, A9, D1 | ground mark + lines; freeze at the end | long pass; clearance; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | D1 → D1 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | centre → centre | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

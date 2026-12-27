@@ -26,6 +26,36 @@
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
 11. **Cada versión solo en su idioma:** todo en inglés.
 
+## Ensayo de 4 segundos (plano más difícil, 30 fps)
+
+Plano: **S5 B · Press, then cut back**. Fotograma 0 = 16 s de la línea maestra. Renderizar estos 120 fotogramas a resolución final antes del resto.
+
+| Fotogramas | Qué pasa |
+|---|---|
+| 6–24 | O2 aim outside |
+| 6–30 | O3 zone step |
+| 6–30 | O4 zone step |
+| 6–30 | O5 zone step |
+| 6–30 | O6 zone step |
+| 6–30 | O7 zone step |
+| 6–30 | O11 reach block |
+| 6–12 | O5 snap → O1 |
+| 9–21 | O1 reverse pivot |
+| 9–39 | D2 flow |
+| 9–39 | D3 flow |
+| 9–45 | D5 flow |
+| 9–45 | D6 flow |
+| 9–33 | D4 set edge |
+| 9–39 | D1 chase |
+| 21–27 | O1 handoff → O2 |
+| 27–42 | O2 press edge |
+| 30–54 | O3 cut off block |
+| 42–72 | O2 plant and cutback |
+| 75–119 | Freeze. Path lines are drawn now over the route just seen; VO explains |
+
+**Contacto: fotograma 12** (O1 receives (snap)). El golpe de sonido cae en ese fotograma exacto y se deja extinguir; sin voz encima.
+Revisar en gris: sin hueco entre pie y balón, el pie de apoyo no patina, la referencia fija no se mueve.
+
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
@@ -50,6 +80,11 @@
 - Final ends on the follow card: spoken + on-screen follow line with the publish days
 - Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark
 - Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)
+- Fixed reference in frame and anchored to the ground during the action: White ground mark at O2's starting spot (22,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation
+- Single variable between A and B: Only what Running back (YOU) (O2) does changes; camera, scale, start, every other actor's path and speed are identical until +0.9 s into the play
+- Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes
+- Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI
+- Comprehension test without sound, done by a person: 'The whole defense runs one way. So why run with them?' → expected: 'Press the edge; if they all flow, the space is behind them.'. If nobody watched it: PENDIENTE: Juan in qa_report.md
 
 ## Aprobación
 

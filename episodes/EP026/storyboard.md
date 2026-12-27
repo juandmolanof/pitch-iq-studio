@@ -1,5 +1,27 @@
 # EP026 — Lose Your Marker: Fake, Then Go / Suelta a tu marca: amaga y sal · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** First move away (toward goal), the marker follows; then a sharp change of direction back into the space he left, and receive free.
+- **Fixed reference (the ladder):** White ground mark at A10's starting spot (62,48) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what YOU (marked) (A10) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play.  
+  ES: Solo cambia lo que hace TÚ (con marca) (A10); cámara, escala, inicio y el recorrido y la velocidad de los demás son idénticos hasta +0.2 s de la jugada.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN | VO ES |
+|---|---|---|---|
+| 1. The question | Start state. A10 (YOU (marked)) at (62,48); B6 (Their midfielder (YOUR MARKER)) at (64.5,49); A4 (Your centre-back (ON THE BALL)) at (35,50). Headline on screen from frame 0. | You're marked tight. So how do you get free? | Te marcan encima. ¿Cómo te sueltas? |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: A10 (YOU (marked)) at (52,48); B6 (Their midfielder (YOUR MARKER)) at (54,48.5); A4 (Your centre-back (ON THE BALL)) at (35,50). Movement: A10 come short → (52,48); B6 track → (54,48.5); A4 pass ground → (52,48). | You come straight to the ball. He comes with you, and you receive under pressure. | Vas directo al balón. Él viene contigo, y recibes presionado. |
+| 3. The proof | B, frozen on the answer: A10 (YOU (marked)) at (58,50); B6 (Their midfielder (YOUR MARKER)) at (64,49); A4 (Your centre-back (ON THE BALL)) at (35,50). Movement: A10 fake away → (68,44); B6 track → (69,46); A10 dart back short → (58,50); B6 late recover → (64,49). | Now go away first. He follows. Then you dart back into the space he left. | Ahora primero aléjate. Él te sigue. Luego vuelves rápido al espacio que dejó. |
+
+**Sources:** [FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php); [FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php)
+  
+**Simplifications:** The FIFA wording (double movements, darting into space to get away from a marker; finding ways to lose the marker) is paraphrased, not quoted as a rule. No result shown after receiving.
+  
+**Hardest shot:** S5 B · Away, then back: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline for EN and ES. Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11
@@ -75,6 +97,7 @@ amaga y sal**
 **Overlays:**
 - player_tag_you (A10, 03.50–07.50) → EN: **YOU** · ES: **TÚ**
 - tether_line_orange (B6->A10, 04.10–07.50)
+- fixed_reference_ground_mark ((62,48), 03.50–07.50)
 - section_chip_top_left_2 (screen, 03.50–07.50) → EN: **THE SETUP** · ES: **EL PUNTO DE PARTIDA**
 - brand_chip_top_left (screen, 03.50–07.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -98,8 +121,9 @@ amaga y sal**
 
 **Overlays:**
 - player_tag_you (A10, 07.50–14.50) → EN: **YOU** · ES: **TÚ**
-- pass_line_solid_white (A4->A10, 09.10–09.80)
+- pass_line_solid_white (A4->A10, 09.90–14.50)
 - red_x_icon_and_ring (A10, 09.90–14.50) → EN: **UNDER PRESSURE** · ES: **PRESIONADO**
+- fixed_reference_ground_mark ((62,48), 07.50–14.50)
 - section_chip_top_left_2 (screen, 07.50–14.50) → EN: **A · STRAIGHT** · ES: **A · DIRECTO**
 - brand_chip_top_left (screen, 07.50–14.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -122,6 +146,7 @@ amaga y sal**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.50–16.50) → EN: **SAME START** · ES: **MISMO INICIO**
+- fixed_reference_ground_mark ((62,48), 14.50–16.50)
 - section_chip_top_left_2 (screen, 14.50–16.50) → EN: **RESET** · ES: **MISMO INICIO**
 - brand_chip_top_left (screen, 14.50–16.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -147,9 +172,10 @@ amaga y sal**
 
 **Overlays:**
 - player_tag_you (A10, 16.50–24.50) → EN: **YOU** · ES: **TÚ**
-- run_trail_v_shape_blue (A10 path, 16.70–18.80)
-- pass_line_solid_white (A4->A10, 18.40–19.20)
+- run_trail_v_shape_blue (A10 path, 19.30–24.50)
+- pass_line_solid_white (A4->A10, 19.30–24.50)
 - label_chip_green_check (A10, 19.30–24.50) → EN: **FREE** · ES: **LIBRE**
+- fixed_reference_ground_mark ((62,48), 16.50–24.50)
 - section_chip_top_left_2 (screen, 16.50–24.50) → EN: **B · FAKE, THEN GO** · ES: **B · AMAGA Y SAL**
 - brand_chip_top_left (screen, 16.50–24.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -172,6 +198,7 @@ amaga y sal**
 - player_tag_you (A10, 24.50–30.50) → EN: **YOU** · ES: **TÚ**
 - distance_bar_green (A10->B6, 24.90–30.50) → EN: **YOUR SPACE** · ES: **TU ESPACIO**
 - source_chip_small (screen, 26.10–30.50) → EN: **FIFA Training Centre** · ES: **FIFA Training Centre**
+- fixed_reference_ground_mark ((62,48), 24.50–30.50)
 - section_chip_top_left_2 (screen, 24.50–30.50) → EN: **WHY** · ES: **POR QUÉ**
 - brand_chip_top_left (screen, 24.50–30.50) → EN: **PITCH IQ · 1V1** · ES: **PITCH IQ · 1V1**
 
@@ -203,3 +230,17 @@ amaga y sal**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | tactical_high, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | low stadium ambience bed; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 4.0 s | tactical_high, static | B6 → B6 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | tactical_high, static | A10 → A10 | A10, A4, B6 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | tactical_high, ease back to the setup framing | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 8.0 s | tactical_high, static | A10 → A10 | A10, A4, B6 | ground mark + lines; freeze at the end | sneaker cut; pass; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | tactical_high, slow 6-degree orbit | B6 → B6 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | tactical_high, static; frozen pitch blurred behind 80% dark overlay | A10 → A10 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

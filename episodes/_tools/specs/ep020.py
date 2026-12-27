@@ -5,6 +5,9 @@ TEAMS = [{"id": "A", "name_en": "Your team", "name_es": "Tu equipo", "kit_primar
 
 def build():
     E = Ep("EP020", "football", "2027-W01", "2027-01-06", teams=TEAMS,
+      variable=dict(actors=["A10"], en="Only whether you check your shoulder before the pass, and so your first touch; the pass, the camera and the defender's run are identical until your touch",
+                    es="Solo cambia si miras por encima del hombro antes del pase, y por eso tu primer toque; el pase, la cámara y la carrera del defensor son idénticos hasta tu toque"),
+      reference=("White ground mark where you receive (70,48) plus the mowing stripes; anchored to the ground, in frame from the setup through the explanation", (70, 48)),
       title=("Tight or Loose? Read It Before You Receive", "¿Encima o lejos? Léelo antes de recibir"),
       brand=("PITCH IQ · 1V1", "PITCH IQ · 1V1"),
       hook=("Your back to goal. Do you turn, or play it back?", "De espaldas al arco. ¿Te giras o la devuelves?"),
@@ -58,7 +61,7 @@ def build():
             [o(0.0, 4.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.8, 4.0, "distance_bar_neutral", "", "", "A10->B4")])
     E.scene("A · Back to goal by habit", 7.0, ("A · BY HABIT", "A · POR COSTUMBRE"),
             ("Back to goal, you wait. He closes you down, and you play it back.", "De espaldas, esperas. Te cierra, y la tienes que devolver."),
-            [ball(0.3, "A6", "pass_ground", "A10", 0.8, notes="A10 receives facing his own goal."), mv(0.3, "B4", (72.5, 49), 1.2, "close_down"),
+            [ball(0.3, "A6", "pass_ground", "A10", 0.8, notes="A10 receives facing his own goal."), mv(0.3, "B4", (75, 49.5), 0.8, "close_down"), mv(1.1, "B4", (72.5, 49), 0.6, "close_down", "Keeps closing: you waited."),
              ball(2.0, "A10", "pass_ground", "A6", 0.8, notes="Safe pass back."), freeze_at(2.9, 4.1, "Freeze: ball back with A6, nobody beaten.")],
             [o(0.0, 7.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.3, 1.1, "pass_line_solid_white", "", "", "A6->A10"), o(2.0, 2.8, "pass_line_back_red", "", "", "A10->A6"),
              o(2.9, 7.0, "red_x_icon_and_ring", "PLAYED BACK", "DEVUELTA", "A10")],
@@ -67,7 +70,7 @@ def build():
     E.scene("B · Loose: touch forward", 8.0, ("B · TURN", "B · GÍRATE"),
             ("Now you check first. He's loose, so your first touch goes forward: you turn and face him.", "Ahora miras antes. Está lejos, así que tu primer toque va adelante: te giras y lo encaras."),
             [act(0.0, "scan_head_turn", "A10", 0.4, "Shoulder check before the pass."), ball(0.3, "A6", "pass_ground", "A10", 0.8),
-             mv(1.1, "A10", (74, 46), 0.8, "open_first_touch_turn", "Front-foot touch forward, body opens to face B4."), mv(0.6, "B4", (76.5, 48.5), 1.0, "step_up"),
+             mv(1.1, "A10", (74, 46), 0.8, "open_first_touch_turn", "Front-foot touch forward, body opens to face B4."), mv(0.3, "B4", (75, 49.5), 0.8, "close_down", "Same run as in A until your touch."), mv(1.1, "B4", (76, 47.5), 0.6, "react_jockey"),
              freeze_at(2.0, 6.0, "Freeze: A10 facing B4 with the ball, space to attack.")],
             [o(0.0, 8.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.0, 1.0, "distance_bar_green", "LOOSE", "LEJOS", "A10->B4"), o(0.3, 1.1, "pass_line_solid_white", "", "", "A6->A10"),
              o(2.0, 8.0, "label_chip_green_check", "FACE HIM", "ENCÁRALO", "A10")],

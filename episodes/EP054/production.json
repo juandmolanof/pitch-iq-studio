@@ -210,6 +210,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(10,53)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -370,8 +377,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 9.1,
-          "end_sec": 10.0,
+          "start_sec": 10.0,
+          "end_sec": 14.0,
           "type": "shot_line_white",
           "text_en": "",
           "target": "PA->PB"
@@ -382,6 +389,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "BACK TO HIM",
           "target": "PB"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(10,53)"
         },
         {
           "start_sec": 7.0,
@@ -509,6 +523,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(10,53)"
         },
         {
           "start_sec": 14.0,
@@ -646,8 +667,8 @@
             "y": 18
           },
           "to": {
-            "x": 82,
-            "y": 40
+            "x": 84,
+            "y": 30
           },
           "duration_sec": 0.9,
           "notes": ""
@@ -672,8 +693,8 @@
           "type": "chase",
           "actor_id": "PB",
           "from": {
-            "x": 82,
-            "y": 40
+            "x": 84,
+            "y": 30
           },
           "to": {
             "x": 84,
@@ -699,8 +720,8 @@
           "target": "polygon:(70,55)(90,55)(90,78)(70,78)"
         },
         {
-          "start_sec": 18.1,
-          "end_sec": 19.0,
+          "start_sec": 19.0,
+          "end_sec": 23.5,
           "type": "shot_line_white",
           "text_en": "",
           "target": "PA->(80,74)"
@@ -711,6 +732,13 @@
           "type": "label_chip_green_check",
           "text_en": "STRETCHED",
           "target": "PB"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(10,53)"
         },
         {
           "start_sec": 16.0,
@@ -787,8 +815,8 @@
             "y": 50
           },
           "PB": {
-            "x": 82,
-            "y": 40
+            "x": 84,
+            "y": 30
           }
         },
         "ball_holder": null,
@@ -815,6 +843,13 @@
           "type": "two_step_panel",
           "text_en": "SERVE → +1",
           "target": "screen"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(10,53)"
         },
         {
           "start_sec": 23.5,
@@ -1043,7 +1078,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at PA's starting spot (10,53) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Our server (PA) does changes; camera, scale, start, every other actor's path and speed are identical until +2.1 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Great serve. And then he hits it right back to him. Why?' → expected: 'The serve opens the court; the +1 goes where he isn't.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "PA",

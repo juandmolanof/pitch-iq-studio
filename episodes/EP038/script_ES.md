@@ -22,7 +22,7 @@ Esperas el balón. Y el defensor llega primero. El pase viene hacia ti en el bor
 |---|---|---|---|---|
 | S1 Hook: he gets there first | 00.00–03.50 | Esperas el balón. Y el defensor llega primero. | **NO ESPERES
 ve al balón** (screen)<br>**TÚ** (A9)<br>**¿ESPERANDO?** (A9) | 00.15–01.44 Esperas el balón.<br>01.44–03.35 Y el defensor llega primero. |
-| S2 Setup: the pass is coming | 03.50–07.50 | El pase viene hacia ti en el borde del área. | **TÚ** (A9) | 03.65–05.53 El pase viene hacia ti<br>05.53–07.35 en el borde del área. |
+| S2 Setup: the pass is coming | 03.50–07.50 | El pase viene hacia ti en el borde del área. | **TÚ** (A9)<br>**OPCIÓN** (A8->A9) | 03.65–05.53 El pase viene hacia ti<br>05.53–07.35 en el borde del área. |
 | S3 A · Standing still | 07.50–14.50 | Te quedas quieto y esperas. Él se te pega antes de que llegue el balón. | **TÚ** (A9)<br>**DECIDE ÉL** (B4) | 07.65–10.19 Te quedas quieto y esperas.<br>10.19–12.35 Él se te pega antes de<br>12.35–14.35 que llegue el balón. |
 | S4 Reset: same start | 14.50–16.50 | Mismo inicio. | **MISMO INICIO** (screen) | 14.65–16.35 Mismo inicio. |
 | S5 B · Meet the ball | 16.50–24.50 | Ahora atacas el pase. Llegas primero, y ya vas corriendo hacia él. | **TÚ** (A9)<br>**DECIDES TÚ** (A9) | 16.65–19.19 Ahora atacas el pase.<br>19.19–21.16 Llegas primero,<br>21.16–24.35 y ya vas corriendo hacia él. |

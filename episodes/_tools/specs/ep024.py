@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP024", "american_football", "2027-W01", "2027-01-09",
+    E = Ep("EP024", "american_football", "2027-W01", "2027-01-09", variable=dict(actors=["O1", "O2"], en="Only the timing of the screen (quarterback and back): throw at once or wait; snap, camera, the four rushers and the linemen are identical"),
       title=("The Middle Screen: Let Them Rush",),
       brand="SPORT IQ · SCREEN",
       hook=("Their rush is coming hard. What if you let them in?",),
@@ -48,7 +48,8 @@ def build():
             [hl(0.3, "O1", 3.0)], [o(0.3, 3.5, "arrow_orange", "", "", "D1-D4 -> O1")])
     E.scene("A · Too early", 6.5, "A · TOO EARLY", ("He throws too early. The rushers are still in the way.",),
             [ball(0.2, "O5", "snap", "O1", 0.3), mv(0.5, "O1", (18, 50), 0.4, "drop"), mv(0.5, "O2", (22, 54), 0.5, "screen_release"),
-             mv(0.3, "D3", (24, 53), 0.9, "rush"), mv(0.3, "D2", (25, 48), 0.9, "rush"), ball(0.9, "O1", "throw", "O2", 0.5),
+             mv(0.3, "D3", (16, 53), 1.4, "rush_upfield"), mv(0.3, "D2", (16, 47), 1.4, "rush_upfield"), mv(0.3, "D1", (17, 42), 1.4, "rush"), mv(0.3, "D4", (17, 60), 1.4, "rush"),
+             ball(0.9, "O1", "throw", "O2", 0.5),
              freeze_at(1.1, 5.4, "Freeze with the ball in the air and D3 in the lane.")],
             [o(0.9, 1.1, "pass_line_solid_white", "", "", "O1->O2"), o(1.1, 6.5, "red_x_icon_and_ring", "TOO EARLY", "", "D3")],
             transition="rewind_effect", sfx=[(0.2, "snap"), (0.9, "throw"), (1.1, "freeze click + short negative tone")])

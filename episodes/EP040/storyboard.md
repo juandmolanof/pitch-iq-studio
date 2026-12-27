@@ -1,5 +1,26 @@
 # EP040 — Drive and Kick: Spacing Makes It Work · storyboard.md
 
+## Three panels (docs/TECNICA_VISUAL.md)
+
+Designed from panel 3 backwards. Panel 3 must answer panel 1: on the last image the viewer can point at the answer. Juan's script approval covers these panels; no production without it.
+
+- **Drawable answer:** The shooter spaces to the corner three; if his defender helps, the kick-out leaves him too far to recover.
+- **Fixed reference (the ladder):** White ground mark at O1's starting spot (55,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation.
+- **Single variable:** Only what Shooter (O3) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play.
+- **Visible stake (the larva):** the question in the headline stays open until the B freeze.
+
+| Panel | Drawing (positions, direction of movement) | VO EN |
+|---|---|---|
+| 1. The question | Start state. O1 (Ball handler (THE DRIVER)) at (55,50); O3 (Shooter) at (82,30); X3 (Guards O3 (THE HELPER)) at (79,34). Headline on screen from frame 0. | Same drive, same pass. One shot is open, one isn't. |
+| 2. The obstacle (same side, same framing) | A, frozen on the error: O1 (Ball handler (THE DRIVER)) at (76,44); O3 (Shooter) at (82,30); X3 (Guards O3 (THE HELPER)) at (81,32). Movement: O1 drive → (76,44); X1 trail → (72,46); X3 help → (78,41); O1 chest pass → (82,30). | He stands near the paint. His defender helps, then recovers in one step. |
+| 3. The proof | B, frozen on the answer: O1 (Ball handler (THE DRIVER)) at (76,44); O3 (Shooter) at (90,6); X3 (Guards O3 (THE HELPER)) at (86,14). Movement: O3 space to corner → (90,6); X3 follow partially → (84,16); O1 drive → (76,44); X1 trail → (72,46). | Now he spaces to the corner. His defender helps, and the kick-out leaves him too far away. |
+
+**Sources:** [Breakthrough Basketball — Drive-kick-swing drills (Nate Steege)](https://www.breakthroughbasketball.com/drills/steege-drive-kick-swing); [Drive and kick basketball drills (video)](https://www.youtube.com/watch?v=DUIDA6WjJhY)
+  
+**Simplifications:** No shot result shown; freeze on the catch with the defender's distance visible.
+  
+**Hardest shot:** S5 B · In the corner: the contact frame and the plant foot (no gap between foot and ball, no sliding). See the 4-second rehearsal in `handoff.md`.
+
 One master timeline (EN only). Source of truth: `production.json` (this file is generated from it).
 
 **Coordinates:** normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524
@@ -68,6 +89,7 @@ get open**
 **Overlays:**
 - label_chip_white (O3, 03.50–07.00) → EN: **SHOOTER**
 - label_chip_orange_ring (X3, 04.10–07.00) → EN: **HELPER**
+- fixed_reference_ground_mark ((55,50), 03.50–07.00)
 - section_chip_top_left_2 (screen, 03.50–07.00) → EN: **THE SETUP**
 - brand_chip_top_left (screen, 03.50–07.00) → EN: **SPORT IQ · DRIVE & KICK**
 
@@ -91,8 +113,9 @@ get open**
 | 08.90 | freeze_frame | None | — | — | 5.1 | Catch contested. |
 
 **Overlays:**
-- pass_line_solid_white (O1->O3, 08.40–08.80)
+- pass_line_solid_white (O1->O3, 08.90–14.00)
 - red_x_icon_and_ring (O3, 08.90–14.00) → EN: **CONTESTED**
+- fixed_reference_ground_mark ((55,50), 07.00–14.00)
 - section_chip_top_left_2 (screen, 07.00–14.00) → EN: **A · TOO CLOSE**
 - brand_chip_top_left (screen, 07.00–14.00) → EN: **SPORT IQ · DRIVE & KICK**
 
@@ -114,6 +137,7 @@ get open**
 
 **Overlays:**
 - rewind_chevrons_center (screen, 14.00–16.00) → EN: **SAME START**
+- fixed_reference_ground_mark ((55,50), 14.00–16.00)
 - section_chip_top_left_2 (screen, 14.00–16.00) → EN: **RESET**
 - brand_chip_top_left (screen, 14.00–16.00) → EN: **SPORT IQ · DRIVE & KICK**
 
@@ -139,8 +163,9 @@ get open**
 | 18.00 | freeze_frame | None | — | — | 5.5 | Catch: X3 still far. |
 
 **Overlays:**
-- pass_line_solid_white (O1->O3, 17.50–18.00)
+- pass_line_solid_white (O1->O3, 18.00–23.50)
 - distance_ring_green (O3, 18.00–23.50) → EN: **OPEN**
+- fixed_reference_ground_mark ((55,50), 16.00–23.50)
 - section_chip_top_left_2 (screen, 16.00–23.50) → EN: **B · GET WIDE**
 - brand_chip_top_left (screen, 16.00–23.50) → EN: **SPORT IQ · DRIVE & KICK**
 
@@ -160,6 +185,7 @@ get open**
 
 **Overlays:**
 - distance_bar_green (X3->O3, 23.70–29.50) → EN: **TOO FAR**
+- fixed_reference_ground_mark ((55,50), 23.50–29.50)
 - section_chip_top_left_2 (screen, 23.50–29.50) → EN: **WHY**
 - brand_chip_top_left (screen, 23.50–29.50) → EN: **SPORT IQ · DRIVE & KICK**
 
@@ -189,3 +215,17 @@ get open**
 ## Risks per scene
 
 - **S4:** Must end in the exact S2 state.
+
+## Per-shot notes (gaze, motion, sound, cut)
+
+| Shot | Dur | Framing | Gaze starts → ends | What moves | What stays fixed | Sound | Why we cut |
+|---|---|---|---|---|---|---|---|
+| S1 | 3.5 s | overhead_tilted, OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-4 | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | gym ambience; short riser 0.3 s | The question is on screen; cut to the setup so the viewer sees what is at stake. |
+| S2 | 3.5 s | overhead_tilted, static | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | VO + ambience | The setup is known; cut to option A to show the obstacle. |
+| S3 | 7.0 s | overhead_tilted, static | O1 → X3 | O1, X1, X3 | ground mark + lines; freeze at the end | pass; freeze click + short negative tone | A ends frozen on the error; the open question is 'what if...?', so rewind. |
+| S4 | 2.0 s | overhead_tilted, ease back to the setup framing | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | rewind whoosh (original/licensed) | Back on the identical start, so only the variable can explain the difference. |
+| S5 | 7.5 s | overhead_tilted, static | O3 → X3 | O1, O3, X1, X3 | ground mark + lines; freeze at the end | pass; freeze click | B ends frozen on the answer; cut to explain why while the image stays. |
+| S6 | 6.0 s | overhead_tilted, slow 6-degree orbit | X3 → X3 | nothing (still) | ground mark + lines; whole frame (still) | freeze click + ambience ducks -12 dB | The 'why' is answered; cut to the rule. |
+| S7 | 8.5 s | overhead_tilted, static; frozen pitch blurred behind 80% dark overlay | O3 → O3 | nothing (still) | ground mark + lines; whole frame (still) | soft UI tick per rule line | End: rule + follow card. |
+
+Cuts: overlap the last frame of a shot with the first of the next and match the centre and size of the focus (rule 10). In a zoom the focus does not move on screen.

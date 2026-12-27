@@ -18,6 +18,7 @@ import pitchlib
 from pitchlib import check, to_v3
 from contract import normalize, repo_validate
 import docslib
+import visual
 
 # extra event vocab -------------------------------------------------------------------------------
 BALL_TYPES = {"pass_ground", "pass_lofted", "switch_pass", "through_pass", "cross_ground", "cross_lofted", "cutback", "shot_ground", "shot",
@@ -231,7 +232,12 @@ class Ep:
             else:
                 sc["initial_state"] = None; sc["events"] = []; sc["_spec"] = sp
             if i == 0 and "base" in s.saved: s.saved["base"]["t"] = 0.0
-            sc["overlays"] = [s._ov(a, b, ov) for ov in sp["overlays"]]
+            spov = sp["overlays"]
+            if s.growth and sp["kind"] == "play": spov = visual.retime_paths(spov, sp["events"], sp["dur"])
+            sc["overlays"] = [s._ov(a, b, ov) for ov in spov]
+            if s.growth and i > 0 and sp["kind"] in ("play", "rewind", "still"):
+                rx, ry = visual.reference(s, [])[1]
+                sc["overlays"].append(s._ov(a, b, o(0, sp["dur"], "fixed_reference_ground_mark", "", "", f"({rx:g},{ry:g})")))
             if i == 0 and s.growth:
                 hl_txt = [s.meta["pub"][l]["cover"].replace("*", "").replace(" / ", "\n").strip() for l in s.loc]
                 sc["overlays"].insert(0, s._ov(a, b, o(0, min(2.5, sp["dur"]), "hook_headline_xl", hl_txt[0], hl_txt[1] if s.football else "")))
@@ -384,7 +390,7 @@ class Ep:
         else: qa.append("English only: no Spanish fields, captions or overlays in this multisport episode")
         qa += ["Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
                "Blue/orange team pair; green/red meanings always also carried by icon and text"]
-        if s.growth: qa += GROWTH_QA
+        if s.growth: qa += GROWTH_QA + visual.qa_lines(s, {"scenes": s.scenes})
         if m.get("illustrative"): qa.append("Every number on screen carries the visible ILLUSTRATIVE tag (Juan's rule for simulated data)")
         prod["qa_checks"] = qa
         football = s.football
@@ -402,6 +408,9 @@ class Ep:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             errs = check(prod, pids, continuity_skip=tuple(s.skip))
+        if s.growth:
+            var, tv, bad = visual.variable_check(s, prod["scenes"])
+            errs = list(errs) + [f"rule 7 single variable ({'/'.join(var)} diverges at +{tv} s): {b} differs before it" for b in bad]
         warn = s.pacing(prod)
         p = normalize(prod)
         json.dump(p, open(f"{D}/production.json", "w"), ensure_ascii=False, indent=2)
@@ -433,6 +442,13 @@ class Ep:
         open(f"{D}/research.md", "w").write(s.research_md(P))
         open(f"{D}/publishing.md", "w").write(s.publishing_md(P))
         open(f"{D}/handoff.md", "w").write(s.handoff_md(P))
+        if s.growth:
+            sb = open(f"{D}/storyboard.md").read()
+            head, rest = sb.split("\n\n", 1)
+            open(f"{D}/storyboard.md", "w").write(head + "\n\n" + visual.three_panels_md(s, P) + "\n" + rest.rstrip("\n") + "\n\n" + visual.shot_notes_md(s, P))
+            hd = open(f"{D}/handoff.md").read()
+            hd = hd.replace("## Dependencias y licencias", visual.rehearsal_md(s, P) + "\n## Dependencias y licencias", 1)
+            open(f"{D}/handoff.md", "w").write(hd)
         open(f"{D}/social_copy.md", "w").write(s.social_md(P))
 
     def _title(s):

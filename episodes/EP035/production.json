@@ -348,6 +348,13 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(88,76)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen"
@@ -599,6 +606,13 @@
         {
           "start_sec": 7.0,
           "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(88,76)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
           "type": "section_chip_top_left_2",
           "text_en": "A · OUTSIDE",
           "target": "screen"
@@ -776,6 +790,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(88,76)"
         },
         {
           "start_sec": 14.0,
@@ -961,22 +982,22 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.2,
-          "end_sec": 17.2,
+          "start_sec": 18.6,
+          "end_sec": 24.0,
           "type": "run_line_dashed_blue",
           "text_en": "FLASH",
           "target": "O5 path"
         },
         {
-          "start_sec": 17.2,
-          "end_sec": 17.6,
+          "start_sec": 18.6,
+          "end_sec": 24.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O5"
         },
         {
-          "start_sec": 18.0,
-          "end_sec": 18.5,
+          "start_sec": 18.6,
+          "end_sec": 24.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O5->O4"
@@ -987,6 +1008,13 @@
           "type": "label_chip_green_check",
           "text_en": "BASELINE OPEN",
           "target": "O4"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(88,76)"
         },
         {
           "start_sec": 16.0,
@@ -1131,6 +1159,13 @@
           "type": "label_chip_white",
           "text_en": "LEFT BEHIND",
           "target": "O4"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(88,76)"
         },
         {
           "start_sec": 24.0,
@@ -1391,7 +1426,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O5's starting spot (88,76) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Forward (THE FLASH) (O5) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'They pass it around the zone for twenty seconds. Then take a bad shot.' → expected: 'Against a zone, the ball in the middle makes everyone move.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

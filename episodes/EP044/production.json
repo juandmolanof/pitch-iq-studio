@@ -361,6 +361,14 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(68,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -518,8 +526,8 @@
           "text_es": "TÚ"
         },
         {
-          "start_sec": 7.8,
-          "end_sec": 8.6,
+          "start_sec": 9.4,
+          "end_sec": 14.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A6->A7",
@@ -532,6 +540,14 @@
           "text_en": "STUCK",
           "target": "A7",
           "text_es": "ATRAPADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(68,30)",
+          "text_es": ""
         },
         {
           "start_sec": 7.5,
@@ -713,6 +729,14 @@
         {
           "start_sec": 14.5,
           "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(68,30)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
@@ -834,10 +858,10 @@
             "y": 33
           },
           "to": {
-            "x": 72,
+            "x": 70.5,
             "y": 31
           },
-          "duration_sec": 0.9,
+          "duration_sec": 1.2,
           "notes": ""
         },
         {
@@ -873,16 +897,16 @@
           "text_es": "TÚ"
         },
         {
-          "start_sec": 16.8,
-          "end_sec": 17.6,
+          "start_sec": 18.6,
+          "end_sec": 24.5,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "A6->A7",
           "text_es": ""
         },
         {
-          "start_sec": 17.6,
-          "end_sec": 18.5,
+          "start_sec": 18.6,
+          "end_sec": 24.5,
           "type": "touch_arrow_green",
           "text_en": "",
           "target": "A7 path",
@@ -895,6 +919,14 @@
           "text_en": "PAST HIM",
           "target": "A7",
           "text_es": "LO PASASTE"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(68,30)",
+          "text_es": ""
         },
         {
           "start_sec": 16.5,
@@ -999,8 +1031,8 @@
             "y": 10
           },
           "B3": {
-            "x": 72,
-            "y": 31
+            "x": 71.58,
+            "y": 31.33
           },
           "B4": {
             "x": 88,
@@ -1064,6 +1096,14 @@
           "text_en": "FIFA Training Centre",
           "target": "screen",
           "text_es": "FIFA Training Centre"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(68,30)",
+          "text_es": ""
         },
         {
           "start_sec": 24.5,
@@ -1160,7 +1200,7 @@
             "y": 10
           },
           "B3": {
-            "x": 72,
+            "x": 70.5,
             "y": 31
           },
           "B4": {
@@ -1368,7 +1408,12 @@
     "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
     "Final ends on the follow card: spoken + on-screen follow line with the publish days",
     "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
-    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A7's starting spot (68,30) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (receiving) (A7) does changes; camera, scale, start, every other actor's path and speed are identical until +1.1 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Your first touch can beat him before he even arrives.' → expected: 'Make your first touch a move: touch it away from his run.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "A6",

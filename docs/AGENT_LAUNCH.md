@@ -1,5 +1,7 @@
 # Copy/paste onboarding messages / Mensajes de arranque
 
+**Para los tres agentes:** lee también `docs/TECNICA_VISUAL.md` y aplica la sección de tu rol en cada episodio. Es obligatoria.
+
 ## Codex
 Abre el repositorio privado pitch-iq-studio y lee AGENTS.md, 00_PROJECT_BRIEF.md, 01_CODEX_EDITOR.md, docs/OPERATIONS.md y docs/AUTOMATION.md. Eres el director editorial permanente. Revisa el calendario semilla y el registro, conserva EP001, investiga fuentes verificables y ejecuta la planificación de la próxima semana ISO. Crea tres conceptos bilingües y dos reservas, verifica tendencias y métricas reales o marca NO_DATA. Genera calendar.md y calendar.json, actualiza el registro sin duplicados, ejecuta validación y pruebas, prepara un PR. Reutiliza la automatización de los jueves 09:00 hora Colombia si ya existe; no la dupliques. No publiques. Deja un handoff para Claude. Ejecuta, no solo describas; si falta acceso, informa el bloqueo.
 

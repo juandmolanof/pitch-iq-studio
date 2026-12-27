@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Attack the near post
-2. Great cross, nobody gets there. Whose fault?
+1. Wide 1v1: outside or inside?
+2. Take the side the full-back gives you
 
 **Description**
-Waiting on the penalty spot lets the defender step in front and clear the cross. Feint to the far post, then dart to the near post as the crosser lifts his head, and get there first.
+In a 1v1 on the wing, look at where the full-back stands. If he blocks the outside, drive inside toward goal: that's where the shot and the pass are. If he blocks inside, go outside or combine.
 
-Feint far, then go near
-Get in front of the defender
+He blocks outside? Go inside
+He blocks inside? Outside or combine
 
 Simulated example for teaching purposes.
 
-**CTA:** Near post or far post: where do you go? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Outside or inside? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** DON'T WAIT / *attack the near post*
+**Cover text (2 lines):** OUTSIDE OR INSIDE? / *read his feet*
 
-**Hashtags (6):** #football #soccer #footballtactics #striker #finishing #footballiq
+**Hashtags (6):** #football #soccer #1v1 #winger #footballskills #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. Ataca el primer palo
-2. Gran centro, nadie llega. ¿De quién es la culpa?
+1. 1 contra 1 por la banda: ¿por fuera o por dentro?
+2. Toma el lado que te deja el lateral
 
 **Descripción**
-Si esperas en el punto penal, el defensor se cruza por delante y despeja. Amaga al segundo palo y entra al primero cuando el que centra levanta la cabeza: llegas primero.
+En el 1 contra 1 por la banda, mira dónde se para el lateral. Si te cierra afuera, conduce por dentro hacia el arco: ahí están el tiro y el pase. Si te cierra adentro, ve por fuera o combina.
 
-Amaga al segundo, entra al primero
-Ponte por delante del defensor
+¿Cierra afuera? Ve por dentro
+¿Cierra adentro? Por fuera o combina
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** ¿Primer o segundo palo: adónde vas? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿Por fuera o por dentro? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** NO ESPERES / *ataca el primer palo*
+**Texto de portada (2 líneas):** ¿POR FUERA O POR DENTRO? / *mírale los pies*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #extremo #consejosdefútbol #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

@@ -144,98 +144,96 @@ Coaches: what's your closeout cue? 👇
 
 ---
 
-# EP026 · Open Ball? Drop. / ¿Balón descubierto? Retrocede.
+# EP026 · Lose Your Marker: Fake, Then Go / Suelta a tu marca: amaga y sal
 
 Publicación propuesta (calendario 2027-W02): **miércoles 13 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** OPEN BALL? / *drop*
+**Texto de portada:** MARKED TIGHT? / *fake, then go*
 
 ### Instagram Reels
 ```
-Your back line steps up. One pass, and they're all beaten. Why? 🧱
+You're marked tight. So how do you get free? 🌀
 
-🔴 Step up while the passer has time → ball over the top
-🟢 Open ball (no pressure, head up) → drop a few metres
-🟢 Closed ball (under pressure) → step up
+🔴 Come straight to the ball → he comes with you → you receive under pressure
+🟢 Go away first → he follows → dart back into the space he left → free
 
-Read the ball, not the striker.
+Fake, then go.
 
-Open ball or closed ball: what's your call? 👇
+How do you lose your marker? 👇
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #defending #soccercoaching #footballiq
+#football #soccer #1v1 #footballskills #soccertips #footballiq
 ```
 
 ### TikTok
 ```
-Open ball? Drop. 🧱 Closed ball? Step up. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
+Marked tight? 🌀 Fake, then go. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #footballskills #soccertips
 ```
 
 ### YouTube Shorts
-**Título:** `Open ball? Drop: when your back line should step up ⚽ #Shorts`
+**Título:** `Marked tight? Fake, then go ⚽ #Shorts`
 
 **Descripción:**
 ```
-If the player on the ball has time and his head up, stepping up invites the ball over the top. Read the ball: open ball, drop a few metres; closed ball, step up.
+Come straight to the ball and your marker comes with you. Take him away first: he follows. Then dart back into the space he just left, and you receive free.
 
-Open ball or closed ball: what's your call?
+How do you lose your marker?
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Defenders: who calls the line on your team? 👇
+What's your move to lose a marker? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** ¿DESCUBIERTO? / *atrás*
+**Texto de portada:** ¿TE MARCAN ENCIMA? / *amaga y sal*
 
 ### Instagram Reels
 ```
-Tu defensa sube. Un pase y quedan todos superados. ¿Por qué? 🧱
+Te marcan encima. ¿Cómo te sueltas? 🌀
 
-🔴 Subir mientras el pasador tiene tiempo → balón a la espalda
-🟢 Balón descubierto (sin presión, cabeza arriba) → retroceder unos metros
-🟢 Balón tapado (presionado) → subir
+🔴 Vas directo al balón → viene contigo → recibes presionado
+🟢 Primero te alejas → te sigue → vuelves rápido al espacio que dejó → libre
 
-Lee el balón, no al delantero.
+Amaga y sal.
 
-¿Balón descubierto o tapado: qué haces? 👇
+¿Cómo sueltas a tu marca? 👇
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #desmarque #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Descubierto? Atrás. 🧱 ¿Tapado? Arriba. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol
+¿Te marcan encima? 🌀 Amaga y sal. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #desmarque #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `¿Balón descubierto? Retrocede: cuándo subir la línea ⚽ #Shorts`
+**Título:** `¿Te marcan encima? Amaga y sal ⚽ #Shorts`
 
 **Descripción:**
 ```
-Si el rival con balón tiene tiempo y la cabeza arriba, subir la línea es invitar al balón a la espalda. Lee el balón: descubierto, retrocede unos metros; tapado, sube.
+Si vas directo al balón, tu marca viene contigo. Primero llévatelo lejos: te sigue. Luego vuelve rápido al espacio que acaba de dejar, y recibes libre.
 
-¿Balón descubierto o tapado: qué haces?
+¿Cómo sueltas a tu marca?
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #defensa
+#fútbol #1contra1 #desmarque
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Defensores: ¿quién ordena la línea en tu equipo? 👇
+¿Cuál es tu movimiento para soltar la marca? 👇
 ```
 
 ---
@@ -384,52 +382,52 @@ Extremos: ¿abiertos o por dentro? 👇
 
 ---
 
-# EP030 · Run Around It: The Inside-Out Forehand
+# EP030 · Attack the Closeout: Read It Before the Catch
 
 Publicación propuesta (calendario 2027-W02): **sábado 16 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** WHY RUN AROUND? / *inside-out*
+**Texto de portada:** WIDE OPEN? / *not for long*
 
 ### Instagram Reels
 ```
-Why do pros run all the way around their backhand? 🎾
+You catch it wide open. Two seconds later, you're not. 🏀
 
-🔴 Neutral backhand cross-court → into his forehand, he attacks
-🟢 Run around, inside-out forehand → into his backhand corner
+🔴 Catch and hold → he closes out for free
+🟢 Read him before the catch → he flies at you → drive on the catch
 
-Time on the ball? Your forehand to his backhand.
+Short closeout? Shoot. Hard closeout? Drive.
 
-Do you run around your backhand? 👇
+Do you catch and hold, or attack? 👇
 Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
-#tennis #tennistips #forehand #sportsiq #tenniscoach
+#basketball #hoops #basketballtips #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Why run around the backhand? 🎾 Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #forehand #sportsiq #tenniscoach
+Wide open? Not for long 🏀 Attack the closeout. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #hoops #basketballtips #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `Run around it: the inside-out forehand 🎾 #Shorts`
+**Título:** `Attack the closeout: read it before the catch 🏀 #Shorts`
 
 **Descripción:**
 ```
-A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.
+You're most open the moment you catch it. Catch and hold, and the defender closes out for free. Read him before the catch: short closeout, shoot; hard closeout, drive past him.
 
-Do you run around your backhand?
+Do you catch and hold, or attack?
 Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
-#tennis #tennistips #forehand
+#basketball #hoops #basketballtips
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Do you run around your backhand? 👇
+Shooters: what do you do when he flies at you? 👇
 ```
 
 ---

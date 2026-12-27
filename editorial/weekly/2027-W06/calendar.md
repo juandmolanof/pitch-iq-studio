@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Fútbol: el bloque bajo que bascula junto, conducir cuando nadie presiona y el arquero adelantado detrás de una línea alta. SPORT IQ: llenar los carriles en el contraataque de básquet, la contención contra el bootleg y el patrón saque +1 en tenis.
+Fútbol: el bloque bajo que bascula junto, la carrera a la espalda del defensor y el arquero adelantado detrás de una línea alta. SPORT IQ: llenar los carriles en el contraataque de básquet, la contención contra el bootleg y el patrón saque +1 en tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-02-08 | EP049 | football | football | Low Block: Slide Together | Bloque bajo: muévanse juntos | error / rewind / solution | 34 s |
-| 2027-02-10 | EP050 | football | football | Nobody Pressing You? Carry It | ¿Nadie te presiona? Conduce | error / rewind / solution | 34 s |
-| 2027-02-12 | EP051 | football | football | High Line? Your Keeper Starts High | ¿Línea alta? Tu arquero arranca adelantado | error / rewind / solution | 35 s |
-| 2027-02-09 | EP052 | multisport-en | basketball | Fast Break: Fill the Lanes | — | error / rewind / solution | 34 s |
-| 2027-02-11 | EP053 | multisport-en | american_football | The Bootleg: Why the End Must Stay Outside | — | error / rewind / solution | 34 s |
-| 2027-02-13 | EP054 | multisport-en | tennis | Serve +1: Plan Your Next Shot | — | error / rewind / solution | 34 s |
+| 2027-02-08 | EP049 | football | football | Low Block: Slide Together | Bloque bajo: muévanse juntos | error / rewind / solution | 38 s |
+| 2027-02-10 | EP050 | football | football | The Blind-Side Run | La carrera a la espalda | error / rewind / solution | 39 s |
+| 2027-02-12 | EP051 | football | football | High Line? Your Keeper Starts High | ¿Línea alta? Tu arquero arranca adelantado | error / rewind / solution | 38 s |
+| 2027-02-09 | EP052 | multisport-en | basketball | Fast Break: Fill the Lanes | — | error / rewind / solution | 38 s |
+| 2027-02-11 | EP053 | multisport-en | american_football | The Bootleg: Why the End Must Stay Outside | — | error / rewind / solution | 38 s |
+| 2027-02-13 | EP054 | multisport-en | tennis | Serve +1: Plan Your Next Shot | — | error / rewind / solution | 38 s |
 
 ## EP049 · Low Block: Slide Together / Bloque bajo: muévanse juntos
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.2
 - Fuentes: [Sport Session Planner — DP1 Low-block protection](https://www.sportsessionplanner.com/s/cshFi/SSE---Tactical-Session---DP1-Low-Block-Protection.html?interface=en); [Coaches' Voice — The low block: football tactics explained](https://learning.coachesvoice.com/cv/low-block-football-tactics-explained-simeone-dyche-mourinho/)
 
-## EP050 · Nobody Pressing You? Carry It / ¿Nadie te presiona? Conduce
+## EP050 · The Blind-Side Run / La carrera a la espalda
 
-- Hook EN: Space in front, no pressure. And he passes it sideways. Why?  
-- Hook ES: Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?
-- Objetivo: When unpressured with space ahead, carry the ball forward until a defender steps out, then pass to the player he left
-- Problema → solución: The centre-back has space and no pressure but passes sideways straight away; nothing is gained and the press shifts across. → He carries the ball into the space; when a midfielder steps out to stop him, he passes to the teammate that midfielder just left.
-- Regla: Carry until someone comes; then pass to the one he left.
-- CTA: Pass early or carry until someone comes? / ¿Pasas rápido o conduces hasta que alguien salga?
-- Hipótesis: Decision lesson for defenders on the ball: does 'why pass sideways?' resonate with centre-backs?
-- Riesgos: Carrying is right only with space and no pressure; the VO says so. No turnover or goal shown.
-- Puntuación editorial: 4.2
-- Fuentes: [r/bootroom — When to dribble and when to pass](https://www.reddit.com/r/bootroom/comments/6ybiwr/when_to_dribble_and_when_to_pass_how_to_not_feel/); [Instagram reel — Dribbling into space explained](https://www.instagram.com/reel/DY2ITxJCebh/?hl=en)
+- Hook EN: Want to get behind him? Go where he can't see you.  
+- Hook ES: ¿Quieres ganarle la espalda? Ve donde no te ve.
+- Objetivo: Beat your marker off the ball: when he watches the ball, run around his blind side into the space behind him, starting level to stay onside
+- Problema → solución: The striker comes in front of the defender, inside his vision; the defender sees him and steps in to cut the pass out. → Wait until the defender watches the ball, then run around his back (blind side) into the space behind him; start level with him so you are onside when the pass is played.
+- Regla: Run where he can't see you, and start level to stay onside.
+- CTA: Do you ask for it in front or behind? / ¿La pides delante o a la espalda?
+- Hipótesis: Growth test: off-the-ball 1v1 in second person with a 'he can't see you' hook. Pairs with the offside rule from EP025.
+- Riesgos: FIFA coaching point paraphrased (outside the marker's vision → blind-side run to attack the space behind the defender). Offside: A9 is level with the second-last defender when the pass is played (Law 11); clear, not marginal.
+- Puntuación editorial: 4.4
+- Fuentes: [FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php); [IFAB — Law 11: Offside](https://www.theifab.com/laws/latest/offside/)
 
 ## EP051 · High Line? Your Keeper Starts High / ¿Línea alta? Tu arquero arranca adelantado
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: block-wide shift graphic (EP049), decision lesson for centre-backs (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).
+One variable per concept: block-wide shift graphic (EP049), off-the-ball 1v1 with vision cone (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).
 
 ## Bloqueos
 

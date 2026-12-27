@@ -1,91 +1,91 @@
-# EP032 · Attack the Near Post / Ataca el primer palo · social_copy.md
+# EP032 · Wide 1v1: Take What He Gives You / 1 contra 1 por la banda: toma lo que te da · social_copy.md
 
 Publicación propuesta (calendario 2027-W03): **miércoles 20 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** DON'T WAIT / *attack the near post*
+**Texto de portada:** OUTSIDE OR INSIDE? / *read his feet*
 
 ### Instagram Reels
 ```
-Great cross. Nobody gets there. Whose fault? 🎯
+One v one on the wing. Outside or inside? ⚡
 
-🔴 Wait on the penalty spot → the defender steps in front → cleared
-🟢 Feint far post, dart to the near post as he lifts his head → first to the ball
+🔴 Always down the line → straight into him → toward the corner
+🟢 He blocks the outside → drive inside → shot or pass toward goal
 
-Don't wait for the cross. Attack it.
+Take what he gives you.
 
-Near post or far post: where do you go? 👇
+Outside or inside? 👇
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #striker #finishing #footballiq
+#football #soccer #1v1 #winger #footballskills #footballiq
 ```
 
 ### TikTok
 ```
-Don't wait for the cross 🎯 Attack the near post. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #striker #finishing
+Wide 1v1 ⚡ Outside or inside? Read his feet. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #winger #footballskills
 ```
 
 ### YouTube Shorts
-**Título:** `Attack the near post ⚽ #Shorts`
+**Título:** `Wide 1v1: outside or inside? ⚽ #Shorts`
 
 **Descripción:**
 ```
-Waiting on the penalty spot lets the defender step in front and clear the cross. Feint to the far post, then dart to the near post as the crosser lifts his head, and get there first.
+In a 1v1 on the wing, look at where the full-back stands. If he blocks the outside, drive inside toward goal: that's where the shot and the pass are. If he blocks inside, go outside or combine.
 
-Near post or far post: where do you go?
+Outside or inside?
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Near post or far post: where do you go? 👇
+Wingers: outside or inside, what's your favourite? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** NO ESPERES / *ataca el primer palo*
+**Texto de portada:** ¿POR FUERA O POR DENTRO? / *mírale los pies*
 
 ### Instagram Reels
 ```
-Gran centro. Nadie llega. ¿De quién es la culpa? 🎯
+Uno contra uno por la banda. ¿Por fuera o por dentro? ⚡
 
-🔴 Esperar en el punto penal → el defensor se cruza → despeje
-🟢 Amagar al segundo palo y entrar al primero cuando levanta la cabeza → llegas primero
+🔴 Siempre por la línea → directo hacia él → hacia el córner
+🟢 Te cierra afuera → conduce por dentro → tiro o pase hacia el arco
 
-No esperes el centro. Atácalo.
+Toma lo que te da.
 
-¿Primer o segundo palo: adónde vas? 👇
+¿Por fuera o por dentro? 👇
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #extremo #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No esperes el centro 🎯 Ataca el primer palo. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #delantero #definición #entrenadordefútbol
+1 contra 1 por la banda ⚡ ¿Por fuera o por dentro? Mírale los pies. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #extremo #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `Ataca el primer palo ⚽ #Shorts`
+**Título:** `1 contra 1 por la banda: ¿por fuera o por dentro? ⚽ #Shorts`
 
 **Descripción:**
 ```
-Si esperas en el punto penal, el defensor se cruza por delante y despeja. Amaga al segundo palo y entra al primero cuando el que centra levanta la cabeza: llegas primero.
+En el 1 contra 1 por la banda, mira dónde se para el lateral. Si te cierra afuera, conduce por dentro hacia el arco: ahí están el tiro y el pase. Si te cierra adentro, ve por fuera o combina.
 
-¿Primer o segundo palo: adónde vas?
+¿Por fuera o por dentro?
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #delantero
+#fútbol #1contra1 #extremo
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-¿Primer o segundo palo: adónde vas tú? 👇
+Extremos: ¿por fuera o por dentro, cuál es su favorito? 👇
 ```

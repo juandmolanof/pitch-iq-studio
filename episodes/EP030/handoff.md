@@ -1,6 +1,6 @@
 # EP030 · handoff.md — para Google Antigravity
 
-**Episodio:** EP030 · Run Around It: The Inside-Out Forehand · v01  
+**Episodio:** EP030 · Attack the Closeout: Read It Before the Catch · v01  
 **Canales:** multisport-en (SPORT IQ, solo inglés)  
 **Estado:** SCRIPT_READY, pendiente de la aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
 
@@ -14,32 +14,31 @@
 
 ## Instrucciones de producción
 
-1. Una animación maestra de 38.0 s, 30 fps, 1080×1920. Solo inglés (SPORT IQ).
+1. Una animación maestra de 37.5 s, 30 fps, 1080×1920. Solo inglés (SPORT IQ).
 2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.
 3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.
 4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos.
-5. Ambos diestros: el revés de PB está en y alta (vista de A).
-6. S3: PA golpea de revés cruzado a la derecha de PB; PB ataca. Congelar.
-7. S5: PA se desplaza a la izquierda, golpea de derecha invertida a la esquina de revés de PB. Congelar con PB estirado de revés.
-8. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
-9. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
-10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
-11. **Cada versión solo en su idioma:** todo en inglés.
+5. Mismo punto de partida que EP028 (O3 en la esquina, X3 ayudando). Etiqueta 'YOU' sobre O3.
+6. S3: O3 recibe y se queda con el balón; X3 cierra tranquilo y queda bien plantado. S5: O3 mira antes de recibir; X3 llega volando; O3 penetra por línea de fondo al recibir. Congelar antes de cualquier tiro o contacto.
+7. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
+8. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
+9. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
+10. **Cada versión solo en su idioma:** todo en inglés.
 
 ## Dependencias y licencias (bloquean el render final)
 
 - Voz EN, música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.
-- tennis court adapter (hard court, singles lines emphasised, net): to be built in engine/ (original)
-- player rig: split step, forehand, backhand, serve, volley, recovery shuffle: to be built in engine/ (original)
+- basketball half-court adapter (floor, lines, hoop) from EP004: to be built in engine/ (original)
+- player rig: dribble, pass, catch, closeout, box-out stance: to be built in engine/ (original)
 - font: PENDING: open licence (OFL), record in licenses/
 - Prohibido: broadcast footage, club, team or league crests and logos, real player or driver likenesses or names, third-party voices or music.
 
 ## Criterios de aceptación (QA)
 
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
-- Same incoming ball in A and B
-- PA's body clearly left of the ball in B
-- No point outcome shown
+- S5: O3 scans before the catch
+- S5: drive starts on the catch, X3 past O3
+- No shot result, contact or foul shown
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

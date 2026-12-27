@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), cuándo subir o retroceder la línea y la amplitud del extremo. SPORT IQ: closeout en básquet, la zona exterior con corte hacia atrás en fútbol americano y la derecha invertida en tenis.
+Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), soltar a tu marca con un doble movimiento y la amplitud del extremo. SPORT IQ: closeout en básquet, la zona exterior con corte hacia atrás en fútbol americano y atacar el closeout en básquet.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-01-11 | EP025 | football | football | Stay Onside: Curve Your Run | No quedes en fuera de juego: curva tu desmarque | error / rewind / solution | 35 s |
-| 2027-01-13 | EP026 | football | football | Open Ball? Drop. | ¿Balón descubierto? Retrocede. | error / rewind / solution | 35 s |
-| 2027-01-15 | EP027 | football | football | Stay Wide to Open the Inside | Quédate abierto para abrir el centro | error / rewind / solution | 36 s |
-| 2027-01-12 | EP028 | multisport-en | basketball | The Closeout: Sprint, Then Chop | — | error / rewind / solution | 34 s |
-| 2027-01-14 | EP029 | multisport-en | american_football | Outside Zone: Why He Cuts Back | — | error / rewind / solution | 34 s |
-| 2027-01-16 | EP030 | multisport-en | tennis | Run Around It: The Inside-Out Forehand | — | error / rewind / solution | 34 s |
+| 2027-01-11 | EP025 | football | football | Stay Onside: Curve Your Run | No quedes en fuera de juego: curva tu desmarque | error / rewind / solution | 38 s |
+| 2027-01-13 | EP026 | football | football | Lose Your Marker: Fake, Then Go | Suelta a tu marca: amaga y sal | error / rewind / solution | 39 s |
+| 2027-01-15 | EP027 | football | football | Stay Wide to Open the Inside | Quédate abierto para abrir el centro | error / rewind / solution | 39 s |
+| 2027-01-12 | EP028 | multisport-en | basketball | The Closeout: Sprint, Then Chop | — | error / rewind / solution | 38 s |
+| 2027-01-14 | EP029 | multisport-en | american_football | Outside Zone: Why He Cuts Back | — | error / rewind / solution | 38 s |
+| 2027-01-16 | EP030 | multisport-en | basketball | Attack the Closeout: Read It Before the Catch | — | error / rewind / solution | 38 s |
 
 ## EP025 · Stay Onside: Curve Your Run / No quedes en fuera de juego: curva tu desmarque
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.3
 - Fuentes: [IFAB — Law 11: Offside](https://www.theifab.com/laws/latest/offside/); [The FA — Law 11: Offside](https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-11---offside)
 
-## EP026 · Open Ball? Drop. / ¿Balón descubierto? Retrocede.
+## EP026 · Lose Your Marker: Fake, Then Go / Suelta a tu marca: amaga y sal
 
-- Hook EN: Your back line steps up. One pass, and they're all beaten. Why?  
-- Hook ES: Tu defensa sube. Un pase y quedan todos superados. ¿Por qué?
-- Objetivo: Read the ball: drop when the passer has time and space, step up when he is under pressure
-- Problema → solución: The back line steps up while the midfielder on the ball has his head up and no pressure; one ball over the top beats them. → When the ball is 'open' (no pressure, head up), the line drops a few metres to protect the space behind; it steps up only when the ball is 'closed'.
-- Regla: Open ball: drop. Closed ball: step up.
-- CTA: Open ball or closed ball: what's your call? / ¿Balón descubierto o tapado: qué haces?
-- Hipótesis: Defending episode with a two-word rule: do 'open/closed ball' cues get saved more than longer rules?
-- Riesgos: 'Open/closed ball' are common coaching terms, not rules of the game. The video shows one clear case; no goal shown.
+- Hook EN: You're marked tight. So how do you get free?  
+- Hook ES: Te marcan encima. ¿Cómo te sueltas?
+- Objetivo: Lose a tight marker with a double movement: take him away first, then dart into the space he leaves
+- Problema → solución: The player comes straight to the ball; the marker comes with him and he receives under pressure. → First move away (toward goal), the marker follows; then a sharp change of direction back into the space he left, and receive free.
+- Regla: Take him away first, then dart into the space he leaves.
+- CTA: How do you lose your marker? / ¿Cómo sueltas a tu marca?
+- Hipótesis: Growth test: offensive 1v1 off the ball, second person. Does 'how do you get free?' hold viewers past 3 s?
+- Riesgos: The FIFA wording (double movements, darting into space to get away from a marker; finding ways to lose the marker) is paraphrased, not quoted as a rule. No result shown after receiving.
 - Puntuación editorial: 4.3
-- Fuentes: [Sport Session Planner — 3 phase push up defensive line](https://www.sportsessionplanner.com/s/EQF8h/3-phase-push-up-defensive-line.html?interface=en); [Modern Soccer Coach — Dropping versus stepping: how to coach defensive positioning (video)](https://www.youtube.com/watch?v=rUi4MeIvauk)
+- Fuentes: [FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php); [FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php)
 
 ## EP027 · Stay Wide to Open the Inside / Quédate abierto para abrir el centro
 
@@ -78,17 +78,17 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.2
 - Fuentes: [CFB Track — Outside zone / stretch play guide](https://cfbtrack.com/football-plays/run-plays/outside-zone-stretch); [1footballgeek — The basics (running game)](https://1footballgeek.wordpress.com/2012/03/26/the-basics-running-game/)
 
-## EP030 · Run Around It: The Inside-Out Forehand
+## EP030 · Attack the Closeout: Read It Before the Catch
 
-- Hook EN: Why do pros run all the way around their backhand?
-- Objetivo: With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner
-- Problema → solución: A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack. → He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.
-- Regla: Time on the ball? Run around it and send your forehand to his backhand.
-- CTA: Do you run around your backhand?
-- Hipótesis: 'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?
-- Riesgos: Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.
-- Puntuación editorial: 4.2
-- Fuentes: [Top Tennis Training — How to hit the perfect inside-out forehand](https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/); [YouTube — Why is the inside out / in forehand in tennis so effective?](https://www.youtube.com/watch?v=ZMkiPrlJGKY)
+- Hook EN: You catch it wide open. Two seconds later, you're not.
+- Objetivo: Read the closeout before the catch: short closeout, be ready to shoot; hard closeout, attack on the catch
+- Problema → solución: The shooter catches and holds the ball; the defender closes out without consequence and the advantage is gone. → Scan before the catch. If the defender closes out short, shoot; if he flies at you, drive past him on the catch.
+- Regla: You're most open on the catch: short closeout, shoot; hard closeout, drive.
+- CTA: Do you catch and hold, or attack?
+- Hipótesis: Offensive 1v1 on SPORT IQ (growth test) and a direct pair with Tuesday's EP028 closeout: does the attack side get more shares?
+- Riesgos: Billy Donovan's view is reported by Breakthrough Basketball, not quoted from a primary source; the video does not name him. No shot result or foul shown.
+- Puntuación editorial: 4.3
+- Fuentes: [Breakthrough Basketball — Attacking Closeouts](https://www.breakthroughbasketball.com/coaching/youth-attack-closeouts); [Breakthrough Basketball — 1v1 fill cut drill](https://www.breakthroughbasketball.com/drills/1v1-fill-cut)
 
 ## Reservas (sin ID)
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), 'why do pros...' hook in tennis (EP030).
+One variable per concept: rule graphic (offside line, EP025), offensive 1v1 off the ball in second person (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), attack side of Tuesday's closeout (EP030).
 
 ## Bloqueos
 

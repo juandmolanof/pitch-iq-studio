@@ -1,35 +1,35 @@
-# EP026 — Open Ball? Drop. · script_EN.md
+# EP026 — Lose Your Marker: Fake, Then Go · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 38.5 s · 1080×1920 @ 30 fps · channels: football-en, football-es
+Status: **SCRIPT_READY** · v01 · 39.0 s · 1080×1920 @ 30 fps · channels: football-en, football-es
 Language: English (international).
-VO word count: **92** (~37 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **84** (~34 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** Your back line steps up. One pass, and they're all beaten. Why?
+**Hook:** You're marked tight. So how do you get free?
 
-**CTA:** Spoken + on-screen: 'Open ball or closed ball: what's your call?'
+**CTA:** Spoken + on-screen: 'How do you lose your marker?'
 
 ## VO notes
-- The rule in S6 is a two-beat chant: 'Open ball: drop. Closed ball: step up.'
+- S5: rhythm 'away... then back'.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-Your back line steps up. One pass, and they're all beaten. Their midfielder has time and his head up. That's an open ball. Your line steps up anyway. One ball over the top, and the striker is through. Same start. Now the line drops a few metres as soon as his head comes up. The space behind is gone. Open ball: drop. Closed ball: step up. Read the ball, not the striker. Open ball, drop. Closed ball, step up. What's your call? Follow for a new play every Monday, Wednesday and Friday.
+You're marked tight. So how do you get free? Your centre-back has it. Your marker is glued to you. You come straight to the ball. He comes with you, and you receive under pressure. Same start. Now go away first. He follows. Then you dart back into the space he left. He reacts to your first move. The second move is yours, and you're free. Fake, then go. How do you lose your marker? Follow for a new play every Monday, Wednesday and Friday.
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: all beaten | 00.00–03.50 | Your back line steps up. One pass, and they're all beaten. | **OPEN BALL?
-drop** (screen)<br>**YOUR LINE** (D3-D4-D5-D2) | 00.15–01.54 Your back line steps up.<br>01.54–03.35 One pass, and they're all beaten. |
-| S2 Setup: open ball | 03.50–07.50 | Their midfielder has time and his head up. That's an open ball. | **HEAD UP** (A8)<br>**NO PRESSURE** (D6) | 03.65–06.05 Their midfielder has time and his head up.<br>06.05–07.35 That's an open ball. |
-| S3 A · Step up anyway | 07.50–14.50 | Your line steps up anyway. One ball over the top, and the striker is through. | **BALL IN BEHIND** (D4) | 07.65–09.96 Your line steps up anyway.<br>09.96–11.98 One ball over the top,<br>11.98–14.35 and the striker is through. |
+| S1 Hook: marked tight | 00.00–03.50 | You're marked tight. So how do you get free? | **MARKED TIGHT?
+fake, then go** (screen)<br>**YOU** (A10)<br>**GLUED TO YOU** (B6) | 00.15–01.66 You're marked tight.<br>01.66–03.35 So how do you get free? |
+| S2 Setup: man-marked | 03.50–07.50 | Your centre-back has it. Your marker is glued to you. | **YOU** (A10) | 03.65–05.38 Your centre-back has it.<br>05.38–07.35 Your marker is glued to you. |
+| S3 A · Straight to the ball | 07.50–14.50 | You come straight to the ball. He comes with you, and you receive under pressure. | **YOU** (A10)<br>**UNDER PRESSURE** (A10) | 07.65–10.14 You come straight to the ball.<br>10.14–11.80 He comes with you,<br>11.80–14.35 and you receive under pressure. |
 | S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
-| S5 B · Drop | 16.50–24.00 | Now the line drops a few metres as soon as his head comes up. The space behind is gone. | **SPACE BEHIND** (x 80-95)<br>**FIRST TO IT** (D4) | 16.65–19.24 Now the line drops a few metres<br>19.24–21.69 as soon as his head comes up.<br>21.69–23.85 The space behind is gone. |
-| S6 Why: read the ball | 24.00–30.00 | Open ball: drop. Closed ball: step up. Read the ball, not the striker. | **OPEN → DROP · CLOSED → STEP UP** (screen) | 24.15–25.61 Open ball: drop.<br>25.61–27.40 Closed ball: step up.<br>27.40–29.85 Read the ball, not the striker. |
-| S7 Rule card + CTA | 30.00–38.50 | Open ball, drop. Closed ball, step up. What's your call? Follow for a new play every Monday, Wednesday and Friday. | **READ THE BALL** (screen)<br>**Open ball: drop** (screen)<br>**Closed ball: step up** (screen)<br>**Open ball or closed ball: what's your call?** (screen)<br>**FOLLOW · NEW PLAY MON · WED · FRI** (screen) | 30.15–31.44 Open ball, drop.<br>31.44–33.02 Closed ball, step up.<br>33.02–34.37 What's your call?<br>34.37–36.77 Follow for a new play every Monday,<br>36.77–38.35 Wednesday and Friday. |
+| S5 B · Away, then back | 16.50–24.50 | Now go away first. He follows. Then you dart back into the space he left. | **YOU** (A10)<br>**FREE** (A10) | 16.65–18.73 Now go away first.<br>18.73–20.20 He follows.<br>20.20–24.35 Then you dart back into the space he left. |
+| S6 Why: he reacts to move one | 24.50–30.50 | He reacts to your first move. The second move is yours, and you're free. | **YOU** (A10)<br>**YOUR SPACE** (A10->B6)<br>**FIFA Training Centre** (screen) | 24.65–27.05 He reacts to your first move.<br>27.05–30.35 The second move is yours, and you're free. |
+| S7 Rule card + CTA | 30.50–39.00 | Fake, then go. How do you lose your marker? Follow for a new play every Monday, Wednesday and Friday. | **FAKE, THEN GO** (screen)<br>**Take him away first** (screen)<br>**Then dart into the space** (screen)<br>**How do you lose your marker?** (screen)<br>**FOLLOW · NEW PLAY MON · WED · FRI** (screen) | 30.65–31.99 Fake, then go.<br>31.99–34.28 How do you lose your marker?<br>34.28–37.04 Follow for a new play every Monday,<br>37.04–38.85 Wednesday and Friday. |
 
-Brand chip (whole piece): **PITCH IQ · BACK LINE**  
-Section chips: WHY? → THE SETUP → A · STEP UP → RESET → B · DROP → THE RULE → KEY PRINCIPLE
+Brand chip (whole piece): **PITCH IQ · 1V1**  
+Section chips: GET FREE? → THE SETUP → A · STRAIGHT → RESET → B · FAKE, THEN GO → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

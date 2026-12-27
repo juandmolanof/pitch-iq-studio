@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Open ball? Drop: when your back line should step up
-2. One pass and the whole back line is beaten. Why?
+1. Marked tight? Fake, then go
+2. How to lose your marker in one move
 
 **Description**
-If the player on the ball has time and his head up, stepping up invites the ball over the top. Read the ball: open ball, drop a few metres; closed ball, step up.
+Come straight to the ball and your marker comes with you. Take him away first: he follows. Then dart back into the space he just left, and you receive free.
 
-Open ball: drop
-Closed ball: step up
+Take him away first
+Then dart into the space
 
 Simulated example for teaching purposes.
 
-**CTA:** Open ball or closed ball: what's your call? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** How do you lose your marker? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** OPEN BALL? / *drop*
+**Cover text (2 lines):** MARKED TIGHT? / *fake, then go*
 
-**Hashtags (6):** #football #soccer #footballtactics #defending #soccercoaching #footballiq
+**Hashtags (6):** #football #soccer #1v1 #footballskills #soccertips #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. ¿Balón descubierto? Retrocede: cuándo subir la línea
-2. Un pase y toda la defensa superada. ¿Por qué?
+1. ¿Te marcan encima? Amaga y sal
+2. Cómo soltar a tu marca con un solo movimiento
 
 **Descripción**
-Si el rival con balón tiene tiempo y la cabeza arriba, subir la línea es invitar al balón a la espalda. Lee el balón: descubierto, retrocede unos metros; tapado, sube.
+Si vas directo al balón, tu marca viene contigo. Primero llévatelo lejos: te sigue. Luego vuelve rápido al espacio que acaba de dejar, y recibes libre.
 
-Descubierto: atrás
-Tapado: arriba
+Primero llévatelo lejos
+Luego entra al espacio
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** ¿Balón descubierto o tapado: qué haces? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿Cómo sueltas a tu marca? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** ¿DESCUBIERTO? / *atrás*
+**Texto de portada (2 líneas):** ¿TE MARCAN ENCIMA? / *amaga y sal*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #defensa #líneadefensiva #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #desmarque #consejosdefútbol #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

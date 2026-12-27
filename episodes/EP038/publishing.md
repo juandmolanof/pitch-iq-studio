@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Short corners: why play it short?
-2. A corner, played short. Waste of time?
+1. Don't wait for the ball: attack the pass
+2. Why the defender always gets there first
 
 **Description**
-A direct corner goes into a set, crowded box. If only one defender comes out to the flag, play it short: two against one, a new crossing angle, and a defender pulled out of the box.
+Stand still and wait, and the defender steps in before the ball arrives. Move onto the pass: you meet it first, already running, and now he has to react to you.
 
-Only one comes out? Play short
-Change the angle, then deliver
+Don't wait for the ball
+Meet it with speed
 
 Simulated example for teaching purposes.
 
-**CTA:** Short corner: smart or a waste? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Do you wait or attack the pass? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** WASTE OF TIME? / *2 v 1*
+**Cover text (2 lines):** DON'T WAIT / *meet the ball*
 
-**Hashtags (6):** #football #soccer #footballtactics #setpieces #corners #footballiq
+**Hashtags (6):** #football #soccer #1v1 #striker #footballskills #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. Córner en corto: ¿para qué?
-2. Un córner jugado en corto. ¿Pérdida de tiempo?
+1. No esperes el balón: ataca el pase
+2. Por qué el defensor siempre llega primero
 
 **Descripción**
-El córner directo cae en un área armada y llena. Si solo sale un defensor al banderín, juégalo en corto: dos contra uno, un ángulo nuevo para centrar y un defensor fuera del área.
+Si te quedas quieto esperando, el defensor se anticipa antes de que llegue el balón. Ataca el pase: llegas primero, ya en carrera, y ahora él tiene que reaccionar a ti.
 
-¿Sale solo uno? Juega corto
-Cambia el ángulo y centra
+No esperes el balón
+Ve a buscarlo con velocidad
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** Córner en corto: ¿inteligente o pérdida de tiempo? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿Esperas o atacas el pase? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** ¿PÉRDIDA DE TIEMPO? / *2 contra 1*
+**Texto de portada (2 líneas):** NO ESPERES / *ve al balón*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #balónparado #córner #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #delantero #consejosdefútbol #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

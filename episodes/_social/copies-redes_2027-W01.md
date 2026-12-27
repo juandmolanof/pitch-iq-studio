@@ -146,98 +146,96 @@ Getting back: find your man or stop the ball? 👇
 
 ---
 
-# EP020 · Goal Kicks: Use the Box / Saque de meta: usa el área
+# EP020 · Tight or Loose? Read It Before You Receive / ¿Encima o lejos? Léelo antes de recibir
 
 Publicación propuesta (calendario 2027-W01): **miércoles 6 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** FREE TIME / *from the rulebook*
+**Texto de portada:** TIGHT OR LOOSE? / *read it first*
 
 ### Instagram Reels
 ```
-On a goal kick, the rules give you free time. Do you use it? ⏱️
+Your back to goal. Do you turn, or play it back? 👀
 
-📘 Law 16: opponents stay outside the box until the ball is kicked and clearly moves
-🔴 Kick long by default → 50/50 in midfield
-🟢 Centre-backs split wide inside the box → they have to come from outside → time to play
+🔴 Receive back to goal by habit → he closes you → you play it back
+🟢 Check your shoulder first → he's loose → first touch forward → you face him 1v1
 
-Use the box.
+Tight: protect it. Loose: turn.
 
-Short or long: what does your team do? 👇
+Do you turn or play it back? 👇
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #buildup #soccercoaching #footballiq
+#football #soccer #1v1 #footballskills #soccertips #footballiq
 ```
 
 ### TikTok
 ```
-Free time from the rulebook ⏱️ Use the box on goal kicks. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #buildup #soccercoaching
+Tight or loose? 👀 Read him before the ball arrives. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #footballskills #soccertips
 ```
 
 ### YouTube Shorts
-**Título:** `Goal kicks: the rules give you free time ⚽ #Shorts`
+**Título:** `Back to goal: turn or play it back? ⚽ #Shorts`
 
 **Descripción:**
 ```
-On a goal kick, opponents must stay outside the penalty area until the ball is kicked and clearly moves (Law 16). Split your centre-backs wide inside the box and that rule gives you time to play out.
+Before the pass, check your shoulder. If the defender is tight, protect the ball on the safe side. If he is loose, take your first touch forward and face him. Most players receive with their back to goal out of habit.
 
-Short or long: what does your team do?
+Do you turn or play it back?
 Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Does your team play short or go long on goal kicks? 👇
+Be honest: do you check your shoulder before every pass? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** TIEMPO GRATIS / *del reglamento*
+**Texto de portada:** ¿ENCIMA O LEJOS? / *léelo antes*
 
 ### Instagram Reels
 ```
-En el saque de meta, el reglamento te regala tiempo. ¿Lo usas? ⏱️
+De espaldas al arco. ¿Te giras o la devuelves? 👀
 
-📘 Regla 16: los rivales fuera del área hasta que el balón se patea y se mueve
-🔴 Saque largo por defecto → balón dividido en el medio
-🟢 Centrales abiertos dentro del área → los rivales vienen de afuera → tiempo para jugar
+🔴 Recibes de espaldas por costumbre → te cierra → la devuelves
+🟢 Miras antes por encima del hombro → está lejos → primer toque adelante → lo encaras 1 contra 1
 
-Usa el área.
+Encima: protégela. Lejos: gírate.
 
-¿Corto o largo: qué hace tu equipo? 👇
+¿Te giras o la devuelves? 👇
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #salidajugando #reglamento #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #tácticadefútbol #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Tiempo gratis del reglamento ⏱️ Usa el área en el saque de meta. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #salidajugando #reglamento #entrenadordefútbol
+¿Encima o lejos? 👀 Léelo antes de recibir. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #tácticadefútbol #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `Saque de meta: el reglamento te regala tiempo ⚽ #Shorts`
+**Título:** `De espaldas: ¿te giras o la devuelves? ⚽ #Shorts`
 
 **Descripción:**
 ```
-En el saque de meta, los rivales deben quedarse fuera del área hasta que el balón se patea y se mueve claramente (Regla 16). Abre a tus centrales dentro del área y esa regla te da tiempo para salir jugando.
+Antes del pase, mira por encima del hombro. Si el defensor está encima, protege el balón del lado seguro. Si está lejos, tu primer toque va hacia adelante y lo encaras. Casi todos reciben de espaldas por costumbre.
 
-¿Corto o largo: qué hace tu equipo?
+¿Te giras o la devuelves?
 Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #salidajugando
+#fútbol #1contra1 #tácticadefútbol
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-¿Tu equipo sale corto o saca largo? 👇
+Sé sincero: ¿miras por encima del hombro antes de cada pase? 👇
 ```
 
 ---
@@ -387,52 +385,52 @@ Etiqueta a tu compañero de paredes 👇
 
 ---
 
-# EP024 · The Split Step: Why You're Always Late
+# EP024 · The Middle Screen: Let Them Rush
 
 Publicación propuesta (calendario 2027-W01): **sábado 9 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** NOT SLOW / *just late*
+**Texto de portada:** LET THEM COME / *then screen*
 
 ### Instagram Reels
 ```
-You're fast. So why are you always late to the ball? 🎾
+Their rush is coming hard. What if you let them in? 🏈
 
-🔴 Still walking when they hit → late first step
-🟢 Small split step just before they hit → land ready → go
+🔴 Throw the screen early → the rushers are still in the lane
+🟢 Sell the drop, wait → the rush runs past → linemen release → lift it over
 
-It's not speed. It's timing.
+Patience creates the screen.
 
-Do you split step on every shot? 👇
+Screen: throw early or wait for the rush? 👇
 Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
-#tennis #tennistips #tennistraining #sportsiq #tenniscoach
+#americanfootball #nfl #footballiq #screenpass #sportsiq
 ```
 
 ### TikTok
 ```
-Not slow, just late 🎾 The split step. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #tennistraining #sportsiq #tenniscoach
+Let them rush 🏈 Then screen. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #screenpass #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `The split step: why you're always late 🎾 #Shorts`
+**Título:** `The middle screen: let them rush 🏈 #Shorts`
 
 **Descripción:**
 ```
-Being late to the ball is often a timing problem, not a speed problem. Recover, then do a small split step just before your opponent hits, and land ready to push off either way.
+An aggressive pass rush wants the quarterback. Throw the screen too early and the rushers are still in the lane. Sell the drop, let them run past the back, then lift it over with your linemen in front.
 
-Do you split step on every shot?
+Screen: throw early or wait for the rush?
 Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
-#tennis #tennistips #tennistraining
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
 Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Honest answer: do you split step on every shot? 👇
+Coaches: what's your best screen vs a blitz-happy defense? 👇
 ```
 
 ---

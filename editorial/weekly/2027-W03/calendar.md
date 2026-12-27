@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Fútbol: el falso nueve, atacar el primer palo y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, atacar la zona 2-3 por el poste alto en básquet y cómo atacar la Cover 2.
+Fútbol: el falso nueve, el 1 contra 1 por la banda (toma lo que te da) y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, atacar la zona 2-3 por el poste alto en básquet y cómo atacar la Cover 2.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-01-18 | EP031 | football | football | The False Nine: Drop to Open the Door | El falso nueve: bajar para abrir la puerta | error / rewind / solution | 36 s |
-| 2027-01-20 | EP032 | football | football | Attack the Near Post | Ataca el primer palo | error / rewind / solution | 34 s |
-| 2027-01-22 | EP033 | football | football | Cover Your Teammate: The Second Defender | Cubre a tu compañero: el segundo defensor | error / rewind / solution | 35 s |
-| 2027-01-19 | EP034 | multisport-en | tennis | Approach Down the Line, Not Cross-Court | — | error / rewind / solution | 34 s |
-| 2027-01-21 | EP035 | multisport-en | basketball | Beat the 2-3 Zone: Get to the Middle | — | error / rewind / solution | 35 s |
-| 2027-01-23 | EP036 | multisport-en | american_football | Beat Cover 2: Drop It in the Hole | — | error / rewind / solution | 35 s |
+| 2027-01-18 | EP031 | football | football | The False Nine: Drop to Open the Door | El falso nueve: bajar para abrir la puerta | error / rewind / solution | 39 s |
+| 2027-01-20 | EP032 | football | football | Wide 1v1: Take What He Gives You | 1 contra 1 por la banda: toma lo que te da | error / rewind / solution | 39 s |
+| 2027-01-22 | EP033 | football | football | Cover Your Teammate: The Second Defender | Cubre a tu compañero: el segundo defensor | error / rewind / solution | 38 s |
+| 2027-01-19 | EP034 | multisport-en | tennis | Approach Down the Line, Not Cross-Court | — | error / rewind / solution | 38 s |
+| 2027-01-21 | EP035 | multisport-en | basketball | Beat the 2-3 Zone: Get to the Middle | — | error / rewind / solution | 38 s |
+| 2027-01-23 | EP036 | multisport-en | american_football | Beat Cover 2: Drop It in the Hole | — | error / rewind / solution | 38 s |
 
 ## EP031 · The False Nine: Drop to Open the Door / El falso nueve: bajar para abrir la puerta
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.3
 - Fuentes: [FC Barcelona US — The false nine: origin and strategy explained](https://fcbarcelona.us/false-nine-soccer/); [Coaches' Voice — The half-spaces: football tactics explained](https://learning.coachesvoice.com/cv/half-spaces-football-tactics-explained/)
 
-## EP032 · Attack the Near Post / Ataca el primer palo
+## EP032 · Wide 1v1: Take What He Gives You / 1 contra 1 por la banda: toma lo que te da
 
-- Hook EN: Great cross. Nobody gets there. Whose fault?  
-- Hook ES: Gran centro. Nadie llega. ¿De quién es la culpa?
-- Objetivo: Attack the near post in front of the defender instead of waiting for the cross to arrive
-- Problema → solución: The striker waits on the penalty spot; the defender steps across in front of him and clears the low cross. → Feint toward the far post, then dart to the near post as the crosser lifts his head, getting in front of the defender first.
-- Regla: Don't wait for the cross; attack the near post in front of the defender.
-- CTA: Near post or far post: where do you go? / ¿Primer o segundo palo: adónde vas?
-- Hipótesis: Striker movement for young players: does 'whose fault?' framing increase comments?
-- Riesgos: Freeze at the moment of contact with the ball; no goal or save shown. The striker is behind the ball at the cross (not offside).
-- Puntuación editorial: 4.3
-- Fuentes: [Soccer Coach Weekly — Attack the near post](https://www.soccercoachweekly.net/practice-plans/smart-sessions-core-skills/attack-the-near-post/)
+- Hook EN: One v one on the wing. Outside or inside?  
+- Hook ES: Uno contra uno por la banda. ¿Por fuera o por dentro?
+- Objetivo: In a wide 1v1, read where the defender stands and attack the side he leaves open; drive inside toward goal when he blocks the outside
+- Problema → solución: The winger always goes down the line, straight into the full-back who is already standing on his outside. → Read the full-back's position: he blocks the outside, so drive inside toward goal for a shot or a pass. If he blocks inside, go outside or combine.
+- Regla: Take the side he leaves open: he blocks outside, you go inside.
+- CTA: Outside or inside? / ¿Por fuera o por dentro?
+- Hipótesis: Growth test: classic wide 1v1 decision in second person. Debate CTA 'outside or inside?' to drive comments.
+- Riesgos: FIFA coaching point paraphrased: drive inside toward goal if the pressure leaves space inside; adapt if the 1v1 does not offer it. Going outside is not 'wrong' in general: the error is ignoring where he stands.
+- Puntuación editorial: 4.4
+- Fuentes: [FIFA Training Centre — Attack v. defence: Outplaying defenders in wide channels (14-3)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/attack-v-defence-outplaying-defenders-in-wide-channels.php); [FIFA Training Centre — Finishing: Dribbling past the defender and scoring (06-5)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-dribbling-past-the-defender-and-scoring.php)
 
 ## EP033 · Cover Your Teammate: The Second Defender / Cubre a tu compañero: el segundo defensor
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).
+One variable per concept: famous-concept title (EP031), wide 1v1 debate CTA (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).
 
 ## Bloqueos
 

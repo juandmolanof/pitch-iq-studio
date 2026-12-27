@@ -34,7 +34,7 @@
       "solution": "The wide runners split toward the touchlines; the two defenders have to spread, and the lane opens in the middle for the ball carrier.",
       "key_takeaway": "On the counter, the wide runs open the middle.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "On the counter: run wide or straight?",
       "cta_es": "En el contraataque: ¿abres o vas recto?",
       "sources": [
@@ -70,39 +70,39 @@
         "ES"
       ],
       "sport": "football",
-      "category": "positioning in possession",
-      "difficulty": "beginner",
+      "category": "offensive 1v1 / first touch",
+      "difficulty": "intermediate",
       "proposed_publish_date": "2027-02-03",
-      "title_en": "Get Out of His Shadow: Support Angles",
-      "hook_en": "He's open. So why can't he get the ball?",
-      "learning_objective_en": "Move out of the defender's cover shadow to create a passing angle and a triangle",
-      "title_es": "Sal de su sombra: ángulos de apoyo",
-      "hook_es": "Está solo. ¿Por qué no le llega el balón?",
-      "learning_objective_es": "Salir de la sombra del defensor para crear una línea de pase y un triángulo",
-      "problem": "The midfielder stands right behind the pressing defender; he looks free but the pass is blocked by the defender's body.",
-      "solution": "Two or three steps sideways take him out of the cover shadow; now there is a clear passing lane and a triangle with the passer.",
-      "key_takeaway": "Free isn't enough; step out of his shadow.",
+      "title_en": "First Touch Past Him",
+      "hook_en": "Your first touch can beat him before he even arrives.",
+      "learning_objective_en": "Use a directional first touch into the space beside a pressing defender, away from his run, instead of stopping the ball dead",
+      "title_es": "Primer toque para superarlo",
+      "hook_es": "Tu primer toque puede superarlo antes de que llegue.",
+      "learning_objective_es": "Usar un control orientado al espacio junto al defensor que presiona, lejos de su carrera, en vez de parar el balón en seco",
+      "problem": "The player stops the ball dead under his foot; the pressing defender arrives and he is stuck.",
+      "solution": "Directional first touch into the space beside the defender, away from his run: one touch and he is past before the defender can stop.",
+      "key_takeaway": "Make your first touch a move: touch it away from his run.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
-      "cta_en": "Do you check your angle before asking for it?",
-      "cta_es": "¿Miras tu ángulo antes de pedirla?",
+      "target_duration_sec": 39,
+      "cta_en": "Stop it, or take it past him?",
+      "cta_es": "¿La paras o lo superas?",
       "sources": [
         {
-          "title": "Coach-OS — The triangle in football: training passing options",
-          "url": "https://www.coach-os.com/en/wiki/dreieck-fussball-anspielstationen",
+          "title": "FIFA Training Centre — Finishing: Dribbling past the defender and scoring (06-5)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-dribbling-past-the-defender-and-scoring.php",
           "accessed_on": "2026-12-15",
-          "note": "Cover shadow: the area behind a defender screened by his body shape."
+          "note": "Different types of directional controls and feints to beat the defender."
         },
         {
-          "title": "Villarreal Houston — 8 youth soccer passing drills",
-          "url": "https://www.villarrealhouston.com/post/youth-soccer-passing-drills",
+          "title": "FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php",
           "accessed_on": "2026-12-15",
-          "note": "Triangles encourage support angles; flat support stands in the same lane."
+          "note": "Orientate the first touch to the defender's pressure; positive first touch to engage him."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "Cover-shadow graphic: does a visible 'shadow' cone make the idea instantly clear for youth players?",
-      "risk_notes": "Show the cover shadow as a soft cone behind the defender. No turnover consequence shown beyond the interception.",
+      "score": 4.3,
+      "performance_hypothesis": "Growth test: technique-led offensive 1v1 in second person. 'One touch and he's gone' payoff for rewatches.",
+      "risk_notes": "FIFA coaching point paraphrased (different types of directional controls and feints to beat the defender; positive first touch to engage). No foul or goal shown.",
       "production_notes": "One master animation; see episodes/EP044/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -132,7 +132,7 @@
       "solution": "The full-back steps inside next to the holding midfielder; the two pressers can't mark both, so one of them is free to receive.",
       "key_takeaway": "Step inside: two against two in the middle beats one against two.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
+      "target_duration_sec": 38,
       "cta_en": "Full-back: wide or inside in build-up?",
       "cta_es": "Lateral: ¿abierto o por dentro en la salida?",
       "sources": [
@@ -176,7 +176,7 @@
       "solution": "When the shot goes up, find your man, put your back into him and hold him out, then go to the ball.",
       "key_takeaway": "Find, hit, hold: then go get the ball.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Do you find your man or chase the ball?",
       "sources": [
         {
@@ -219,7 +219,7 @@
       "solution": "All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.",
       "key_takeaway": "Three deep can't cover four: watch the middle safety and throw away from him.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Which seam would you throw?",
       "sources": [
         {
@@ -262,7 +262,7 @@
       "solution": "He lifts the ball over him, deep; the net player has to turn and run back and loses the net.",
       "key_takeaway": "The closer he comes, the more space there is behind him.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Against a net rusher: pass or lob?",
       "sources": [
         {
@@ -301,7 +301,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
+  "weekly_experiment": "One variable per concept: paradox numbers hook (EP043), technique 1v1 'one touch' payoff (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

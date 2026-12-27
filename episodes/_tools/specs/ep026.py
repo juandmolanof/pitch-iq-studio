@@ -1,73 +1,81 @@
-"""EP026 · football · Open Ball? Drop. (2027-W02). Lesson for the defending team (orange)."""
+"""EP026 · football · Lose Your Marker: Fake, Then Go (2027-W02). Offensive 1v1, second person. Replaces 'Open Ball? Drop.' (Juan, 2026-12-27: one offensive 1v1 per week)."""
 from epkit import *
+TEAMS = [{"id": "A", "name_en": "Your team", "name_es": "Tu equipo", "kit_primary": "#2F6BFF", "kit_secondary": "#FFFFFF", "attack_direction": "+x"},
+         {"id": "B", "name_en": "Opponent", "name_es": "Rival", "kit_primary": "#FF7A1A", "kit_secondary": "#1A1A1A", "attack_direction": "-x"}]
 
 def build():
-    E = Ep("EP026", "football", "2027-W02", "2027-01-13",
-      title=("Open Ball? Drop.", "¿Balón descubierto? Retrocede."),
-      brand=("PITCH IQ · BACK LINE", "PITCH IQ · LÍNEA DEFENSIVA"),
-      hook=("Your back line steps up. One pass, and they're all beaten. Why?", "Tu defensa sube. Un pase y quedan todos superados. ¿Por qué?"),
-      cta=("Open ball or closed ball: what's your call?", "¿Balón descubierto o tapado: qué haces?"),
-      objective=("Read the ball: drop when the passer has time and space, step up when he is under pressure", "Leer el balón: retroceder cuando el pasador tiene tiempo y espacio, subir cuando está presionado"),
-      problem="The back line steps up while the midfielder on the ball has his head up and no pressure; one ball over the top beats them.",
-      solution="When the ball is 'open' (no pressure, head up), the line drops a few metres to protect the space behind; it steps up only when the ball is 'closed'.",
-      takeaway="Open ball: drop. Closed ball: step up.",
-      fmt="error / rewind / solution", category="defending / back line", difficulty="intermediate", score=4.3,
-      hypothesis="Defending episode with a two-word rule: do 'open/closed ball' cues get saved more than longer rules?",
-      risk_notes="'Open/closed ball' are common coaching terms, not rules of the game. The video shows one clear case; no goal shown.",
-      key=["A8", "A9", "D4", "D5"],
+    E = Ep("EP026", "football", "2027-W02", "2027-01-13", teams=TEAMS,
+      title=("Lose Your Marker: Fake, Then Go", "Suelta a tu marca: amaga y sal"),
+      brand=("PITCH IQ · 1V1", "PITCH IQ · 1V1"),
+      hook=("You're marked tight. So how do you get free?", "Te marcan encima. ¿Cómo te sueltas?"),
+      cta=("How do you lose your marker?", "¿Cómo sueltas a tu marca?"),
+      objective=("Lose a tight marker with a double movement: take him away first, then dart into the space he leaves",
+                 "Soltarse de una marca encima con un doble movimiento: primero llevarlo lejos y luego entrar al espacio que deja"),
+      problem="The player comes straight to the ball; the marker comes with him and he receives under pressure.",
+      solution="First move away (toward goal), the marker follows; then a sharp change of direction back into the space he left, and receive free.",
+      takeaway="Take him away first, then dart into the space he leaves.",
+      fmt="error / rewind / solution", category="offensive 1v1 / movement off the ball", difficulty="beginner", score=4.3,
+      hypothesis="Growth test: offensive 1v1 off the ball, second person. Does 'how do you get free?' hold viewers past 3 s?",
+      risk_notes="The FIFA wording (double movements, darting into space to get away from a marker; finding ways to lose the marker) is paraphrased, not quoted as a rule. No result shown after receiving.",
+      key=["A10", "B6", "A4"],
       research=[
-        "Sport Session Planner (fuente 1) trabaja la línea defensiva que sube en fases y la coordinación de la línea según la situación del balón.",
-        "Modern Soccer Coach, 'Dropping versus stepping' (fuente 2): cuándo la línea retrocede y cuándo sube, según la presión sobre el balón.",
-        "Términos de entrenamiento: balón descubierto (el poseedor tiene tiempo, cabeza arriba) y balón tapado (está presionado). Son convenciones de entrenadores, no reglamento.",
+        "FIFA Training Centre, sesión 11-3 (fuente 1): movimientos sutiles del cuerpo, dobles movimientos y arrancadas al espacio para separarse del marcador; en zonas centrales, engaños para confundir al defensor y abrir espacio para el toque.",
+        "FIFA Training Centre, sesión 3-05-5b (fuente 2): ante marcaje individual, el jugador sin balón debe buscar maneras de soltarse de su marca y ofrecer línea de pase; cambios de dirección repentinos para engañar al defensor.",
+        "Deducción didáctica: el defensor reacciona al primer movimiento; el segundo, en dirección contraria, crea la separación. No se da ninguna cifra.",
       ],
-      sources=[("Sport Session Planner — 3 phase push up defensive line", "https://www.sportsessionplanner.com/s/EQF8h/3-phase-push-up-defensive-line.html?interface=en", "Coordinated push-up and positioning of the back line."),
-               ("Modern Soccer Coach — Dropping versus stepping: how to coach defensive positioning (video)", "https://www.youtube.com/watch?v=rUi4MeIvauk", "When the line drops and when it steps.")],
-      assumptions=["El 'tú' del video es la línea defensiva naranja."],
-      glossary=[("open ball", "balón descubierto"), ("closed ball", "balón tapado"), ("step up", "subir / adelantar la línea"), ("drop", "retroceder / bajar la línea"), ("over the top", "balón a la espalda")],
-      vo_notes_en=["The rule in S6 is a two-beat chant: 'Open ball: drop. Closed ball: step up.'"], vo_notes_es=["S6 en dos golpes: 'Descubierto: atrás. Tapado: arriba.'"],
-      handoff=["Este episodio habla a la defensa (naranja). Anillo azul sobre A8 con chip 'HEAD UP / CABEZA ARRIBA' en S2.",
-               "S3: la línea sube de x 74 a x 72; A9 está en línea al salir el pase (habilitado). Congelar con A9 por delante de D4.",
-               "S5: la línea baja a x 80 en cuanto A8 levanta la cabeza; D4 corta el balón a la espalda."],
-      qa=["S3: A9 onside at the pass (level or behind the line)", "S5: D4 reaches the ball before A9", "No goal shown"],
-      pub={"en": dict(titles=["Open ball? Drop: when your back line should step up", "One pass and the whole back line is beaten. Why?"],
-                      desc="If the player on the ball has time and his head up, stepping up invites the ball over the top. Read the ball: open ball, drop a few metres; closed ball, step up.",
-                      cover="OPEN BALL? / *drop*", tags=["#football", "#soccer", "#footballtactics", "#defending", "#soccercoaching", "#footballiq"]),
-           "es": dict(titles=["¿Balón descubierto? Retrocede: cuándo subir la línea", "Un pase y toda la defensa superada. ¿Por qué?"],
-                      desc="Si el rival con balón tiene tiempo y la cabeza arriba, subir la línea es invitar al balón a la espalda. Lee el balón: descubierto, retrocede unos metros; tapado, sube.",
-                      cover="¿DESCUBIERTO? / *atrás*", tags=["#fútbol", "#tácticadefútbol", "#defensa", "#líneadefensiva", "#entrenadordefútbol", "#inteligenciatáctica"])},
-      social={"en": dict(ig="Your back line steps up. One pass, and they're all beaten. Why? 🧱\n\n🔴 Step up while the passer has time → ball over the top\n🟢 Open ball (no pressure, head up) → drop a few metres\n🟢 Closed ball (under pressure) → step up\n\nRead the ball, not the striker.",
-                         tt="Open ball? Drop. 🧱 Closed ball? Step up.", yt="Open ball? Drop: when your back line should step up ⚽",
-                         pin="Defenders: who calls the line on your team? 👇"),
-              "es": dict(ig="Tu defensa sube. Un pase y quedan todos superados. ¿Por qué? 🧱\n\n🔴 Subir mientras el pasador tiene tiempo → balón a la espalda\n🟢 Balón descubierto (sin presión, cabeza arriba) → retroceder unos metros\n🟢 Balón tapado (presionado) → subir\n\nLee el balón, no al delantero.",
-                         tt="¿Descubierto? Atrás. 🧱 ¿Tapado? Arriba.", yt="¿Balón descubierto? Retrocede: cuándo subir la línea ⚽",
-                         pin="Defensores: ¿quién ordena la línea en tu equipo? 👇")})
+      sources=[("FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php", "Double movements and darting into space to get away from a marker."),
+               ("FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php", "Find ways to lose the marker and offer passing options; sudden directional changes to deceive defenders.")],
+      assumptions=["Ejemplo simulado: tú eres A10 (azul), mediapunta con marca individual. Tu central A4 tiene el balón."],
+      glossary=[("marker", "marca / marcador"), ("double movement", "doble movimiento / amague"), ("dart", "arrancar / salir rápido"), ("get free", "soltarse / desmarcarse")],
+      vo_notes_en=["S5: rhythm 'away... then back'."], vo_notes_es=["S5: ritmo 'te alejas... y vuelves'."],
+      handoff=["Chip 'TÚ'/'YOU' fijo sobre A10.", "S3: A10 viene recto al balón con B6 pegado; recibe con contacto inminente; congelar antes del choque.",
+               "S5: A10 se aleja hacia el arco rival (B6 lo sigue), cambia de dirección y vuelve al espacio; huella del recorrido en forma de V. Congelar al recibir libre."],
+      qa=["S5: B6 follows the first move before A10 changes direction", "S5 freeze: clear gap between A10 and B6 on the reception", "No contact or foul shown"],
+      pub={"en": dict(titles=["Marked tight? Fake, then go", "How to lose your marker in one move"],
+                      desc="Come straight to the ball and your marker comes with you. Take him away first: he follows. Then dart back into the space he just left, and you receive free.",
+                      cover="MARKED TIGHT? / *fake, then go*", tags=["#football", "#soccer", "#1v1", "#footballskills", "#soccertips", "#footballiq"]),
+           "es": dict(titles=["¿Te marcan encima? Amaga y sal", "Cómo soltar a tu marca con un solo movimiento"],
+                      desc="Si vas directo al balón, tu marca viene contigo. Primero llévatelo lejos: te sigue. Luego vuelve rápido al espacio que acaba de dejar, y recibes libre.",
+                      cover="¿TE MARCAN ENCIMA? / *amaga y sal*", tags=["#fútbol", "#1contra1", "#desmarque", "#consejosdefútbol", "#futbolamateur", "#inteligenciatáctica"])},
+      social={"en": dict(ig="You're marked tight. So how do you get free? 🌀\n\n🔴 Come straight to the ball → he comes with you → you receive under pressure\n🟢 Go away first → he follows → dart back into the space he left → free\n\nFake, then go.",
+                         tt="Marked tight? 🌀 Fake, then go.", yt="Marked tight? Fake, then go ⚽",
+                         pin="What's your move to lose a marker? 👇"),
+              "es": dict(ig="Te marcan encima. ¿Cómo te sueltas? 🌀\n\n🔴 Vas directo al balón → viene contigo → recibes presionado\n🟢 Primero te alejas → te sigue → vuelves rápido al espacio que dejó → libre\n\nAmaga y sal.",
+                         tt="¿Te marcan encima? 🌀 Amaga y sal.", yt="¿Te marcan encima? Amaga y sal ⚽",
+                         pin="¿Cuál es tu movimiento para soltar la marca? 👇")})
     p = E.p
-    p("A8", "A", "Their midfielder (ON THE BALL, head up)", "Su volante (CON BALÓN, cabeza arriba)", 55, 50); p("A9", "A", "Their striker", "Su delantero", 71, 45)
-    p("A11", "A", "Their winger", "Su extremo", 70, 22); p("D4", "D", "Our centre-back", "Nuestro central", 74, 42); p("D5", "D", "Our centre-back", "Nuestro central", 74, 58)
-    p("D2", "D", "Our right-back", "Nuestro lateral derecho", 74, 80); p("D3", "D", "Our left-back", "Nuestro lateral izquierdo", 74, 20); p("D6", "D", "Our midfielder (too far to press)", "Nuestro volante (lejos para presionar)", 64, 58)
-    E.setup(holder="A8", ball=(55.6, 50), cam_target=(72, 50), fov=58, cam_desc="High behind the attacking team, ~28 m behind target, 26 m high, looking toward +x; the back line reads horizontally")
-    E.scene("Hook: all beaten", 3.5, ("WHY?", "¿POR QUÉ?"), ("Your back line steps up. One pass, and they're all beaten.", "Tu defensa sube. Un pase y quedan todos superados."),
-            [hl(0.2, "D4", 3.3)], [o(0.6, 3.5, "line_band_orange", "YOUR LINE", "TU LÍNEA", "D3-D4-D5-D2")], move="slow push-in 5%", sfx=[(0.0, "low stadium ambience bed"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: open ball", 4.0, ("THE SETUP", "EL PUNTO DE PARTIDA"), ("Their midfielder has time and his head up. That's an open ball.", "Su volante tiene tiempo y la cabeza arriba. Balón descubierto."),
-            [hl(0.3, "A8", 3.5)], [o(0.3, 4.0, "label_chip_white", "HEAD UP", "CABEZA ARRIBA", "A8"), o(1.0, 4.0, "label_chip_orange", "NO PRESSURE", "SIN PRESIÓN", "D6")])
-    E.scene("A · Step up anyway", 7.0, ("A · STEP UP", "A · SUBIR"), ("Your line steps up anyway. One ball over the top, and the striker is through.", "Tu línea sube igual. Un balón a la espalda y el delantero se va solo."),
-            [mv(0.0, "D4", (72, 42), 0.8, "step_up"), mv(0.0, "D5", (72, 58), 0.8, "step_up"), mv(0.0, "D2", (72, 80), 0.8, "step_up"), mv(0.0, "D3", (72, 20), 0.8, "step_up"),
-             ball(0.8, "A8", "through_pass", None, 1.2, to=(88, 44)), mv(0.8, "A9", (86, 44), 1.8, "run_in_behind", "Level at the pass: onside."),
-             mv(1.0, "D4", (81, 43), 1.6, "turn_and_chase"), freeze_at(2.6, 4.4, "Freeze with A9 ahead of D4, no shot.")],
-            [o(0.8, 2.0, "pass_arc_white", "", "", "A8->(88,44)"), o(2.6, 7.0, "red_x_icon_and_ring", "BALL IN BEHIND", "BALÓN A LA ESPALDA", "D4")],
-            transition="rewind_effect", sfx=[(0.8, "long pass"), (2.6, "freeze click + short negative tone")])
+    p("A4", "A", "Your centre-back (ON THE BALL)", "Tu central (CON BALÓN)", 35, 50); p("A10", "A", "YOU (marked)", "TÚ (con marca)", 62, 48)
+    p("A6", "A", "Your midfielder", "Tu volante", 45, 30); p("A9", "A", "Your striker", "Tu delantero", 80, 50); p("A5", "A", "Your centre-back", "Tu central", 35, 72)
+    p("B6", "B", "Their midfielder (YOUR MARKER)", "Su volante (TU MARCA)", 64.5, 49); p("B9", "B", "Their forward", "Su delantero", 48, 52)
+    p("B8", "B", "Their midfielder", "Su volante", 58, 30); p("B4", "B", "Their centre-back", "Su central", 84, 46); p("B5", "B", "Their centre-back", "Su central", 84, 62)
+    E.setup(holder="A4", ball=(35.6, 50), cam_target=(56, 48), fov=54, cam_desc="High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88")
+    E.scene("Hook: marked tight", 3.5, ("GET FREE?", "¿SOLTARTE?"), ("You're marked tight. So how do you get free?", "Te marcan encima. ¿Cómo te sueltas?"),
+            [hl(0.2, "A10", 3.3)], [o(0.0, 3.5, "player_tag_you", "YOU", "TÚ", "A10"), o(0.6, 3.5, "label_chip_orange", "GLUED TO YOU", "PEGADO A TI", "B6")],
+            move="slow push-in 5%", sfx=[(0.0, "low stadium ambience bed"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: man-marked", 4.0, ("THE SETUP", "EL PUNTO DE PARTIDA"), ("Your centre-back has it. Your marker is glued to you.", "Tu central tiene el balón. Tu marca está pegada a ti."),
+            [hl(0.3, "B6", 3.5)], [o(0.0, 4.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.6, 4.0, "tether_line_orange", "", "", "B6->A10")])
+    E.scene("A · Straight to the ball", 7.0, ("A · STRAIGHT", "A · DIRECTO"),
+            ("You come straight to the ball. He comes with you, and you receive under pressure.", "Vas directo al balón. Él viene contigo, y recibes presionado."),
+            [mv(0.2, "A10", (52, 48), 1.4, "come_short"), mv(0.3, "B6", (54, 48.5), 1.4, "track"),
+             ball(1.6, "A4", "pass_ground", "A10", 0.7), freeze_at(2.4, 4.6, "Freeze before contact: B6 on A10's back.")],
+            [o(0.0, 7.0, "player_tag_you", "YOU", "TÚ", "A10"), o(1.6, 2.3, "pass_line_solid_white", "", "", "A4->A10"), o(2.4, 7.0, "red_x_icon_and_ring", "UNDER PRESSURE", "PRESIONADO", "A10")],
+            transition="rewind_effect", sfx=[(1.6, "pass"), (2.4, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · Drop", 7.5, ("B · DROP", "B · RETROCEDER"), ("Now the line drops a few metres as soon as his head comes up. The space behind is gone.", "Ahora la línea retrocede unos metros en cuanto levanta la cabeza. El espacio a la espalda desaparece."),
-            [mv(0.0, "D4", (80, 42), 1.2, "drop"), mv(0.0, "D5", (80, 58), 1.2, "drop"), mv(0.0, "D2", (80, 80), 1.2, "drop"), mv(0.0, "D3", (80, 20), 1.2, "drop"),
-             mv(0.2, "A9", (76, 45), 1.0, "hold_on_line"), ball(1.4, "A8", "through_pass", "D4", 1.2, notes="Ball over the top, cut out by D4."),
-             mv(1.6, "D4", (84, 44), 1.0, "collect"), mv(1.4, "A9", (81, 46), 1.2, "chase"), freeze_at(2.7, 4.8, "Freeze as D4 collects first.")],
-            [o(0.0, 7.5, "ground_zone_red_shrinking", "SPACE BEHIND", "ESPACIO A LA ESPALDA", "x 80-95"), o(2.7, 7.5, "label_chip_green_check", "FIRST TO IT", "LLEGA PRIMERO", "D4")],
-            transition="flash_to_freeze", sfx=[(1.4, "long pass"), (2.7, "freeze click")])
-    E.still("Why: read the ball", 6.0, ("THE RULE", "LA REGLA"), ("Open ball: drop. Closed ball: step up. Read the ball, not the striker.", "Balón descubierto: atrás. Balón tapado: arriba. Lee el balón, no al delantero."),
-            of=5, at=1.2, events=[hl(0.2, "A8", 5.5)],
-            overlays=[o(0.2, 6.0, "two_rule_panel", "OPEN → DROP · CLOSED → STEP UP", "DESCUBIERTO → ATRÁS · TAPADO → ARRIBA", "screen")],
+    E.scene("B · Away, then back", 8.0, ("B · FAKE, THEN GO", "B · AMAGA Y SAL"),
+            ("Now go away first. He follows. Then you dart back into the space he left.", "Ahora primero aléjate. Él te sigue. Luego vuelves rápido al espacio que dejó."),
+            [mv(0.2, "A10", (68, 44), 0.8, "fake_away"), mv(0.4, "B6", (69, 46), 0.9, "track"),
+             mv(1.0, "A10", (58, 50), 1.3, "dart_back_short"), mv(1.4, "B6", (64, 49), 1.2, "late_recover"),
+             ball(1.9, "A4", "pass_ground", "A10", 0.8), freeze_at(2.8, 5.2, "Freeze: A10 receives with a clear gap to B6.")],
+            [o(0.0, 8.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.2, 2.3, "run_trail_v_shape_blue", "", "", "A10 path"),
+             o(1.9, 2.7, "pass_line_solid_white", "", "", "A4->A10"), o(2.8, 8.0, "label_chip_green_check", "FREE", "LIBRE", "A10")],
+            transition="flash_to_freeze", sfx=[(1.0, "sneaker cut"), (1.9, "pass"), (2.8, "freeze click")])
+    E.still("Why: he reacts to move one", 6.0, ("WHY", "POR QUÉ"),
+            ("He reacts to your first move. The second move is yours, and you're free.", "Él reacciona a tu primer movimiento. El segundo es tuyo, y quedas libre."),
+            of=5, at=2.7, events=[hl(0.2, "B6", 5.5)],
+            overlays=[o(0.0, 6.0, "player_tag_you", "YOU", "TÚ", "A10"), o(0.4, 6.0, "distance_bar_green", "YOUR SPACE", "TU ESPACIO", "A10->B6"),
+                      o(1.6, 6.0, "source_chip_small", "FIFA Training Centre", "FIFA Training Centre", "screen")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("Open ball, drop. Closed ball, step up. What's your call?", "Descubierto, atrás. Tapado, arriba. ¿Qué haces tú?"),
-           ("READ THE BALL", "LEE EL BALÓN"), [("Open ball: drop", "Descubierto: atrás"), ("Closed ball: step up", "Tapado: arriba")],
-           ("Open ball or closed ball: what's your call?", "¿Balón descubierto o tapado: qué haces?"))
+    E.rule(5.0, ("Fake, then go. How do you lose your marker?", "Amaga y sal. ¿Cómo sueltas a tu marca?"),
+           ("FAKE, THEN GO", "AMAGA Y SAL"), [("Take him away first", "Primero llévatelo lejos"), ("Then dart into the space", "Luego entra al espacio")],
+           ("How do you lose your marker?", "¿Cómo sueltas a tu marca?"))
     return E

@@ -1,6 +1,6 @@
 # EP050 · handoff.md — para Google Antigravity
 
-**Episodio:** EP050 · Nobody Pressing You? Carry It / ¿Nadie te presiona? Conduce · v01  
+**Episodio:** EP050 · The Blind-Side Run / La carrera a la espalda · v01  
 **Canales:** football-en + football-es (una animación maestra, EN y ES)  
 **Estado:** SCRIPT_READY, pendiente de la aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
 
@@ -14,16 +14,17 @@
 
 ## Instrucciones de producción
 
-1. Una animación maestra de 38.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
+1. Una animación maestra de 39.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
 2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.
 3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.
 4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos.
-5. S3: A4 pasa de inmediato a A5; D9 se desplaza y presiona a A5. Congelar.
-6. S5: A4 conduce al espacio; D8 sale a frenarlo y deja a A8; pase a A8 libre. Congelar en la recepción.
-7. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
-8. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
-9. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
-10. **Cada versión solo en su idioma:** la versión ES lleva rótulos, subtítulos, titular, portada y textos de plataforma solo en español (TikTok ES incluido); la EN, solo en inglés.
+5. Chip 'TÚ'/'YOU' fijo sobre A9. Cono de visión de B5 (naranja translúcido) en S2, S3 y S5.
+6. S3: A9 entra en el cono de visión de B5; B5 se adelanta y corta el pase; congelar en el corte sin desenlace.
+7. S5: B5 mira el balón; A9 rodea su espalda por fuera del cono y arranca al espacio. Línea de fuera de juego punteada blanca en el instante del pase: A9 a la altura de B5. Congelar al recibir, sin tiro.
+8. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
+9. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
+10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
+11. **Cada versión solo en su idioma:** la versión ES lleva rótulos, subtítulos, titular, portada y textos de plataforma solo en español (TikTok ES incluido); la EN, solo en inglés.
 
 ## Dependencias y licencias (bloquean el render final)
 
@@ -35,9 +36,9 @@
 ## Criterios de aceptación (QA)
 
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
-- S5: D8 visibly leaves A8 to step out
-- Pass lane to A8 clear of D8
-- No goal shown
+- S5: A9 level with B5 (second-last defender) at the moment of the pass
+- S5: A9's run stays outside B5's vision cone until the pass
+- No shot or goal shown
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

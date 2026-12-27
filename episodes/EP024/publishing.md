@@ -5,22 +5,22 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. The split step: why you're always late
-2. You're fast. So why are you late?
+1. The middle screen: let them rush
+2. Their rush is coming hard. Let them in.
 
 **Description**
-Being late to the ball is often a timing problem, not a speed problem. Recover, then do a small split step just before your opponent hits, and land ready to push off either way.
+An aggressive pass rush wants the quarterback. Throw the screen too early and the rushers are still in the lane. Sell the drop, let them run past the back, then lift it over with your linemen in front.
 
-Recover first
-Split step just before they hit
+Sell the drop, invite the rush
+Wait, then lift it over
 
 Simulated example for teaching purposes.
 
-**CTA:** Do you split step on every shot? Follow SPORT IQ for one sports idea at a time.
+**CTA:** Screen: throw early or wait for the rush? Follow SPORT IQ for one sports idea at a time.
 
-**Cover text (2 lines):** NOT SLOW / *just late*
+**Cover text (2 lines):** LET THEM COME / *then screen*
 
-**Hashtags (5):** #tennis #tennistips #tennistraining #sportsiq #tenniscoach
+**Hashtags (5):** #americanfootball #nfl #footballiq #screenpass #sportsiq
 
 ## Fuentes y atribución
 

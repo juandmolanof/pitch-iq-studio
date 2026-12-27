@@ -1,6 +1,6 @@
 # EP044 · handoff.md — para Google Antigravity
 
-**Episodio:** EP044 · Get Out of His Shadow: Support Angles / Sal de su sombra: ángulos de apoyo · v01  
+**Episodio:** EP044 · First Touch Past Him / Primer toque para superarlo · v01  
 **Canales:** football-en + football-es (una animación maestra, EN y ES)  
 **Estado:** SCRIPT_READY, pendiente de la aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
 
@@ -14,13 +14,13 @@
 
 ## Instrucciones de producción
 
-1. Una animación maestra de 38.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
+1. Una animación maestra de 39.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
 2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.
 3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.
 4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos.
-5. Cono de sombra gris translúcido detrás de D9 en S2, S3 y S6.
-6. S3: A8 dentro de la sombra; el pase de A6 lo corta D9. Congelar en la intercepción.
-7. S5: A8 se desplaza 2-3 pasos y sale de la sombra; triángulo A6-A8-A4 dibujado; pase limpio.
+5. Chip 'TÚ'/'YOU' fijo sobre A7.
+6. S3: A7 la para en seco (pie encima del balón); B3 llega; congelar sin robo.
+7. S5: A7 toca el balón al espacio junto a B3, lejos de su carrera, y queda a su lado/pasado; flecha del toque en verde. Congelar sin contacto.
 8. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
 9. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
@@ -36,9 +36,9 @@
 ## Criterios de aceptación (QA)
 
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
-- S3: A8 inside the shadow cone
-- S5: A8 clearly outside the cone
-- Triangle visible in S5
+- S5: the first touch goes away from B3's run
+- S5 freeze: A7 level with or past B3, no contact
+- No foul, shot or goal shown
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

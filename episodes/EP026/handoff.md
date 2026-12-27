@@ -1,6 +1,6 @@
 # EP026 · handoff.md — para Google Antigravity
 
-**Episodio:** EP026 · Open Ball? Drop. / ¿Balón descubierto? Retrocede. · v01  
+**Episodio:** EP026 · Lose Your Marker: Fake, Then Go / Suelta a tu marca: amaga y sal · v01  
 **Canales:** football-en + football-es (una animación maestra, EN y ES)  
 **Estado:** SCRIPT_READY, pendiente de la aprobación de Juan. **No producir el render final hasta SCRIPT_APPROVED.** Al aprobarse, seguir `03_ANTIGRAVITY_PRODUCTION.md`.
 
@@ -14,13 +14,13 @@
 
 ## Instrucciones de producción
 
-1. Una animación maestra de 38.5 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
+1. Una animación maestra de 39.0 s, 30 fps, 1080×1920. EN y ES comparten la animación; cambian VO, subtítulos, rótulos, tarjeta y miniatura.
 2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.
 3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.
 4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos.
-5. Este episodio habla a la defensa (naranja). Anillo azul sobre A8 con chip 'HEAD UP / CABEZA ARRIBA' en S2.
-6. S3: la línea sube de x 74 a x 72; A9 está en línea al salir el pase (habilitado). Congelar con A9 por delante de D4.
-7. S5: la línea baja a x 80 en cuanto A8 levanta la cabeza; D4 corta el balón a la espalda.
+5. Chip 'TÚ'/'YOU' fijo sobre A10.
+6. S3: A10 viene recto al balón con B6 pegado; recibe con contacto inminente; congelar antes del choque.
+7. S5: A10 se aleja hacia el arco rival (B6 lo sigue), cambia de dirección y vuelve al espacio; huella del recorrido en forma de V. Congelar al recibir libre.
 8. **Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.
 9. **Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.
 10. **Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.
@@ -36,9 +36,9 @@
 ## Criterios de aceptación (QA)
 
 - JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json
-- S3: A9 onside at the pass (level or behind the line)
-- S5: D4 reaches the ball before A9
-- No goal shown
+- S5: B6 follows the first move before A10 changes direction
+- S5 freeze: clear gap between A10 and B6 on the reception
+- No contact or foul shown
 - Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive
 - Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state
 - No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match

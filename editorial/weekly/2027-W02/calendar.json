@@ -34,7 +34,7 @@
       "solution": "Run across, along the defensive line, and bend the run forward only as the pass is played, so he is level or behind and already moving.",
       "key_takeaway": "Run along the line, then bend it forward when the pass is played.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
+      "target_duration_sec": 38,
       "cta_en": "Do you run straight or curve your run?",
       "cta_es": "¿Corres recto o curvas tu desmarque?",
       "sources": [
@@ -70,39 +70,39 @@
         "ES"
       ],
       "sport": "football",
-      "category": "defending / back line",
-      "difficulty": "intermediate",
+      "category": "offensive 1v1 / movement off the ball",
+      "difficulty": "beginner",
       "proposed_publish_date": "2027-01-13",
-      "title_en": "Open Ball? Drop.",
-      "hook_en": "Your back line steps up. One pass, and they're all beaten. Why?",
-      "learning_objective_en": "Read the ball: drop when the passer has time and space, step up when he is under pressure",
-      "title_es": "¿Balón descubierto? Retrocede.",
-      "hook_es": "Tu defensa sube. Un pase y quedan todos superados. ¿Por qué?",
-      "learning_objective_es": "Leer el balón: retroceder cuando el pasador tiene tiempo y espacio, subir cuando está presionado",
-      "problem": "The back line steps up while the midfielder on the ball has his head up and no pressure; one ball over the top beats them.",
-      "solution": "When the ball is 'open' (no pressure, head up), the line drops a few metres to protect the space behind; it steps up only when the ball is 'closed'.",
-      "key_takeaway": "Open ball: drop. Closed ball: step up.",
+      "title_en": "Lose Your Marker: Fake, Then Go",
+      "hook_en": "You're marked tight. So how do you get free?",
+      "learning_objective_en": "Lose a tight marker with a double movement: take him away first, then dart into the space he leaves",
+      "title_es": "Suelta a tu marca: amaga y sal",
+      "hook_es": "Te marcan encima. ¿Cómo te sueltas?",
+      "learning_objective_es": "Soltarse de una marca encima con un doble movimiento: primero llevarlo lejos y luego entrar al espacio que deja",
+      "problem": "The player comes straight to the ball; the marker comes with him and he receives under pressure.",
+      "solution": "First move away (toward goal), the marker follows; then a sharp change of direction back into the space he left, and receive free.",
+      "key_takeaway": "Take him away first, then dart into the space he leaves.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
-      "cta_en": "Open ball or closed ball: what's your call?",
-      "cta_es": "¿Balón descubierto o tapado: qué haces?",
+      "target_duration_sec": 39,
+      "cta_en": "How do you lose your marker?",
+      "cta_es": "¿Cómo sueltas a tu marca?",
       "sources": [
         {
-          "title": "Sport Session Planner — 3 phase push up defensive line",
-          "url": "https://www.sportsessionplanner.com/s/EQF8h/3-phase-push-up-defensive-line.html?interface=en",
+          "title": "FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php",
           "accessed_on": "2026-12-15",
-          "note": "Coordinated push-up and positioning of the back line."
+          "note": "Double movements and darting into space to get away from a marker."
         },
         {
-          "title": "Modern Soccer Coach — Dropping versus stepping: how to coach defensive positioning (video)",
-          "url": "https://www.youtube.com/watch?v=rUi4MeIvauk",
+          "title": "FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php",
           "accessed_on": "2026-12-15",
-          "note": "When the line drops and when it steps."
+          "note": "Find ways to lose the marker and offer passing options; sudden directional changes to deceive defenders."
         }
       ],
       "score": 4.3,
-      "performance_hypothesis": "Defending episode with a two-word rule: do 'open/closed ball' cues get saved more than longer rules?",
-      "risk_notes": "'Open/closed ball' are common coaching terms, not rules of the game. The video shows one clear case; no goal shown.",
+      "performance_hypothesis": "Growth test: offensive 1v1 off the ball, second person. Does 'how do you get free?' hold viewers past 3 s?",
+      "risk_notes": "The FIFA wording (double movements, darting into space to get away from a marker; finding ways to lose the marker) is paraphrased, not quoted as a rule. No result shown after receiving.",
       "production_notes": "One master animation; see episodes/EP026/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -132,7 +132,7 @@
       "solution": "The winger stays on the touchline; the full-back can't leave him, so the gap between full-back and centre-back opens for the midfielder's run.",
       "key_takeaway": "Stay wide to pin the full-back; the space appears inside.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 36,
+      "target_duration_sec": 39,
       "cta_en": "Winger: stay wide or come inside?",
       "cta_es": "Extremo: ¿te quedas abierto o te metes?",
       "sources": [
@@ -176,7 +176,7 @@
       "solution": "Sprint the first part, then break down with short choppy steps and one hand high, arriving balanced: contest the shot and still guard the drive.",
       "key_takeaway": "Sprint, then chop your feet; arrive balanced with a high hand.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Do you fly at shooters or chop your feet?",
       "sources": [
         {
@@ -219,7 +219,7 @@
       "solution": "The back presses the edge, sees the defenders overflow, plants and cuts back through the backside lane.",
       "key_takeaway": "Press the edge; if they all flow, the space is behind them.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Running backs: bounce it or cut it back?",
       "sources": [
         {
@@ -251,36 +251,36 @@
       "required_locales": [
         "EN"
       ],
-      "sport": "tennis",
-      "category": "singles patterns",
-      "difficulty": "intermediate",
+      "sport": "basketball",
+      "category": "offense / 1v1",
+      "difficulty": "beginner",
       "proposed_publish_date": "2027-01-16",
-      "title_en": "Run Around It: The Inside-Out Forehand",
-      "hook_en": "Why do pros run all the way around their backhand?",
-      "learning_objective_en": "With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner",
-      "problem": "A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.",
-      "solution": "He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.",
-      "key_takeaway": "Time on the ball? Run around it and send your forehand to his backhand.",
+      "title_en": "Attack the Closeout: Read It Before the Catch",
+      "hook_en": "You catch it wide open. Two seconds later, you're not.",
+      "learning_objective_en": "Read the closeout before the catch: short closeout, be ready to shoot; hard closeout, attack on the catch",
+      "problem": "The shooter catches and holds the ball; the defender closes out without consequence and the advantage is gone.",
+      "solution": "Scan before the catch. If the defender closes out short, shoot; if he flies at you, drive past him on the catch.",
+      "key_takeaway": "You're most open on the catch: short closeout, shoot; hard closeout, drive.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
-      "cta_en": "Do you run around your backhand?",
+      "target_duration_sec": 38,
+      "cta_en": "Do you catch and hold, or attack?",
       "sources": [
         {
-          "title": "Top Tennis Training — How to hit the perfect inside-out forehand",
-          "url": "https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/",
+          "title": "Breakthrough Basketball — Attacking Closeouts",
+          "url": "https://www.breakthroughbasketball.com/coaching/youth-attack-closeouts",
           "accessed_on": "2026-12-15",
-          "note": "Move around your backhand and hit the forehand cross-court into a right-hander's backhand."
+          "note": "Most open on the catch; closing out short → shoot; closing out hard → attack on the catch."
         },
         {
-          "title": "YouTube — Why is the inside out / in forehand in tennis so effective?",
-          "url": "https://www.youtube.com/watch?v=ZMkiPrlJGKY",
+          "title": "Breakthrough Basketball — 1v1 fill cut drill",
+          "url": "https://www.breakthroughbasketball.com/drills/1v1-fill-cut",
           "accessed_on": "2026-12-15",
-          "note": "Pros run around their backhand to maximise their forehand."
+          "note": "If the defender is closing out hard, attack the rim."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?",
-      "risk_notes": "Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.",
+      "score": 4.3,
+      "performance_hypothesis": "Offensive 1v1 on SPORT IQ (growth test) and a direct pair with Tuesday's EP028 closeout: does the attack side get more shares?",
+      "risk_notes": "Billy Donovan's view is reported by Breakthrough Basketball, not quoted from a primary source; the video does not name him. No shot result or foul shown.",
       "production_notes": "One master animation; see episodes/EP030/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -301,7 +301,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), 'why do pros...' hook in tennis (EP030).",
+  "weekly_experiment": "One variable per concept: rule graphic (offside line, EP025), offensive 1v1 off the ball in second person (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), attack side of Tuesday's closeout (EP030).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

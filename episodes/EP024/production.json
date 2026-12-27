@@ -7,89 +7,338 @@
   "required_locales": [
     "EN"
   ],
-  "title_en": "The Split Step: Why You're Always Late",
+  "title_en": "The Middle Screen: Let Them Rush",
   "status": "SCRIPT_READY",
   "version": "v01",
-  "sport": "tennis",
+  "sport": "american_football",
   "visual_format": "error / rewind / solution",
   "duration_sec": 37.5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a window around a full tennis court; x: 0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4; y: 0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50; court: singles 23.77 x 8.23 m (ITF)",
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)",
   "teams": [
     {
-      "id": "PA",
-      "name_en": "Player A / our side (blue)",
+      "id": "O",
+      "name_en": "Offense",
       "kit_primary": "#2F6BFF",
-      "kit_secondary": "#FFFFFF"
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
     },
     {
-      "id": "PB",
-      "name_en": "Player B / opponent (orange)",
+      "id": "D",
+      "name_en": "Defense",
       "kit_primary": "#FF7A1A",
-      "kit_secondary": "#1A1A1A"
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
     }
   ],
   "players": [
     {
-      "id": "PA",
-      "team": "PA",
-      "role_en": "Our player",
+      "id": "O1",
+      "team": "O",
+      "role_en": "Quarterback (shotgun)",
       "initial_position": {
-        "x": 12,
-        "y": 36
+        "x": 20,
+        "y": 50
       }
     },
     {
-      "id": "PB",
-      "team": "PB",
-      "role_en": "Opponent (about to hit)",
+      "id": "O2",
+      "team": "O",
+      "role_en": "Running back (SCREEN)",
       "initial_position": {
-        "x": 88,
+        "x": 20,
+        "y": 56
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Left tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 42
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Left guard",
+      "initial_position": {
+        "x": 29,
+        "y": 46
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Center",
+      "initial_position": {
+        "x": 29,
+        "y": 50
+      }
+    },
+    {
+      "id": "O6",
+      "team": "O",
+      "role_en": "Right guard",
+      "initial_position": {
+        "x": 29,
+        "y": 54
+      }
+    },
+    {
+      "id": "O7",
+      "team": "O",
+      "role_en": "Right tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 58
+      }
+    },
+    {
+      "id": "O8",
+      "team": "O",
+      "role_en": "Wide receiver left",
+      "initial_position": {
+        "x": 30,
+        "y": 10
+      }
+    },
+    {
+      "id": "O9",
+      "team": "O",
+      "role_en": "Wide receiver right",
+      "initial_position": {
+        "x": 30,
+        "y": 90
+      }
+    },
+    {
+      "id": "O10",
+      "team": "O",
+      "role_en": "Slot right",
+      "initial_position": {
+        "x": 29.5,
+        "y": 76
+      }
+    },
+    {
+      "id": "O11",
+      "team": "O",
+      "role_en": "Slot left",
+      "initial_position": {
+        "x": 29.5,
+        "y": 26
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
         "y": 40
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 47
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 53
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 60
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Linebacker",
+      "initial_position": {
+        "x": 38,
+        "y": 46
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Linebacker",
+      "initial_position": {
+        "x": 38,
+        "y": 58
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Cornerback left",
+      "initial_position": {
+        "x": 36,
+        "y": 10
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Cornerback right",
+      "initial_position": {
+        "x": 36,
+        "y": 90
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Safety",
+      "initial_position": {
+        "x": 52,
+        "y": 40
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Safety",
+      "initial_position": {
+        "x": 52,
+        "y": 66
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "PB",
+    "holder": "O5",
     "position": {
-      "x": 87.5,
-      "y": 41,
+      "x": 29.5,
+      "y": 50,
       "z_m": 1.0
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: always late",
+      "name": "Hook: let them in",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 12,
-            "y": 36
+          "O1": {
+            "x": 20,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PB",
+        "ball_holder": "O5",
         "ball_position": {
-          "x": 87.5,
-          "y": 41,
+          "x": 29.5,
+          "y": 50,
           "z_m": 1.0
         }
       },
@@ -97,7 +346,7 @@
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "PA",
+          "actor_id": "D3",
           "duration_sec": 3.3,
           "notes": ""
         }
@@ -107,49 +356,49 @@
           "start_sec": 0.0,
           "end_sec": 2.5,
           "type": "hook_headline_xl",
-          "text_en": "NOT SLOW\njust late",
+          "text_en": "LET THEM COME\nthen screen",
           "target": "screen"
         },
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
-          "type": "label_chip_question",
-          "text_en": "LATE?",
-          "target": "PA"
+          "type": "label_chip_orange_ring",
+          "text_en": "THE RUSH",
+          "target": "D2,D3"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "section_chip_top_left_2",
-          "text_en": "WHY LATE?",
+          "text_en": "SCREEN",
           "target": "screen"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "You're fast. So why are you always late to the ball?",
+      "voiceover_en": "Their rush is coming hard. What if you let them in?",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.06,
-          "text": "You're fast."
+          "end_sec": 1.8,
+          "text": "Their rush is coming hard."
         },
         {
-          "start_sec": 1.06,
+          "start_sec": 1.8,
           "end_sec": 3.35,
-          "text": "So why are you always late to the ball?"
+          "text": "What if you let them in?"
         }
       ],
       "transition": "cut",
       "sfx": [
         {
           "time_sec": 0.0,
-          "desc": "court ambience"
+          "desc": "stadium ambience"
         },
         {
           "time_sec": 3.2,
@@ -159,34 +408,110 @@
     },
     {
       "id": "S2",
-      "name": "Setup: recovering",
+      "name": "Setup: the bait",
       "start_sec": 3.5,
       "end_sec": 7.0,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 12,
-            "y": 36
+          "O1": {
+            "x": 20,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PB",
+        "ball_holder": "O5",
         "ball_position": {
-          "x": 88,
-          "y": 40,
+          "x": 29,
+          "y": 50,
           "z_m": 1.0
         }
       },
@@ -194,18 +519,18 @@
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "PB",
+          "actor_id": "O1",
           "duration_sec": 3.0,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 3.5,
+          "start_sec": 3.8,
           "end_sec": 7.0,
-          "type": "timing_bar",
-          "text_en": "OPPONENT HITS",
-          "target": "screen"
+          "type": "arrow_orange",
+          "text_en": "",
+          "target": "D1-D4 -> O1"
         },
         {
           "start_sec": 3.5,
@@ -218,21 +543,21 @@
           "start_sec": 3.5,
           "end_sec": 7.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "You've just hit. Your opponent is about to hit back.",
+      "voiceover_en": "Four rushers want the quarterback. That's the bait.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 4.77,
-          "text": "You've just hit."
+          "end_sec": 5.71,
+          "text": "Four rushers want the quarterback."
         },
         {
-          "start_sec": 4.77,
+          "start_sec": 5.71,
           "end_sec": 6.85,
-          "text": "Your opponent is about to hit back."
+          "text": "That's the bait."
         }
       ],
       "transition": "cut",
@@ -240,147 +565,269 @@
     },
     {
       "id": "S3",
-      "name": "A · Still walking",
+      "name": "A · Too early",
       "start_sec": 7.0,
       "end_sec": 13.5,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 12,
-            "y": 36
+          "O1": {
+            "x": 20,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PB",
+        "ball_holder": "O5",
         "ball_position": {
-          "x": 88,
-          "y": 40,
+          "x": 29,
+          "y": 50,
           "z_m": 1.0
         }
       },
       "events": [
         {
-          "time_sec": 7.0,
-          "type": "recover_walk",
-          "actor_id": "PA",
+          "time_sec": 7.2,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
           "from": {
-            "x": 12,
-            "y": 36
+            "x": 29,
+            "y": 50
           },
           "to": {
-            "x": 11,
-            "y": 45
+            "x": 20,
+            "y": 50
           },
-          "duration_sec": 1.2,
-          "notes": "Still walking at the opponent's contact (0.6)."
-        },
-        {
-          "time_sec": 7.6,
-          "type": "groundstroke",
-          "actor_id": "PB",
-          "from": {
-            "x": 88,
-            "y": 40
-          },
-          "to": {
-            "x": 16,
-            "y": 74
-          },
-          "duration_sec": 1.1,
-          "notes": "Cross-court groundstroke."
-        },
-        {
-          "time_sec": 8.2,
-          "type": "late_first_step",
-          "actor_id": "PA",
-          "from": {
-            "x": 11,
-            "y": 45
-          },
-          "to": {
-            "x": 13,
-            "y": 66
-          },
-          "duration_sec": 0.8,
+          "duration_sec": 0.3,
           "notes": ""
         },
         {
-          "time_sec": 9.0,
+          "time_sec": 7.3,
+          "type": "rush",
+          "actor_id": "D3",
+          "from": {
+            "x": 31.5,
+            "y": 53
+          },
+          "to": {
+            "x": 24,
+            "y": 53
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "rush",
+          "actor_id": "D2",
+          "from": {
+            "x": 31.5,
+            "y": 47
+          },
+          "to": {
+            "x": 25,
+            "y": 48
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.5,
+          "type": "drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 18,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.5,
+          "type": "screen_release",
+          "actor_id": "O2",
+          "from": {
+            "x": 20,
+            "y": 56
+          },
+          "to": {
+            "x": 22,
+            "y": 54
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.9,
+          "type": "throw",
+          "actor_id": "O1",
+          "target_id": "O2",
+          "from": {
+            "x": 18,
+            "y": 50
+          },
+          "to": {
+            "x": 22,
+            "y": 54
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 8.1,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 4.5,
-          "notes": "Freeze: ball past, PA short."
+          "duration_sec": 5.4,
+          "notes": "Freeze with the ball in the air and D3 in the lane."
         }
       ],
       "overlays": [
         {
-          "start_sec": 7.6,
-          "end_sec": 13.5,
-          "type": "timing_bar_marker_red",
-          "text_en": "STILL MOVING",
-          "target": "screen"
+          "start_sec": 7.9,
+          "end_sec": 8.1,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O2"
         },
         {
-          "start_sec": 9.0,
+          "start_sec": 8.1,
           "end_sec": 13.5,
           "type": "red_x_icon_and_ring",
-          "text_en": "LATE",
-          "target": "PA"
+          "text_en": "TOO EARLY",
+          "target": "D3"
         },
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
           "type": "section_chip_top_left_2",
-          "text_en": "A · STILL WALKING",
+          "text_en": "A · TOO EARLY",
           "target": "screen"
         },
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "You're still walking when he hits. Your first step starts late, and the ball gets past you.",
+      "voiceover_en": "He throws too early. The rushers are still in the way.",
       "caption_cues_en": [
         {
           "start_sec": 7.15,
-          "end_sec": 9.47,
-          "text": "You're still walking when he hits."
+          "end_sec": 9.63,
+          "text": "He throws too early."
         },
         {
-          "start_sec": 9.47,
-          "end_sec": 11.44,
-          "text": "Your first step starts late,"
-        },
-        {
-          "start_sec": 11.44,
+          "start_sec": 9.63,
           "end_sec": 13.35,
-          "text": "and the ball gets past you."
+          "text": "The rushers are still in the way."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
         {
-          "time_sec": 7.6,
-          "desc": "racquet hit"
+          "time_sec": 7.2,
+          "desc": "snap"
         },
         {
-          "time_sec": 9.0,
+          "time_sec": 7.9,
+          "desc": "throw"
+        },
+        {
+          "time_sec": 8.1,
           "desc": "freeze click + short negative tone"
         }
       ]
@@ -391,50 +838,202 @@
       "start_sec": 13.5,
       "end_sec": 15.5,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "PA": {
-            "x": 12,
-            "y": 36
+          "O1": {
+            "x": 20,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PB",
+        "ball_holder": "O5",
         "ball_position": {
-          "x": 87.5,
-          "y": 41,
+          "x": 29.5,
+          "y": 50,
           "z_m": 1.0
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 13,
-            "y": 66
+          "O1": {
+            "x": 18,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 22,
+            "y": 54
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 25,
+            "y": 48
+          },
+          "D3": {
+            "x": 24,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": null,
+        "ball_holder": "O2",
         "ball_position": {
-          "x": 16,
-          "y": 74,
-          "z_m": 0.11
+          "x": 22,
+          "y": 54,
+          "z_m": 1.0
         }
       },
       "events": [
@@ -465,7 +1064,7 @@
           "start_sec": 13.5,
           "end_sec": 15.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
@@ -487,214 +1086,475 @@
     },
     {
       "id": "S5",
-      "name": "B · Split step",
+      "name": "B · Wait, then lift it",
       "start_sec": 15.5,
       "end_sec": 23.0,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 12,
-            "y": 36
+          "O1": {
+            "x": 20,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
             "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PB",
+        "ball_holder": "O5",
         "ball_position": {
-          "x": 87.5,
-          "y": 41,
+          "x": 29.5,
+          "y": 50,
           "z_m": 1.0
         }
       },
       "events": [
         {
-          "time_sec": 15.5,
-          "type": "recover",
-          "actor_id": "PA",
+          "time_sec": 15.7,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
           "from": {
-            "x": 12,
-            "y": 36
+            "x": 29,
+            "y": 50
           },
           "to": {
-            "x": 11,
-            "y": 48
+            "x": 20,
+            "y": 50
           },
-          "duration_sec": 0.4,
+          "duration_sec": 0.3,
           "notes": ""
         },
         {
-          "time_sec": 15.95,
-          "type": "split_step",
-          "actor_id": "PA",
-          "duration_sec": 0.2,
-          "notes": "Lands as PB makes contact."
+          "time_sec": 15.8,
+          "type": "rush_upfield",
+          "actor_id": "D3",
+          "from": {
+            "x": 31.5,
+            "y": 53
+          },
+          "to": {
+            "x": 16,
+            "y": 53
+          },
+          "duration_sec": 1.4,
+          "notes": ""
         },
         {
-          "time_sec": 16.1,
-          "type": "groundstroke",
-          "actor_id": "PB",
-          "target_id": "PA",
+          "time_sec": 15.8,
+          "type": "rush_upfield",
+          "actor_id": "D2",
           "from": {
-            "x": 88,
+            "x": 31.5,
+            "y": 47
+          },
+          "to": {
+            "x": 16,
+            "y": 47
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "rush",
+          "actor_id": "D1",
+          "from": {
+            "x": 31.5,
             "y": 40
           },
           "to": {
-            "x": 14,
-            "y": 70
+            "x": 17,
+            "y": 42
           },
-          "duration_sec": 1.1,
-          "notes": "Same cross-court groundstroke."
+          "duration_sec": 1.4,
+          "notes": ""
         },
         {
-          "time_sec": 16.2,
-          "type": "first_step_explosive",
-          "actor_id": "PA",
+          "time_sec": 15.8,
+          "type": "rush",
+          "actor_id": "D4",
           "from": {
-            "x": 11,
-            "y": 48
+            "x": 31.5,
+            "y": 60
           },
           "to": {
-            "x": 14,
-            "y": 70
+            "x": 17,
+            "y": 60
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "sell_deep_drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 13,
+            "y": 50
           },
           "duration_sec": 0.9,
           "notes": ""
         },
         {
+          "time_sec": 16.5,
+          "type": "release_lead",
+          "actor_id": "O5",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 31,
+            "y": 50
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.5,
+          "type": "release_lead",
+          "actor_id": "O4",
+          "from": {
+            "x": 29,
+            "y": 46
+          },
+          "to": {
+            "x": 30,
+            "y": 46
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.5,
+          "type": "release_lead",
+          "actor_id": "O6",
+          "from": {
+            "x": 29,
+            "y": 54
+          },
+          "to": {
+            "x": 30,
+            "y": 58
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.7,
+          "type": "delay_and_settle",
+          "actor_id": "O2",
+          "from": {
+            "x": 20,
+            "y": 56
+          },
+          "to": {
+            "x": 23,
+            "y": 55
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
           "time_sec": 17.3,
+          "type": "throw",
+          "actor_id": "O1",
+          "target_id": "O2",
+          "from": {
+            "x": 13,
+            "y": 50
+          },
+          "to": {
+            "x": 23,
+            "y": 55
+          },
+          "duration_sec": 0.5,
+          "notes": "Touch pass lofted over the rushers."
+        },
+        {
+          "time_sec": 17.9,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 5.7,
-          "notes": "Freeze with PA set to hit."
+          "duration_sec": 5.1,
+          "notes": "Freeze on the catch, blockers in front."
         }
       ],
       "overlays": [
         {
-          "start_sec": 15.95,
-          "end_sec": 23.0,
-          "type": "timing_bar_marker_green",
-          "text_en": "SPLIT STEP",
-          "target": "screen"
+          "start_sec": 16.5,
+          "end_sec": 17.3,
+          "type": "arrow_blue_dribble",
+          "text_en": "RELEASE",
+          "target": "O4,O5,O6"
         },
         {
           "start_sec": 17.3,
+          "end_sec": 17.8,
+          "type": "pass_arc_white",
+          "text_en": "",
+          "target": "O1->O2"
+        },
+        {
+          "start_sec": 17.9,
           "end_sec": 23.0,
           "type": "label_chip_green_check",
-          "text_en": "ON TIME",
-          "target": "PA"
+          "text_en": "BLOCKERS IN FRONT",
+          "target": "O2"
         },
         {
           "start_sec": 15.5,
           "end_sec": 23.0,
           "type": "section_chip_top_left_2",
-          "text_en": "B · SPLIT STEP",
+          "text_en": "B · LET THEM RUSH",
           "target": "screen"
         },
         {
           "start_sec": 15.5,
           "end_sec": 23.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Now you recover, then split step just before he hits. You land ready, and your first step is on time.",
+      "voiceover_en": "Now he sells the drop and waits. The rush runs past, the linemen release, and he lifts it over.",
       "caption_cues_en": [
         {
           "start_sec": 15.65,
-          "end_sec": 17.6,
-          "text": "Now you recover, then split"
+          "end_sec": 18.11,
+          "text": "Now he sells the drop and waits."
         },
         {
-          "start_sec": 17.6,
-          "end_sec": 19.43,
-          "text": "step just before he hits."
+          "start_sec": 18.11,
+          "end_sec": 20.51,
+          "text": "The rush runs past, the linemen"
         },
         {
-          "start_sec": 19.43,
-          "end_sec": 20.67,
-          "text": "You land ready,"
-        },
-        {
-          "start_sec": 20.67,
+          "start_sec": 20.51,
           "end_sec": 22.85,
-          "text": "and your first step is on time."
+          "text": "release, and he lifts it over."
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 15.95,
-          "desc": "soft hop"
-        },
-        {
-          "time_sec": 16.1,
-          "desc": "racquet hit"
+          "time_sec": 15.7,
+          "desc": "snap"
         },
         {
           "time_sec": 17.3,
+          "desc": "soft throw"
+        },
+        {
+          "time_sec": 17.9,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: timing, not speed",
+      "name": "Why: they ran past",
       "start_sec": 23.0,
       "end_sec": 29.0,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 11,
-            "y": 48
+          "O1": {
+            "x": 13,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 23,
+            "y": 55
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 30,
+            "y": 46
+          },
+          "O5": {
+            "x": 31,
+            "y": 50
+          },
+          "O6": {
+            "x": 30,
+            "y": 58
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 17,
+            "y": 42
+          },
+          "D2": {
+            "x": 16,
+            "y": 47
+          },
+          "D3": {
+            "x": 16,
+            "y": 53
+          },
+          "D4": {
+            "x": 17,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
             "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": null,
+        "ball_holder": "O2",
         "ball_position": {
-          "x": 81.27,
-          "y": 42.73,
-          "z_m": 0.11
+          "x": 23,
+          "y": 55,
+          "z_m": 1.0
         },
-        "freeze_of_master_time_sec": 16.2,
-        "ghost_of_master_time_sec": 7.7,
-        "ghost_positions": {
-          "PA": {
-            "x": 11.42,
-            "y": 41.25
-          }
-        }
+        "freeze_of_master_time_sec": 17.8
       },
       "events": [
         {
           "time_sec": 23.2,
           "type": "highlight",
-          "actor_id": "PA",
+          "actor_id": "O2",
           "duration_sec": 5.5,
           "notes": ""
         }
@@ -703,8 +1563,15 @@
         {
           "start_sec": 23.2,
           "end_sec": 29.0,
-          "type": "timing_bar_compare",
-          "text_en": "SAME SPEED, EARLIER START",
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE THEY LEFT",
+          "target": "polygon:(22,44)(34,44)(34,62)(22,62)"
+        },
+        {
+          "start_sec": 24.6,
+          "end_sec": 29.0,
+          "type": "source_chip_small",
+          "text_en": "CoachYouths · Middle Screen",
           "target": "screen"
         },
         {
@@ -718,26 +1585,21 @@
           "start_sec": 23.0,
           "end_sec": 29.0,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Same speed, same shot. The only difference is when your first step starts.",
+      "voiceover_en": "The harder they rush, the more space they leave behind them.",
       "caption_cues_en": [
         {
           "start_sec": 23.15,
-          "end_sec": 24.92,
-          "text": "Same speed, same shot."
+          "end_sec": 25.32,
+          "text": "The harder they rush,"
         },
         {
-          "start_sec": 24.92,
-          "end_sec": 27.01,
-          "text": "The only difference is when"
-        },
-        {
-          "start_sec": 27.01,
+          "start_sec": 25.32,
           "end_sec": 28.85,
-          "text": "your first step starts."
+          "text": "the more space they leave behind them."
         }
       ],
       "transition": "dark_dissolve_0.4s",
@@ -754,30 +1616,106 @@
       "start_sec": 29.0,
       "end_sec": 37.5,
       "camera": {
-        "type": "behind_baseline_high",
-        "position_desc": "Behind our player's baseline, ~6 m behind, 7 m high, looking toward +x across the net",
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 8-50, middle of the field",
         "target": {
-          "x": 40,
-          "y": 50
+          "x": 26,
+          "y": 52
         },
-        "fov_deg_vertical": 50,
+        "fov_deg_vertical": 54,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "PA": {
-            "x": 14,
-            "y": 70
+          "O1": {
+            "x": 13,
+            "y": 50
           },
-          "PB": {
-            "x": 88,
+          "O2": {
+            "x": 23,
+            "y": 55
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 30,
+            "y": 46
+          },
+          "O5": {
+            "x": 31,
+            "y": 50
+          },
+          "O6": {
+            "x": 30,
+            "y": 58
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 17,
+            "y": 42
+          },
+          "D2": {
+            "x": 16,
+            "y": 47
+          },
+          "D3": {
+            "x": 16,
+            "y": 53
+          },
+          "D4": {
+            "x": 17,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 38,
+            "y": 58
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
             "y": 40
+          },
+          "D10": {
+            "x": 52,
+            "y": 66
           }
         },
-        "ball_holder": "PA",
+        "ball_holder": "O2",
         "ball_position": {
-          "x": 14,
-          "y": 70,
+          "x": 23,
+          "y": 55,
           "z_m": 1.0
         },
         "freeze_of_master_time_sec": 23.0
@@ -788,28 +1726,28 @@
           "start_sec": 29.1,
           "end_sec": 37.5,
           "type": "title_card",
-          "text_en": "THE SPLIT STEP",
+          "text_en": "LET THEM RUSH",
           "target": "screen"
         },
         {
           "start_sec": 29.5,
           "end_sec": 37.5,
           "type": "rule_line_1",
-          "text_en": "Recover first",
+          "text_en": "Sell the drop, invite the rush",
           "target": "screen"
         },
         {
           "start_sec": 30.3,
           "end_sec": 37.5,
           "type": "rule_line_2",
-          "text_en": "Split step just before they hit",
+          "text_en": "Wait, then lift it over",
           "target": "screen"
         },
         {
           "start_sec": 31.8,
           "end_sec": 34.0,
           "type": "cta_chip",
-          "text_en": "Do you split step on every shot?",
+          "text_en": "Screen: throw early or wait for the rush?",
           "target": "screen"
         },
         {
@@ -830,29 +1768,29 @@
           "start_sec": 29.0,
           "end_sec": 37.5,
           "type": "brand_chip_top_left",
-          "text_en": "SPORT IQ · SPLIT STEP",
+          "text_en": "SPORT IQ · SCREEN",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Split step just before they hit. Do you do it on every shot? Follow for a new play every Tuesday, Thursday and Saturday.",
+      "voiceover_en": "Patience creates the screen. Throw early, or wait for the rush? Follow for a new play every Tuesday, Thursday and Saturday.",
       "caption_cues_en": [
         {
           "start_sec": 29.15,
-          "end_sec": 31.36,
-          "text": "Split step just before they hit."
+          "end_sec": 31.09,
+          "text": "Patience creates the screen."
         },
         {
-          "start_sec": 31.36,
-          "end_sec": 33.28,
-          "text": "Do you do it on every shot?"
+          "start_sec": 31.09,
+          "end_sec": 33.37,
+          "text": "Throw early, or wait for the rush?"
         },
         {
-          "start_sec": 33.28,
-          "end_sec": 35.72,
+          "start_sec": 33.37,
+          "end_sec": 35.76,
           "text": "Follow for a new play every Tuesday,"
         },
         {
-          "start_sec": 35.72,
+          "start_sec": 35.76,
           "end_sec": 37.35,
           "text": "Thursday and Saturday."
         }
@@ -875,7 +1813,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 96
+        "en": 83
       }
     },
     "music": {
@@ -887,11 +1825,11 @@
   },
   "assets": [
     {
-      "name": "tennis court adapter (hard court, singles lines emphasised, net)",
+      "name": "gridiron adapter from EP005 (turf, yard lines, hashes, LOS line)",
       "status": "to be built in engine/ (original)"
     },
     {
-      "name": "player rig: split step, forehand, backhand, serve, volley, recovery shuffle",
+      "name": "player rig with helmets/pads in generic colours",
       "status": "to be built in engine/ (original)"
     },
     {
@@ -917,9 +1855,9 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "S5 split step lands as PB hits",
-    "Ball crosses the net in both branches",
-    "No point outcome shown",
+    "Same snap in A and B",
+    "S5: rushers past O2 before the throw",
+    "No tackle, yardage or touchdown shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
@@ -932,22 +1870,22 @@
     "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"
   ],
   "initial_state": {
-    "ball_holder": "PB",
+    "ball_holder": "O5",
     "ball_position": {
-      "x": 87.5,
-      "y": 41,
+      "x": 29.5,
+      "y": 50,
       "z_m": 1.0
     },
     "positions": "players[].initial_position"
   },
   "coordinate_system_detail": {
-    "units": "normalized 0-100 over a window around a full tennis court",
-    "x": "0 = 3.5 m behind player A's baseline, 100 = 3.5 m behind player B's baseline. A's baseline x 11.37, net x 50, B's baseline x 88.63; service lines x 32.6 / 67.4",
-    "y": "0 = 2 m outside A's left doubles sideline, 100 = 2 m outside the right one (as seen by A). Singles sidelines y 22.5 / 77.5, centre line y 50",
+    "units": "normalized 0-100 over a 50-yard window of the field",
+    "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
     "size_m": {
-      "x": 30.77,
-      "y": 14.97
+      "x": 45.72,
+      "y": 48.77
     },
-    "court": "singles 23.77 x 8.23 m (ITF)"
+    "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
   }
 }

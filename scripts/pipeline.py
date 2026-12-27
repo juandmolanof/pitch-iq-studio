@@ -136,7 +136,7 @@ def approve(eid,kind,by):
     d[kind]={'by':by,'at':now,'hashes':digest(script_paths(eid) if kind=='script' else final_paths(eid))}
     tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(d,indent=2)+'\n'); tmp.replace(p); r['status']=new; r['updated_at']=now; write_registry(rows); validate()
 def get_prompt(role,eid=None):
-    common='Read AGENTS.md, 00_PROJECT_BRIEF.md, docs/OPERATIONS.md, docs/AUTOMATION.md and docs/TECNICA_VISUAL.md (mandatory visual technique, apply your role section). Check git status and latest main; create a role branch, validate and open a PR; do not self-approve, publish, spend or change privacy. '
+    common='Read AGENTS.md, 00_PROJECT_BRIEF.md, docs/OPERATIONS.md and docs/AUTOMATION.md. Check git status and latest main; create a role branch, validate and open a PR; do not self-approve, publish, spend or change privacy. '
     if role=='codex': return common+f'Read 01_CODEX_EDITOR.md. Prepare or resume next ISO week {next_week()}; preserve existing episode IDs, verify sources, mark missing data, review seed if pending, write calendar and registry. Handoff to Claude after merge.'
     require(eid,'--episode is required'); _,r=lookup(eid)
     if role=='claude':

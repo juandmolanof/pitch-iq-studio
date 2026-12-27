@@ -1,72 +1,81 @@
-"""EP038 · football · The Short Corner (2027-W04)."""
+"""EP038 · football · Move Onto the Pass (2027-W04). Offensive 1v1, second person. Replaces 'Short Corners' (Juan, 2026-12-27: one offensive 1v1 per week)."""
 from epkit import *
+TEAMS = [{"id": "A", "name_en": "Your team", "name_es": "Tu equipo", "kit_primary": "#2F6BFF", "kit_secondary": "#FFFFFF", "attack_direction": "+x"},
+         {"id": "B", "name_en": "Opponent", "name_es": "Rival", "kit_primary": "#FF7A1A", "kit_secondary": "#1A1A1A", "attack_direction": "-x"}]
 
 def build():
-    E = Ep("EP038", "football", "2027-W04", "2027-01-27",
-      title=("Short Corners: Why Play It Short?", "Córner en corto: ¿para qué?"),
-      brand=("PITCH IQ · SHORT CORNER", "PITCH IQ · CÓRNER CORTO"),
-      hook=("A corner, and they play it short. Waste of time?", "Un córner y lo juegan en corto. ¿Pérdida de tiempo?"),
-      cta=("Short corner: smart or a waste?", "Córner en corto: ¿inteligente o pérdida de tiempo?"),
-      objective=("Use a 2-on-1 at the corner flag to change the crossing angle and pull a defender out of the box", "Usar el 2 contra 1 junto al banderín para cambiar el ángulo del centro y sacar a un defensor del área"),
-      problem="The direct corner goes into a set, crowded box; the defenders face the ball and head it clear.",
-      solution="If only one defender comes out, play short: two against one near the flag, then the return pass gives a new crossing angle with a defender pulled out of the box.",
-      takeaway="Two against one at the flag: change the angle, then deliver.",
-      fmt="error / rewind / solution", category="set pieces", difficulty="beginner", score=4.2,
-      hypothesis="Debate format: does an 'is this a waste of time?' hook raise comments versus teaching hooks?",
-      risk_notes="Opponents start 9.15 m from the corner arc (Law 17). The return pass is made with the receiver behind the ball (no offside). Short corners are a choice, not always better.",
-      key=["A7", "A2", "D7"],
+    E = Ep("EP038", "football", "2027-W04", "2027-01-27", teams=TEAMS,
+      title=("Move Onto the Pass", "Ataca el pase"),
+      brand=("PITCH IQ · 1V1", "PITCH IQ · 1V1"),
+      hook=("You wait for the ball. And the defender gets there first.", "Esperas el balón. Y el defensor llega primero."),
+      cta=("Do you wait or attack the pass?", "¿Esperas o atacas el pase?"),
+      objective=("Move onto the pass instead of waiting for it, to arrive first and gain momentum and an advantage over the defender",
+                 "Ir hacia el pase en lugar de esperarlo, para llegar primero y ganar impulso y ventaja sobre el defensor"),
+      problem="The forward stands still and waits for the ball; the defender steps in tight before it arrives.",
+      solution="Move onto the pass: meet the ball first, already running, so the defender has to react to you.",
+      takeaway="Don't wait for the ball: meet it with speed.",
+      fmt="error / rewind / solution", category="offensive 1v1 / receiving", difficulty="beginner", score=4.3,
+      hypothesis="Growth test: offensive 1v1 with a single habit ('don't wait'). Does a one-word fix keep retention high?",
+      risk_notes="FIFA wording paraphrased: 'move onto the pass to gain momentum and an advantage over the defender'. No interception or goal shown.",
+      key=["A9", "B4", "A8"],
       research=[
-        "The Mastermind Site (fuente 1): los córners cortos abren pasillos para centrar desde otros ángulos, crean superioridad por fuera y desordenan al rival.",
-        "Guía 'Successful corners' (fuente 2): practicar córners cortos para conseguir un mejor ángulo de centro.",
-        "Regla 17 (IFAB): los adversarios deben estar al menos a 9,15 m del arco de esquina hasta que el balón esté en juego; en el video D7 respeta esa distancia.",
+        "FIFA Training Centre, sesión 3-05-6 (fuente 1): se pide a los jugadores moverse hacia el pase para ganar impulso y ventaja sobre el defensor; el atacante debe intentar superar al defensor y trabajar el espacio para el tiro con fintas.",
+        "FIFA Training Centre, sesión 06-4 (fuente 2): la coordinación entre pasador y receptor es clave para que el receptor llegue al balón con buen tiempo.",
+        "Deducción didáctica: quieto, el receptor deja que el defensor decida la distancia; en movimiento, el defensor tiene que reaccionar. Sin cifras.",
       ],
-      sources=[("The Mastermind Site — The case for short corners", "https://themastermindsite.com/2022/11/01/the-case-for-short-corners/", "New crossing angles, overloads out wide, disorganising the opposition."),
-               ("Successful corners (coaching PDF)", "https://cdn1.sportngin.com/attachments/document/0074/3320/successfulcorners.pdf", "Practise short corners to give a better angle to cross."),
-               ("IFAB — Law 17: The corner kick", "https://www.theifab.com/laws/latest/the-corner-kick/", "Opponents at least 9.15 m from the corner arc until the ball is in play.")],
-      assumptions=["Córner desde la derecha; arco en x 100."],
-      glossary=[("short corner", "córner en corto"), ("crossing angle", "ángulo de centro"), ("2-on-1", "2 contra 1"), ("corner flag", "banderín de córner")],
-      vo_notes_en=["S1 slightly sceptical tone."], vo_notes_es=["S1 tono escéptico."],
-      handoff=["S3: centro directo; D4 despeja de cabeza. Congelar en el despeje.",
-               "S5: pase corto a A2; D7 sale; A7 se mueve hacia adentro (DETRÁS del balón) y recibe la devolución con un nuevo ángulo. Congelar antes del centro.",
-               "Mostrar la distancia de 9,15 m de D7 en S2."],
-      qa=["D7 at 9.15 m from the arc in S2", "A7 behind the ball when A2 returns it", "No goal shown"],
-      pub={"en": dict(titles=["Short corners: why play it short?", "A corner, played short. Waste of time?"],
-                      desc="A direct corner goes into a set, crowded box. If only one defender comes out to the flag, play it short: two against one, a new crossing angle, and a defender pulled out of the box.",
-                      cover="WASTE OF TIME? / *2 v 1*", tags=["#football", "#soccer", "#footballtactics", "#setpieces", "#corners", "#footballiq"]),
-           "es": dict(titles=["Córner en corto: ¿para qué?", "Un córner jugado en corto. ¿Pérdida de tiempo?"],
-                      desc="El córner directo cae en un área armada y llena. Si solo sale un defensor al banderín, juégalo en corto: dos contra uno, un ángulo nuevo para centrar y un defensor fuera del área.",
-                      cover="¿PÉRDIDA DE TIEMPO? / *2 contra 1*", tags=["#fútbol", "#tácticadefútbol", "#balónparado", "#córner", "#entrenadordefútbol", "#inteligenciatáctica"])},
-      social={"en": dict(ig="A corner, and they play it short. Waste of time? 🚩\n\n🔴 Direct corner → set, crowded box → headed clear\n🟢 Only one defender comes out → 2 v 1 at the flag → new crossing angle, one defender out of the box\n\nChange the angle, then deliver.",
-                         tt="Short corner: waste of time? 🚩 Not if it's 2 v 1.", yt="Short corners: why play it short? ⚽",
-                         pin="Short corner: smart or a waste? 👇"),
-              "es": dict(ig="Un córner y lo juegan en corto. ¿Pérdida de tiempo? 🚩\n\n🔴 Córner directo → área armada y llena → despeje de cabeza\n🟢 Solo sale un defensor → 2 contra 1 en el banderín → nuevo ángulo y un defensor fuera del área\n\nCambia el ángulo y después centra.",
-                         tt="¿Córner corto, pérdida de tiempo? 🚩 No si es 2 contra 1.", yt="Córner en corto: ¿para qué? ⚽",
-                         pin="Córner en corto: ¿inteligente o pérdida de tiempo? 👇")})
+      sources=[("FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php", "Players move onto the pass to gain momentum and an advantage over the defender."),
+               ("FIFA Training Centre — Finishing: Offering to receive and score (06-4)", "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php", "Passer-runner coordination so the receiver meets the ball with good timing.")],
+      assumptions=["Ejemplo simulado: tú eres A9 (azul), delantero en el borde del área; A8 te da el pase."],
+      glossary=[("move onto the pass", "atacar el pase / ir hacia el balón"), ("momentum", "impulso / inercia"), ("step in", "anticiparse / meterse delante")],
+      vo_notes_en=["S6: contrast 'he decides' / 'you decide'."], vo_notes_es=["S6: contraste 'decide él' / 'decides tú'."],
+      handoff=["Chip 'TÚ'/'YOU' fijo sobre A9.", "S3: A9 quieto; B4 se le pega antes de que llegue el balón; congelar sin robo.",
+               "S5: A9 arranca hacia el balón, lo recibe primero en carrera y sigue hacia B4 con impulso; congelar en el encare, sin regate ni tiro."],
+      qa=["S5: A9 is already moving when the pass is played", "S5 freeze: A9 running at B4 with the ball, no contact", "No interception, shot or goal shown"],
+      pub={"en": dict(titles=["Don't wait for the ball: attack the pass", "Why the defender always gets there first"],
+                      desc="Stand still and wait, and the defender steps in before the ball arrives. Move onto the pass: you meet it first, already running, and now he has to react to you.",
+                      cover="DON'T WAIT / *meet the ball*", tags=["#football", "#soccer", "#1v1", "#striker", "#footballskills", "#footballiq"]),
+           "es": dict(titles=["No esperes el balón: ataca el pase", "Por qué el defensor siempre llega primero"],
+                      desc="Si te quedas quieto esperando, el defensor se anticipa antes de que llegue el balón. Ataca el pase: llegas primero, ya en carrera, y ahora él tiene que reaccionar a ti.",
+                      cover="NO ESPERES / *ve al balón*", tags=["#fútbol", "#1contra1", "#delantero", "#consejosdefútbol", "#futbolamateur", "#inteligenciatáctica"])},
+      social={"en": dict(ig="You wait for the ball. And the defender gets there first. 🏃\n\n🔴 Stand still → he steps in tight before the ball arrives\n🟢 Move onto the pass → you meet it first → already running at him\n\nDon't wait. Meet the ball.",
+                         tt="Don't wait for the ball 🏃 Attack the pass.", yt="Don't wait for the ball: attack the pass ⚽",
+                         pin="Strikers: do you wait for it or go meet it? 👇"),
+              "es": dict(ig="Esperas el balón. Y el defensor llega primero. 🏃\n\n🔴 Te quedas quieto → se te pega antes de que llegue el balón\n🟢 Atacas el pase → llegas primero → ya vas en carrera hacia él\n\nNo esperes. Ve al balón.",
+                         tt="No esperes el balón 🏃 Ataca el pase.", yt="No esperes el balón: ataca el pase ⚽",
+                         pin="Delanteros: ¿la esperan o la van a buscar? 👇")})
     p = E.p
-    p("A7", "A", "Corner taker", "El que patea el córner", 99.5, 99); p("A2", "A", "Right-back (THE SHORT OPTION)", "Lateral derecho (LA OPCIÓN CORTA)", 90, 95)
-    p("A9", "A", "Striker", "Delantero", 92, 55); p("A4", "A", "Centre-back (up for the corner)", "Central (sube al córner)", 90, 45); p("A5", "A", "Centre-back (up for the corner)", "Central (sube al córner)", 89, 62)
-    p("D7", "D", "Defender at the short option", "Defensor en la opción corta", 92, 89); p("D4", "D", "Centre-back", "Central", 95, 52)
-    p("D5", "D", "Centre-back", "Central", 95, 60); p("D1", "D", "Goalkeeper", "Arquero", 99, 50)
-    E.setup(holder="A7", ball=(99.6, 99.4), cam_target=(93, 72), fov=56, cam_desc="High from the corner side, ~24 m from target, 22 m high, framing flag and box")
-    E.scene("Hook: waste of time?", 3.5, ("WASTE?", "¿PÉRDIDA?"), ("A corner, and they play it short. Waste of time?", "Un córner y lo juegan en corto. ¿Pérdida de tiempo?"),
-            [hl(0.2, "A2", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHY SHORT?", "¿POR QUÉ CORTO?", "A2")], move="slow push-in 5%", sfx=[(0.0, "low stadium ambience bed"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: one comes out", 4.0, ("THE SETUP", "EL PUNTO DE PARTIDA"), ("Only one defender comes out. Two of yours are there.", "Solo un defensor sale al banderín. Allí hay dos de los tuyos."),
-            [hl(0.3, "D7", 3.5)], [o(0.0, 4.0, "distance_ring_white", "9.15 m", "9,15 m", "corner arc"), o(0.8, 4.0, "count_chip_white", "2 v 1", "2 contra 1", "A7, A2, D7")])
-    E.scene("A · Direct", 6.5, ("A · DIRECT", "A · DIRECTO"), ("He sends it straight in. The box is set, and the defender heads it clear.", "La manda directo. El área está armada y el defensor la despeja."),
-            [mv(0.4, "D4", (95, 55), 1.0, "attack_the_ball"), ball(0.4, "A7", "cross_lofted", "D4", 1.2), ball(1.6, "D4", "header", None, 0.8, to=(82, 62)), freeze_at(1.8, 4.7)],
-            [o(0.4, 1.6, "pass_arc_white", "", "", "A7->D4"), o(1.8, 6.5, "red_x_icon_and_ring", "CLEARED", "DESPEJADO", "D4")],
-            transition="rewind_effect", sfx=[(0.4, "corner kick"), (1.6, "header"), (1.8, "freeze click + short negative tone")])
+    p("A8", "A", "Your midfielder (PASSER)", "Tu volante (PASADOR)", 64, 36); p("A9", "A", "YOU (striker)", "TÚ (delantero)", 80, 50)
+    p("A7", "A", "Your winger", "Tu extremo", 80, 86); p("A10", "A", "Your attacking midfielder", "Tu mediapunta", 70, 60)
+    p("B4", "B", "Their centre-back (ON YOU)", "Su central (SOBRE TI)", 84.5, 52); p("B5", "B", "Their centre-back", "Su central", 86, 34)
+    p("B6", "B", "Their midfielder", "Su volante", 72, 44); p("B2", "B", "Their full-back", "Su lateral", 86, 76)
+    E.setup(holder="A8", ball=(64.6, 36.5), cam_target=(78, 48), fov=50, cam_desc="High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100")
+    E.scene("Hook: he gets there first", 3.5, ("WHY?", "¿POR QUÉ?"), ("You wait for the ball. And the defender gets there first.", "Esperas el balón. Y el defensor llega primero."),
+            [hl(0.2, "A9", 3.3)], [o(0.0, 3.5, "player_tag_you", "YOU", "TÚ", "A9"), o(0.6, 3.5, "label_chip_question", "WAITING?", "¿ESPERANDO?", "A9")],
+            move="slow push-in 5%", sfx=[(0.0, "low stadium ambience bed"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: the pass is coming", 4.0, ("THE SETUP", "EL PUNTO DE PARTIDA"), ("The pass is coming to you on the edge of the box.", "El pase viene hacia ti en el borde del área."),
+            [hl(0.3, "A8", 3.5)], [o(0.0, 4.0, "player_tag_you", "YOU", "TÚ", "A9"), o(0.6, 4.0, "pass_option_dashed_white", "", "", "A8->A9")])
+    E.scene("A · Standing still", 7.0, ("A · WAITING", "A · ESPERANDO"),
+            ("You stand still and wait. He steps in tight before the ball arrives.", "Te quedas quieto y esperas. Él se te pega antes de que llegue el balón."),
+            [ball(0.3, "A8", "pass_ground", "A9", 1.0), mv(0.3, "B4", (81.5, 50.5), 1.0, "step_in_tight"),
+             freeze_at(1.4, 5.6, "Freeze on the reception: B4 tight on A9's back.")],
+            [o(0.0, 7.0, "player_tag_you", "YOU", "TÚ", "A9"), o(0.3, 1.3, "pass_line_solid_white", "", "", "A8->A9"), o(1.4, 7.0, "red_x_icon_and_ring", "HE DECIDES", "DECIDE ÉL", "B4")],
+            transition="rewind_effect", sfx=[(0.3, "pass"), (1.4, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · Short", 8.0, ("B · SHORT", "B · CORTO"), ("Now he plays it short. The defender comes out, and the return gives him a new angle with one defender gone from the box.", "Ahora la juega en corto. El defensor sale, y la devolución le da un ángulo nuevo con un defensor menos en el área."),
-            [mv(0.0, "A2", (94, 95), 0.6, "show_short"), ball(0.3, "A7", "short_corner", "A2", 0.6), mv(0.6, "D7", (93.5, 93), 0.6, "press_short"),
-             mv(0.9, "A7", (93, 86), 1.4, "step_inside_behind_ball"), ball(1.9, "A2", "pass_ground", "A7", 0.4), freeze_at(2.4, 5.6, "Freeze on A7's touch, new angle, before the cross.")],
-            [o(0.3, 0.9, "pass_line_solid_white", "", "", "A7->A2"), o(1.9, 2.3, "pass_line_solid_white", "", "", "A2->A7"),
-             o(2.4, 8.0, "angle_wedge_green", "NEW ANGLE", "ÁNGULO NUEVO", "A7->box")],
-            transition="flash_to_freeze", sfx=[(0.3, "short pass"), (1.9, "pass"), (2.4, "freeze click")])
-    E.still("Why: change the picture", 6.0, ("WHY", "POR QUÉ"), ("The box was set for one delivery. Two passes later, the angle is new and one defender is out.", "El área estaba armada para un centro. Dos pases después, el ángulo es nuevo y hay un defensor afuera."),
-            of=5, at=2.3, events=[hl(0.2, "D7", 5.5)], overlays=[o(0.2, 6.0, "label_chip_orange", "OUT OF THE BOX", "FUERA DEL ÁREA", "D7"), o(1.2, 6.0, "angle_wedge_green", "NEW ANGLE", "ÁNGULO NUEVO", "A7->box")],
+    E.scene("B · Meet the ball", 8.0, ("B · ATTACK THE PASS", "B · ATACA EL PASE"),
+            ("Now you move onto the pass. You meet it first, and you're already running at him.", "Ahora atacas el pase. Llegas primero, y ya vas corriendo hacia él."),
+            [mv(0.1, "A9", (75, 45), 0.9, "move_onto_pass"), ball(0.3, "A8", "pass_ground", "A9", 0.7),
+             mv(1.1, "A9", (80, 44), 0.9, "carry_with_momentum"), mv(0.8, "B4", (83, 48), 1.0, "react_and_turn"),
+             freeze_at(2.1, 5.9, "Freeze: A9 running at B4 with the ball.")],
+            [o(0.0, 8.0, "player_tag_you", "YOU", "TÚ", "A9"), o(0.1, 1.0, "run_arrow_blue", "", "", "A9 path"), o(0.3, 1.0, "pass_line_solid_white", "", "", "A8->A9"),
+             o(2.1, 8.0, "label_chip_green_check", "YOU DECIDE", "DECIDES TÚ", "A9")],
+            transition="flash_to_freeze", sfx=[(0.3, "pass"), (1.0, "first touch on the run"), (2.1, "freeze click")])
+    E.still("Why: moving beats waiting", 6.0, ("WHY", "POR QUÉ"),
+            ("Standing still, he decides. Moving, you decide, and he has to react.", "Quieto, decide él. En movimiento, decides tú, y él tiene que reaccionar."),
+            of=5, at=2.0, ghosts=((3, 1.3), ["A9", "B4"]), events=[hl(0.2, "A9", 5.5)],
+            overlays=[o(0.0, 6.0, "player_tag_you", "YOU", "TÚ", "A9"), o(0.4, 6.0, "momentum_arrow_green", "MOMENTUM", "IMPULSO", "A9"),
+                      o(1.6, 6.0, "source_chip_small", "FIFA Training Centre", "FIFA Training Centre", "screen")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("Two against one at the flag: change the angle. Smart or a waste?", "Dos contra uno en el banderín: cambia el ángulo. ¿Inteligente o no?"),
-           ("SHORT CORNER", "CÓRNER CORTO"), [("Only one comes out? Play short", "¿Sale solo uno? Juega corto"), ("Change the angle, then deliver", "Cambia el ángulo y centra")],
-           ("Short corner: smart or a waste?", "Córner en corto: ¿inteligente o pérdida de tiempo?"))
+    E.rule(5.0, ("Meet the ball, don't wait for it. Do you wait or attack the pass?", "Ve al balón, no lo esperes. ¿Esperas o atacas el pase?"),
+           ("MOVE ONTO THE PASS", "ATACA EL PASE"), [("Don't wait for the ball", "No esperes el balón"), ("Meet it with speed", "Ve a buscarlo con velocidad")],
+           ("Do you wait or attack the pass?", "¿Esperas o atacas el pase?"))
     return E

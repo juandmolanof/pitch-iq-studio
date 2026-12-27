@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The back line is high but the goalkeeper stays on his goal line; a ball over the top leaves the striker alone with a huge space.
 - **Solución:** The goalkeeper starts high, near the edge of his box, reads the pass early and gets to the ball first, clearing it with his feet.
 - **Regla para recordar:** A high line needs a high keeper; someone has to own the space behind.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel intermediate
 - **Hook:** EN "Great high line. One ball over the top and it's over. Whose job was it?" / ES "Gran línea alta. Un balón a la espalda y se acabó. ¿De quién era?"
 - **CTA:** EN "Goalkeepers: on your line or off it?" / ES "Arqueros: ¿en la línea o adelantados?"
 

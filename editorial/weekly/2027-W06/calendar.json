@@ -34,7 +34,7 @@
       "solution": "When the ball travels, the whole block slides together toward the ball; the gaps stay small and the runner finds no space.",
       "key_takeaway": "When the ball moves, everyone moves: same distances, no gaps.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Does your team slide together?",
       "cta_es": "¿Tu equipo se mueve junto?",
       "sources": [
@@ -70,39 +70,39 @@
         "ES"
       ],
       "sport": "football",
-      "category": "build-up / decision making",
+      "category": "offensive 1v1 / movement off the ball",
       "difficulty": "intermediate",
       "proposed_publish_date": "2027-02-10",
-      "title_en": "Nobody Pressing You? Carry It",
-      "hook_en": "Space in front, no pressure. And he passes it sideways. Why?",
-      "learning_objective_en": "When unpressured with space ahead, carry the ball forward until a defender steps out, then pass to the player he left",
-      "title_es": "¿Nadie te presiona? Conduce",
-      "hook_es": "Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?",
-      "learning_objective_es": "Si nadie te presiona y hay espacio, conducir hacia adelante hasta que un defensor salga, y pasar al jugador que dejó libre",
-      "problem": "The centre-back has space and no pressure but passes sideways straight away; nothing is gained and the press shifts across.",
-      "solution": "He carries the ball into the space; when a midfielder steps out to stop him, he passes to the teammate that midfielder just left.",
-      "key_takeaway": "Carry until someone comes; then pass to the one he left.",
+      "title_en": "The Blind-Side Run",
+      "hook_en": "Want to get behind him? Go where he can't see you.",
+      "learning_objective_en": "Beat your marker off the ball: when he watches the ball, run around his blind side into the space behind him, starting level to stay onside",
+      "title_es": "La carrera a la espalda",
+      "hook_es": "¿Quieres ganarle la espalda? Ve donde no te ve.",
+      "learning_objective_es": "Ganarle a tu marca sin balón: cuando mira el balón, corre por su lado ciego al espacio de su espalda, saliendo en línea para no quedar en fuera de juego",
+      "problem": "The striker comes in front of the defender, inside his vision; the defender sees him and steps in to cut the pass out.",
+      "solution": "Wait until the defender watches the ball, then run around his back (blind side) into the space behind him; start level with him so you are onside when the pass is played.",
+      "key_takeaway": "Run where he can't see you, and start level to stay onside.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
-      "cta_en": "Pass early or carry until someone comes?",
-      "cta_es": "¿Pasas rápido o conduces hasta que alguien salga?",
+      "target_duration_sec": 39,
+      "cta_en": "Do you ask for it in front or behind?",
+      "cta_es": "¿La pides delante o a la espalda?",
       "sources": [
         {
-          "title": "r/bootroom — When to dribble and when to pass",
-          "url": "https://www.reddit.com/r/bootroom/comments/6ybiwr/when_to_dribble_and_when_to_pass_how_to_not_feel/",
+          "title": "FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php",
           "accessed_on": "2026-12-15",
-          "note": "Dribble into space until someone pressures you, then pick a pass (community advice)."
+          "note": "Outside the marker's vision → blind-side runs to attack the space behind the defender."
         },
         {
-          "title": "Instagram reel — Dribbling into space explained",
-          "url": "https://www.instagram.com/reel/DY2ITxJCebh/?hl=en",
+          "title": "IFAB — Law 11: Offside",
+          "url": "https://www.theifab.com/laws/latest/offside/",
           "accessed_on": "2026-12-15",
-          "note": "Carrying into space to draw an opponent."
+          "note": "Offside position judged when the ball is played by a team-mate; level is not offside."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "Decision lesson for defenders on the ball: does 'why pass sideways?' resonate with centre-backs?",
-      "risk_notes": "Carrying is right only with space and no pressure; the VO says so. No turnover or goal shown.",
+      "score": 4.4,
+      "performance_hypothesis": "Growth test: off-the-ball 1v1 in second person with a 'he can't see you' hook. Pairs with the offside rule from EP025.",
+      "risk_notes": "FIFA coaching point paraphrased (outside the marker's vision → blind-side run to attack the space behind the defender). Offside: A9 is level with the second-last defender when the pass is played (Law 11); clear, not marginal.",
       "production_notes": "One master animation; see episodes/EP050/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -132,7 +132,7 @@
       "solution": "The goalkeeper starts high, near the edge of his box, reads the pass early and gets to the ball first, clearing it with his feet.",
       "key_takeaway": "A high line needs a high keeper; someone has to own the space behind.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
+      "target_duration_sec": 38,
       "cta_en": "Goalkeepers: on your line or off it?",
       "cta_es": "Arqueros: ¿en la línea o adelantados?",
       "sources": [
@@ -176,7 +176,7 @@
       "solution": "The wings sprint wide in the side lanes and the ball handler stays in the middle; one defender must stop the ball and the other can't cover both wings.",
       "key_takeaway": "On the break, run wide: make two defenders guard three lanes.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "On the break: do you run wide or follow the ball?",
       "sources": [
         {
@@ -219,7 +219,7 @@
       "solution": "The end squeezes down but keeps outside leverage; when the quarterback bootlegs, he runs straight into him.",
       "key_takeaway": "Backside end: squeeze, but never give up the outside.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Defensive ends: crash or keep contain?",
       "sources": [
         {
@@ -262,7 +262,7 @@
       "solution": "Plan the +1 before serving: wide serve, then the first groundstroke into the open court, away from the returner.",
       "key_takeaway": "The serve opens the court; the +1 goes where he isn't.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Do you plan your next shot before you serve?",
       "sources": [
         {
@@ -301,7 +301,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: block-wide shift graphic (EP049), decision lesson for centre-backs (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
+  "weekly_experiment": "One variable per concept: block-wide shift graphic (EP049), off-the-ball 1v1 with vision cone (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

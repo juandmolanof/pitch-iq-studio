@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Nobody pressing you? Carry it
-2. Space ahead, no pressure, and he passes sideways
+1. The blind-side run: go where he can't see you
+2. How strikers get in behind
 
 **Description**
-With space ahead and nobody pressing, an early sideways pass gains nothing. Carry the ball into the space until a defender steps out to stop you, then pass to the teammate he just left.
+Come in front of your defender and he sees you and cuts it out. Wait until he watches the ball, then run around his back into the space behind him. Start level with him so you stay onside.
 
-No pressure? Carry it
-Pass to the one he left
+Wait until he watches the ball
+Run behind his back, onside
 
 Simulated example for teaching purposes.
 
-**CTA:** Pass early or carry until someone comes? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Do you ask for it in front or behind? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** NO PRESSURE? / *carry it*
+**Cover text (2 lines):** HE CAN'T SEE YOU / *run behind him*
 
-**Hashtags (6):** #football #soccer #footballtactics #buildup #soccercoaching #footballiq
+**Hashtags (6):** #football #soccer #1v1 #striker #footballtactics #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. ¿Nadie te presiona? Conduce
-2. Espacio, sin presión... y la pasa al costado
+1. La carrera a la espalda: ve donde no te ve
+2. Cómo los delanteros le ganan la espalda a la defensa
 
 **Descripción**
-Con espacio adelante y sin presión, un pase lateral inmediato no gana nada. Conduce hacia el espacio hasta que un defensor salga a frenarte, y pasa al compañero que dejó libre.
+Si te pones delante de tu defensor, te ve y corta el pase. Espera a que mire el balón y corre por su espalda al espacio que hay detrás. Sal en línea con él para no quedar en fuera de juego.
 
-¿Sin presión? Conduce
-Pasa al que dejó libre
+Espera a que mire el balón
+Corre a su espalda, habilitado
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** ¿Pasas rápido o conduces hasta que alguien salga? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿La pides delante o a la espalda? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** ¿SIN PRESIÓN? / *conduce*
+**Texto de portada (2 líneas):** NO TE VE / *ve a su espalda*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #salidajugando #conducción #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #delantero #desmarque #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

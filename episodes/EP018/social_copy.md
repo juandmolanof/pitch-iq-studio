@@ -16,13 +16,14 @@ He's denied every time. So stop fighting for the ball. 🏀
 The harder he denies, the more space behind him.
 
 Fight for the ball or go backdoor? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #hoops #basketballtips #basketballiq #sportsiq
 ```
 
 ### TikTok
 ```
-Denied? Go backdoor 🏀 #basketball #hoops #basketballtips #basketballiq #sportsiq
+Denied? Go backdoor 🏀 Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #hoops #basketballtips #basketballiq #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Denied? Go backdoor 🏀 #basketball #hoops #basketballtips #basketballiq #sport
 Your defender overplays the pass. If you keep popping out further, the pass gets deflected. Take one step out, let him jump it, then cut behind him to the rim for a bounce pass.
 
 Fight for the ball or go backdoor?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #hoops #basketballtips
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Who's the best backdoor cutter you've played with? 👇
 ```

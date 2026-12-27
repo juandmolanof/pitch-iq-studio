@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Primera semana del año. Fútbol: recibir entre líneas, saque de meta usando la Regla 16 y la pared. SPORT IQ: la defensa en transición en básquet (aro, balón, tu hombre), la RPO en fútbol americano y el split step en tenis.
+Primera semana del año. Fútbol: recibir entre líneas, el 1 contra 1 «¿encima o lejos?» (leer al defensor antes de recibir) y la pared. SPORT IQ: la defensa en transición en básquet (aro, balón, tu hombre), la RPO y la pantalla al centro en fútbol americano.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-01-04 | EP019 | football | football | Receive Between the Lines | Recibe entre líneas | error / rewind / solution | 36 s |
-| 2027-01-06 | EP020 | football | football | Goal Kicks: Use the Box | Saque de meta: usa el área | error / rewind / solution | 36 s |
-| 2027-01-08 | EP021 | football | football | The Wall Pass | La pared | error / rewind / solution | 34 s |
-| 2027-01-05 | EP022 | multisport-en | basketball | Transition Defense: Stop the Ball First | — | error / rewind / solution | 34 s |
-| 2027-01-07 | EP023 | multisport-en | american_football | The RPO: One Defender, Two Jobs | — | two branches (rewind) | 34 s |
-| 2027-01-09 | EP024 | multisport-en | tennis | The Split Step: Why You're Always Late | — | error / rewind / solution | 34 s |
+| 2027-01-04 | EP019 | football | football | Receive Between the Lines | Recibe entre líneas | error / rewind / solution | 39 s |
+| 2027-01-06 | EP020 | football | football | Tight or Loose? Read It Before You Receive | ¿Encima o lejos? Léelo antes de recibir | error / rewind / solution | 39 s |
+| 2027-01-08 | EP021 | football | football | The Wall Pass | La pared | error / rewind / solution | 38 s |
+| 2027-01-05 | EP022 | multisport-en | basketball | Transition Defense: Stop the Ball First | — | error / rewind / solution | 38 s |
+| 2027-01-07 | EP023 | multisport-en | american_football | The RPO: One Defender, Two Jobs | — | two branches (rewind) | 38 s |
+| 2027-01-09 | EP024 | multisport-en | american_football | The Middle Screen: Let Them Rush | — | error / rewind / solution | 38 s |
 
 ## EP019 · Receive Between the Lines / Recibe entre líneas
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.3
 - Fuentes: [Soccer Coach Weekly — Between the lines](https://www.soccercoachweekly.net/practice-plans/smart-sessions-advanced-skills/between-the-lines/); [Sport Session Planner — Defending the lines](https://www.sportsessionplanner.com/s/Wv1Ri/Defending-the-Lines.html?interface=en)
 
-## EP020 · Goal Kicks: Use the Box / Saque de meta: usa el área
+## EP020 · Tight or Loose? Read It Before You Receive / ¿Encima o lejos? Léelo antes de recibir
 
-- Hook EN: Goal kicks give you free time. Do you use it?  
-- Hook ES: El saque de meta te regala tiempo. ¿Lo usas?
-- Objetivo: Use Law 16: centre-backs split inside the penalty area, opponents must wait outside until the ball is kicked
-- Problema → solución: The goalkeeper kicks long by default; the ball becomes a 50/50 contest in midfield. → Centre-backs split wide inside the box; opponents must start outside the box until the kick, so the short pass gives the centre-back time to play out.
-- Regla: Split wide inside the box; they must wait outside, so use the time.
-- CTA: Short or long: what does your team do? / ¿Corto o largo: qué hace tu equipo?
-- Hipótesis: Rule-based hook: does 'the rules give you free time' outperform purely tactical hooks?
-- Riesgos: Law 16 is quoted exactly (ball in play when kicked and clearly moves; opponents outside the area until then). Long kicks are not 'wrong': the CTA asks the team's choice.
-- Puntuación editorial: 4.35
-- Fuentes: [IFAB — Law 16: The Goal Kick](https://www.theifab.com/laws/latest/the-goal-kick/); [The FA — Law 16: The Goal Kick](https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-16---the-goal-kick)
+- Hook EN: Your back to goal. Do you turn, or play it back?  
+- Hook ES: De espaldas al arco. ¿Te giras o la devuelves?
+- Objetivo: Check the defender before the pass: if he is tight, protect the ball on the safe side; if he is loose, take a positive first touch forward and face him
+- Problema → solución: The player receives with his back to goal by habit, even when the defender is several metres away, and ends up playing it back. → Check the shoulder before the pass. Loose defender: first touch forward with the front foot, turn and face him 1v1.
+- Regla: Tight: protect it on the safe side. Loose: first touch forward and face him.
+- CTA: Do you turn or play it back? / ¿Te giras o la devuelves?
+- Hipótesis: Growth test (Juan, 2026-12-27): first offensive 1v1 episode in second person. Does 'you' framing raise saves and follows?
+- Riesgos: FIFA coaching point quoted as written (defender not tight → positive first touch with the front foot instead of receiving on the safe side with the back to goal). No distance in metres is claimed as a rule.
+- Puntuación editorial: 4.4
+- Fuentes: [FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php); [FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php)
 
 ## EP021 · The Wall Pass / La pared
 
@@ -78,17 +78,17 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.25
 - Fuentes: [Coaching Football Insights — RPO football: the complete guide](https://www.coachingfootballinsights.com/post/rpo-football-the-complete-guide-to); [NFL Analytic — Explainer: run-pass option](https://nflanalytic.com/explainer-rpo-run-pass-option.html)
 
-## EP024 · The Split Step: Why You're Always Late
+## EP024 · The Middle Screen: Let Them Rush
 
-- Hook EN: You're fast. So why are you always late to the ball?
-- Objetivo: Time a split step just before the opponent hits, so the first step starts on time
-- Problema → solución: The player is still walking back to the middle when the opponent hits, so the first step toward the ball starts late. → Recover, then do a small split step just before the opponent makes contact, landing ready to push off toward the ball.
-- Regla: Split step just before they hit; land ready to go either way.
-- CTA: Do you split step on every shot?
-- Hipótesis: Timing-only lesson with little movement: does a slow-motion timing bar keep viewers as well as a tactical episode?
-- Riesgos: Timing is shown with a contact-synced bar, not a number of milliseconds. No point won or lost shown.
-- Puntuación editorial: 4.1
-- Fuentes: [Feel Tennis — Timing of the split step](https://www.feeltennis.net/split-step/)
+- Hook EN: Their rush is coming hard. What if you let them in?
+- Objetivo: Run a middle screen: sell the drop, invite the rush, wait for it to clear, then lift the ball to the back settled behind it with linemen releasing in front
+- Problema → solución: The quarterback throws the screen too early, before the rush has cleared; the rushers are still in the throwing lane. → Sell a normal drop, let the rushers run upfield past the back, then loft the ball over them; interior linemen release and lead through the middle.
+- Regla: Patience creates the screen: let them rush, then lift it over.
+- CTA: Screen: throw early or wait for the rush?
+- Hipótesis: Contrarian hook ('let them in') on SPORT IQ, American football focus for two weeks (growth test).
+- Riesgos: Concept described as in the coaching source (counter to aggressive rushes; common youth mistake: throwing too early). No yardage, no tackle, no touchdown shown.
+- Puntuación editorial: 4.2
+- Fuentes: [CoachYouths — Middle Screen](https://www.footballplaybookdesigner.com/library/article/middle-screen); [CoachYouths — How to Defend Screen Plays](https://www.footballplaybookdesigner.com/library/article/how-to-defend-screen-plays)
 
 ## Reservas (sin ID)
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).
+One variable per concept: drawn horizontal lines (EP019), first offensive 1v1 in second person (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), contrarian 'let them in' hook (EP024).
 
 ## Bloqueos
 

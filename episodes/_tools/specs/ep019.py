@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP019", "football", "2027-W01", "2027-01-04",
+    E = Ep("EP019", "football", "2027-W01", "2027-01-04", variable=dict(actors=["A10"]),
       title=("Receive Between the Lines", "Recibe entre líneas"),
       brand=("PITCH IQ · BETWEEN THE LINES", "PITCH IQ · ENTRE LÍNEAS"),
       hook=("He comes closer to help. Why does that help nobody?", "Se acerca para ayudar. ¿Por qué no ayuda a nadie?"),

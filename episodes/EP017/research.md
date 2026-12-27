@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** After a cross-court shot the player runs back to the centre mark; the opponent's down-the-line shot is now further away than it needs to be.
 - **Solución:** He recovers to the bisector of the opponent's angles, a step short of the centre on the side he hit to, and both shots are within reach.
 - **Regla para recordar:** Recover to the middle of his angles, not the middle of the court.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "You ran back to the middle like your coach said. And still got passed."
 - **CTA:** EN "After a cross-court shot, where do you recover?"
 

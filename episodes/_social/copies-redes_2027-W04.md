@@ -20,13 +20,14 @@ He reaches the byline. Why not just cross it? ↩️
 At the byline, look back.
 
 Cross or cutback: what do you choose? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #cutback #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-At the byline, look back ↩️ The cutback. #football #soccer #footballtactics #cutback #soccercoaching
+At the byline, look back ↩️ The cutback. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #cutback #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -37,12 +38,14 @@ At the byline, look back ↩️ The cutback. #football #soccer #footballtactics 
 A high cross from the byline goes into a crowd of defenders and the goalkeeper. Pull it back to the penalty spot instead: your late runner arrives facing goal while the defenders are running toward theirs.
 
 Cross or cutback: what do you choose?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Cross or cutback: what do you choose? 👇
 ```
@@ -61,13 +64,14 @@ Llega a la línea de fondo. ¿Por qué no centra y ya? ↩️
 En la línea de fondo, mira atrás.
 
 ¿Centro o pase atrás: qué eliges? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #paseatrás #extremo #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-En la línea de fondo, mira atrás ↩️ El pase atrás. #fútbol #tácticadefútbol #paseatrás #extremo #entrenadordefútbol
+En la línea de fondo, mira atrás ↩️ El pase atrás. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #paseatrás #extremo #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -78,12 +82,14 @@ En la línea de fondo, mira atrás ↩️ El pase atrás. #fútbol #tácticadef�
 Un centro alto desde la línea de fondo cae entre defensores y el arquero. Mejor el pase atrás al punto penal: tu compañero llega de frente mientras los defensores corren hacia su propio arco.
 
 ¿Centro o pase atrás: qué eliges?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #paseatrás
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Centro o pase atrás: qué eliges? 👇
 ```
@@ -108,13 +114,14 @@ Same drive, same pass. One shot is open, one isn't. Why? 🏀
 When a teammate drives, get wide.
 
 Where do you stand when a teammate drives? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #hoops #basketballiq #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Same drive, same pass 🏀 Spacing is the difference. #basketball #hoops #basketballiq #basketballcoach #sportsiq
+Same drive, same pass 🏀 Spacing is the difference. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #hoops #basketballiq #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -125,102 +132,110 @@ Same drive, same pass 🏀 Spacing is the difference. #basketball #hoops #basket
 If the shooter stands near the paint, his defender can help on the drive and still recover in one step. Space to the corner three: when the defender helps, the kick-out leaves him too far away.
 
 Where do you stand when a teammate drives?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #hoops #basketballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Where do you stand when a teammate drives? 👇
 ```
 
 ---
 
-# EP038 · Short Corners: Why Play It Short? / Córner en corto: ¿para qué?
+# EP038 · Move Onto the Pass / Ataca el pase
 
 Publicación propuesta (calendario 2027-W04): **miércoles 27 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** WASTE OF TIME? / *2 v 1*
+**Texto de portada:** DON'T WAIT / *meet the ball*
 
 ### Instagram Reels
 ```
-A corner, and they play it short. Waste of time? 🚩
+You wait for the ball. And the defender gets there first. 🏃
 
-🔴 Direct corner → set, crowded box → headed clear
-🟢 Only one defender comes out → 2 v 1 at the flag → new crossing angle, one defender out of the box
+🔴 Stand still → he steps in tight before the ball arrives
+🟢 Move onto the pass → you meet it first → already running at him
 
-Change the angle, then deliver.
+Don't wait. Meet the ball.
 
-Short corner: smart or a waste? 👇
+Do you wait or attack the pass? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #setpieces #corners #footballiq
+#football #soccer #1v1 #striker #footballskills #footballiq
 ```
 
 ### TikTok
 ```
-Short corner: waste of time? 🚩 Not if it's 2 v 1. #football #soccer #footballtactics #setpieces #corners
+Don't wait for the ball 🏃 Attack the pass. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #striker #footballskills
 ```
 
 ### YouTube Shorts
-**Título:** `Short corners: why play it short? ⚽ #Shorts`
+**Título:** `Don't wait for the ball: attack the pass ⚽ #Shorts`
 
 **Descripción:**
 ```
-A direct corner goes into a set, crowded box. If only one defender comes out to the flag, play it short: two against one, a new crossing angle, and a defender pulled out of the box.
+Stand still and wait, and the defender steps in before the ball arrives. Move onto the pass: you meet it first, already running, and now he has to react to you.
 
-Short corner: smart or a waste?
+Do you wait or attack the pass?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Short corner: smart or a waste? 👇
+Strikers: do you wait for it or go meet it? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** ¿PÉRDIDA DE TIEMPO? / *2 contra 1*
+**Texto de portada:** NO ESPERES / *ve al balón*
 
 ### Instagram Reels
 ```
-Un córner y lo juegan en corto. ¿Pérdida de tiempo? 🚩
+Esperas el balón. Y el defensor llega primero. 🏃
 
-🔴 Córner directo → área armada y llena → despeje de cabeza
-🟢 Solo sale un defensor → 2 contra 1 en el banderín → nuevo ángulo y un defensor fuera del área
+🔴 Te quedas quieto → se te pega antes de que llegue el balón
+🟢 Atacas el pase → llegas primero → ya vas en carrera hacia él
 
-Cambia el ángulo y después centra.
+No esperes. Ve al balón.
 
-Córner en corto: ¿inteligente o pérdida de tiempo? 👇
+¿Esperas o atacas el pase? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #balónparado #córner #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #delantero #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Córner corto, pérdida de tiempo? 🚩 No si es 2 contra 1. #fútbol #tácticadefútbol #balónparado #córner #entrenadordefútbol
+No esperes el balón 🏃 Ataca el pase. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #delantero #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `Córner en corto: ¿para qué? ⚽ #Shorts`
+**Título:** `No esperes el balón: ataca el pase ⚽ #Shorts`
 
 **Descripción:**
 ```
-El córner directo cae en un área armada y llena. Si solo sale un defensor al banderín, juégalo en corto: dos contra uno, un ángulo nuevo para centrar y un defensor fuera del área.
+Si te quedas quieto esperando, el defensor se anticipa antes de que llegue el balón. Ataca el pase: llegas primero, ya en carrera, y ahora él tiene que reaccionar a ti.
 
-Córner en corto: ¿inteligente o pérdida de tiempo?
+¿Esperas o atacas el pase?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #balónparado
+#fútbol #1contra1 #delantero
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Córner en corto: ¿inteligente o pérdida de tiempo? 👇
+Delanteros: ¿la esperan o la van a buscar? 👇
 ```
 
 ---
@@ -243,13 +258,14 @@ Two receivers almost collide. On purpose. Why? 🏈
 Against man, make them run through traffic.
 
 Seen this on Sundays? Spot the mesh next time 👇 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #playbook #sportsiq
 ```
 
 ### TikTok
 ```
-Almost collide on purpose? 🏈 The mesh. #americanfootball #nfl #footballiq #playbook #sportsiq
+Almost collide on purpose? 🏈 The mesh. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #playbook #sportsiq
 ```
 
 ### YouTube Shorts
@@ -260,12 +276,14 @@ Almost collide on purpose? 🏈 The mesh. #americanfootball #nfl #footballiq #pl
 Against man coverage, crossing routes run far apart are easy to follow. Run them shoulder to shoulder and a chasing defender has to go through traffic, and his receiver comes out free. Receivers cross; they never block.
 
 Seen this on Sundays? Spot the mesh next time 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Seen this on Sundays? Spot the mesh next time 👇
 ```
@@ -290,13 +308,14 @@ He sprints his hardest. And it doesn't help. Why? 🏃
 Goal first, then ball.
 
 When you lose it: chase the ball or run to your goal? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #defending #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Don't chase the ball 🏃 Recover to your goal. #football #soccer #footballtactics #defending #soccercoaching
+Don't chase the ball 🏃 Recover to your goal. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -307,12 +326,14 @@ Don't chase the ball 🏃 Recover to your goal. #football #soccer #footballtacti
 Chasing the ball from behind means the attacker just cuts inside. After losing the ball, sprint toward your own goal first, get goal-side, then slow down and engage.
 
 When you lose it: chase the ball or run to your goal?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 When you lose it: chase or recover? 👇
 ```
@@ -331,13 +352,14 @@ Corre con todo. Y no sirve de nada. ¿Por qué? 🏃
 Primero el arco, después el balón.
 
 Cuando la pierdes: ¿persigues el balón o corres a tu arco? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No persigas el balón 🏃 Repliega a tu arco. #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol
+No persigas el balón 🏃 Repliega a tu arco. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -348,12 +370,14 @@ No persigas el balón 🏃 Repliega a tu arco. #fútbol #tácticadefútbol #defe
 Perseguir el balón por detrás deja que el atacante se meta hacia adentro. Al perderla, corre primero hacia tu arco, ponte entre el balón y el arco, y después frena y encara.
 
 Cuando la pierdes: ¿persigues el balón o corres a tu arco?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Cuando la pierdes: ¿persigues o repliegas? 👇
 ```
@@ -378,13 +402,14 @@ Two players, one ball. Who takes it? 🎾
 In doubles, the middle asks them a question.
 
 In doubles, who takes the middle ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sportsiq #tennisstrategy
+Two players, one ball 🎾 Down the middle. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #doubles #tennistips #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
@@ -395,12 +420,14 @@ Two players, one ball 🎾 Down the middle. #tennis #doubles #tennistips #sports
 In doubles, a wide ball pulls your opponent out and gives him an angle. Down the middle, between both players, there's no angle and they have to decide who takes it.
 
 In doubles, who takes the middle ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #doubles #tennistips
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 In doubles, who takes the middle ball? 👇
 ```

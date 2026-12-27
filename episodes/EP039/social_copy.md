@@ -16,13 +16,14 @@ He sprints his hardest. And it doesn't help. Why? 🏃
 Goal first, then ball.
 
 When you lose it: chase the ball or run to your goal? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #defending #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Don't chase the ball 🏃 Recover to your goal. #football #soccer #footballtactics #defending #soccercoaching
+Don't chase the ball 🏃 Recover to your goal. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Don't chase the ball 🏃 Recover to your goal. #football #soccer #footballtacti
 Chasing the ball from behind means the attacker just cuts inside. After losing the ball, sprint toward your own goal first, get goal-side, then slow down and engage.
 
 When you lose it: chase the ball or run to your goal?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 When you lose it: chase or recover? 👇
 ```
@@ -57,13 +60,14 @@ Corre con todo. Y no sirve de nada. ¿Por qué? 🏃
 Primero el arco, después el balón.
 
 Cuando la pierdes: ¿persigues el balón o corres a tu arco? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No persigas el balón 🏃 Repliega a tu arco. #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol
+No persigas el balón 🏃 Repliega a tu arco. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #repliegue #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ No persigas el balón 🏃 Repliega a tu arco. #fútbol #tácticadefútbol #defe
 Perseguir el balón por detrás deja que el atacante se meta hacia adentro. Al perderla, corre primero hacia tu arco, ponte entre el balón y el arco, y después frena y encara.
 
 Cuando la pierdes: ¿persigues el balón o corres a tu arco?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Cuando la pierdes: ¿persigues o repliegas? 👇
 ```

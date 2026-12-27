@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The winger reaches the byline and lifts a high cross into a crowd of defenders and the goalkeeper.
 - **Solución:** The winger pulls the ball back to the penalty-spot area, where a late runner arrives facing goal while defenders run toward their own goal.
 - **Regla para recordar:** At the byline, look back: the late runner at the spot is facing goal.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel beginner
 - **Hook:** EN "He reaches the byline. Why not just cross it?" / ES "Llega a la línea de fondo. ¿Por qué no centra y ya?"
 - **CTA:** EN "Cross or cutback: what do you choose?" / ES "¿Centro o pase atrás: qué eliges?"
 

@@ -1,34 +1,35 @@
-# EP050 — Nobody Pressing You? Carry It · script_EN.md
+# EP050 — The Blind-Side Run · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: football-en, football-es
+Status: **SCRIPT_READY** · v01 · 39.0 s · 1080×1920 @ 30 fps · channels: football-en, football-es
 Language: English (international).
-VO word count: **82** (~33 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **90** (~36 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** Space in front, no pressure. And he passes it sideways. Why?
+**Hook:** Want to get behind him? Go where he can't see you.
 
-**CTA:** Spoken + on-screen: 'Pass early or carry until someone comes?'
+**CTA:** Spoken + on-screen: 'Do you ask for it in front or behind?'
 
 ## VO notes
-- S6: 'then pass to the one he left' slowly.
+- S5: 'while he watches the ball' slower.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-Space in front, no pressure. And he passes sideways. Nobody is pressing him. There's space ahead. He passes it sideways straight away. Nothing gained, and their forward just shifts across. Same start. Now he carries it into the space. A midfielder steps out to stop him, so he passes to the player that midfielder left. If you carry it, someone has to come. Whoever comes leaves a teammate free. Carry until someone comes, then pass to the one he left. Your call?
+Want to get behind him? Go where he can't see you. He's watching the ball. You're behind his shoulder. You come in front of him. He sees you, and steps in to cut it out. Same start. Now, while he watches the ball, you run around his back, starting level with him. He can't mark what he can't see. Start level, so you stay onside. Run where he can't see you. Do you ask for it in front or behind? Follow for a new play every Monday, Wednesday and Friday.
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: sideways | 00.00–03.50 | Space in front, no pressure. And he passes sideways. | **SPACE** (polygon:(32,30)(46,30)(46,46)(32,46)) | 00.15–01.88 Space in front, no pressure.<br>01.88–03.35 And he passes sideways. |
-| S2 Setup: free ball | 03.50–07.00 | Nobody is pressing him. There's space ahead. | **NO PRESSURE** (A4) | 03.65–05.34 Nobody is pressing him.<br>05.34–06.85 There's space ahead. |
-| S3 A · Pass sideways | 07.00–13.50 | He passes it sideways straight away. Nothing gained, and their forward just shifts across. | **NOTHING GAINED** (A5) | 07.15–09.61 He passes it sideways straight away.<br>09.61–11.42 Nothing gained, and their<br>11.42–13.35 forward just shifts across. |
-| S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
-| S5 B · Carry it | 15.50–23.50 | Now he carries it into the space. A midfielder steps out to stop him, so he passes to the player that midfielder left. | **CARRY** (A4 path)<br>**THE ONE HE LEFT** (A8) | 15.65–17.81 Now he carries it into the space.<br>17.81–20.08 A midfielder steps out to stop him,<br>20.08–21.85 so he passes to the player<br>21.85–23.35 that midfielder left. |
-| S6 Why: someone has to come | 23.50–29.50 | If you carry it, someone has to come. Whoever comes leaves a teammate free. | **STEPS OUT** (D8)<br>**FREE** (A8) | 23.65–26.50 If you carry it, someone has to come.<br>26.50–29.35 Whoever comes leaves a teammate free. |
-| S7 Rule card + CTA | 29.50–34.50 | Carry until someone comes, then pass to the one he left. Your call? | **CARRY IT** (screen)<br>**No pressure? Carry it** (screen)<br>**Pass to the one he left** (screen)<br>**Pass early or carry until someone comes?** (screen) | 29.65–31.46 Carry until someone comes,<br>31.46–33.44 then pass to the one he left.<br>33.44–34.35 Your call? |
+| S1 Hook: where he can't see | 00.00–03.50 | Want to get behind him? Go where he can't see you. | **HE CAN'T SEE YOU
+run behind him** (screen)<br>**YOU** (A9) | 00.15–01.67 Want to get behind him?<br>01.67–03.35 Go where he can't see you. |
+| S2 Setup: he watches the ball | 03.50–07.50 | He's watching the ball. You're behind his shoulder. | **YOU** (A9)<br>**HE SEES** (B5) | 03.65–05.38 He's watching the ball.<br>05.38–07.35 You're behind his shoulder. |
+| S3 A · In front of him | 07.50–14.50 | You come in front of him. He sees you, and steps in to cut it out. | **YOU** (A9)<br>**HE SEES YOU** (A9) | 07.65–10.35 You come in front of him.<br>10.35–14.35 He sees you, and steps in to cut it out. |
+| S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
+| S5 B · Around his back | 16.50–24.50 | Now, while he watches the ball, you run around his back, starting level with him. | **YOU** (A9)<br>**ONSIDE** (x=84)<br>**IN BEHIND** (A9) | 16.65–19.59 Now, while he watches the ball,<br>19.59–21.97 you run around his back,<br>21.97–24.35 starting level with him. |
+| S6 Why: he can't see you | 24.50–30.50 | He can't mark what he can't see. Start level, so you stay onside. | **YOU** (A9)<br>**LEVEL = ONSIDE** (x=84)<br>**FIFA TC · IFAB Law 11** (screen) | 24.65–27.50 He can't mark what he can't see.<br>27.50–30.35 Start level, so you stay onside. |
+| S7 Rule card + CTA | 30.50–39.00 | Run where he can't see you. Do you ask for it in front or behind? Follow for a new play every Monday, Wednesday and Friday. | **BLIND-SIDE RUN** (screen)<br>**Wait until he watches the ball** (screen)<br>**Run behind his back, onside** (screen)<br>**Do you ask for it in front or behind?** (screen)<br>**FOLLOW · NEW PLAY MON · WED · FRI** (screen) | 30.65–32.53 Run where he can't see you.<br>32.53–34.98 Do you ask for it in front or behind?<br>34.98–37.31 Follow for a new play every Monday,<br>37.31–38.85 Wednesday and Friday. |
 
-Brand chip (whole piece): **PITCH IQ · CARRY**  
-Section chips: WHY? → THE SETUP → A · SIDEWAYS → RESET → B · CARRY → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **PITCH IQ · 1V1**  
+Section chips: IN BEHIND? → THE SETUP → A · IN FRONT → RESET → B · BLIND SIDE → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

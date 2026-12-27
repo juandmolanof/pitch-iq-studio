@@ -20,13 +20,14 @@ He comes closer to help. Why does that help nobody? 🤔
 Don't come short. Find the gap.
 
 Where would you ask for the ball? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #betweenthelines #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Stop coming short 🤔 Find the gap between the lines. #football #soccer #footballtactics #betweenthelines #soccercoaching
+Stop coming short 🤔 Find the gap between the lines. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #betweenthelines #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -37,12 +38,14 @@ Stop coming short 🤔 Find the gap between the lines. #football #soccer #footba
 Your attacking midfielder drops in front of their midfield to ask for the ball. He receives marked, facing his own goal, and no line is broken. Move up into the gap behind their midfield instead: one pass, one line broken.
 
 Where would you ask for the ball?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which player do you think is the best at finding space between the lines? 👇
 ```
@@ -61,13 +64,14 @@ Se acerca para ayudar. ¿Por qué no ayuda a nadie? 🤔
 No vengas corto. Busca el hueco.
 
 ¿Dónde pedirías el balón? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Deja de venir corto 🤔 Busca el hueco entre líneas. #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol
+Deja de venir corto 🤔 Busca el hueco entre líneas. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #entrelíneas #mediapunta #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -78,12 +82,14 @@ Deja de venir corto 🤔 Busca el hueco entre líneas. #fútbol #tácticadefútb
 Tu mediapunta baja por delante del medio rival a pedir el balón. Recibe marcado, de espaldas y sin romper ninguna línea. Mejor sube al hueco detrás de su medio: un pase, una línea rota.
 
 ¿Dónde pedirías el balón?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #entrelíneas
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Quién es para ti el mejor encontrando espacios entre líneas? 👇
 ```
@@ -108,13 +114,14 @@ Everyone found their man. Nobody stopped the ball. 🏀
 Rim, ball, then your man.
 
 Getting back on defense: find your man or stop the ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Nobody stopped the ball? 🏀 Rim first. #basketball #defense #hoops #basketballcoach #sportsiq
+Nobody stopped the ball? 🏀 Rim first. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -125,104 +132,110 @@ Nobody stopped the ball? 🏀 Rim first. #basketball #defense #hoops #basketball
 After a miss, if every defender runs to find his own man, the ball handler goes straight to the rim. The first one back protects the paint and stops the ball; matching up comes after.
 
 Getting back on defense: find your man or stop the ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #defense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Getting back: find your man or stop the ball? 👇
 ```
 
 ---
 
-# EP020 · Goal Kicks: Use the Box / Saque de meta: usa el área
+# EP020 · Tight or Loose? Read It Before You Receive / ¿Encima o lejos? Léelo antes de recibir
 
 Publicación propuesta (calendario 2027-W01): **miércoles 6 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** FREE TIME / *from the rulebook*
+**Texto de portada:** TIGHT OR LOOSE? / *read it first*
 
 ### Instagram Reels
 ```
-On a goal kick, the rules give you free time. Do you use it? ⏱️
+Your back to goal. Do you turn, or play it back? 👀
 
-📘 Law 16: opponents stay outside the box until the ball is kicked and clearly moves
-🔴 Kick long by default → 50/50 in midfield
-🟢 Centre-backs split wide inside the box → they have to come from outside → time to play
+🔴 Receive back to goal by habit → he closes you → you play it back
+🟢 Check your shoulder first → he's loose → first touch forward → you face him 1v1
 
-Use the box.
+Tight: protect it. Loose: turn.
 
-Short or long: what does your team do? 👇
+Do you turn or play it back? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #buildup #soccercoaching #footballiq
+#football #soccer #1v1 #footballskills #soccertips #footballiq
 ```
 
 ### TikTok
 ```
-Free time from the rulebook ⏱️ Use the box on goal kicks. #football #soccer #footballtactics #buildup #soccercoaching
+Tight or loose? 👀 Read him before the ball arrives. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #footballskills #soccertips
 ```
 
 ### YouTube Shorts
-**Título:** `Goal kicks: the rules give you free time ⚽ #Shorts`
+**Título:** `Back to goal: turn or play it back? ⚽ #Shorts`
 
 **Descripción:**
 ```
-On a goal kick, opponents must stay outside the penalty area until the ball is kicked and clearly moves (Law 16). Split your centre-backs wide inside the box and that rule gives you time to play out.
+Before the pass, check your shoulder. If the defender is tight, protect the ball on the safe side. If he is loose, take your first touch forward and face him. Most players receive with their back to goal out of habit.
 
-Short or long: what does your team do?
+Do you turn or play it back?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Does your team play short or go long on goal kicks? 👇
+Be honest: do you check your shoulder before every pass? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** TIEMPO GRATIS / *del reglamento*
+**Texto de portada:** ¿ENCIMA O LEJOS? / *léelo antes*
 
 ### Instagram Reels
 ```
-En el saque de meta, el reglamento te regala tiempo. ¿Lo usas? ⏱️
+De espaldas al arco. ¿Te giras o la devuelves? 👀
 
-📘 Regla 16: los rivales fuera del área hasta que el balón se patea y se mueve
-🔴 Saque largo por defecto → balón dividido en el medio
-🟢 Centrales abiertos dentro del área → los rivales vienen de afuera → tiempo para jugar
+🔴 Recibes de espaldas por costumbre → te cierra → la devuelves
+🟢 Miras antes por encima del hombro → está lejos → primer toque adelante → lo encaras 1 contra 1
 
-Usa el área.
+Encima: protégela. Lejos: gírate.
 
-¿Corto o largo: qué hace tu equipo? 👇
+¿Te giras o la devuelves? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #salidajugando #reglamento #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #tácticadefútbol #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Tiempo gratis del reglamento ⏱️ Usa el área en el saque de meta. #fútbol #tácticadefútbol #salidajugando #reglamento #entrenadordefútbol
+¿Encima o lejos? 👀 Léelo antes de recibir. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #tácticadefútbol #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `Saque de meta: el reglamento te regala tiempo ⚽ #Shorts`
+**Título:** `De espaldas: ¿te giras o la devuelves? ⚽ #Shorts`
 
 **Descripción:**
 ```
-En el saque de meta, los rivales deben quedarse fuera del área hasta que el balón se patea y se mueve claramente (Regla 16). Abre a tus centrales dentro del área y esa regla te da tiempo para salir jugando.
+Antes del pase, mira por encima del hombro. Si el defensor está encima, protege el balón del lado seguro. Si está lejos, tu primer toque va hacia adelante y lo encaras. Casi todos reciben de espaldas por costumbre.
 
-¿Corto o largo: qué hace tu equipo?
+¿Te giras o la devuelves?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #salidajugando
+#fútbol #1contra1 #tácticadefútbol
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-¿Tu equipo sale corto o saca largo? 👇
+Sé sincero: ¿miras por encima del hombro antes de cada pase? 👇
 ```
 
 ---
@@ -246,13 +259,14 @@ Run or pass? The quarterback lets one defender decide. 🏈
 Whatever he picks, take the other.
 
 Which read would you make? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #rpo #sportsiq
 ```
 
 ### TikTok
 ```
-Run or pass? 🏈 One defender decides. #americanfootball #nfl #footballiq #rpo #sportsiq
+Run or pass? 🏈 One defender decides. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #rpo #sportsiq
 ```
 
 ### YouTube Shorts
@@ -263,12 +277,14 @@ Run or pass? 🏈 One defender decides. #americanfootball #nfl #footballiq #rpo 
 In an RPO the quarterback doesn't decide before the snap. He watches one defender who has two jobs: stop the run and cover the short pass. If he steps up, throw behind him. If he drops, hand it off.
 
 Which read would you make?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which read would you make? Run or pass? 👇
 ```
@@ -293,13 +309,14 @@ One defender. Two passes. He's out of the game. 🧱
 The defender can follow the ball or the runner. Not both.
 
 Who's your go-to wall pass partner? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #onetwo #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-One defender, two passes 🧱 The wall pass. #football #soccer #footballtactics #onetwo #soccercoaching
+One defender, two passes 🧱 The wall pass. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #onetwo #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -310,12 +327,14 @@ One defender, two passes 🧱 The wall pass. #football #soccer #footballtactics 
 Trying to beat the defender alone, he only has to wait. Dribble at him so he commits, pass into your teammate beside him and run past for the first-time return. Two passes and the defender is out of the game.
 
 Who's your go-to wall pass partner?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Tag your favourite one-two partner 👇
 ```
@@ -334,13 +353,14 @@ Un defensor. Dos pases. Queda fuera de la jugada. 🧱
 El defensor puede seguir el balón o al que corre. No las dos cosas.
 
 ¿Con quién tiras más paredes? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #pared #futbolamateur #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Un defensor, dos pases 🧱 La pared. #fútbol #tácticadefútbol #pared #futbolamateur #entrenadordefútbol
+Un defensor, dos pases 🧱 La pared. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #pared #futbolamateur #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -351,61 +371,66 @@ Un defensor, dos pases 🧱 La pared. #fútbol #tácticadefútbol #pared #futbol
 Si intentas superar al defensor solo, le basta con esperar. Condúcele encima para que se comprometa, pasa al compañero a su lado y pásalo corriendo para recibir de primera. Dos pases y el defensor queda fuera.
 
 ¿Con quién tiras más paredes?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #pared
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Etiqueta a tu compañero de paredes 👇
 ```
 
 ---
 
-# EP024 · The Split Step: Why You're Always Late
+# EP024 · The Middle Screen: Let Them Rush
 
 Publicación propuesta (calendario 2027-W01): **sábado 9 ene 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · SPORT IQ (EN only)
 
-**Texto de portada:** NOT SLOW / *just late*
+**Texto de portada:** LET THEM COME / *then screen*
 
 ### Instagram Reels
 ```
-You're fast. So why are you always late to the ball? 🎾
+Their rush is coming hard. What if you let them in? 🏈
 
-🔴 Still walking when they hit → late first step
-🟢 Small split step just before they hit → land ready → go
+🔴 Throw the screen early → the rushers are still in the lane
+🟢 Sell the drop, wait → the rush runs past → linemen release → lift it over
 
-It's not speed. It's timing.
+Patience creates the screen.
 
-Do you split step on every shot? 👇
+Screen: throw early or wait for the rush? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
-#tennis #tennistips #tennistraining #sportsiq #tenniscoach
+#americanfootball #nfl #footballiq #screenpass #sportsiq
 ```
 
 ### TikTok
 ```
-Not slow, just late 🎾 The split step. #tennis #tennistips #tennistraining #sportsiq #tenniscoach
+Let them rush 🏈 Then screen. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #screenpass #sportsiq
 ```
 
 ### YouTube Shorts
-**Título:** `The split step: why you're always late 🎾 #Shorts`
+**Título:** `The middle screen: let them rush 🏈 #Shorts`
 
 **Descripción:**
 ```
-Being late to the ball is often a timing problem, not a speed problem. Recover, then do a small split step just before your opponent hits, and land ready to push off either way.
+An aggressive pass rush wants the quarterback. Throw the screen too early and the rushers are still in the lane. Sell the drop, let them run past the back, then lift it over with your linemen in front.
 
-Do you split step on every shot?
+Screen: throw early or wait for the rush?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
-#tennis #tennistips #tennistraining
+#americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Honest answer: do you split step on every shot? 👇
+Coaches: what's your best screen vs a blitz-happy defense? 👇
 ```
 
 ---

@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Get out of his shadow: support angles
-2. He's open. Why can't he get the ball?
+1. One touch and he's gone
+2. Stop it dead or take it past him?
 
 **Description**
-Standing right behind the pressing defender, you look free but the pass is blocked by his body. Two or three steps sideways take you out of his shadow: clear lane, and a triangle with the passer.
+The defender is sprinting to press you. Stop it dead and he arrives. Make your first touch go into the space beside him, away from his run: one touch, and you're past before he can stop.
 
-Not behind the defender
-Two steps out: a triangle
+Don't stop it dead
+Touch it away from his run
 
 Simulated example for teaching purposes.
 
-**CTA:** Do you check your angle before asking for it? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Stop it, or take it past him? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** OPEN? / *not in his shadow*
+**Cover text (2 lines):** ONE TOUCH / *and he's gone*
 
-**Hashtags (6):** #football #soccer #footballtactics #passing #soccercoaching #footballiq
+**Hashtags (6):** #football #soccer #1v1 #firsttouch #footballskills #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. Sal de su sombra: ángulos de apoyo
-2. Está solo. ¿Por qué no le llega el balón?
+1. Un toque y lo pasaste
+2. ¿La paras en seco o lo superas?
 
 **Descripción**
-Si te quedas justo detrás del defensor que presiona, pareces libre pero su cuerpo tapa el pase. Dos o tres pasos al costado te sacan de su sombra: línea de pase limpia y un triángulo con el que la tiene.
+El defensor corre a presionarte. Si la paras en seco, llega. Haz que tu primer toque vaya al espacio a su lado, lejos de su carrera: un toque, y lo pasaste antes de que pueda frenar.
 
-No detrás del defensor
-Dos pasos al costado: triángulo
+No la pares en seco
+Tócala lejos de su carrera
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** ¿Miras tu ángulo antes de pedirla? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿La paras o lo superas? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** ¿SOLO? / *no en su sombra*
+**Texto de portada (2 líneas):** UN TOQUE / *y lo pasaste*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #controlorientado #consejosdefútbol #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

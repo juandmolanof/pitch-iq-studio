@@ -9,13 +9,13 @@
     "EN",
     "ES"
   ],
-  "title_en": "Short Corners: Why Play It Short?",
-  "title_es": "Córner en corto: ¿para qué?",
+  "title_en": "Move Onto the Pass",
+  "title_es": "Ataca el pase",
   "status": "SCRIPT_READY",
   "version": "v01",
   "sport": "football",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 35.0,
+  "duration_sec": 39.0,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -23,16 +23,16 @@
   "teams": [
     {
       "id": "A",
-      "name_en": "Attacking team (in possession)",
-      "name_es": "Equipo atacante (con balón)",
+      "name_en": "Your team",
+      "name_es": "Tu equipo",
       "kit_primary": "#2F6BFF",
       "kit_secondary": "#FFFFFF",
       "attack_direction": "+x"
     },
     {
-      "id": "D",
-      "name_en": "Defending team",
-      "name_es": "Equipo defensor",
+      "id": "B",
+      "name_en": "Opponent",
+      "name_es": "Rival",
       "kit_primary": "#FF7A1A",
       "kit_secondary": "#1A1A1A",
       "attack_direction": "-x"
@@ -40,163 +40,149 @@
   ],
   "players": [
     {
-      "id": "A7",
+      "id": "A8",
       "team": "A",
-      "role_en": "Corner taker",
-      "role_es": "El que patea el córner",
+      "role_en": "Your midfielder (PASSER)",
+      "role_es": "Tu volante (PASADOR)",
       "initial_position": {
-        "x": 99.5,
-        "y": 99
-      }
-    },
-    {
-      "id": "A2",
-      "team": "A",
-      "role_en": "Right-back (THE SHORT OPTION)",
-      "role_es": "Lateral derecho (LA OPCIÓN CORTA)",
-      "initial_position": {
-        "x": 90,
-        "y": 95
+        "x": 64,
+        "y": 36
       }
     },
     {
       "id": "A9",
       "team": "A",
-      "role_en": "Striker",
-      "role_es": "Delantero",
+      "role_en": "YOU (striker)",
+      "role_es": "TÚ (delantero)",
       "initial_position": {
-        "x": 92,
-        "y": 55
+        "x": 80,
+        "y": 50
       }
     },
     {
-      "id": "A4",
+      "id": "A7",
       "team": "A",
-      "role_en": "Centre-back (up for the corner)",
-      "role_es": "Central (sube al córner)",
+      "role_en": "Your winger",
+      "role_es": "Tu extremo",
       "initial_position": {
-        "x": 90,
-        "y": 45
+        "x": 80,
+        "y": 86
       }
     },
     {
-      "id": "A5",
+      "id": "A10",
       "team": "A",
-      "role_en": "Centre-back (up for the corner)",
-      "role_es": "Central (sube al córner)",
+      "role_en": "Your attacking midfielder",
+      "role_es": "Tu mediapunta",
       "initial_position": {
-        "x": 89,
-        "y": 62
-      }
-    },
-    {
-      "id": "D7",
-      "team": "D",
-      "role_en": "Defender at the short option",
-      "role_es": "Defensor en la opción corta",
-      "initial_position": {
-        "x": 92,
-        "y": 89
-      }
-    },
-    {
-      "id": "D4",
-      "team": "D",
-      "role_en": "Centre-back",
-      "role_es": "Central",
-      "initial_position": {
-        "x": 95,
-        "y": 52
-      }
-    },
-    {
-      "id": "D5",
-      "team": "D",
-      "role_en": "Centre-back",
-      "role_es": "Central",
-      "initial_position": {
-        "x": 95,
+        "x": 70,
         "y": 60
       }
     },
     {
-      "id": "D1",
-      "team": "D",
-      "role_en": "Goalkeeper",
-      "role_es": "Arquero",
+      "id": "B4",
+      "team": "B",
+      "role_en": "Their centre-back (ON YOU)",
+      "role_es": "Su central (SOBRE TI)",
       "initial_position": {
-        "x": 99,
-        "y": 50
+        "x": 84.5,
+        "y": 52
+      }
+    },
+    {
+      "id": "B5",
+      "team": "B",
+      "role_en": "Their centre-back",
+      "role_es": "Su central",
+      "initial_position": {
+        "x": 86,
+        "y": 34
+      }
+    },
+    {
+      "id": "B6",
+      "team": "B",
+      "role_en": "Their midfielder",
+      "role_es": "Su volante",
+      "initial_position": {
+        "x": 72,
+        "y": 44
+      }
+    },
+    {
+      "id": "B2",
+      "team": "B",
+      "role_en": "Their full-back",
+      "role_es": "Su lateral",
+      "initial_position": {
+        "x": 86,
+        "y": 76
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "A7",
+    "holder": "A8",
     "position": {
-      "x": 99.6,
-      "y": 99.4,
+      "x": 64.6,
+      "y": 36.5,
       "z_m": 0.11
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: waste of time?",
+      "name": "Hook: he gets there first",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
-        "movement": "slow push-in 5%"
+        "fov_deg_vertical": 50,
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 84.5,
+            "y": 52
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A8",
         "ball_position": {
-          "x": 99.6,
-          "y": 99.4,
+          "x": 64.6,
+          "y": 36.5,
           "z_m": 0.11
         }
       },
@@ -204,61 +190,77 @@
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "A2",
+          "actor_id": "A9",
           "duration_sec": 3.3,
           "notes": ""
         }
       ],
       "overlays": [
         {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "DON'T WAIT\nmeet the ball",
+          "target": "screen",
+          "text_es": "NO ESPERES\nve al balón"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
           "start_sec": 0.6,
           "end_sec": 3.5,
           "type": "label_chip_question",
-          "text_en": "WHY SHORT?",
-          "target": "A2",
-          "text_es": "¿POR QUÉ CORTO?"
+          "text_en": "WAITING?",
+          "target": "A9",
+          "text_es": "¿ESPERANDO?"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "section_chip_top_left_2",
-          "text_en": "WASTE?",
+          "text_en": "WHY?",
           "target": "screen",
-          "text_es": "¿PÉRDIDA?"
+          "text_es": "¿POR QUÉ?"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "A corner, and they play it short. Waste of time?",
+      "voiceover_en": "You wait for the ball. And the defender gets there first.",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 2.27,
-          "text": "A corner, and they play it short."
+          "end_sec": 1.47,
+          "text": "You wait for the ball."
         },
         {
-          "start_sec": 2.27,
+          "start_sec": 1.47,
           "end_sec": 3.35,
-          "text": "Waste of time?"
+          "text": "And the defender gets there first."
         }
       ],
-      "voiceover_es": "Un córner y lo juegan en corto. ¿Pérdida de tiempo?",
+      "voiceover_es": "Esperas el balón. Y el defensor llega primero.",
       "caption_cues_es": [
         {
           "start_sec": 0.15,
-          "end_sec": 2.06,
-          "text": "Un córner y lo juegan en corto."
+          "end_sec": 1.44,
+          "text": "Esperas el balón."
         },
         {
-          "start_sec": 2.06,
+          "start_sec": 1.44,
           "end_sec": 3.35,
-          "text": "¿Pérdida de tiempo?"
+          "text": "Y el defensor llega primero."
         }
       ],
       "transition": "cut",
@@ -275,62 +277,58 @@
     },
     {
       "id": "S2",
-      "name": "Setup: one comes out",
+      "name": "Setup: the pass is coming",
       "start_sec": 3.5,
       "end_sec": 7.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 84.5,
+            "y": 52
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A8",
         "ball_position": {
-          "x": 99.5,
-          "y": 99,
+          "x": 64,
+          "y": 36,
           "z_m": 0.11
         }
       },
@@ -338,7 +336,7 @@
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "D7",
+          "actor_id": "A8",
           "duration_sec": 3.5,
           "notes": ""
         }
@@ -347,18 +345,26 @@
         {
           "start_sec": 3.5,
           "end_sec": 7.5,
-          "type": "distance_ring_white",
-          "text_en": "9.15 m",
-          "target": "corner arc",
-          "text_es": "9,15 m"
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
         },
         {
-          "start_sec": 4.3,
+          "start_sec": 4.1,
           "end_sec": 7.5,
-          "type": "count_chip_white",
-          "text_en": "2 v 1",
-          "target": "A7, A2, D7",
-          "text_es": "2 contra 1"
+          "type": "pass_option_dashed_white",
+          "text_en": "OPTION",
+          "target": "A8->A9",
+          "text_es": "OPCIÓN"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,50)",
+          "text_es": ""
         },
         {
           "start_sec": 3.5,
@@ -372,35 +378,35 @@
           "start_sec": 3.5,
           "end_sec": 7.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Only one defender comes out. Two of yours are there.",
+      "voiceover_en": "The pass is coming to you on the edge of the box.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.65,
-          "text": "Only one defender comes out."
+          "end_sec": 5.56,
+          "text": "The pass is coming to you"
         },
         {
-          "start_sec": 5.65,
+          "start_sec": 5.56,
           "end_sec": 7.35,
-          "text": "Two of yours are there."
+          "text": "on the edge of the box."
         }
       ],
-      "voiceover_es": "Solo un defensor sale al banderín. Allí hay dos de los tuyos.",
+      "voiceover_es": "El pase viene hacia ti en el borde del área.",
       "caption_cues_es": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.71,
-          "text": "Solo un defensor sale al banderín."
+          "end_sec": 5.53,
+          "text": "El pase viene hacia ti"
         },
         {
-          "start_sec": 5.71,
+          "start_sec": 5.53,
           "end_sec": 7.35,
-          "text": "Allí hay dos de los tuyos."
+          "text": "en el borde del área."
         }
       ],
       "transition": "cut",
@@ -408,202 +414,190 @@
     },
     {
       "id": "S3",
-      "name": "A · Direct",
+      "name": "A · Standing still",
       "start_sec": 7.5,
-      "end_sec": 14.0,
+      "end_sec": 14.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 84.5,
+            "y": 52
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A8",
         "ball_position": {
-          "x": 99.5,
-          "y": 99,
+          "x": 64,
+          "y": 36,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 7.9,
-          "type": "attack_the_ball",
-          "actor_id": "D4",
+          "time_sec": 7.8,
+          "type": "step_in_tight",
+          "actor_id": "B4",
           "from": {
-            "x": 95,
+            "x": 84.5,
             "y": 52
           },
           "to": {
-            "x": 95,
-            "y": 55
+            "x": 81.5,
+            "y": 50.5
           },
           "duration_sec": 1.0,
           "notes": ""
         },
         {
-          "time_sec": 7.9,
-          "type": "cross_lofted",
-          "actor_id": "A7",
-          "target_id": "D4",
+          "time_sec": 7.8,
+          "type": "pass_ground",
+          "actor_id": "A8",
+          "target_id": "A9",
           "from": {
-            "x": 99.5,
-            "y": 99
+            "x": 64,
+            "y": 36
           },
           "to": {
-            "x": 95,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "duration_sec": 1.2,
+          "duration_sec": 1.0,
           "notes": ""
         },
         {
-          "time_sec": 9.1,
-          "type": "header",
-          "actor_id": "D4",
-          "from": {
-            "x": 95,
-            "y": 55
-          },
-          "to": {
-            "x": 82,
-            "y": 62
-          },
-          "duration_sec": 0.8,
-          "notes": ""
-        },
-        {
-          "time_sec": 9.3,
+          "time_sec": 8.9,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 4.7,
-          "notes": "Hold the frame. No outcome is shown."
+          "duration_sec": 5.6,
+          "notes": "Freeze on the reception: B4 tight on A9's back."
         }
       ],
       "overlays": [
         {
-          "start_sec": 7.9,
-          "end_sec": 9.1,
-          "type": "pass_arc_white",
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 8.9,
+          "end_sec": 14.5,
+          "type": "pass_line_solid_white",
           "text_en": "",
-          "target": "A7->D4",
+          "target": "A8->A9",
           "text_es": ""
         },
         {
-          "start_sec": 9.3,
-          "end_sec": 14.0,
+          "start_sec": 8.9,
+          "end_sec": 14.5,
           "type": "red_x_icon_and_ring",
-          "text_en": "CLEARED",
-          "target": "D4",
-          "text_es": "DESPEJADO"
+          "text_en": "HE DECIDES",
+          "target": "B4",
+          "text_es": "DECIDE ÉL"
         },
         {
           "start_sec": 7.5,
-          "end_sec": 14.0,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
           "type": "section_chip_top_left_2",
-          "text_en": "A · DIRECT",
+          "text_en": "A · WAITING",
           "target": "screen",
-          "text_es": "A · DIRECTO"
+          "text_es": "A · ESPERANDO"
         },
         {
           "start_sec": 7.5,
-          "end_sec": 14.0,
+          "end_sec": 14.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "He sends it straight in. The box is set, and the defender heads it clear.",
+      "voiceover_en": "You stand still and wait. He steps in tight before the ball arrives.",
       "caption_cues_en": [
         {
           "start_sec": 7.65,
-          "end_sec": 9.74,
-          "text": "He sends it straight in."
+          "end_sec": 10.28,
+          "text": "You stand still and wait."
         },
         {
-          "start_sec": 9.74,
-          "end_sec": 11.2,
-          "text": "The box is set,"
-        },
-        {
-          "start_sec": 11.2,
-          "end_sec": 13.85,
-          "text": "and the defender heads it clear."
+          "start_sec": 10.28,
+          "end_sec": 14.35,
+          "text": "He steps in tight before the ball arrives."
         }
       ],
-      "voiceover_es": "La manda directo. El área está armada y el defensor la despeja.",
+      "voiceover_es": "Te quedas quieto y esperas. Él se te pega antes de que llegue el balón.",
       "caption_cues_es": [
         {
           "start_sec": 7.65,
-          "end_sec": 9.46,
-          "text": "La manda directo."
+          "end_sec": 10.19,
+          "text": "Te quedas quieto y esperas."
         },
         {
-          "start_sec": 9.46,
-          "end_sec": 11.58,
-          "text": "El área está armada y"
+          "start_sec": 10.19,
+          "end_sec": 12.35,
+          "text": "Él se te pega antes de"
         },
         {
-          "start_sec": 11.58,
-          "end_sec": 13.85,
-          "text": "el defensor la despeja."
+          "start_sec": 12.35,
+          "end_sec": 14.35,
+          "text": "que llegue el balón."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
         {
-          "time_sec": 7.9,
-          "desc": "corner kick"
+          "time_sec": 7.8,
+          "desc": "pass"
         },
         {
-          "time_sec": 9.1,
-          "desc": "header"
-        },
-        {
-          "time_sec": 9.3,
+          "time_sec": 8.9,
           "desc": "freeze click + short negative tone"
         }
       ]
@@ -611,114 +605,106 @@
     {
       "id": "S4",
       "name": "Reset: same start",
-      "start_sec": 14.0,
-      "end_sec": 16.0,
+      "start_sec": 14.5,
+      "end_sec": 16.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 84.5,
+            "y": 52
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A8",
         "ball_position": {
-          "x": 99.6,
-          "y": 99.4,
+          "x": 64.6,
+          "y": 36.5,
           "z_m": 0.11
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 55
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 81.5,
+            "y": 50.5
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": null,
+        "ball_holder": "A9",
         "ball_position": {
-          "x": 82,
-          "y": 62,
+          "x": 80,
+          "y": 50,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 14.0,
+          "time_sec": 14.5,
           "type": "rewind",
           "actor_id": null,
           "duration_sec": 2.0,
@@ -727,455 +713,462 @@
       ],
       "overlays": [
         {
-          "start_sec": 14.0,
-          "end_sec": 16.0,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
         },
         {
-          "start_sec": 14.0,
-          "end_sec": 16.0,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
           "text_es": "MISMO INICIO"
         },
         {
-          "start_sec": 14.0,
-          "end_sec": 16.0,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
       "voiceover_en": "Same start.",
       "caption_cues_en": [
         {
-          "start_sec": 14.15,
-          "end_sec": 15.85,
+          "start_sec": 14.65,
+          "end_sec": 16.35,
           "text": "Same start."
         }
       ],
       "voiceover_es": "Mismo inicio.",
       "caption_cues_es": [
         {
-          "start_sec": 14.15,
-          "end_sec": 15.85,
+          "start_sec": 14.65,
+          "end_sec": 16.35,
           "text": "Mismo inicio."
         }
       ],
       "transition": "cut",
       "sfx": [
         {
-          "time_sec": 14.0,
+          "time_sec": 14.5,
           "desc": "rewind whoosh (original/licensed)"
         }
       ]
     },
     {
       "id": "S5",
-      "name": "B · Short",
-      "start_sec": 16.0,
-      "end_sec": 24.0,
+      "name": "B · Meet the ball",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 99.5,
-            "y": 99
-          },
-          "A2": {
-            "x": 90,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 50
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 92,
-            "y": 89
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 84.5,
+            "y": 52
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A8",
         "ball_position": {
-          "x": 99.6,
-          "y": 99.4,
+          "x": 64.6,
+          "y": 36.5,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 16.0,
-          "type": "show_short",
-          "actor_id": "A2",
-          "from": {
-            "x": 90,
-            "y": 95
-          },
-          "to": {
-            "x": 94,
-            "y": 95
-          },
-          "duration_sec": 0.6,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.3,
-          "type": "short_corner",
-          "actor_id": "A7",
-          "target_id": "A2",
-          "from": {
-            "x": 99.5,
-            "y": 99
-          },
-          "to": {
-            "x": 94,
-            "y": 95
-          },
-          "duration_sec": 0.6,
-          "notes": ""
-        },
-        {
           "time_sec": 16.6,
-          "type": "press_short",
-          "actor_id": "D7",
+          "type": "move_onto_pass",
+          "actor_id": "A9",
           "from": {
-            "x": 92,
-            "y": 89
+            "x": 80,
+            "y": 50
           },
           "to": {
-            "x": 93.5,
-            "y": 93
+            "x": 75,
+            "y": 45
           },
-          "duration_sec": 0.6,
+          "duration_sec": 0.9,
           "notes": ""
         },
         {
-          "time_sec": 16.9,
-          "type": "step_inside_behind_ball",
-          "actor_id": "A7",
-          "from": {
-            "x": 99.5,
-            "y": 99
-          },
-          "to": {
-            "x": 93,
-            "y": 86
-          },
-          "duration_sec": 1.4,
-          "notes": ""
-        },
-        {
-          "time_sec": 17.9,
+          "time_sec": 16.8,
           "type": "pass_ground",
-          "actor_id": "A2",
-          "target_id": "A7",
+          "actor_id": "A8",
+          "target_id": "A9",
           "from": {
-            "x": 94,
-            "y": 95
+            "x": 64,
+            "y": 36
           },
           "to": {
-            "x": 93,
-            "y": 86
+            "x": 75,
+            "y": 45
           },
-          "duration_sec": 0.4,
+          "duration_sec": 0.7,
           "notes": ""
         },
         {
-          "time_sec": 18.4,
+          "time_sec": 17.3,
+          "type": "react_and_turn",
+          "actor_id": "B4",
+          "from": {
+            "x": 84.5,
+            "y": 52
+          },
+          "to": {
+            "x": 83,
+            "y": 48
+          },
+          "duration_sec": 1.0,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.6,
+          "type": "carry_with_momentum",
+          "actor_id": "A9",
+          "from": {
+            "x": 75,
+            "y": 45
+          },
+          "to": {
+            "x": 80,
+            "y": 44
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.6,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 5.6,
-          "notes": "Freeze on A7's touch, new angle, before the cross."
+          "duration_sec": 5.9,
+          "notes": "Freeze: A9 running at B4 with the ball."
         }
       ],
       "overlays": [
         {
-          "start_sec": 16.3,
-          "end_sec": 16.9,
-          "type": "pass_line_solid_white",
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 18.6,
+          "end_sec": 24.5,
+          "type": "run_arrow_blue",
           "text_en": "",
-          "target": "A7->A2",
+          "target": "A9 path",
           "text_es": ""
         },
         {
-          "start_sec": 17.9,
-          "end_sec": 18.3,
+          "start_sec": 18.6,
+          "end_sec": 24.5,
           "type": "pass_line_solid_white",
           "text_en": "",
-          "target": "A2->A7",
+          "target": "A8->A9",
           "text_es": ""
         },
         {
-          "start_sec": 18.4,
-          "end_sec": 24.0,
-          "type": "angle_wedge_green",
-          "text_en": "NEW ANGLE",
-          "target": "A7->box",
-          "text_es": "ÁNGULO NUEVO"
+          "start_sec": 18.6,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "YOU DECIDE",
+          "target": "A9",
+          "text_es": "DECIDES TÚ"
         },
         {
-          "start_sec": 16.0,
-          "end_sec": 24.0,
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
           "type": "section_chip_top_left_2",
-          "text_en": "B · SHORT",
+          "text_en": "B · ATTACK THE PASS",
           "target": "screen",
-          "text_es": "B · CORTO"
+          "text_es": "B · ATACA EL PASE"
         },
         {
-          "start_sec": 16.0,
-          "end_sec": 24.0,
+          "start_sec": 16.5,
+          "end_sec": 24.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Now he plays it short. The defender comes out, and the return gives him a new angle with one defender gone from the box.",
+      "voiceover_en": "Now you move onto the pass. You meet it first, and you're already running at him.",
       "caption_cues_en": [
         {
-          "start_sec": 16.15,
-          "end_sec": 17.63,
-          "text": "Now he plays it short."
+          "start_sec": 16.65,
+          "end_sec": 19.27,
+          "text": "Now you move onto the pass."
         },
         {
-          "start_sec": 17.63,
-          "end_sec": 19.16,
-          "text": "The defender comes out,"
+          "start_sec": 19.27,
+          "end_sec": 21.18,
+          "text": "You meet it first,"
         },
         {
-          "start_sec": 19.16,
-          "end_sec": 20.74,
-          "text": "and the return gives him"
-        },
-        {
-          "start_sec": 20.74,
-          "end_sec": 22.11,
-          "text": "a new angle with one"
-        },
-        {
-          "start_sec": 22.11,
-          "end_sec": 23.85,
-          "text": "defender gone from the box."
+          "start_sec": 21.18,
+          "end_sec": 24.35,
+          "text": "and you're already running at him."
         }
       ],
-      "voiceover_es": "Ahora la juega en corto. El defensor sale, y la devolución le da un ángulo nuevo con un defensor menos en el área.",
+      "voiceover_es": "Ahora atacas el pase. Llegas primero, y ya vas corriendo hacia él.",
       "caption_cues_es": [
         {
-          "start_sec": 16.15,
-          "end_sec": 17.86,
-          "text": "Ahora la juega en corto."
+          "start_sec": 16.65,
+          "end_sec": 19.19,
+          "text": "Ahora atacas el pase."
         },
         {
-          "start_sec": 17.86,
-          "end_sec": 20.6,
-          "text": "El defensor sale, y la devolución le da un"
+          "start_sec": 19.19,
+          "end_sec": 21.16,
+          "text": "Llegas primero,"
         },
         {
-          "start_sec": 20.6,
-          "end_sec": 22.03,
-          "text": "ángulo nuevo con un"
-        },
-        {
-          "start_sec": 22.03,
-          "end_sec": 23.85,
-          "text": "defensor menos en el área."
+          "start_sec": 21.16,
+          "end_sec": 24.35,
+          "text": "y ya vas corriendo hacia él."
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 16.3,
-          "desc": "short pass"
-        },
-        {
-          "time_sec": 17.9,
+          "time_sec": 16.8,
           "desc": "pass"
         },
         {
-          "time_sec": 18.4,
+          "time_sec": 17.5,
+          "desc": "first touch on the run"
+        },
+        {
+          "time_sec": 18.6,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: change the picture",
-      "start_sec": 24.0,
-      "end_sec": 30.0,
+      "name": "Why: moving beats waiting",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 93,
-            "y": 86
-          },
-          "A2": {
-            "x": 94,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 44
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 93.5,
-            "y": 93
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 83,
+            "y": 48
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A9",
         "ball_position": {
-          "x": 93,
-          "y": 86,
+          "x": 80,
+          "y": 44,
           "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 18.3
+        "freeze_of_master_time_sec": 18.5,
+        "ghost_of_master_time_sec": 8.8,
+        "ghost_positions": {
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "B4": {
+            "x": 81.5,
+            "y": 50.5
+          }
+        }
       },
       "events": [
         {
-          "time_sec": 24.2,
+          "time_sec": 24.7,
           "type": "highlight",
-          "actor_id": "D7",
+          "actor_id": "A9",
           "duration_sec": 5.5,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 24.2,
-          "end_sec": 30.0,
-          "type": "label_chip_orange",
-          "text_en": "OUT OF THE BOX",
-          "target": "D7",
-          "text_es": "FUERA DEL ÁREA"
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
         },
         {
-          "start_sec": 25.2,
-          "end_sec": 30.0,
-          "type": "angle_wedge_green",
-          "text_en": "NEW ANGLE",
-          "target": "A7->box",
-          "text_es": "ÁNGULO NUEVO"
+          "start_sec": 24.9,
+          "end_sec": 30.5,
+          "type": "momentum_arrow_green",
+          "text_en": "MOMENTUM",
+          "target": "A9",
+          "text_es": "IMPULSO"
         },
         {
-          "start_sec": 24.0,
-          "end_sec": 30.0,
+          "start_sec": 26.1,
+          "end_sec": 30.5,
+          "type": "source_chip_small",
+          "text_en": "FIFA Training Centre",
+          "target": "screen",
+          "text_es": "FIFA Training Centre"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(80,50)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen",
           "text_es": "POR QUÉ"
         },
         {
-          "start_sec": 24.0,
-          "end_sec": 30.0,
+          "start_sec": 24.5,
+          "end_sec": 30.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "The box was set for one delivery. Two passes later, the angle is new and one defender is out.",
+      "voiceover_en": "Standing still, he decides. Moving, you decide, and he has to react.",
       "caption_cues_en": [
         {
-          "start_sec": 24.15,
-          "end_sec": 26.19,
-          "text": "The box was set for one delivery."
+          "start_sec": 24.65,
+          "end_sec": 27.03,
+          "text": "Standing still, he decides."
         },
         {
-          "start_sec": 26.19,
-          "end_sec": 28.07,
-          "text": "Two passes later, the angle is"
-        },
-        {
-          "start_sec": 28.07,
-          "end_sec": 29.85,
-          "text": "new and one defender is out."
+          "start_sec": 27.03,
+          "end_sec": 30.35,
+          "text": "Moving, you decide, and he has to react."
         }
       ],
-      "voiceover_es": "El área estaba armada para un centro. Dos pases después, el ángulo es nuevo y hay un defensor afuera.",
+      "voiceover_es": "Quieto, decide él. En movimiento, decides tú, y él tiene que reaccionar.",
       "caption_cues_es": [
         {
-          "start_sec": 24.15,
-          "end_sec": 26.24,
-          "text": "El área estaba armada para un centro."
+          "start_sec": 24.65,
+          "end_sec": 26.2,
+          "text": "Quieto, decide él."
         },
         {
-          "start_sec": 26.24,
-          "end_sec": 28.04,
-          "text": "Dos pases después, el ángulo es"
+          "start_sec": 26.2,
+          "end_sec": 28.27,
+          "text": "En movimiento, decides tú,"
         },
         {
-          "start_sec": 28.04,
-          "end_sec": 29.85,
-          "text": "nuevo y hay un defensor afuera."
+          "start_sec": 28.27,
+          "end_sec": 30.35,
+          "text": "y él tiene que reaccionar."
         }
       ],
       "transition": "dark_dissolve_0.4s",
       "sfx": [
         {
-          "time_sec": 24.0,
+          "time_sec": 24.5,
           "desc": "freeze click + ambience ducks -12 dB"
         }
       ]
@@ -1183,156 +1176,175 @@
     {
       "id": "S7",
       "name": "Rule card + CTA",
-      "start_sec": 30.0,
-      "end_sec": 35.0,
+      "start_sec": 30.5,
+      "end_sec": 39.0,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High from the corner side, ~24 m from target, 22 m high, framing flag and box",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 93,
-          "y": 72
+          "x": 78,
+          "y": 48
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 50,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "A7": {
-            "x": 93,
-            "y": 86
-          },
-          "A2": {
-            "x": 94,
-            "y": 95
+          "A8": {
+            "x": 64,
+            "y": 36
           },
           "A9": {
-            "x": 92,
-            "y": 55
+            "x": 80,
+            "y": 44
           },
-          "A4": {
-            "x": 90,
-            "y": 45
+          "A7": {
+            "x": 80,
+            "y": 86
           },
-          "A5": {
-            "x": 89,
-            "y": 62
-          },
-          "D7": {
-            "x": 93.5,
-            "y": 93
-          },
-          "D4": {
-            "x": 95,
-            "y": 52
-          },
-          "D5": {
-            "x": 95,
+          "A10": {
+            "x": 70,
             "y": 60
           },
-          "D1": {
-            "x": 99,
-            "y": 50
+          "B4": {
+            "x": 83,
+            "y": 48
+          },
+          "B5": {
+            "x": 86,
+            "y": 34
+          },
+          "B6": {
+            "x": 72,
+            "y": 44
+          },
+          "B2": {
+            "x": 86,
+            "y": 76
           }
         },
-        "ball_holder": "A7",
+        "ball_holder": "A9",
         "ball_position": {
-          "x": 93,
-          "y": 86,
+          "x": 80,
+          "y": 44,
           "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 24.0
+        "freeze_of_master_time_sec": 24.5
       },
       "events": [],
       "overlays": [
         {
-          "start_sec": 30.1,
-          "end_sec": 35.0,
+          "start_sec": 30.6,
+          "end_sec": 39.0,
           "type": "title_card",
-          "text_en": "SHORT CORNER",
+          "text_en": "MOVE ONTO THE PASS",
           "target": "screen",
-          "text_es": "CÓRNER CORTO"
+          "text_es": "ATACA EL PASE"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 39.0,
+          "type": "rule_line_1",
+          "text_en": "Don't wait for the ball",
+          "target": "screen",
+          "text_es": "No esperes el balón"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 39.0,
+          "type": "rule_line_2",
+          "text_en": "Meet it with speed",
+          "target": "screen",
+          "text_es": "Ve a buscarlo con velocidad"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "Do you wait or attack the pass?",
+          "target": "screen",
+          "text_es": "¿Esperas o atacas el pase?"
+        },
+        {
+          "start_sec": 35.5,
+          "end_sec": 39.0,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY MON · WED · FRI",
+          "target": "screen",
+          "text_es": "SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE"
         },
         {
           "start_sec": 30.5,
-          "end_sec": 35.0,
-          "type": "rule_line_1",
-          "text_en": "Only one comes out? Play short",
-          "target": "screen",
-          "text_es": "¿Sale solo uno? Juega corto"
-        },
-        {
-          "start_sec": 31.3,
-          "end_sec": 35.0,
-          "type": "rule_line_2",
-          "text_en": "Change the angle, then deliver",
-          "target": "screen",
-          "text_es": "Cambia el ángulo y centra"
-        },
-        {
-          "start_sec": 32.8,
-          "end_sec": 35.0,
-          "type": "cta_chip",
-          "text_en": "Short corner: smart or a waste?",
-          "target": "screen",
-          "text_es": "Córner en corto: ¿inteligente o pérdida de tiempo?"
-        },
-        {
-          "start_sec": 30.0,
-          "end_sec": 35.0,
+          "end_sec": 39.0,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen",
           "text_es": "PRINCIPIO CLAVE"
         },
         {
-          "start_sec": 30.0,
-          "end_sec": 35.0,
+          "start_sec": 30.5,
+          "end_sec": 39.0,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · SHORT CORNER",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CÓRNER CORTO"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Two against one at the flag: change the angle. Smart or a waste?",
+      "voiceover_en": "Meet the ball, don't wait for it. Do you wait or attack the pass? Follow for a new play every Monday, Wednesday and Friday.",
       "caption_cues_en": [
         {
-          "start_sec": 30.15,
-          "end_sec": 32.15,
-          "text": "Two against one at the flag:"
+          "start_sec": 30.65,
+          "end_sec": 32.87,
+          "text": "Meet the ball, don't wait for it."
         },
         {
-          "start_sec": 32.15,
-          "end_sec": 33.5,
-          "text": "change the angle."
+          "start_sec": 32.87,
+          "end_sec": 34.98,
+          "text": "Do you wait or attack the pass?"
         },
         {
-          "start_sec": 33.5,
-          "end_sec": 34.85,
-          "text": "Smart or a waste?"
+          "start_sec": 34.98,
+          "end_sec": 37.31,
+          "text": "Follow for a new play every Monday,"
+        },
+        {
+          "start_sec": 37.31,
+          "end_sec": 38.85,
+          "text": "Wednesday and Friday."
         }
       ],
-      "voiceover_es": "Dos contra uno en el banderín: cambia el ángulo. ¿Inteligente o no?",
+      "voiceover_es": "Ve al balón, no lo esperes. ¿Esperas o atacas el pase? Síguenos: una jugada nueva cada lunes, miércoles y viernes.",
       "caption_cues_es": [
         {
-          "start_sec": 30.15,
-          "end_sec": 32.19,
-          "text": "Dos contra uno en el banderín:"
+          "start_sec": 30.65,
+          "end_sec": 32.58,
+          "text": "Ve al balón, no lo esperes."
         },
         {
-          "start_sec": 32.19,
-          "end_sec": 33.49,
-          "text": "cambia el ángulo."
+          "start_sec": 32.58,
+          "end_sec": 34.45,
+          "text": "¿Esperas o atacas el pase?"
         },
         {
-          "start_sec": 33.49,
-          "end_sec": 34.85,
-          "text": "¿Inteligente o no?"
+          "start_sec": 34.45,
+          "end_sec": 35.33,
+          "text": "Síguenos:"
+        },
+        {
+          "start_sec": 35.33,
+          "end_sec": 37.32,
+          "text": "una jugada nueva cada lunes,"
+        },
+        {
+          "start_sec": 37.32,
+          "end_sec": 38.85,
+          "text": "miércoles y viernes."
         }
       ],
       "transition": "end",
       "sfx": [
         {
-          "time_sec": 30.5,
+          "time_sec": 31.0,
           "desc": "soft UI tick per rule line"
         }
       ]
@@ -1352,8 +1364,8 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 93,
-        "es": 90
+        "en": 90,
+        "es": 79
       }
     },
     "music": {
@@ -1391,21 +1403,30 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "D7 at 9.15 m from the arc in S2",
-    "A7 behind the ball when A2 returns it",
-    "No goal shown",
+    "S5: A9 is already moving when the pass is played",
+    "S5 freeze: A9 running at B4 with the ball, no contact",
+    "No interception, shot or goal shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
     "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
     "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
-    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A9's starting spot (80,50) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (striker) (A9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.1 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'You wait for the ball. And the defender gets there first.' → expected: 'Don't wait for the ball: meet it with speed.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
-    "ball_holder": "A7",
+    "ball_holder": "A8",
     "ball_position": {
-      "x": 99.6,
-      "y": 99.4,
+      "x": 64.6,
+      "y": 36.5,
       "z_m": 0.11
     },
     "positions": "players[].initial_position"

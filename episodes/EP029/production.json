@@ -12,7 +12,7 @@
   "version": "v01",
   "sport": "american_football",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 34.5,
+  "duration_sec": 38.0,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -228,7 +228,7 @@
           "y": 54
         },
         "fov_deg_vertical": 54,
-        "movement": "slow push-in 5%"
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
@@ -326,6 +326,13 @@
         }
       ],
       "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "THEY ALL FLOW\ncut back",
+          "target": "screen"
+        },
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
@@ -490,6 +497,13 @@
           "type": "arrow_blue",
           "text_en": "STRETCH",
           "target": "line"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(22,50)"
         },
         {
           "start_sec": 3.5,
@@ -891,8 +905,8 @@
       ],
       "overlays": [
         {
-          "start_sec": 7.3,
-          "end_sec": 8.5,
+          "start_sec": 9.1,
+          "end_sec": 14.0,
           "type": "flow_arrows_grey",
           "text_en": "",
           "target": "defense"
@@ -903,6 +917,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "INTO THE PURSUIT",
           "target": "O2"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(22,50)"
         },
         {
           "start_sec": 7.0,
@@ -1148,6 +1169,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(22,50)"
         },
         {
           "start_sec": 14.0,
@@ -1579,15 +1607,15 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.3,
-          "end_sec": 17.5,
+          "start_sec": 18.5,
+          "end_sec": 23.5,
           "type": "flow_arrows_grey",
           "text_en": "",
           "target": "defense"
         },
         {
-          "start_sec": 17.4,
-          "end_sec": 18.4,
+          "start_sec": 18.5,
+          "end_sec": 23.5,
           "type": "run_line_dashed_blue",
           "text_en": "",
           "target": "O2 path"
@@ -1598,6 +1626,13 @@
           "type": "label_chip_green_check",
           "text_en": "THE LANE THEY LEFT",
           "target": "O2"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 23.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(22,50)"
         },
         {
           "start_sec": 16.0,
@@ -1771,6 +1806,13 @@
         {
           "start_sec": 23.5,
           "end_sec": 29.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(22,50)"
+        },
+        {
+          "start_sec": 23.5,
+          "end_sec": 29.5,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen"
@@ -1813,7 +1855,7 @@
       "id": "S7",
       "name": "Rule card + CTA",
       "start_sec": 29.5,
-      "end_sec": 34.5,
+      "end_sec": 38.0,
       "camera": {
         "type": "all22_high",
         "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 15-50",
@@ -1915,21 +1957,21 @@
       "overlays": [
         {
           "start_sec": 29.6,
-          "end_sec": 34.5,
+          "end_sec": 38.0,
           "type": "title_card",
           "text_en": "CUT IT BACK",
           "target": "screen"
         },
         {
           "start_sec": 30.0,
-          "end_sec": 34.5,
+          "end_sec": 38.0,
           "type": "rule_line_1",
           "text_en": "Press the edge first",
           "target": "screen"
         },
         {
           "start_sec": 30.8,
-          "end_sec": 34.5,
+          "end_sec": 38.0,
           "type": "rule_line_2",
           "text_en": "They all flow? Cut back",
           "target": "screen"
@@ -1942,31 +1984,48 @@
           "target": "screen"
         },
         {
+          "start_sec": 34.5,
+          "end_sec": 38.0,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY TUE · THU · SAT",
+          "target": "screen"
+        },
+        {
           "start_sec": 29.5,
-          "end_sec": 34.5,
+          "end_sec": 38.0,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen"
         },
         {
           "start_sec": 29.5,
-          "end_sec": 34.5,
+          "end_sec": 38.0,
           "type": "brand_chip_top_left",
           "text_en": "SPORT IQ · OUTSIDE ZONE",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Press the edge, then read the flow. Bounce it or cut it back?",
+      "voiceover_en": "Press the edge, then read the flow. Bounce it or cut it back? Follow for a new play every Tuesday, Thursday and Saturday.",
       "caption_cues_en": [
         {
           "start_sec": 29.65,
-          "end_sec": 32.33,
+          "end_sec": 32.02,
           "text": "Press the edge, then read the flow."
         },
         {
-          "start_sec": 32.33,
-          "end_sec": 34.35,
+          "start_sec": 32.02,
+          "end_sec": 33.81,
           "text": "Bounce it or cut it back?"
+        },
+        {
+          "start_sec": 33.81,
+          "end_sec": 36.24,
+          "text": "Follow for a new play every Tuesday,"
+        },
+        {
+          "start_sec": 36.24,
+          "end_sec": 37.85,
+          "text": "Thursday and Saturday."
         }
       ],
       "transition": "end",
@@ -1987,7 +2046,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 77
+        "en": 87
       }
     },
     "music": {
@@ -2037,7 +2096,16 @@
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
     "English only: no Spanish fields, captions or overlays in this multisport episode",
     "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
-    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O2's starting spot (22,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Running back (YOU) (O2) does changes; camera, scale, start, every other actor's path and speed are identical until +0.9 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'The whole defense runs one way. So why run with them?' → expected: 'Press the edge; if they all flow, the space is behind them.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O5",

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The player goes for the wide alley; the ball pulls the opponent wide and opens a sharp angle back.
 - **Solución:** He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.
 - **Regla para recordar:** In doubles, the middle takes away the angle and asks them a question.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "Two players, one ball. Who takes it?"
 - **CTA:** EN "In doubles, who takes the middle ball?"
 

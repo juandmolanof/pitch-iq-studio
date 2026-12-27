@@ -16,13 +16,14 @@ A full-back in midfield? He's lost. Or is he? 🔄
 Step inside to win the middle.
 
 Full-back: wide or inside in build-up? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #invertedfullback #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Full-back in midfield? 🔄 On purpose. #football #soccer #footballtactics #invertedfullback #soccercoaching
+Full-back in midfield? 🔄 On purpose. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #invertedfullback #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Full-back in midfield? 🔄 On purpose. #football #soccer #footballtactics #inve
 If the full-back stays wide, the holding midfielder is alone against two pressers. Step inside next to him: the two can't mark both, and one of you is free to receive facing forward.
 
 Full-back: wide or inside in build-up?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Full-back: wide or inside in build-up? 👇
 ```
@@ -57,13 +60,14 @@ Full-back: wide or inside in build-up? 👇
 Meterse al medio para ganar el medio.
 
 Lateral: ¿abierto o por dentro en la salida? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Lateral en el medio? 🔄 A propósito. #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol
+¿Lateral en el medio? 🔄 A propósito. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Lateral: ¿abierto o por dentro en la salida? 👇
 Si el lateral se queda abierto, el volante queda solo contra dos que presionan. Si se mete a su lado, los dos rivales no pueden marcar a ambos, y uno queda libre para recibir de frente.
 
 Lateral: ¿abierto o por dentro en la salida?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #lateral
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Lateral: ¿abierto o por dentro en la salida? 👇
 ```

@@ -20,13 +20,14 @@ Five players near the ball. The best option is far away. 🔄
 Overload one side, finish on the other.
 
 Would you switch it or keep it? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #switchofplay #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Overload here, attack there 🔄 The switch of play. #football #soccer #footballtactics #switchofplay #soccercoaching
+Overload here, attack there 🔄 The switch of play. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #switchofplay #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -37,12 +38,14 @@ Overload here, attack there 🔄 The switch of play. #football #soccer #football
 Five teammates on one side, five defenders following them. Forcing it there loses the ball. Use the crowd as bait: play back into the middle and switch quickly to the winger who is one against one.
 
 Would you switch it or keep it?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Who's the best switcher of play you've seen? 👇
 ```
@@ -61,13 +64,14 @@ Cinco jugadores junto al balón. La mejor opción está lejos. 🔄
 Carga un lado y termina en el otro.
 
 ¿Cambiarías de frente o insistirías? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Carga aquí, ataca allá 🔄 El cambio de frente. #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur
+Carga aquí, ataca allá 🔄 El cambio de frente. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #cambiodefrente #entrenadordefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
@@ -78,12 +82,14 @@ Carga aquí, ataca allá 🔄 El cambio de frente. #fútbol #tácticadefútbol #
 Cinco compañeros en un lado y cinco rivales siguiéndolos. Si insistes ahí, pierdes el balón. Usa la acumulación como carnada: vuelve al medio y cambia de frente rápido hacia el extremo que está uno contra uno.
 
 ¿Cambiarías de frente o insistirías?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #cambiodefrente
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Quién es el mejor que has visto cambiando de frente? 👇
 ```
@@ -108,13 +114,14 @@ He blitzed. The quarterback held the ball. You know the rest. 🏈
 When he comes, throw where he came from.
 
 Quarterbacks: hold it or throw hot? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### TikTok
 ```
-Blitz coming? 🏈 Throw hot. #americanfootball #nfl #footballiq #quarterback #sportsiq
+Blitz coming? 🏈 Throw hot. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### YouTube Shorts
@@ -125,12 +132,14 @@ Blitz coming? 🏈 Throw hot. #americanfootball #nfl #footballiq #quarterback #s
 When a linebacker blitzes, the space he leaves is open for a moment. Hold the ball and the extra rusher arrives. Throw the hot route right away, into the space he just left.
 
 Quarterbacks: hold it or throw hot?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Quarterbacks: hold it or throw hot? 👇
 ```
@@ -155,13 +164,14 @@ Want to lose a one-on-one? Dive in. 🛑
 Patience wins the 1v1.
 
 Do you dive in or wait? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #defending #footballtactics #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Don't dive in 🛑 Close fast, slow down, side-on. #football #soccer #defending #footballtactics #soccercoaching
+Don't dive in 🛑 Close fast, slow down, side-on. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #defending #footballtactics #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -172,12 +182,14 @@ Don't dive in 🛑 Close fast, slow down, side-on. #football #soccer #defending 
 Sprint in and lunge, and one touch takes the attacker past you and toward goal. Instead: close fast, slow down, get side-on and show him toward the touchline. Every second you delay him, your team gets back.
 
 Do you dive in or wait?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #defending
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defenders: what's the hardest attacker type to face 1v1? 👇
 ```
@@ -196,13 +208,14 @@ Defenders: what's the hardest attacker type to face 1v1? 👇
 La paciencia gana el uno contra uno.
 
 ¿Te lanzas o esperas? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-No te lances 🛑 Cierra rápido, frena, de perfil. #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol
+No te lances 🛑 Cierra rápido, frena, de perfil. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #unocontrauno #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -213,12 +226,14 @@ No te lances 🛑 Cierra rápido, frena, de perfil. #fútbol #tácticadefútbol 
 Si llegas corriendo y te lanzas, un toque basta para que el atacante te supere rumbo al arco. Mejor: cierra rápido, frena, ponte de perfil y llévalo hacia la banda. Cada segundo que lo frenas, tu equipo vuelve.
 
 ¿Te lanzas o esperas?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensores: ¿qué tipo de atacante les cuesta más en el uno contra uno? 👇
 ```
@@ -243,13 +258,14 @@ You ran back to the middle like your coach said. And still got passed. 🎾
 Middle of his angles, not the middle of the court.
 
 After a cross-court shot, where do you recover? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Back to the middle? 🎾 Not quite. #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
+Back to the middle? 🎾 Not quite. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
@@ -260,12 +276,14 @@ Back to the middle? 🎾 Not quite. #tennis #tennistips #tennisstrategy #sportsi
 After a cross-court shot, the centre mark is not always the right place to recover. Draw your opponent's two extreme shots and stand in the middle of that angle: a step short of the centre on the side you hit to.
 
 After a cross-court shot, where do you recover?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #tennisstrategy
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 After a cross-court shot, where do you recover? 👇
 ```
@@ -290,13 +308,14 @@ You lose the ball. The next seconds decide everything. ⏱️
 Right after losing it, they aren't organised yet.
 
 Does your team counter-press or drop? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #gegenpressing #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Lost it? Press now ⏱️ The counter-press. #football #soccer #footballtactics #gegenpressing #soccercoaching
+Lost it? Press now ⏱️ The counter-press. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #gegenpressing #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -307,12 +326,14 @@ Lost it? Press now ⏱️ The counter-press. #football #soccer #footballtactics 
 You lose the ball. If the nearest players jog back, the opponent turns and plays forward. If they press at once, surround the ball and close the forward pass, the opponent is caught still disorganised.
 
 Does your team counter-press or drop?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Does your team counter-press or drop after losing the ball? 👇
 ```
@@ -331,13 +352,14 @@ Pierdes el balón. Los segundos siguientes lo deciden todo. ⏱️
 Justo después de perderlo, el rival todavía no está ordenado.
 
 ¿Tu equipo presiona tras pérdida o repliega? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿La perdiste? Presiona ya ⏱️ Presión tras pérdida. #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol
+¿La perdiste? Presiona ya ⏱️ Presión tras pérdida. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #presión #gegenpressing #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -348,12 +370,14 @@ Justo después de perderlo, el rival todavía no está ordenado.
 Pierdes el balón. Si los más cercanos trotan hacia atrás, el rival gira y juega vertical. Si presionan de inmediato, rodean el balón y cierran el pase adelante, al rival lo agarran todavía desordenado.
 
 ¿Tu equipo presiona tras pérdida o repliega?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #presión
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 ¿Tu equipo presiona tras pérdida o repliega? 👇
 ```
@@ -378,13 +402,14 @@ He's denied every time. So stop fighting for the ball. 🏀
 The harder he denies, the more space behind him.
 
 Fight for the ball or go backdoor? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #hoops #basketballtips #basketballiq #sportsiq
 ```
 
 ### TikTok
 ```
-Denied? Go backdoor 🏀 #basketball #hoops #basketballtips #basketballiq #sportsiq
+Denied? Go backdoor 🏀 Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #hoops #basketballtips #basketballiq #sportsiq
 ```
 
 ### YouTube Shorts
@@ -395,12 +420,14 @@ Denied? Go backdoor 🏀 #basketball #hoops #basketballtips #basketballiq #sport
 Your defender overplays the pass. If you keep popping out further, the pass gets deflected. Take one step out, let him jump it, then cut behind him to the rim for a bounce pass.
 
 Fight for the ball or go backdoor?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #hoops #basketballtips
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Who's the best backdoor cutter you've played with? 👇
 ```

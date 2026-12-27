@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The player approaches cross-court and runs to the middle of the net; the opponent has a wide-open line for the passing shot.
 - **Solución:** Approach down the line and follow the ball to the net, slightly to that side: the line is covered and the cross-court pass is a harder, longer shot.
 - **Regla para recordar:** Approach down the line, and follow the ball to the net.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "Good approach. Perfect position at the net. Still passed. Why?"
 - **CTA:** EN "Where do you hit your approach?"
 

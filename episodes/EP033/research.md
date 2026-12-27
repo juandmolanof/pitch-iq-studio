@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The second defender stands level with the presser; one dribble past the first defender beats both.
 - **Solución:** The second defender drops goal-side at an angle behind the presser, so if the presser is beaten the cover is already there to engage.
 - **Regla para recordar:** Second defender: behind, at an angle, never level.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel beginner
 - **Hook:** EN "One dribble beats two defenders. How is that possible?" / ES "Un regate supera a dos defensores. ¿Cómo es posible?"
 - **CTA:** EN "Do you stand level or behind your teammate?" / ES "¿Te pones en línea o detrás de tu compañero?"
 

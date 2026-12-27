@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP053", "american_football", "2027-W06", "2027-02-11",
+    E = Ep("EP053", "american_football", "2027-W06", "2027-02-11", variable=dict(actors=["D1"]),
       title=("The Bootleg: Why the End Must Stay Outside",),
       brand="SPORT IQ · BOOTLEG",
       hook=("He chased the running back. The quarterback had the ball.",),

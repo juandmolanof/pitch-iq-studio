@@ -5,42 +5,42 @@ Estado: SCRIPT_READY v01, pendiente de la aprobación de Juan. No se ha publicad
 ## English
 
 **Title options**
-1. Goal kicks: the rules give you free time
-2. Why centre-backs split inside the box on goal kicks
+1. Back to goal: turn or play it back?
+2. Read the defender before the ball arrives
 
 **Description**
-On a goal kick, opponents must stay outside the penalty area until the ball is kicked and clearly moves (Law 16). Split your centre-backs wide inside the box and that rule gives you time to play out.
+Before the pass, check your shoulder. If the defender is tight, protect the ball on the safe side. If he is loose, take your first touch forward and face him. Most players receive with their back to goal out of habit.
 
-Split wide inside the box
-They wait outside: use the time
+Tight: protect on the safe side
+Loose: first touch forward
 
 Simulated example for teaching purposes.
 
-**CTA:** Short or long: what does your team do? Follow PITCH IQ for one tactical idea at a time.
+**CTA:** Do you turn or play it back? Follow PITCH IQ for one tactical idea at a time.
 
-**Cover text (2 lines):** FREE TIME / *from the rulebook*
+**Cover text (2 lines):** TIGHT OR LOOSE? / *read it first*
 
-**Hashtags (6):** #football #soccer #footballtactics #buildup #soccercoaching #footballiq
+**Hashtags (6):** #football #soccer #1v1 #footballskills #soccertips #footballiq
 
 ## Español (LatAm neutro)
 
 **Opciones de título**
-1. Saque de meta: el reglamento te regala tiempo
-2. Por qué los centrales se abren dentro del área en el saque
+1. De espaldas: ¿te giras o la devuelves?
+2. Lee al defensor antes de que llegue el balón
 
 **Descripción**
-En el saque de meta, los rivales deben quedarse fuera del área hasta que el balón se patea y se mueve claramente (Regla 16). Abre a tus centrales dentro del área y esa regla te da tiempo para salir jugando.
+Antes del pase, mira por encima del hombro. Si el defensor está encima, protege el balón del lado seguro. Si está lejos, tu primer toque va hacia adelante y lo encaras. Casi todos reciben de espaldas por costumbre.
 
-Ábranse dentro del área
-Ellos esperan afuera: usa el tiempo
+Encima: protégela del lado seguro
+Lejos: primer toque adelante
 
 Ejemplo simulado con fines didácticos.
 
-**CTA:** ¿Corto o largo: qué hace tu equipo? Sigue a PITCH IQ: una idea táctica a la vez.
+**CTA:** ¿Te giras o la devuelves? Sigue a PITCH IQ: una idea táctica a la vez.
 
-**Texto de portada (2 líneas):** TIEMPO GRATIS / *del reglamento*
+**Texto de portada (2 líneas):** ¿ENCIMA O LEJOS? / *léelo antes*
 
-**Hashtags (6):** #fútbol #tácticadefútbol #salidajugando #reglamento #entrenadordefútbol #inteligenciatáctica
+**Hashtags (6):** #fútbol #1contra1 #tácticadefútbol #consejosdefútbol #futbolamateur #inteligenciatáctica
 
 ## Fuentes y atribución
 

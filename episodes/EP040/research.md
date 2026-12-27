@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The shooter stands too close to the paint; his defender helps on the drive and recovers in one step.
 - **Solución:** The shooter spaces to the corner three; if his defender helps, the kick-out leaves him too far to recover.
 - **Regla para recordar:** When a teammate drives, get wide: distance makes the kick-out open.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "Same drive, same pass. One shot is open, one isn't. Why?"
 - **CTA:** EN "Where do you stand when a teammate drives?"
 

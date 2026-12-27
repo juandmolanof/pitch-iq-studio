@@ -12,7 +12,7 @@
   "version": "v01",
   "sport": "basketball",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 35.0,
+  "duration_sec": 38.5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -147,7 +147,7 @@
           "y": 60
         },
         "fov_deg_vertical": 50,
-        "movement": "slow push-in 5%"
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
@@ -209,6 +209,13 @@
         }
       ],
       "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "DENIED?\ngo behind him",
+          "target": "screen"
+        },
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
@@ -344,6 +351,13 @@
           "type": "ground_zone_green_translucent",
           "text_en": "EMPTY BEHIND",
           "target": "polygon:(70,56)(92,56)(92,76)(70,76)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(36,50)"
         },
         {
           "start_sec": 3.5,
@@ -510,6 +524,13 @@
           "type": "red_x_icon_and_ring",
           "text_en": "DEFLECTED",
           "target": "X2"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(36,50)"
         },
         {
           "start_sec": 7.5,
@@ -696,6 +717,13 @@
         {
           "start_sec": 14.0,
           "end_sec": 16.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(36,50)"
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen"
@@ -876,15 +904,15 @@
       ],
       "overlays": [
         {
-          "start_sec": 16.7,
+          "start_sec": 18.0,
           "end_sec": 24.0,
           "type": "run_line_dashed_green",
           "text_en": "",
           "target": "O2 cut"
         },
         {
-          "start_sec": 17.3,
-          "end_sec": 17.9,
+          "start_sec": 18.0,
+          "end_sec": 24.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O2 bounce"
@@ -895,6 +923,13 @@
           "type": "label_chip_green_check",
           "text_en": "OPEN AT THE RIM",
           "target": "O2"
+        },
+        {
+          "start_sec": 16.0,
+          "end_sec": 24.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(36,50)"
         },
         {
           "start_sec": 16.0,
@@ -1044,6 +1079,13 @@
         {
           "start_sec": 24.0,
           "end_sec": 30.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(36,50)"
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 30.0,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen"
@@ -1081,7 +1123,7 @@
       "id": "S7",
       "name": "Rule card + CTA",
       "start_sec": 30.0,
-      "end_sec": 35.0,
+      "end_sec": 38.5,
       "camera": {
         "type": "overhead_tilted",
         "position_desc": "High behind the offense at half court, tilted ~55 deg, looking toward the basket; frame x 30-100",
@@ -1147,21 +1189,21 @@
       "overlays": [
         {
           "start_sec": 30.1,
-          "end_sec": 35.0,
+          "end_sec": 38.5,
           "type": "title_card",
           "text_en": "BACKDOOR CUT",
           "target": "screen"
         },
         {
           "start_sec": 30.5,
-          "end_sec": 35.0,
+          "end_sec": 38.5,
           "type": "rule_line_1",
           "text_en": "Overplayed? Go backdoor",
           "target": "screen"
         },
         {
           "start_sec": 31.3,
-          "end_sec": 35.0,
+          "end_sec": 38.5,
           "type": "rule_line_2",
           "text_en": "Step out, then cut behind",
           "target": "screen"
@@ -1174,21 +1216,28 @@
           "target": "screen"
         },
         {
+          "start_sec": 35.0,
+          "end_sec": 38.5,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY TUE · THU · SAT",
+          "target": "screen"
+        },
+        {
           "start_sec": 30.0,
-          "end_sec": 35.0,
+          "end_sec": 38.5,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen"
         },
         {
           "start_sec": 30.0,
-          "end_sec": 35.0,
+          "end_sec": 38.5,
           "type": "brand_chip_top_left",
           "text_en": "SPORT IQ · BACKDOOR CUT",
           "target": "screen"
         }
       ],
-      "voiceover_en": "Overplayed? Go backdoor. Would you fight for the ball, or go behind him?",
+      "voiceover_en": "Overplayed? Go backdoor. Would you fight for the ball, or go behind him? Follow for a new play every Tuesday, Thursday and Saturday.",
       "caption_cues_en": [
         {
           "start_sec": 30.15,
@@ -1202,13 +1251,23 @@
         },
         {
           "start_sec": 31.92,
-          "end_sec": 33.69,
+          "end_sec": 33.68,
           "text": "Would you fight for the ball,"
         },
         {
-          "start_sec": 33.69,
-          "end_sec": 34.85,
+          "start_sec": 33.68,
+          "end_sec": 34.84,
           "text": "or go behind him?"
+        },
+        {
+          "start_sec": 34.84,
+          "end_sec": 36.95,
+          "text": "Follow for a new play every Tuesday,"
+        },
+        {
+          "start_sec": 36.95,
+          "end_sec": 38.35,
+          "text": "Thursday and Saturday."
         }
       ],
       "transition": "end",
@@ -1229,7 +1288,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 88
+        "en": 98
       }
     },
     "music": {
@@ -1279,7 +1338,16 @@
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
     "English only: no Spanish fields, captions or overlays in this multisport episode",
     "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
-    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O1's starting spot (36,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Right wing (DENIED) (O2) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'He's denied every time. So stop fighting for the ball.' → expected: 'The harder he denies, the more space he leaves behind him.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

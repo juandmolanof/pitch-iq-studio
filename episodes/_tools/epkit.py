@@ -18,6 +18,7 @@ import pitchlib
 from pitchlib import check, to_v3
 from contract import normalize, repo_validate
 import docslib
+import visual
 
 # extra event vocab -------------------------------------------------------------------------------
 BALL_TYPES = {"pass_ground", "pass_lofted", "switch_pass", "through_pass", "cross_ground", "cross_lofted", "cutback", "shot_ground", "shot",
@@ -90,6 +91,18 @@ FIELDS = {
 DO_NOT_USE = ["broadcast footage", "club, team or league crests and logos", "real player or driver likenesses or names", "third-party voices or music"]
 
 # event helpers (times RELATIVE to the scene start) ----------------------------------------------
+# Growth rules (Juan, 2026-12-27): from EP013 on, every unapproved episode opens with a big headline on frame 0,
+# starts tight on the key duel, and ends with a spoken + on-screen "follow" line naming the publish days.
+GROWTH_FROM = 13
+FOLLOW_SEC = 3.5
+FOLLOW = {True: (("Follow for a new play every Monday, Wednesday and Friday.", "FOLLOW · NEW PLAY MON · WED · FRI"),
+                 ("Síguenos: una jugada nueva cada lunes, miércoles y viernes.", "SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE")),
+          False: (("Follow for a new play every Tuesday, Thursday and Saturday.", "FOLLOW · NEW PLAY TUE · THU · SAT"), ("", ""))}
+GROWTH_QA = ["S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+             "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+             "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+             "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)"]
+
 def mv(t, actor, to, dur, type="run", notes=""): return {"k": "mv", "t": t, "actor": actor, "to": to, "dur": dur, "type": type, "notes": notes}
 def ball(t, actor, type, target=None, dur=0.6, to=None, notes=""): return {"k": "ball", "t": t, "actor": actor, "type": type, "target": target, "dur": dur, "to": to, "notes": notes}
 def hl(t, actor, dur, notes=""): return {"k": "act", "t": t, "actor": actor, "type": "highlight", "dur": dur, "notes": notes}
@@ -133,6 +146,7 @@ class Ep:
         s.meta = meta; s.players = []; s.specs = []; s.saved = {}
         s.teams = meta.get("teams", s.F["teams"])
         s.cam = None; s.base_holder = None; s.base_ball = None
+        s.growth = int(id[2:]) >= GROWTH_FROM
 
     # cast --------------------------------------------------------------------------------------
     def p(s, id, team, en, es_or_x, *rest):
@@ -160,8 +174,14 @@ class Ep:
         s.specs.append(dict(kind="still", name=name, dur=dur, section=section, vo=vo, of=of, at=at, events=list(events), overlays=list(overlays), move=move,
                             cam=cam, transition=transition, sfx=list(sfx), ghosts=ghosts, risk=risk, note=note))
     def rule(s, dur, vo, title, lines, cta, section=("KEY PRINCIPLE", "PRINCIPIO CLAVE"), risk=None):
+        base = dur
+        if s.growth:
+            (fen, cen), (fes, ces) = FOLLOW[s.football]
+            dur = round(base + FOLLOW_SEC, 2)
+            vo = (vo[0] + " " + fen, vo[1] + " " + fes) if s.football else ((vo[0] if isinstance(vo, (tuple, list)) else vo) + " " + fen,)
         ovs = [o(0.1, dur, "title_card", *title)] + [o(0.5 + 0.8 * i, dur, f"rule_line_{i+1}", *ln) for i, ln in enumerate(lines)]
-        ovs.append(o(max(0.6, dur - 2.2), dur, "cta_chip", *cta))
+        ovs.append(o(max(0.6, base - 2.2), base, "cta_chip", *cta))
+        if s.growth: ovs.append(o(base, dur, "follow_cta_card", cen, ces))
         s.specs.append(dict(kind="rule", name="Rule card + CTA", dur=dur, section=section, vo=vo, events=[], overlays=ovs,
                             move="static; frozen pitch blurred behind 80% dark overlay", cam=None, transition="end",
                             sfx=[(0.5, "soft UI tick per rule line")], risk=risk, note=None, lines=lines, title=title, cta=cta))
@@ -212,7 +232,17 @@ class Ep:
             else:
                 sc["initial_state"] = None; sc["events"] = []; sc["_spec"] = sp
             if i == 0 and "base" in s.saved: s.saved["base"]["t"] = 0.0
-            sc["overlays"] = [s._ov(a, b, ov) for ov in sp["overlays"]]
+            spov = sp["overlays"]
+            if s.growth and sp["kind"] == "play": spov = visual.retime_paths(spov, sp["events"], sp["dur"])
+            sc["overlays"] = [s._ov(a, b, ov) for ov in spov]
+            if s.growth and i > 0 and sp["kind"] in ("play", "rewind", "still"):
+                rx, ry = visual.reference(s, [])[1]
+                sc["overlays"].append(s._ov(a, b, o(0, sp["dur"], "fixed_reference_ground_mark", "", "", f"({rx:g},{ry:g})")))
+            if i == 0 and s.growth:
+                hl_txt = [s.meta["pub"][l]["cover"].replace("*", "").replace(" / ", "\n").strip() for l in s.loc]
+                sc["overlays"].insert(0, s._ov(a, b, o(0, min(2.5, sp["dur"]), "hook_headline_xl", hl_txt[0], hl_txt[1] if s.football else "")))
+                cam["movement"] = ("OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), "
+                                   "then pull out to the tactical framing by 2.0 s; then " + cam["movement"])
             for lang, txt in zip(s.loc, sp["vo"] if isinstance(sp["vo"], (tuple, list)) else (sp["vo"],)):
                 sc[f"voiceover_{lang}"] = txt
                 sc[f"caption_cues_{lang}"] = split_cues(txt, a, b) if txt.strip() else []
@@ -360,6 +390,7 @@ class Ep:
         else: qa.append("English only: no Spanish fields, captions or overlays in this multisport episode")
         qa += ["Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
                "Blue/orange team pair; green/red meanings always also carried by icon and text"]
+        if s.growth: qa += GROWTH_QA + visual.qa_lines(s, {"scenes": s.scenes})
         if m.get("illustrative"): qa.append("Every number on screen carries the visible ILLUSTRATIVE tag (Juan's rule for simulated data)")
         prod["qa_checks"] = qa
         football = s.football
@@ -377,6 +408,9 @@ class Ep:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             errs = check(prod, pids, continuity_skip=tuple(s.skip))
+        if s.growth:
+            var, tv, bad = visual.variable_check(s, prod["scenes"])
+            errs = list(errs) + [f"rule 7 single variable ({'/'.join(var)} diverges at +{tv} s): {b} differs before it" for b in bad]
         warn = s.pacing(prod)
         p = normalize(prod)
         json.dump(p, open(f"{D}/production.json", "w"), ensure_ascii=False, indent=2)
@@ -408,6 +442,13 @@ class Ep:
         open(f"{D}/research.md", "w").write(s.research_md(P))
         open(f"{D}/publishing.md", "w").write(s.publishing_md(P))
         open(f"{D}/handoff.md", "w").write(s.handoff_md(P))
+        if s.growth:
+            sb = open(f"{D}/storyboard.md").read()
+            head, rest = sb.split("\n\n", 1)
+            open(f"{D}/storyboard.md", "w").write(head + "\n\n" + visual.three_panels_md(s, P) + "\n" + rest.rstrip("\n") + "\n\n" + visual.shot_notes_md(s, P))
+            hd = open(f"{D}/handoff.md").read()
+            hd = hd.replace("## Dependencias y licencias", visual.rehearsal_md(s, P) + "\n## Dependencias y licencias", 1)
+            open(f"{D}/handoff.md", "w").write(hd)
         open(f"{D}/social_copy.md", "w").write(s.social_md(P))
 
     def _title(s):
@@ -477,7 +518,13 @@ class Ep:
              "2. Interpolar con easing suave; nada se teletransporta. El poseedor del balón solo cambia con pase o recepción.",
              "3. Subtítulos provisionales: re-alinear con la voz real. Máximo 2 líneas, ≤ 42 caracteres por cue, zona segura y 250–1500 px.",
              "4. Si una locución no cabe en su escena, avisar a Claude/Juan para reescribir la frase. No mover eventos."]
-        L += [f"{i+5}. {x}" for i, x in enumerate(m.get("handoff", []))]
+        extra = list(m.get("handoff", []))
+        if s.growth:
+            extra += ["**Primer segundo:** el titular XL (`hook_headline_xl`, 2 líneas, mismo texto que la portada) ya está en pantalla en el fotograma 0. La toma abre en primer plano del duelo clave (jugadores grandes) y se abre al plano táctico hacia los 2 s.",
+                      "**Cierre:** la última tarjeta termina con la línea de seguir (`follow_cta_card`) hablada y en pantalla.",
+                      "**Export final SIN la etiqueta BORRADOR / DRAFT / PREVIEW** ni marcas de agua de trabajo.",
+                      "**Cada versión solo en su idioma:** " + ("la versión ES lleva rótulos, subtítulos, titular, portada y textos de plataforma solo en español (TikTok ES incluido); la EN, solo en inglés." if s.football else "todo en inglés.")]
+        L += [f"{i+5}. {x}" for i, x in enumerate(extra)]
         L += ["", "## Dependencias y licencias (bloquean el render final)", "",
               "- Voz " + ("EN/ES" if s.football else "EN") + ", música, SFX y tipografía: **PENDIENTES**, documentar en `licenses/`.",
               *[f"- {a['name']}: {a['status']}" for a in P["assets"] if a.get("status") != "DO_NOT_USE"],
@@ -497,10 +544,11 @@ class Ep:
             chan = ("PITCH IQ English" if lang == "en" else "PITCH IQ Español") if s.football else "SPORT IQ (EN only)"
             sim = "Simulated example for teaching purposes." if lang == "en" else "Ejemplo simulado con fines didácticos."
             tags = pb["tags"]
+            fol = (FOLLOW[s.football][i][0] + " 🔔") if s.growth else ""
             L += [f"## {lang.upper()} · {chan}", "", f"**Texto de portada:** {pb['cover']}", "", "### Instagram Reels", "```",
-                  sc["ig"].strip(), "", m["cta"][i] + " 👇", "", " ".join(tags), "```", "", "### TikTok", "```", sc["tt"].strip() + " " + " ".join(tags[:5]), "```", "",
-                  "### YouTube Shorts", f"**Título:** `{sc.get('yt', pb['titles'][0])} #Shorts`", "", "**Descripción:**", "```", pb["desc"], "", m["cta"][i], "", sim, " ".join(tags[:3]), "```", "",
-                  "### Comentario fijado (todas las plataformas)", "```", sc["pin"], "```", ""]
+                  sc["ig"].strip(), "", m["cta"][i] + " 👇", *([fol] if fol else []), "", " ".join(tags), "```", "", "### TikTok", "```", sc["tt"].strip() + (" " + fol if fol else "") + " " + " ".join(tags[:5]), "```", "",
+                  "### YouTube Shorts", f"**Título:** `{sc.get('yt', pb['titles'][0])} #Shorts`", "", "**Descripción:**", "```", pb["desc"], "", m["cta"][i], *([fol] if fol else []), "", sim, " ".join(tags[:3]), "```", "",
+                  "### Comentario fijado (todas las plataformas)", *(["Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día."] if s.growth else []), "```", sc["pin"], "```", ""]
         return "\n".join(L)
 
     def calendar_entry(s, P):

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The defender turns to watch the ball; his man runs past him and grabs the offensive rebound.
 - **Solución:** When the shot goes up, find your man, put your back into him and hold him out, then go to the ball.
 - **Regla para recordar:** Find, hit, hold: then go get the ball.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "He's taller, he jumps higher. And he loses the rebound. Why?"
 - **CTA:** EN "Do you find your man or chase the ball?"
 

@@ -16,13 +16,14 @@ He chased the running back. The quarterback had the ball. 🏈
 Backside end: never give up the outside.
 
 Defensive ends: crash or keep contain? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #defense #sportsiq
 ```
 
 ### TikTok
 ```
-Chased the wrong guy 🏈 Keep contain. #americanfootball #nfl #footballiq #defense #sportsiq
+Chased the wrong guy 🏈 Keep contain. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #defense #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Chased the wrong guy 🏈 Keep contain. #americanfootball #nfl #footballiq #defe
 On a bootleg, the quarterback fakes the handoff one way and runs the other. If the backside defensive end crashes inside on the fake, the outside is empty. Squeeze, but keep contain.
 
 Defensive ends: crash or keep contain?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensive ends: crash or keep contain? 👇
 ```

@@ -16,13 +16,14 @@ He's taller, he jumps higher. And he loses the rebound. Why? 🏀
 Find, hit, hold.
 
 Do you find your man or chase the ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #rebounding #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Taller but loses the rebound? 🏀 Box out. #basketball #rebounding #hoops #basketballcoach #sportsiq
+Taller but loses the rebound? 🏀 Box out. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #rebounding #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Taller but loses the rebound? 🏀 Box out. #basketball #rebounding #hoops #bask
 Watch the ball and your man runs right past you for the rebound. When the shot goes up, find your man, put your back into him and hold him out. Then go get the ball.
 
 Do you find your man or chase the ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #rebounding #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Coaches: what's your box-out cue? 👇
 ```

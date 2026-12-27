@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The defender sprints in and lunges; one touch past him and the attacker is through on goal.
 - **Solución:** Close fast, then slow down at about two metres, get side-on and show the attacker toward the touchline while cover arrives.
 - **Regla para recordar:** Close fast, then slow down; side-on, show him away from goal.
-- **Formato:** error / rewind / solution · duración 35.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel beginner
 - **Hook:** EN "Want to lose a one-on-one? Dive in." / ES "¿Quieres perder el uno contra uno? Lánzate."
 - **CTA:** EN "Do you dive in or wait?" / ES "¿Te lanzas o esperas?"
 

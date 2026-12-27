@@ -9,13 +9,13 @@
     "EN",
     "ES"
   ],
-  "title_en": "Nobody Pressing You? Carry It",
-  "title_es": "¿Nadie te presiona? Conduce",
+  "title_en": "The Blind-Side Run",
+  "title_es": "La carrera a la espalda",
   "status": "SCRIPT_READY",
   "version": "v01",
   "sport": "football",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 34.5,
+  "duration_sec": 39.0,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -23,16 +23,16 @@
   "teams": [
     {
       "id": "A",
-      "name_en": "Attacking team (in possession)",
-      "name_es": "Equipo atacante (con balón)",
+      "name_en": "Your team",
+      "name_es": "Tu equipo",
       "kit_primary": "#2F6BFF",
       "kit_secondary": "#FFFFFF",
       "attack_direction": "+x"
     },
     {
-      "id": "D",
-      "name_en": "Defending team",
-      "name_es": "Equipo defensor",
+      "id": "B",
+      "name_en": "Opponent",
+      "name_es": "Rival",
       "kit_primary": "#FF7A1A",
       "kit_secondary": "#1A1A1A",
       "attack_direction": "-x"
@@ -40,135 +40,163 @@
   ],
   "players": [
     {
-      "id": "A4",
+      "id": "A10",
       "team": "A",
-      "role_en": "Centre-back (ON THE BALL)",
-      "role_es": "Central (CON BALÓN)",
+      "role_en": "Your attacking midfielder (ON THE BALL)",
+      "role_es": "Tu mediapunta (CON BALÓN)",
       "initial_position": {
-        "x": 30,
+        "x": 65,
         "y": 40
       }
     },
     {
-      "id": "A5",
+      "id": "A9",
       "team": "A",
-      "role_en": "Centre-back",
-      "role_es": "Central",
+      "role_en": "YOU (striker)",
+      "role_es": "TÚ (delantero)",
       "initial_position": {
-        "x": 30,
-        "y": 62
+        "x": 82,
+        "y": 58
       }
     },
     {
-      "id": "A6",
+      "id": "A7",
       "team": "A",
-      "role_en": "Holding midfielder",
-      "role_es": "Volante de contención",
+      "role_en": "Your winger",
+      "role_es": "Tu extremo",
       "initial_position": {
-        "x": 40,
-        "y": 54
+        "x": 80,
+        "y": 88
       }
     },
     {
       "id": "A8",
       "team": "A",
-      "role_en": "Central midfielder",
-      "role_es": "Interior",
+      "role_en": "Your midfielder",
+      "role_es": "Tu volante",
       "initial_position": {
-        "x": 52,
-        "y": 34
+        "x": 58,
+        "y": 60
       }
     },
     {
-      "id": "D9",
-      "team": "D",
-      "role_en": "Forward",
-      "role_es": "Delantero",
+      "id": "B5",
+      "team": "B",
+      "role_en": "Their centre-back (YOUR MARKER)",
+      "role_es": "Su central (TU MARCA)",
       "initial_position": {
-        "x": 48,
-        "y": 52
+        "x": 84,
+        "y": 55
       }
     },
     {
-      "id": "D10",
-      "team": "D",
-      "role_en": "Midfielder on A6",
-      "role_es": "Volante sobre A6",
+      "id": "B4",
+      "team": "B",
+      "role_en": "Their centre-back",
+      "role_es": "Su central",
       "initial_position": {
-        "x": 44,
-        "y": 56
-      }
-    },
-    {
-      "id": "D8",
-      "team": "D",
-      "role_en": "Midfielder on A8",
-      "role_es": "Volante sobre A8",
-      "initial_position": {
-        "x": 56,
+        "x": 84,
         "y": 38
+      }
+    },
+    {
+      "id": "B2",
+      "team": "B",
+      "role_en": "Their full-back",
+      "role_es": "Su lateral",
+      "initial_position": {
+        "x": 82,
+        "y": 78
+      }
+    },
+    {
+      "id": "B6",
+      "team": "B",
+      "role_en": "Their midfielder",
+      "role_es": "Su volante",
+      "initial_position": {
+        "x": 70,
+        "y": 48
+      }
+    },
+    {
+      "id": "B1",
+      "team": "B",
+      "role_en": "Their goalkeeper",
+      "role_es": "Su arquero",
+      "initial_position": {
+        "x": 98,
+        "y": 50
       }
     }
   ],
   "initial_ball_state": {
-    "holder": "A4",
+    "holder": "A10",
     "position": {
-      "x": 30.6,
-      "y": 40,
+      "x": 65.6,
+      "y": 40.5,
       "z_m": 0.11
     }
   },
   "scenes": [
     {
       "id": "S1",
-      "name": "Hook: sideways",
+      "name": "Hook: where he can't see",
       "start_sec": 0.0,
       "end_sec": 3.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
-        "movement": "slow push-in 5%"
+        "fov_deg_vertical": 52,
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 82,
+            "y": 58
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": "A10",
         "ball_position": {
-          "x": 30.6,
-          "y": 40,
+          "x": 65.6,
+          "y": 40.5,
           "z_m": 0.11
         }
       },
@@ -176,61 +204,77 @@
         {
           "time_sec": 0.2,
           "type": "highlight",
-          "actor_id": "A4",
+          "actor_id": "A9",
           "duration_sec": 3.3,
           "notes": ""
         }
       ],
       "overlays": [
         {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "HE CAN'T SEE YOU\nrun behind him",
+          "target": "screen",
+          "text_es": "NO TE VE\nve a su espalda"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
           "start_sec": 0.6,
           "end_sec": 3.5,
-          "type": "ground_zone_neutral",
-          "text_en": "SPACE",
-          "target": "polygon:(32,30)(46,30)(46,46)(32,46)",
-          "text_es": "ESPACIO"
+          "type": "vision_cone_orange",
+          "text_en": "",
+          "target": "B5",
+          "text_es": ""
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "section_chip_top_left_2",
-          "text_en": "WHY?",
+          "text_en": "IN BEHIND?",
           "target": "screen",
-          "text_es": "¿POR QUÉ?"
+          "text_es": "¿A LA ESPALDA?"
         },
         {
           "start_sec": 0.0,
           "end_sec": 3.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Space in front, no pressure. And he passes sideways.",
+      "voiceover_en": "Want to get behind him? Go where he can't see you.",
       "caption_cues_en": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.88,
-          "text": "Space in front, no pressure."
+          "end_sec": 1.67,
+          "text": "Want to get behind him?"
         },
         {
-          "start_sec": 1.88,
+          "start_sec": 1.67,
           "end_sec": 3.35,
-          "text": "And he passes sideways."
+          "text": "Go where he can't see you."
         }
       ],
-      "voiceover_es": "Espacio adelante, sin presión. Y la pasa al costado.",
+      "voiceover_es": "¿Quieres ganarle la espalda? Ve donde no te ve.",
       "caption_cues_es": [
         {
           "start_sec": 0.15,
-          "end_sec": 1.98,
-          "text": "Espacio adelante, sin presión."
+          "end_sec": 2.03,
+          "text": "¿Quieres ganarle la espalda?"
         },
         {
-          "start_sec": 1.98,
+          "start_sec": 2.03,
           "end_sec": 3.35,
-          "text": "Y la pasa al costado."
+          "text": "Ve donde no te ve."
         }
       ],
       "transition": "cut",
@@ -247,53 +291,61 @@
     },
     {
       "id": "S2",
-      "name": "Setup: free ball",
+      "name": "Setup: he watches the ball",
       "start_sec": 3.5,
-      "end_sec": 7.0,
+      "end_sec": 7.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 82,
+            "y": 58
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": "A10",
         "ball_position": {
-          "x": 30,
+          "x": 65,
           "y": 40,
           "z_m": 0.11
         }
@@ -302,23 +354,39 @@
         {
           "time_sec": 3.8,
           "type": "highlight",
-          "actor_id": "A4",
-          "duration_sec": 3.0,
+          "actor_id": "B5",
+          "duration_sec": 3.5,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 3.9,
-          "end_sec": 7.0,
-          "type": "label_chip_white",
-          "text_en": "NO PRESSURE",
-          "target": "A4",
-          "text_es": "SIN PRESIÓN"
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.5,
+          "type": "vision_cone_orange",
+          "text_en": "HE SEES",
+          "target": "B5",
+          "text_es": "LO QUE VE"
         },
         {
           "start_sec": 3.5,
-          "end_sec": 7.0,
+          "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
           "type": "section_chip_top_left_2",
           "text_en": "THE SETUP",
           "target": "screen",
@@ -326,37 +394,37 @@
         },
         {
           "start_sec": 3.5,
-          "end_sec": 7.0,
+          "end_sec": 7.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Nobody is pressing him. There's space ahead.",
+      "voiceover_en": "He's watching the ball. You're behind his shoulder.",
       "caption_cues_en": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.34,
-          "text": "Nobody is pressing him."
+          "end_sec": 5.38,
+          "text": "He's watching the ball."
         },
         {
-          "start_sec": 5.34,
-          "end_sec": 6.85,
-          "text": "There's space ahead."
+          "start_sec": 5.38,
+          "end_sec": 7.35,
+          "text": "You're behind his shoulder."
         }
       ],
-      "voiceover_es": "Nadie lo presiona. Hay espacio adelante.",
+      "voiceover_es": "Él mira el balón. Tú estás detrás de su hombro.",
       "caption_cues_es": [
         {
           "start_sec": 3.65,
-          "end_sec": 5.16,
-          "text": "Nadie lo presiona."
+          "end_sec": 5.12,
+          "text": "Él mira el balón."
         },
         {
-          "start_sec": 5.16,
-          "end_sec": 6.85,
-          "text": "Hay espacio adelante."
+          "start_sec": 5.12,
+          "end_sec": 7.35,
+          "text": "Tú estás detrás de su hombro."
         }
       ],
       "transition": "cut",
@@ -364,175 +432,212 @@
     },
     {
       "id": "S3",
-      "name": "A · Pass sideways",
-      "start_sec": 7.0,
-      "end_sec": 13.5,
+      "name": "A · In front of him",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 82,
+            "y": 58
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": "A10",
         "ball_position": {
-          "x": 30,
+          "x": 65,
           "y": 40,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 7.6,
-          "type": "shift_and_press",
-          "actor_id": "D9",
+          "time_sec": 7.7,
+          "type": "come_to_ball",
+          "actor_id": "A9",
           "from": {
-            "x": 48,
-            "y": 52
-          },
-          "to": {
-            "x": 38,
+            "x": 82,
             "y": 58
           },
-          "duration_sec": 1.4,
+          "to": {
+            "x": 77,
+            "y": 52
+          },
+          "duration_sec": 0.9,
           "notes": ""
         },
         {
-          "time_sec": 7.6,
-          "type": "pass_ground",
-          "actor_id": "A4",
-          "target_id": "A5",
+          "time_sec": 8.3,
+          "type": "step_in_to_intercept",
+          "actor_id": "B5",
           "from": {
-            "x": 30,
-            "y": 40
+            "x": 84,
+            "y": 55
           },
           "to": {
-            "x": 30,
-            "y": 62
+            "x": 78.5,
+            "y": 51
           },
           "duration_sec": 0.8,
           "notes": ""
         },
         {
-          "time_sec": 9.0,
+          "time_sec": 8.4,
+          "type": "pass_ground",
+          "actor_id": "A10",
+          "target_id": "A9",
+          "from": {
+            "x": 65,
+            "y": 40
+          },
+          "to": {
+            "x": 77,
+            "y": 52
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.1,
           "type": "freeze_frame",
           "actor_id": null,
-          "duration_sec": 4.5,
-          "notes": "A5 pressed, no progress."
+          "duration_sec": 5.4,
+          "notes": "Freeze as B5 reaches the passing lane, before the touch."
         }
       ],
       "overlays": [
         {
-          "start_sec": 7.6,
-          "end_sec": 8.4,
-          "type": "pass_line_solid_white",
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 9.1,
+          "type": "vision_cone_orange",
           "text_en": "",
-          "target": "A4->A5",
+          "target": "B5",
           "text_es": ""
         },
         {
-          "start_sec": 9.0,
-          "end_sec": 13.5,
+          "start_sec": 9.1,
+          "end_sec": 14.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A10->A9",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.1,
+          "end_sec": 14.5,
           "type": "red_x_icon_and_ring",
-          "text_en": "NOTHING GAINED",
-          "target": "A5",
-          "text_es": "NADA GANADO"
+          "text_en": "HE SEES YOU",
+          "target": "A9",
+          "text_es": "TE VE"
         },
         {
-          "start_sec": 7.0,
-          "end_sec": 13.5,
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
           "type": "section_chip_top_left_2",
-          "text_en": "A · SIDEWAYS",
+          "text_en": "A · IN FRONT",
           "target": "screen",
-          "text_es": "A · AL COSTADO"
+          "text_es": "A · DELANTE"
         },
         {
-          "start_sec": 7.0,
-          "end_sec": 13.5,
+          "start_sec": 7.5,
+          "end_sec": 14.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "He passes it sideways straight away. Nothing gained, and their forward just shifts across.",
+      "voiceover_en": "You come in front of him. He sees you, and steps in to cut it out.",
       "caption_cues_en": [
         {
-          "start_sec": 7.15,
-          "end_sec": 9.61,
-          "text": "He passes it sideways straight away."
+          "start_sec": 7.65,
+          "end_sec": 10.35,
+          "text": "You come in front of him."
         },
         {
-          "start_sec": 9.61,
-          "end_sec": 11.42,
-          "text": "Nothing gained, and their"
-        },
-        {
-          "start_sec": 11.42,
-          "end_sec": 13.35,
-          "text": "forward just shifts across."
+          "start_sec": 10.35,
+          "end_sec": 14.35,
+          "text": "He sees you, and steps in to cut it out."
         }
       ],
-      "voiceover_es": "La pasa al costado enseguida. No gana nada, y su delantero solo se acomoda.",
+      "voiceover_es": "Te pones delante de él. Te ve, y se adelanta para cortar.",
       "caption_cues_es": [
         {
-          "start_sec": 7.15,
-          "end_sec": 9.53,
-          "text": "La pasa al costado enseguida."
+          "start_sec": 7.65,
+          "end_sec": 10.51,
+          "text": "Te pones delante de él."
         },
         {
-          "start_sec": 9.53,
-          "end_sec": 10.82,
-          "text": "No gana nada,"
-        },
-        {
-          "start_sec": 10.82,
-          "end_sec": 13.35,
-          "text": "y su delantero solo se acomoda."
+          "start_sec": 10.51,
+          "end_sec": 14.35,
+          "text": "Te ve, y se adelanta para cortar."
         }
       ],
       "transition": "rewind_effect",
       "sfx": [
         {
-          "time_sec": 7.6,
+          "time_sec": 8.4,
           "desc": "pass"
         },
         {
-          "time_sec": 9.0,
+          "time_sec": 9.1,
           "desc": "freeze click + short negative tone"
         }
       ]
@@ -540,98 +645,114 @@
     {
       "id": "S4",
       "name": "Reset: same start",
-      "start_sec": 13.5,
-      "end_sec": 15.5,
+      "start_sec": 14.5,
+      "end_sec": 16.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "ease back to the setup framing"
       },
       "restore_state_at_end": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 82,
+            "y": 58
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": "A10",
         "ball_position": {
-          "x": 30.6,
-          "y": 40,
+          "x": 65.6,
+          "y": 40.5,
           "z_m": 0.11
         },
         "restored_from_time_sec": 0.0
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 77,
+            "y": 52
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 38,
-            "y": 58
+          "B5": {
+            "x": 78.5,
+            "y": 51
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A5",
+        "ball_holder": "A9",
         "ball_position": {
-          "x": 30,
-          "y": 62,
+          "x": 77,
+          "y": 52,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 13.5,
+          "time_sec": 14.5,
           "type": "rewind",
           "actor_id": null,
           "duration_sec": 2.0,
@@ -640,399 +761,475 @@
       ],
       "overlays": [
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen",
           "text_es": "MISMO INICIO"
         },
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "section_chip_top_left_2",
           "text_en": "RESET",
           "target": "screen",
           "text_es": "MISMO INICIO"
         },
         {
-          "start_sec": 13.5,
-          "end_sec": 15.5,
+          "start_sec": 14.5,
+          "end_sec": 16.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
       "voiceover_en": "Same start.",
       "caption_cues_en": [
         {
-          "start_sec": 13.65,
-          "end_sec": 15.35,
+          "start_sec": 14.65,
+          "end_sec": 16.35,
           "text": "Same start."
         }
       ],
       "voiceover_es": "Mismo inicio.",
       "caption_cues_es": [
         {
-          "start_sec": 13.65,
-          "end_sec": 15.35,
+          "start_sec": 14.65,
+          "end_sec": 16.35,
           "text": "Mismo inicio."
         }
       ],
       "transition": "cut",
       "sfx": [
         {
-          "time_sec": 13.5,
+          "time_sec": 14.5,
           "desc": "rewind whoosh (original/licensed)"
         }
       ]
     },
     {
       "id": "S5",
-      "name": "B · Carry it",
-      "start_sec": 15.5,
-      "end_sec": 23.5,
+      "name": "B · Around his back",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "static"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 30,
+          "A10": {
+            "x": 65,
             "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 82,
+            "y": 58
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 52,
-            "y": 34
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
-          },
-          "D8": {
-            "x": 56,
+          "B4": {
+            "x": 84,
             "y": 38
+          },
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": "A10",
         "ball_position": {
-          "x": 30.6,
-          "y": 40,
+          "x": 65.6,
+          "y": 40.5,
           "z_m": 0.11
         }
       },
       "events": [
         {
-          "time_sec": 15.7,
-          "type": "carry_into_space",
-          "actor_id": "A4",
+          "time_sec": 16.7,
+          "type": "drift_blind_side",
+          "actor_id": "A9",
           "from": {
-            "x": 30,
-            "y": 40
+            "x": 82,
+            "y": 58
           },
           "to": {
-            "x": 42,
-            "y": 38
-          },
-          "duration_sec": 1.6,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.0,
-          "type": "step_out",
-          "actor_id": "D8",
-          "from": {
-            "x": 56,
-            "y": 38
-          },
-          "to": {
-            "x": 48,
-            "y": 39
-          },
-          "duration_sec": 1.2,
-          "notes": ""
-        },
-        {
-          "time_sec": 16.5,
-          "type": "move_away",
-          "actor_id": "A8",
-          "from": {
-            "x": 52,
-            "y": 34
-          },
-          "to": {
-            "x": 55,
-            "y": 30
+            "x": 83,
+            "y": 63
           },
           "duration_sec": 0.8,
           "notes": ""
         },
         {
-          "time_sec": 17.4,
-          "type": "pass_ground",
-          "actor_id": "A4",
-          "target_id": "A8",
+          "time_sec": 17.5,
+          "type": "blind_side_run_in_behind",
+          "actor_id": "A9",
           "from": {
-            "x": 42,
-            "y": 38
+            "x": 83,
+            "y": 63
           },
           "to": {
-            "x": 55,
-            "y": 30
+            "x": 93,
+            "y": 50
           },
-          "duration_sec": 0.6,
+          "duration_sec": 1.5,
           "notes": ""
         },
         {
-          "time_sec": 18.1,
+          "time_sec": 17.6,
+          "type": "pass_ground",
+          "actor_id": "A10",
+          "target_id": "A9",
+          "from": {
+            "x": 65,
+            "y": 40
+          },
+          "to": {
+            "x": 91.67,
+            "y": 51.73
+          },
+          "duration_sec": 1.2,
+          "notes": "Pass played with A9 just behind B5 (x ≈ 83.7 vs 84): onside."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "late_turn",
+          "actor_id": "B5",
+          "from": {
+            "x": 84,
+            "y": 55
+          },
+          "to": {
+            "x": 88,
+            "y": 53
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 19.1,
           "type": "freeze_frame",
           "actor_id": null,
           "duration_sec": 5.4,
-          "notes": "A8 free, facing forward."
+          "notes": "Freeze on the reception in behind, no shot."
         }
       ],
       "overlays": [
         {
-          "start_sec": 15.7,
-          "end_sec": 17.3,
-          "type": "run_line_dashed_blue",
-          "text_en": "CARRY",
-          "target": "A4 path",
-          "text_es": "CONDUCE"
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
         },
         {
-          "start_sec": 17.4,
+          "start_sec": 16.5,
           "end_sec": 18.0,
-          "type": "pass_line_solid_white",
+          "type": "vision_cone_orange",
           "text_en": "",
-          "target": "A4->A8",
+          "target": "B5",
           "text_es": ""
         },
         {
-          "start_sec": 18.1,
-          "end_sec": 23.5,
+          "start_sec": 17.5,
+          "end_sec": 18.1,
+          "type": "offside_line_dashed_white",
+          "text_en": "ONSIDE",
+          "target": "x=84",
+          "text_es": "HABILITADO"
+        },
+        {
+          "start_sec": 19.1,
+          "end_sec": 24.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A10->A9",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.1,
+          "end_sec": 24.5,
           "type": "label_chip_green_check",
-          "text_en": "THE ONE HE LEFT",
-          "target": "A8",
-          "text_es": "EL QUE DEJÓ"
+          "text_en": "IN BEHIND",
+          "target": "A9",
+          "text_es": "A SU ESPALDA"
         },
         {
-          "start_sec": 15.5,
-          "end_sec": 23.5,
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
           "type": "section_chip_top_left_2",
-          "text_en": "B · CARRY",
+          "text_en": "B · BLIND SIDE",
           "target": "screen",
-          "text_es": "B · CONDUCE"
+          "text_es": "B · LADO CIEGO"
         },
         {
-          "start_sec": 15.5,
-          "end_sec": 23.5,
+          "start_sec": 16.5,
+          "end_sec": 24.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Now he carries it into the space. A midfielder steps out to stop him, so he passes to the player that midfielder left.",
+      "voiceover_en": "Now, while he watches the ball, you run around his back, starting level with him.",
       "caption_cues_en": [
         {
-          "start_sec": 15.65,
-          "end_sec": 17.81,
-          "text": "Now he carries it into the space."
+          "start_sec": 16.65,
+          "end_sec": 19.59,
+          "text": "Now, while he watches the ball,"
         },
         {
-          "start_sec": 17.81,
-          "end_sec": 20.08,
-          "text": "A midfielder steps out to stop him,"
+          "start_sec": 19.59,
+          "end_sec": 21.97,
+          "text": "you run around his back,"
         },
         {
-          "start_sec": 20.08,
-          "end_sec": 21.85,
-          "text": "so he passes to the player"
-        },
-        {
-          "start_sec": 21.85,
-          "end_sec": 23.35,
-          "text": "that midfielder left."
+          "start_sec": 21.97,
+          "end_sec": 24.35,
+          "text": "starting level with him."
         }
       ],
-      "voiceover_es": "Ahora conduce hacia el espacio. Un volante sale a frenarlo, y pasa al jugador que ese volante dejó.",
+      "voiceover_es": "Ahora, mientras él mira el balón, corres por su espalda, saliendo en línea con él.",
       "caption_cues_es": [
         {
-          "start_sec": 15.65,
-          "end_sec": 18.13,
-          "text": "Ahora conduce hacia el espacio."
+          "start_sec": 16.65,
+          "end_sec": 19.71,
+          "text": "Ahora, mientras él mira el balón,"
         },
         {
-          "start_sec": 18.13,
-          "end_sec": 20.34,
-          "text": "Un volante sale a frenarlo,"
+          "start_sec": 19.71,
+          "end_sec": 21.91,
+          "text": "corres por su espalda,"
         },
         {
-          "start_sec": 20.34,
-          "end_sec": 23.35,
-          "text": "y pasa al jugador que ese volante dejó."
+          "start_sec": 21.91,
+          "end_sec": 24.35,
+          "text": "saliendo en línea con él."
         }
       ],
       "transition": "flash_to_freeze",
       "sfx": [
         {
-          "time_sec": 17.4,
-          "desc": "pass"
+          "time_sec": 17.5,
+          "desc": "sneaker burst"
         },
         {
-          "time_sec": 18.1,
+          "time_sec": 17.6,
+          "desc": "through pass"
+        },
+        {
+          "time_sec": 19.1,
           "desc": "freeze click"
         }
       ]
     },
     {
       "id": "S6",
-      "name": "Why: someone has to come",
-      "start_sec": 23.5,
-      "end_sec": 29.5,
+      "name": "Why: he can't see you",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "slow 6-degree orbit"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 40.5,
-            "y": 38.25
+          "A10": {
+            "x": 65,
+            "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 83.67,
+            "y": 62.13
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 54.25,
-            "y": 31.0
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 84,
+            "y": 55
           },
-          "D10": {
-            "x": 44,
-            "y": 56
+          "B4": {
+            "x": 84,
+            "y": 38
           },
-          "D8": {
-            "x": 48.67,
-            "y": 38.92
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A4",
+        "ball_holder": null,
         "ball_position": {
-          "x": 40.5,
-          "y": 38.25,
+          "x": 65.0,
+          "y": 40.0,
           "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 17.1
+        "freeze_of_master_time_sec": 17.6
       },
       "events": [
         {
-          "time_sec": 23.7,
+          "time_sec": 24.7,
           "type": "highlight",
-          "actor_id": "D8",
+          "actor_id": "B5",
           "duration_sec": 5.5,
           "notes": ""
         }
       ],
       "overlays": [
         {
-          "start_sec": 23.7,
-          "end_sec": 29.5,
-          "type": "arrow_orange",
-          "text_en": "STEPS OUT",
-          "target": "D8",
-          "text_es": "SALE"
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A9",
+          "text_es": "TÚ"
         },
         {
           "start_sec": 24.7,
-          "end_sec": 29.5,
-          "type": "label_chip_white",
-          "text_en": "FREE",
-          "target": "A8",
-          "text_es": "LIBRE"
+          "end_sec": 30.5,
+          "type": "vision_cone_orange",
+          "text_en": "",
+          "target": "B5",
+          "text_es": ""
         },
         {
-          "start_sec": 23.5,
-          "end_sec": 29.5,
+          "start_sec": 25.1,
+          "end_sec": 30.5,
+          "type": "offside_line_dashed_white",
+          "text_en": "LEVEL = ONSIDE",
+          "target": "x=84",
+          "text_es": "EN LÍNEA = HABILITADO"
+        },
+        {
+          "start_sec": 26.1,
+          "end_sec": 30.5,
+          "type": "source_chip_small",
+          "text_en": "FIFA TC · IFAB Law 11",
+          "target": "screen",
+          "text_es": "FIFA TC · Regla 11 IFAB"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(82,58)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen",
           "text_es": "POR QUÉ"
         },
         {
-          "start_sec": 23.5,
-          "end_sec": 29.5,
+          "start_sec": 24.5,
+          "end_sec": 30.5,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "If you carry it, someone has to come. Whoever comes leaves a teammate free.",
+      "voiceover_en": "He can't mark what he can't see. Start level, so you stay onside.",
       "caption_cues_en": [
         {
-          "start_sec": 23.65,
-          "end_sec": 26.5,
-          "text": "If you carry it, someone has to come."
+          "start_sec": 24.65,
+          "end_sec": 27.5,
+          "text": "He can't mark what he can't see."
         },
         {
-          "start_sec": 26.5,
-          "end_sec": 29.35,
-          "text": "Whoever comes leaves a teammate free."
+          "start_sec": 27.5,
+          "end_sec": 30.35,
+          "text": "Start level, so you stay onside."
         }
       ],
-      "voiceover_es": "Si conduces, alguien tiene que salir. El que sale deja libre a un compañero.",
+      "voiceover_es": "No puede marcar lo que no ve. Sal en línea con él, para no quedar en fuera de juego.",
       "caption_cues_es": [
         {
-          "start_sec": 23.65,
-          "end_sec": 26.47,
-          "text": "Si conduces, alguien tiene que salir."
+          "start_sec": 24.65,
+          "end_sec": 26.64,
+          "text": "No puede marcar lo que no ve."
         },
         {
-          "start_sec": 26.47,
-          "end_sec": 29.35,
-          "text": "El que sale deja libre a un compañero."
+          "start_sec": 26.64,
+          "end_sec": 28.12,
+          "text": "Sal en línea con él,"
+        },
+        {
+          "start_sec": 28.12,
+          "end_sec": 30.35,
+          "text": "para no quedar en fuera de juego."
         }
       ],
       "transition": "dark_dissolve_0.4s",
       "sfx": [
         {
-          "time_sec": 23.5,
+          "time_sec": 24.5,
           "desc": "freeze click + ambience ducks -12 dB"
         }
       ]
@@ -1040,148 +1237,179 @@
     {
       "id": "S7",
       "name": "Rule card + CTA",
-      "start_sec": 29.5,
-      "end_sec": 34.5,
+      "start_sec": 30.5,
+      "end_sec": 39.0,
       "camera": {
         "type": "tactical_high",
-        "position_desc": "High behind our centre-backs, ~24 m behind target, 24 m high, looking toward +x",
+        "position_desc": "High behind your team, ~18 m behind target, 22 m high, looking toward +x; frame x 58-100",
         "target": {
-          "x": 42,
-          "y": 44
+          "x": 82,
+          "y": 52
         },
-        "fov_deg_vertical": 56,
+        "fov_deg_vertical": 52,
         "movement": "static; frozen pitch blurred behind 80% dark overlay"
       },
       "initial_state": {
         "positions": {
-          "A4": {
-            "x": 42,
-            "y": 38
+          "A10": {
+            "x": 65,
+            "y": 40
           },
-          "A5": {
-            "x": 30,
-            "y": 62
+          "A9": {
+            "x": 93,
+            "y": 50
           },
-          "A6": {
-            "x": 40,
-            "y": 54
+          "A7": {
+            "x": 80,
+            "y": 88
           },
           "A8": {
-            "x": 55,
-            "y": 30
+            "x": 58,
+            "y": 60
           },
-          "D9": {
-            "x": 48,
-            "y": 52
+          "B5": {
+            "x": 88,
+            "y": 53
           },
-          "D10": {
-            "x": 44,
-            "y": 56
+          "B4": {
+            "x": 84,
+            "y": 38
           },
-          "D8": {
-            "x": 48,
-            "y": 39
+          "B2": {
+            "x": 82,
+            "y": 78
+          },
+          "B6": {
+            "x": 70,
+            "y": 48
+          },
+          "B1": {
+            "x": 98,
+            "y": 50
           }
         },
-        "ball_holder": "A8",
+        "ball_holder": "A9",
         "ball_position": {
-          "x": 55,
-          "y": 30,
+          "x": 93,
+          "y": 50,
           "z_m": 0.11
         },
-        "freeze_of_master_time_sec": 23.5
+        "freeze_of_master_time_sec": 24.5
       },
       "events": [],
       "overlays": [
         {
-          "start_sec": 29.6,
-          "end_sec": 34.5,
+          "start_sec": 30.6,
+          "end_sec": 39.0,
           "type": "title_card",
-          "text_en": "CARRY IT",
+          "text_en": "BLIND-SIDE RUN",
           "target": "screen",
-          "text_es": "CONDUCE"
+          "text_es": "CARRERA A LA ESPALDA"
         },
         {
-          "start_sec": 30.0,
-          "end_sec": 34.5,
+          "start_sec": 31.0,
+          "end_sec": 39.0,
           "type": "rule_line_1",
-          "text_en": "No pressure? Carry it",
+          "text_en": "Wait until he watches the ball",
           "target": "screen",
-          "text_es": "¿Sin presión? Conduce"
+          "text_es": "Espera a que mire el balón"
         },
         {
-          "start_sec": 30.8,
-          "end_sec": 34.5,
+          "start_sec": 31.8,
+          "end_sec": 39.0,
           "type": "rule_line_2",
-          "text_en": "Pass to the one he left",
+          "text_en": "Run behind his back, onside",
           "target": "screen",
-          "text_es": "Pasa al que dejó libre"
+          "text_es": "Corre a su espalda, habilitado"
         },
         {
-          "start_sec": 32.3,
-          "end_sec": 34.5,
+          "start_sec": 33.3,
+          "end_sec": 35.5,
           "type": "cta_chip",
-          "text_en": "Pass early or carry until someone comes?",
+          "text_en": "Do you ask for it in front or behind?",
           "target": "screen",
-          "text_es": "¿Pasas rápido o conduces hasta que alguien salga?"
+          "text_es": "¿La pides delante o a la espalda?"
         },
         {
-          "start_sec": 29.5,
-          "end_sec": 34.5,
+          "start_sec": 35.5,
+          "end_sec": 39.0,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY MON · WED · FRI",
+          "target": "screen",
+          "text_es": "SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 39.0,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen",
           "text_es": "PRINCIPIO CLAVE"
         },
         {
-          "start_sec": 29.5,
-          "end_sec": 34.5,
+          "start_sec": 30.5,
+          "end_sec": 39.0,
           "type": "brand_chip_top_left",
-          "text_en": "PITCH IQ · CARRY",
+          "text_en": "PITCH IQ · 1V1",
           "target": "screen",
-          "text_es": "PITCH IQ · CONDUCCIÓN"
+          "text_es": "PITCH IQ · 1V1"
         }
       ],
-      "voiceover_en": "Carry until someone comes, then pass to the one he left. Your call?",
+      "voiceover_en": "Run where he can't see you. Do you ask for it in front or behind? Follow for a new play every Monday, Wednesday and Friday.",
       "caption_cues_en": [
         {
-          "start_sec": 29.65,
-          "end_sec": 31.46,
-          "text": "Carry until someone comes,"
+          "start_sec": 30.65,
+          "end_sec": 32.53,
+          "text": "Run where he can't see you."
         },
         {
-          "start_sec": 31.46,
-          "end_sec": 33.44,
-          "text": "then pass to the one he left."
+          "start_sec": 32.53,
+          "end_sec": 34.98,
+          "text": "Do you ask for it in front or behind?"
         },
         {
-          "start_sec": 33.44,
-          "end_sec": 34.35,
-          "text": "Your call?"
+          "start_sec": 34.98,
+          "end_sec": 37.31,
+          "text": "Follow for a new play every Monday,"
+        },
+        {
+          "start_sec": 37.31,
+          "end_sec": 38.85,
+          "text": "Wednesday and Friday."
         }
       ],
-      "voiceover_es": "Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces?",
+      "voiceover_es": "Corre donde no te ve. ¿La pides delante o a la espalda? Síguenos: una jugada nueva cada lunes, miércoles y viernes.",
       "caption_cues_es": [
         {
-          "start_sec": 29.65,
-          "end_sec": 31.49,
-          "text": "Conduce hasta que alguien"
+          "start_sec": 30.65,
+          "end_sec": 32.22,
+          "text": "Corre donde no te ve."
         },
         {
-          "start_sec": 31.49,
-          "end_sec": 33.33,
-          "text": "salga y pasa al que dejó."
+          "start_sec": 32.22,
+          "end_sec": 34.49,
+          "text": "¿La pides delante o a la espalda?"
         },
         {
-          "start_sec": 33.33,
-          "end_sec": 34.35,
-          "text": "¿Qué haces?"
+          "start_sec": 34.49,
+          "end_sec": 35.36,
+          "text": "Síguenos:"
+        },
+        {
+          "start_sec": 35.36,
+          "end_sec": 37.34,
+          "text": "una jugada nueva cada lunes,"
+        },
+        {
+          "start_sec": 37.34,
+          "end_sec": 38.85,
+          "text": "miércoles y viernes."
         }
       ],
       "transition": "end",
       "sfx": [
         {
-          "time_sec": 30.0,
+          "time_sec": 31.0,
           "desc": "soft UI tick per rule line"
         }
       ]
@@ -1201,8 +1429,8 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 82,
-        "es": 75
+        "en": 90,
+        "es": 88
       }
     },
     "music": {
@@ -1240,21 +1468,30 @@
   ],
   "qa_checks": [
     "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
-    "S5: D8 visibly leaves A8 to step out",
-    "Pass lane to A8 clear of D8",
-    "No goal shown",
+    "S5: A9 level with B5 (second-last defender) at the moment of the pass",
+    "S5: A9's run stays outside B5's vision cone until the pass",
+    "No shot or goal shown",
     "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
     "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
     "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
     "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
-    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A9's starting spot (82,58) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (striker) (A9) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Want to get behind him? Go where he can't see you.' → expected: 'Run where he can't see you, and start level to stay onside.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
-    "ball_holder": "A4",
+    "ball_holder": "A10",
     "ball_position": {
-      "x": 30.6,
-      "y": 40,
+      "x": 65.6,
+      "y": 40.5,
       "z_m": 0.11
     },
     "positions": "players[].initial_position"

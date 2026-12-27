@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The wing keeps popping out further to get the ball while his defender overplays; the pass is deflected.
 - **Solución:** Take one step out to sell it; when the defender jumps the lane, cut behind him (backdoor) for a bounce pass at the rim.
 - **Regla para recordar:** The harder he denies, the more space he leaves behind him.
-- **Formato:** error / rewind / solution · duración 35.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.5 s · nivel beginner
 - **Hook:** EN "He's denied every time. So stop fighting for the ball."
 - **CTA:** EN "Fight for the ball or go backdoor?"
 

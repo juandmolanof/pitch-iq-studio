@@ -16,13 +16,14 @@ He sprints out to stop the shot. And gets beaten anyway. Why? 🏀
 Contest the shot AND guard the drive.
 
 Do you fly at shooters or chop your feet? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #basketballdefense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Don't fly at shooters 🏀 Sprint, then chop. #basketball #basketballdefense #hoops #basketballcoach #sportsiq
+Don't fly at shooters 🏀 Sprint, then chop. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #basketballdefense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Don't fly at shooters 🏀 Sprint, then chop. #basketball #basketballdefense #ho
 Flying at a shooter feels like effort, but one pump fake and you're gone. Sprint the first part, then short choppy steps with a high hand, and arrive balanced: you contest the shot and can still guard the drive.
 
 Do you fly at shooters or chop your feet?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #basketballdefense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Coaches: what's your closeout cue? 👇
 ```

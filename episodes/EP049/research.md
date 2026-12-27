@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The ball is switched and only the nearest defenders move; the distance between full-back and centre-back opens and a runner gets in.
 - **Solución:** When the ball travels, the whole block slides together toward the ball; the gaps stay small and the runner finds no space.
 - **Regla para recordar:** When the ball moves, everyone moves: same distances, no gaps.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "Eight defenders in the box. And still a gap. How?" / ES "Ocho defensores atrás. Y aun así un hueco. ¿Cómo?"
 - **CTA:** EN "Does your team slide together?" / ES "¿Tu equipo se mueve junto?"
 

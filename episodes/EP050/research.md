@@ -1,32 +1,32 @@
-# EP050 — Nobody Pressing You? Carry It / ¿Nadie te presiona? Conduce · research.md
+# EP050 — The Blind-Side Run / La carrera a la espalda · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: football-en + football-es (una animación maestra, EN y ES).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2027-W06/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** When unpressured with space ahead, carry the ball forward until a defender steps out, then pass to the player he left / Si nadie te presiona y hay espacio, conducir hacia adelante hasta que un defensor salga, y pasar al jugador que dejó libre
-- **Problema:** The centre-back has space and no pressure but passes sideways straight away; nothing is gained and the press shifts across.
-- **Solución:** He carries the ball into the space; when a midfielder steps out to stop him, he passes to the teammate that midfielder just left.
-- **Regla para recordar:** Carry until someone comes; then pass to the one he left.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
-- **Hook:** EN "Space in front, no pressure. And he passes it sideways. Why?" / ES "Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?"
-- **CTA:** EN "Pass early or carry until someone comes?" / ES "¿Pasas rápido o conduces hasta que alguien salga?"
+- **Objetivo de aprendizaje:** Beat your marker off the ball: when he watches the ball, run around his blind side into the space behind him, starting level to stay onside / Ganarle a tu marca sin balón: cuando mira el balón, corre por su lado ciego al espacio de su espalda, saliendo en línea para no quedar en fuera de juego
+- **Problema:** The striker comes in front of the defender, inside his vision; the defender sees him and steps in to cut the pass out.
+- **Solución:** Wait until the defender watches the ball, then run around his back (blind side) into the space behind him; start level with him so you are onside when the pass is played.
+- **Regla para recordar:** Run where he can't see you, and start level to stay onside.
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel intermediate
+- **Hook:** EN "Want to get behind him? Go where he can't see you." / ES "¿Quieres ganarle la espalda? Ve donde no te ve."
+- **CTA:** EN "Do you ask for it in front or behind?" / ES "¿La pides delante o a la espalda?"
 
 ## 2. Verificación del concepto
 
-- Consejo de comunidad r/bootroom (fuente 1): si tienes espacio y ninguna opción clara al recibir, conduce hacia el espacio hasta que alguien salga a presionarte, y entonces elige el pase.
-- Reel 'Dribbling into space explained' (fuente 2): conducir hacia el espacio para atraer a un rival.
-- Deducción didáctica: el defensor que sale a frenar al conductor deja libre a su marca; ese es el pase.
+- FIFA Training Centre, sesión 3-05-5b (fuente 1): los jugadores sin balón deben reconocer cuándo están fuera de la visión de su marca para hacer carreras por el lado ciego y atacar el espacio a la espalda del defensor.
+- IFAB Regla 11 (fuente 2): la posición de fuera de juego se juzga cuando un compañero juega o toca el balón; estar a la altura del penúltimo adversario no es fuera de juego.
+- En S5, A9 está a la altura de B5 (penúltimo defensor, con el arquero como último) en el momento del pase; lo verifica el QA.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **r/bootroom — When to dribble and when to pass** — https://www.reddit.com/r/bootroom/comments/6ybiwr/when_to_dribble_and_when_to_pass_how_to_not_feel/ — Dribble into space until someone pressures you, then pick a pass (community advice).
-2. **Instagram reel — Dribbling into space explained** — https://www.instagram.com/reel/DY2ITxJCebh/?hl=en — Carrying into space to draw an opponent.
+1. **FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)** — https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php — Outside the marker's vision → blind-side runs to attack the space behind the defender.
+2. **IFAB — Law 11: Offside** — https://www.theifab.com/laws/latest/offside/ — Offside position judged when the ball is played by a team-mate; level is not offside.
 
 ## 4. Supuestos y límites
 
-- Salida en campo propio, ataque hacia +x.
+- Ejemplo simulado: tú eres A9 (azul), delantero marcado por B5; A10 conduce el balón. B5 y B4 forman la última línea con el arquero detrás.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -38,11 +38,11 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario EN / ES
 
-- carry = conducir
-- unpressured = sin presión
-- step out = salir (a presionar)
-- draw a defender = atraer a un defensor
+- blind side = lado ciego / a la espalda
+- marker = marca
+- onside = habilitado
+- in behind = a la espalda de la defensa
 
 ## 7. Hipótesis de la semana
 
-- Decision lesson for defenders on the ball: does 'why pass sideways?' resonate with centre-backs? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- Growth test: off-the-ball 1v1 in second person with a 'he can't see you' hook. Pairs with the offside rule from EP025. Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

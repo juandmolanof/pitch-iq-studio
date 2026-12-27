@@ -1,34 +1,35 @@
-# EP032 — Attack the Near Post · script_EN.md
+# EP032 — Wide 1v1: Take What He Gives You · script_EN.md
 
-Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: football-en, football-es
+Status: **SCRIPT_READY** · v01 · 39.0 s · 1080×1920 @ 30 fps · channels: football-en, football-es
 Language: English (international).
-VO word count: **86** (~34 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **76** (~30 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** Great cross. Nobody gets there. Whose fault?
+**Hook:** One v one on the wing. Outside or inside?
 
-**CTA:** Spoken + on-screen: 'Near post or far post: where do you go?'
+**CTA:** Spoken + on-screen: 'Outside or inside?'
 
 ## VO notes
-- S5 fast and punchy.
+- S2: 'Look at his feet' slow and clear.
 - Pace ~150 wpm; let the freeze frames breathe.
 
 ## Full read (for the voice talent)
 
-Great cross. Nobody gets there. Whose fault? Your winger reaches the byline. Watch the near post. He waits on the spot. The defender steps across in front of him and clears it. Same start. Now he feints to the far post, then darts to the near post as the winger lifts his head. First to the ball. Get in front of the defender and he can't clear it. Waiting gives him the ball. Don't wait for the cross, attack the near post. Where do you go?
+One v one on the wing. Outside or inside? Look at his feet: he's standing on your outside. You go outside anyway. Straight into him, and toward the corner. Same start. Now you take what he gives you: inside, toward goal. He closed the outside, so the inside is open. Inside means a shot or a pass. Take the side he leaves open. Outside or inside? Follow for a new play every Monday, Wednesday and Friday.
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: nobody gets there | 00.00–03.50 | Great cross. Nobody gets there. Whose fault? | **?** (A9) | 00.15–01.11 Great cross.<br>01.11–02.39 Nobody gets there.<br>02.39–03.35 Whose fault? |
-| S2 Setup: byline | 03.50–07.00 | Your winger reaches the byline. Watch the near post. | **NEAR POST** (polygon:(94,52)(100,52)(100,60)(94,60)) | 03.65–05.53 Your winger reaches the byline.<br>05.53–06.85 Watch the near post. |
-| S3 A · Waits | 07.00–13.50 | He waits on the spot. The defender steps across in front of him and clears it. | **CLEARED** (D4) | 07.15–08.93 He waits on the spot.<br>08.93–11.17 The defender steps across in<br>11.17–13.35 front of him and clears it. |
-| S4 Reset: same start | 13.50–15.50 | Same start. | **SAME START** (screen) | 13.65–15.35 Same start. |
-| S5 B · Attacks the near post | 15.50–23.50 | Now he feints to the far post, then darts to the near post as the winger lifts his head. First to the ball. | **FIRST TO IT** (A9) | 15.65–17.73 Now he feints to the far post,<br>17.73–18.83 then darts to<br>18.83–20.34 the near post as the<br>20.34–21.96 winger lifts his head.<br>21.96–23.35 First to the ball. |
-| S6 Why: in front of him | 23.50–29.50 | Get in front of the defender and he can't clear it. Waiting gives him the ball. | **IN FRONT** (A9) | 23.65–25.69 Get in front of the defender<br>25.69–27.37 and he can't clear it.<br>27.37–29.35 Waiting gives him the ball. |
-| S7 Rule card + CTA | 29.50–34.50 | Don't wait for the cross, attack the near post. Where do you go? | **NEAR POST** (screen)<br>**Feint far, then go near** (screen)<br>**Get in front of the defender** (screen)<br>**Near post or far post: where do you go?** (screen) | 29.65–31.47 Don't wait for the cross,<br>31.47–33.06 attack the near post.<br>33.06–34.35 Where do you go? |
+| S1 Hook: outside or inside | 00.00–03.50 | One v one on the wing. Outside or inside? | **OUTSIDE OR INSIDE?
+read his feet** (screen)<br>**YOU** (A7)<br>**OUT? IN?** (A7) | 00.15–01.87 One v one on the wing.<br>01.87–03.35 Outside or inside? |
+| S2 Setup: where he stands | 03.50–07.50 | Look at his feet: he's standing on your outside. | **YOU** (A7)<br>**CLOSED** (polygon:(78,84)(92,84)(92,98)(78,98))<br>**OPEN** (polygon:(78,66)(90,66)(90,80)(78,80)) | 03.65–05.09 Look at his feet:<br>05.09–07.35 he's standing on your outside. |
+| S3 A · Down the line anyway | 07.50–14.50 | You go outside anyway. Straight into him, and toward the corner. | **YOU** (A7)<br>**PUSHED WIDE** (A7) | 07.65–10.15 You go outside anyway.<br>10.15–14.35 Straight into him, and toward the corner. |
+| S4 Reset: same start | 14.50–16.50 | Same start. | **SAME START** (screen) | 14.65–16.35 Same start. |
+| S5 B · Inside, toward goal | 16.50–24.50 | Now you take what he gives you: inside, toward goal. | **YOU** (A7)<br>**SHOT OR PASS** (A7->goal) | 16.65–21.17 Now you take what he gives you:<br>21.17–24.35 inside, toward goal. |
+| S6 Why: he closed one side | 24.50–30.50 | He closed the outside, so the inside is open. Inside means a shot or a pass. | **YOU** (A7)<br>**FIFA Training Centre** (screen) | 24.65–26.38 He closed the outside,<br>26.38–28.11 so the inside is open.<br>28.11–30.35 Inside means a shot or a pass. |
+| S7 Rule card + CTA | 30.50–39.00 | Take the side he leaves open. Outside or inside? Follow for a new play every Monday, Wednesday and Friday. | **TAKE WHAT HE GIVES** (screen)<br>**He blocks outside? Go inside** (screen)<br>**He blocks inside? Outside or combine** (screen)<br>**Outside or inside?** (screen)<br>**FOLLOW · NEW PLAY MON · WED · FRI** (screen) | 30.65–32.91 Take the side he leaves open.<br>32.91–34.46 Outside or inside?<br>34.46–37.11 Follow for a new play every Monday,<br>37.11–38.85 Wednesday and Friday. |
 
-Brand chip (whole piece): **PITCH IQ · NEAR POST**  
-Section chips: WHOSE FAULT? → THE SETUP → A · WAITS → RESET → B · NEAR POST → WHY → KEY PRINCIPLE
+Brand chip (whole piece): **PITCH IQ · 1V1**  
+Section chips: 1 V 1 → THE SETUP → A · OUTSIDE → RESET → B · INSIDE → WHY → KEY PRINCIPLE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

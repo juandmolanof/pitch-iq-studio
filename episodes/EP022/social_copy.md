@@ -16,13 +16,14 @@ Everyone found their man. Nobody stopped the ball. 🏀
 Rim, ball, then your man.
 
 Getting back on defense: find your man or stop the ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Nobody stopped the ball? 🏀 Rim first. #basketball #defense #hoops #basketballcoach #sportsiq
+Nobody stopped the ball? 🏀 Rim first. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #defense #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Nobody stopped the ball? 🏀 Rim first. #basketball #defense #hoops #basketball
 After a miss, if every defender runs to find his own man, the ball handler goes straight to the rim. The first one back protects the paint and stops the ball; matching up comes after.
 
 Getting back on defense: find your man or stop the ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #defense #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Getting back: find your man or stop the ball? 👇
 ```

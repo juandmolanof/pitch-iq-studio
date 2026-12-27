@@ -51,7 +51,7 @@ def build():
     E.rewind(risk="Must end in the exact S2 state.")
     E.scene("B · Into the open court", 7.5, "B · OPEN COURT", ("Same serve, same return. Now the next shot goes into the open court, and he's stretched.",),
             [ball(0.3, "PA", "serve", "PB", 0.7), mv(0.2, "PB", (72, 18), 0.8, "stretch_wide"), mv(0.3, "PA", (12, 50), 0.7, "recover"),
-             ball(1.1, "PB", "return", "PA", 0.9), mv(1.2, "PB", (82, 40), 0.9, "recover"), ball(2.1, "PA", "groundstroke", None, 0.9, to=(80, 74)),
+             ball(1.1, "PB", "return", "PA", 0.9), mv(1.2, "PB", (84, 30), 0.9, "recover"), ball(2.1, "PA", "groundstroke", None, 0.9, to=(80, 74)),
              mv(2.2, "PB", (84, 58), 0.8, "chase"), freeze_at(3.0, 4.5, "PB stretched toward the open court.")],
             [o(1.2, 7.5, "ground_zone_green_translucent", "OPEN COURT", "", "polygon:(70,55)(90,55)(90,78)(70,78)"), o(2.1, 3.0, "shot_line_white", "", "", "PA->(80,74)"),
              o(3.0, 7.5, "label_chip_green_check", "STRETCHED", "", "PB")],

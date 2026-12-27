@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP040", "basketball", "2027-W04", "2027-01-26",
+    E = Ep("EP040", "basketball", "2027-W04", "2027-01-26", variable=dict(actors=["O3"]),
       title=("Drive and Kick: Spacing Makes It Work",),
       brand="SPORT IQ · DRIVE & KICK",
       hook=("Same drive, same pass. One shot is open, one isn't. Why?",),

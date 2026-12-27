@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** Only the two outside receivers go deep; three deep defenders cover two routes easily and nothing is open.
 - **Solución:** All four receivers go vertical; the middle safety can only take one seam, so the quarterback throws to the other.
 - **Regla para recordar:** Three deep can't cover four: watch the middle safety and throw away from him.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel intermediate
 - **Hook:** EN "Three defenders deep. Four receivers running at them. Do the math."
 - **CTA:** EN "Which seam would you throw?"
 

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** Every runner sprints straight down the middle; two retreating defenders can cover all of them in one narrow space.
 - **Solución:** The wide runners split toward the touchlines; the two defenders have to spread, and the lane opens in the middle for the ball carrier.
 - **Regla para recordar:** On the counter, the wide runs open the middle.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "Four attackers against two defenders. Why does it fail?" / ES "Cuatro atacantes contra dos defensores. ¿Por qué falla?"
 - **CTA:** EN "On the counter: run wide or straight?" / ES "En el contraataque: ¿abres o vas recto?"
 

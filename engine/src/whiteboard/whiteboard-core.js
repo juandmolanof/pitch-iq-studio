@@ -10,6 +10,8 @@ import {
   drawMarkerHand,
   drawWhiteboardEraser
 } from './sketch-draw.js';
+import { opensTight, planOpening, openingAmount, openingTransform, drawnPlayerHeight, OPEN_END_SEC } from './opening.js';
+import { drawScriptOverlay } from './script-overlays.js';
 import { getVenueViewport, createWhiteboardMapper, drawWhiteboardVenue } from './venues.js';
 
 const WIDTH = 1080;
@@ -152,8 +154,14 @@ async function boot() {
   let coverPanY = 0;
   const toScreen = (x, y, fx, fy, z) => {
     const p = mapToBoard(x, y, fx, fy, z);
-    return { x: p.x, y: p.y + coverPanY };
+    const q = { x: p.x, y: p.y + coverPanY };
+    return openShot ? openShot.map(q) : q;
   };
+  const pScale = production.sport === 'tennis' ? 1.35 : production.sport === 'basketball' ? 1.15 : 0.96;
+  // First two seconds of "OPEN TIGHT" scripts: { k, map } close-up on the duel, null the rest of the time
+  const openTight = !isThumb && opensTight(production);
+  let openShot = null;
+  const up = (n) => n * (openShot ? openShot.k : 1); // sizes that must grow with the close-up
   const paperCanvas = createPaperCanvas();
   const canvas = document.getElementById('wb-canvas');
   const ctx = canvas.getContext('2d');
@@ -163,6 +171,8 @@ async function boot() {
   for (const tm of production.teams || []) teamsMap[tm.id] = tm;
   const playerIds = production.players.map((p) => p.id);
   const playerSet = new Set(playerIds);
+  // The defending unit, for overlays aimed at "defense" or "block"
+  const defenseIds = production.players.filter((p) => /defen/i.test(teamsMap[p.team]?.name_en || '')).map((p) => p.id);
 
   // Pre-compile scene tracks in normalized 0..100 space
   const scenes = production.scenes.map((sc, sIdx) => {
@@ -244,6 +254,12 @@ async function boot() {
   const sectionEl = document.getElementById('section-chip');
   const tagsLayer = document.getElementById('tags-layer');
   const cardsLayer = document.getElementById('cards-layer');
+  const hookEl = document.getElementById('hook-headline');
+  const followEl = document.getElementById('follow-card');
+  const sourceEl = document.getElementById('source-chip');
+  const textOf = (ov) => (lang === 'es' ? (ov.text_es || ov.text_en || '') : (ov.text_en || ov.text_es || ''));
+  const hookOverlay = allOverlays.find((o) => o.type === 'hook_headline_xl');
+  const unhandled = new Set();
   const captionEl = document.getElementById('caption-text');
   const ctaEl = document.getElementById('cta-pill');
   const progressFill = document.getElementById('progress-fill');
@@ -253,7 +269,8 @@ async function boot() {
     document.querySelector('.top-bar').style.display = 'none';
     document.getElementById('caption-wrap').style.display = 'none';
     const title = lang === 'es' ? (production.title_es || production.title_en) : production.title_en;
-    const parts = title.split(':');
+    // The cover carries the same words as the headline of the first frame
+    const parts = hookOverlay ? textOf(hookOverlay).split('\n') : title.split(':');
     document.getElementById('thumb-pill').textContent = production.sport === 'football'
       ? (lang === 'es' ? 'PITCH IQ · PIZARRA TÁCTICA' : 'PITCH IQ · TACTICAL BOARD')
       : `SPORT IQ · ${production.sport.replace(/_/g, ' ').toUpperCase()}`;
@@ -268,6 +285,19 @@ async function boot() {
     for (let size = 104; size > 48; size -= 2) {
       titleEl.style.fontSize = `${size}px`;
       if (thumbBox.scrollHeight <= thumbBox.clientHeight && titleEl.scrollWidth <= thumbBox.clientWidth) break;
+    }
+  }
+
+  if (hookOverlay && !isThumb && lang !== 'clean') {
+    const [big, small] = textOf(hookOverlay).split('\n');
+    const bigEl = document.getElementById('hook-big');
+    bigEl.textContent = big;
+    document.getElementById('hook-small').textContent = small || '';
+    hookEl.style.display = 'flex';
+    await document.fonts.ready;
+    for (let size = 118; size > 60; size -= 2) {
+      bigEl.style.fontSize = `${size}px`;
+      if (bigEl.scrollWidth <= hookEl.clientWidth) break;
     }
   }
 
@@ -288,6 +318,15 @@ async function boot() {
     durationSec,
     totalFrames,
     thumbnailTimeSec: thumbTime
+  };
+
+  // Framed once from the first frame, so the close-up stays still while it holds
+  let openPlan = null;
+  const planFirstFrame = (sc) => {
+    const { x: fx, y: fy } = sc.raw.camera?.target || { x: 50, y: 50 };
+    const screen = Object.fromEntries(playerIds.map((pid) => [pid, toScreen(sc.initNorm[pid].x, sc.initNorm[pid].y, fx, fy, 1)]));
+    const bp = sc.raw.initial_state?.ball_position;
+    return planOpening(production, screen, bp ? toScreen(bp.x, bp.y, fx, fy, 1) : null, vp, pScale);
   };
 
   window.renderFrame = function renderFrame(frameIndex, fpsArg = fps) {
@@ -332,13 +371,18 @@ async function boot() {
     };
 
     const normNow = evalPos(t);
+    openShot = null;
+    if (openTight && t < OPEN_END_SEC) {
+      openPlan ||= planFirstFrame(sc);
+      openShot = openingTransform(openPlan, openingAmount(t), vp);
+    }
     if (isThumb && (production.sport === 'basketball' || production.sport === 'american_football')) {
       const ys = playerIds.map((pid) => mapToBoard(normNow[pid].x, normNow[pid].y, focusX, focusY, zoom).y);
       coverPanY = vp.y + vp.h / 2 - (Math.min(...ys) + Math.max(...ys)) / 2;
     }
 
     // 2. Draw hand-inked venue (progressively sketches in during first 1.1s for immediate scroll-stop!)
-    const venueDrawProg = isThumb ? 1 : clamp01(0.42 + (t / 1.15) * 0.58);
+    const venueDrawProg = isThumb || openTight ? 1 : clamp01(0.42 + (t / 1.15) * 0.58);
     drawWhiteboardVenue(ctx, production.sport, vp, toScreen, focusX, focusY, zoom, venueDrawProg);
     const normNext = evalPos(Math.min(durationSec, t + dt));
     const screenPlayers = {};
@@ -375,7 +419,7 @@ async function boot() {
         for (const bf of sc.ballFlights) if (t > bf.t1) holder = bf.nextHolder;
         for (const pc of sc.possessorChanges) if (t >= pc.t) holder = pc.holder;
         if (holder && screenPlayers[holder]) {
-          ballScreen = { x: screenPlayers[holder].x + 22, y: screenPlayers[holder].y + 8 };
+          ballScreen = { x: screenPlayers[holder].x + up(22), y: screenPlayers[holder].y + up(8) };
         } else if (sc.raw.initial_state?.ball_position) {
           const bp = sc.raw.initial_state.ball_position;
           ballScreen = toScreen(bp.x, bp.y, focusX, focusY, zoom);
@@ -393,27 +437,47 @@ async function boot() {
       : `SPORT IQ · ${production.sport.toUpperCase()}`;
     let sectionText = '';
     let ctaText = '';
+    let followText = '';
+    let sourceText = '';
+    let hookOpacity = 0;
 
     for (const ov of allOverlays) {
       if (t < ov.startT || t > ov.endT) continue;
       const op = fadeWindow(t, ov.startT, ov.endT, 0.18, true);
       const drawP = clamp01((t - ov.startT) / 0.65);
-      const txt = lang === 'es' ? (ov.text_es || ov.text_en || '') : (ov.text_en || ov.text_es || '');
+      const txt = textOf(ov);
       const tp = ov.type || '';
       const targetStr = String(ov.target || '');
 
       if (tp === 'brand_chip_top_left' && txt) { brandText = txt; continue; }
       if (tp === 'section_chip_top_left_2' && txt) { sectionText = txt; continue; }
       if (tp === 'cta_chip' && txt) { ctaText = txt; continue; }
+      if (tp === 'hook_headline_xl') { hookOpacity = op; continue; }
+      if (tp === 'follow_cta_card') { followText = txt; continue; }
 
       if (
         tp === 'title_card' || tp === 'question_card_center' || tp.startsWith('rule_line_') ||
         tp === 'trigger_flash_chip' || tp === 'prediction_card_lower_third' ||
         tp === 'countdown_3_2_1' || tp === 'length_compare_bars' || tp === 'net_height_label' ||
-        tp.startsWith('distance_bar_')
+        (tp.startsWith('distance_bar_') && !targetStr.includes('->'))
       ) {
         screenCards.push({ type: tp, text: txt, opacity: op });
         continue;
+      }
+
+      const scripted = () => drawScriptOverlay({
+        ctx, tp, target: targetStr, text: isThumb || lang === 'clean' ? '' : txt, op, drawP: isThumb ? 1 : drawP,
+        players: screenPlayers, teams: { defense: defenseIds }, sport: production.sport, up,
+        at: (x, y) => toScreen(x, y, focusX, focusY, zoom),
+        tag: (x, y, text, variant) => domTags.push({ x, y, text, variant, opacity: op }),
+        card: (text, kind) => {
+          if (kind === 'source') sourceText = text;
+          else screenCards.push({ type: kind === 'tray' ? tp : `script_${kind}`, text, opacity: op });
+        }
+      });
+      // Two-way and whole-unit arrows, before the generic arrow branch below
+      if (/^(split_arrows|two_arrow_icon|flow_arrows)/.test(tp) || (tp === 'arrow_orange' && targetStr === 'defense')) {
+        if (scripted()) continue;
       }
 
       // Count chips (e.g. "5 v 4", "1 v 1", "5 v 6")
@@ -685,7 +749,7 @@ async function boot() {
       }
 
       // Hand-drawn arrows (ghost, run, pass, rotation, rush, release, tennis arc, AND player path curves!)
-      if (tp.includes('arrow') || tp.includes('line_solid') || tp.includes('line_dashed') || tp.includes('pass_arc') || tp === 'ball_path_white_arc') {
+      if (tp.includes('arrow') || /^(run_|footstep)/.test(tp) || tp.includes('line_solid') || tp.includes('line_dashed') || tp.includes('pass_arc') || tp === 'ball_path_white_arc') {
         const col = tp.includes('green') ? '#16A34A'
           : tp.includes('red') ? '#DC2626'
           : tp.includes('orange') ? '#EA580C'
@@ -830,21 +894,31 @@ async function boot() {
             if (!isThumb && drawP < 0.96 && tip) activeMarker = { x: tip.x, y: tip.y, color: '#DC2626' };
           }
           if (txt && !isThumb && lang !== 'clean') {
-            domTags.push({ x: screenPlayers[firstId].x, y: screenPlayers[firstId].y - 62, text: txt, variant, opacity: op });
+            domTags.push({ x: screenPlayers[firstId].x, y: screenPlayers[firstId].y - up(62), text: txt, variant, opacity: op });
           }
+          continue;
         }
       }
+
+      if (!scripted()) unhandled.add(`${tp} (${targetStr})`);
+    }
+    if (openShot) activeMarker = null; // no hand over the duel
+
+    if (openShot) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(vp.x - 14, vp.y - 14, vp.w + 28, vp.h + 28, 24);
+      ctx.clip();
     }
 
     // 6. Draw all Expressive Sketch Players (sorted by screen Y for clean overlap depth!)
     const sortedPlayers = [...production.players].sort((a, b) => screenPlayers[a.id].y - screenPlayers[b.id].y);
-    const pScale = production.sport === 'tennis' ? 1.35 : production.sport === 'basketball' ? 1.15 : 0.96;
 
     for (const pCfg of sortedPlayers) {
       const pid = pCfg.id;
       const sp = screenPlayers[pid];
       // Skip players outside the whiteboard viewport
-      if (sp.x < vp.x - 10 || sp.x > vp.x + vp.w + 10 || sp.y < vp.y - 10 || sp.y > vp.y + vp.h + 10) continue;
+      if (!openShot && (sp.x < vp.x - 10 || sp.x > vp.x + vp.w + 10 || sp.y < vp.y - 10 || sp.y > vp.y + vp.h + 10)) continue;
 
       const spN = toScreen(normNext[pid].x, normNext[pid].y, focusX, focusY, zoom);
       const vx = (spN.x - sp.x) / dt;
@@ -870,7 +944,7 @@ async function boot() {
         lookAngle,
         stridePhase: t * 13 + hashSeed(pid) * 0.001,
         speedNorm,
-        scale: pScale,
+        scale: up(pScale),
         alpha: isFaded ? 0.42 : 1.0,
         labelId: pid,
         sport: production.sport,
@@ -881,8 +955,9 @@ async function boot() {
 
     // 7. Draw Ball + Trail on top of players
     if (ballScreen) {
-      drawSketchBall(ctx, ballScreen.x, ballScreen.y, production.sport, 1.05, ballTrail);
+      drawSketchBall(ctx, ballScreen.x, ballScreen.y, production.sport, up(1.05), ballTrail);
     }
+    if (openShot) ctx.restore();
 
     // 8. Draw Animated Felt Eraser during REWIND, OR Animated Marker Hand during active drawing!
     if (sc.rewindEv && t >= sc.rewindEv.t0 && t <= sc.rewindEv.t1 && !isThumb) {
@@ -897,7 +972,7 @@ async function boot() {
       drawWhiteboardEraser(ctx, ex, ey);
     } else if (activeMarker && !isThumb) {
       drawMarkerHand(ctx, activeMarker.x, activeMarker.y, activeMarker.color);
-    } else if (t < 1.15 && !isThumb) {
+    } else if (t < 1.15 && !isThumb && !openTight) {
       // Opening 1.15s: marker hand finishes sketching the board frame for an irresistible 0-second hook!
       const u = t / 1.15;
       drawMarkerHand(ctx, vp.x + vp.w * (0.2 + 0.65 * u), vp.y + vp.h * (0.15 + 0.55 * Math.sin(u * Math.PI)), '#1F4B2C');
@@ -915,10 +990,21 @@ async function boot() {
       sectionEl.style.display = 'none';
     }
 
+    hookEl.style.opacity = hookOpacity.toFixed(2);
+    sourceEl.textContent = sourceText;
+    sourceEl.style.display = sourceText ? 'block' : 'none';
+    followEl.style.display = followText ? 'flex' : 'none';
+    if (followText) {
+      const [verb, ...rest] = followText.split(' · ');
+      document.getElementById('follow-verb').textContent = verb;
+      document.getElementById('follow-days').textContent = rest.join(' · ');
+    }
+
     // Anti-overlap tags
     const placed = [];
     tagsLayer.innerHTML = domTags.map((tg) => {
-      let cx = Math.max(125, Math.min(WIDTH - 125, tg.x));
+      const half = Math.max(125, tg.text.length * 8 + 40);
+      let cx = Math.max(half, Math.min(WIDTH - half, tg.x));
       let cy = Math.max(260, Math.min(1240, tg.y));
       for (const prev of placed) {
         if (Math.abs(cx - prev.x) < 170 && Math.abs(cy - prev.y) < 48) cy = Math.max(260, prev.y - 54);
@@ -930,8 +1016,17 @@ async function boot() {
     const rules = screenCards.filter((c) => c.type.startsWith('rule_line_'));
     const others = screenCards.filter((c) => !c.type.startsWith('rule_line_'));
     const cardsHtml = [];
+    const centerHtml = [];
     for (const c of others) {
-      if (!c.text) continue;
+      if (!c.text || hookOpacity > 0) continue; // the headline owns the top tray
+      if (c.type === 'script_center') {
+        centerHtml.push(`<div class="wb-card wb-card-center" style="opacity:${c.opacity.toFixed(2)}">${c.text}</div>`);
+        continue;
+      }
+      if (c.type === 'script_split') {
+        cardsHtml.push(`<div class="wb-split" style="opacity:${c.opacity.toFixed(2)}">${c.text.map((s) => `<div class="wb-card">${s}</div>`).join('')}</div>`);
+        continue;
+      }
       const cls = c.type.startsWith('distance_bar_green') ? 'wb-card wb-bar-green'
         : c.type.startsWith('distance_bar_red') ? 'wb-card wb-bar-red'
         : 'wb-card';
@@ -942,6 +1037,7 @@ async function boot() {
       cardsHtml.push(`<div class="wb-card-rule" style="opacity:${op.toFixed(2)}">${rules.map((r) => `<div class="wb-rule-line">${r.text}</div>`).join('')}</div>`);
     }
     cardsLayer.innerHTML = cardsHtml.join('');
+    tagsLayer.insertAdjacentHTML('beforeend', centerHtml.join(''));
 
     const activeCap = captions.find((c) => t >= c.start - 0.04 && t <= c.end + 0.08);
     if (activeCap) {
@@ -959,6 +1055,13 @@ async function boot() {
     } else {
       ctaEl.style.display = 'none';
     }
+  };
+
+  // Facts the delivery check reads (engine/scripts/check-delivery.mjs)
+  window.__DELIVERY__ = {
+    openTight,
+    unhandled: () => [...unhandled],
+    playerHeightShare: () => up(drawnPlayerHeight(pScale)) / vp.h
   };
 
   window.renderFrame(0, fps);

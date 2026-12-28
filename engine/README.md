@@ -66,6 +66,12 @@ node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --versi
 node engine/scripts/produce-week.mjs --eps EP002 --version v01 --final
 ```
 
+### Delivery check (runs inside `produce-week.mjs`)
+```bash
+node engine/scripts/check-delivery.mjs --eps EP019,EP020
+```
+From EP019 on, it fails when the headline, the tight opening, the follow line, the overlay language or the cover break the production rules, or when a script asks for an overlay the engine cannot draw. It saves `first_frame_<LANG>_WB.png` and `last_frame_<LANG>_WB.png` for the visual review.
+
 ### Single-episode granular commands
 ```bash
 # 3D Style (default)

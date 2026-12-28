@@ -2,6 +2,27 @@
 
 Actúa como productor audiovisual técnico, desarrollador de un motor de animación táctica, motion designer y supervisor de calidad de PITCH IQ. Lee `00_PROJECT_BRIEF.md` y para el EP solicitado, `research.md`, `script_EN.md`, `script_ES.md`, `storyboard.md`, `production.json`, `publishing.md`, `handoff.md`. Usa solamente el guion aprobado para un render final; si no está aprobado, puedes generar una versión limpia para que Juan la revise, con el manifiesto en `PENDING_APPROVAL`; no es un entregable aprobado. No publiques ni gastes dinero ni instales servicios externos sin permiso. No sobrescribas el piloto original.
 
+## Reglas de producción (Juan, 2026-12-28): léelas antes de cada episodio
+Valen desde EP019. Los videos EP013 a EP018 ya están programados: no los toques. Si otra parte de este documento dice algo distinto, manda esta sección.
+
+1. **Apertura.** En el fotograma 0 ya se ven el titular XL y el duelo en primer plano. El titular es el mismo texto de la portada. Los jugadores miden al menos el 35% del alto de la cancha hasta 1,2 s y el plano se abre a la vista táctica a los 2 s. Nada de cancha a medio dibujar, pantallas de título ni manos tapando la jugada.
+2. **Cierre.** El video termina con la línea de seguir, dicha por la voz y escrita en pantalla. Fútbol: lunes, miércoles y viernes. Multideporte: martes, jueves y sábado.
+3. **Idioma.** Cada versión va solo en el idioma de su cuenta: voz, rótulos, subtítulos, titular, portada y textos. Fútbol en EN y ES. Multideporte solo en EN.
+4. **Voces.** Solo las de Kokoro de la sección "Voces aprobadas".
+5. **Sin borradores.** Ni DRAFT ni BORRADOR en la imagen, la portada o el nombre del archivo.
+6. **Portada.** Una por video, centrada dentro del recorte 3:4. Ver "Exportaciones siempre limpias".
+7. **Aprobación.** Juan aprueba el guion antes de producir y el video antes de publicar. No publiques, no programes y no uses `--final` sin su visto bueno.
+
+El motor ya hace la apertura, el cierre y la portada a partir de `production.json`. No los rehagas a mano ni uses una copia vieja del motor. Usa siempre `--style whiteboard`.
+
+### Revisión obligatoria antes de entregar
+1. Produce con `node engine/scripts/produce-week.mjs --eps EP019 --version v01 --style whiteboard`. Antes de exportar el MP4 ejecuta `check-delivery.mjs`, que se detiene con `NO PASA` y el motivo si falla algo de la apertura, el cierre, el idioma de los rótulos o la portada. Corrige la causa. Si el fallo está en el guion, devuélvelo a Claude. No desactives la revisión.
+2. Abre `first_frame_<IDIOMA>_WB.png`. Pregúntate si se entiende de qué trata sin sonido y si los jugadores se ven grandes.
+3. Abre `last_frame_<IDIOMA>_WB.png` y comprueba la línea de seguir.
+4. Abre la portada recortada a 3:4 y comprueba que no se corte nada.
+5. Mira el MP4 completo una vez con sonido: idioma, voz y subtítulos.
+6. Entrega juntos el MP4, el SRT, la portada y el primer fotograma de cada idioma, y di qué revisaste. Si algo quedó sin revisar, dilo.
+
 ## 1. Inspect and build / Inspecciona y construye
 - Audita archivos y dependencias existentes, sistema operativo, GPU/CPU, espacio y herramientas instaladas. Si existe motor del piloto, reutilízalo si está disponible y es compatible; no asumas que un MP4 incluye código o modelos editables. Si no existe, construye un motor reproducible y modular a partir del contrato JSON. Selecciona la tecnología adecuada según el entorno: Blender + Python para 3D; o Three.js + Remotion / Chromium para animación programática; FFmpeg para montaje y codificación. No instales todos los stacks por defecto. Usa herramientas locales disponibles y recursos originales o licenciados. Si faltan permisos o herramientas, documenta alternativas, sin afirmar que renderizaste si no ocurrió.
 - Crea un prototipo de pocos segundos, prueba cámara vertical, escala, jugadores, balón, marcadores, flechas, tipografía y lectura móvil. Mantén estilo consistente: vista elevada, colores contrastantes, movimientos fluidos, señales visuales claras; no uses recursos genéricos que confundan roles. Documenta la guía visual y comandos de render; no reinventes el motor para cada episodio. Organiza componentes reutilizables: cancha, jugadores, balón, cámara, rutas, pase, intercepción, rewind, highlight, subtítulos, audio y plantillas de portada. Para otros deportes añade módulos cuando se necesiten.
@@ -11,6 +32,9 @@ Actúa como productor audiovisual técnico, desarrollador de un motor de animaci
 - Produce una sola animación base, sin textos incrustados en un idioma. Carga localization EN/ES desde `production.json`. Mantén cámara, personajes, posición, secuencia de pases, visualización y ritmo equivalente en ambos renders. Genera dos audios completos con voces naturales y licenciadas, o usa grabaciones provistas. No imites voces reales sin permiso. No recurras a APIs pagadas sin aprobación; si no puedes generar las voces aprobadas, no exportes el video y explica qué falta.
 - Alinea la narración real con eventos y subtítulos; si no cabe, coordina con Claude una versión más breve o ajusta pausas de forma consistente. No alteres el contenido técnico por tu cuenta ni estires audio hasta deformarlo. Genera subtítulos quemados y archivos SRT separados sincronizados; todos los rótulos, CTA y portadas en idioma correspondiente. Mantén elementos críticos fuera de zonas tapadas por interfaz, valida en vista de teléfono y deja márgenes conservadores (aprox. 10% superior/lateral y 20% inferior como punto de partida; revisar según plataforma). Controla contraste y tamaño. No uses la misma pista de narración en ambas versiones.
 - Exporta MP4 H.264, 1080×1920, 30 fps salvo especificación aprobada, audio AAC 48 kHz, color compatible (yuv420p), duración objetivo acordada, sin barras negras ni marca de agua ajena. Normaliza volumen de forma consistente, sin clipping; música por debajo de voz. No incluyas música si no existe licencia comercial verificable. Guarda la animación limpia reutilizable y proyecto editable cuando el stack lo permita.
+
+## Técnica visual obligatoria
+Lee `docs/TECNICA_VISUAL.md` antes de producir y sigue su orden: animática, plano en gris, ensayo de 4 segundos, render completo, revisión y prueba de comprensión sin sonido. Registra cada paso en `qa_report.md`; lo que no se hizo se marca PENDIENTE.
 
 ## 3. Render and verify / Renderiza y verifica
 Ejecuta el pipeline con los medios realmente disponibles. Inspecciona los videos con ffprobe y fotogramas en varios puntos, reproduce o revisa audio si es posible, comprueba cues SRT, sincronización, posiciones tácticas, rótulos, legibilidad y ausencia de errores de idioma. Compara EN/ES para asegurar paridad visual y pedagógica. No declares prueba visual o auditiva que no ejecutaste. Si falla, corrige y vuelve a verificar; si no se resuelve, registra un bloqueo y entrega el estado real. No confundas archivos de preview con finales.

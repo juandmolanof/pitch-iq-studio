@@ -1,10 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import http from 'node:http';
 import { spawn, execFileSync } from 'node:child_process';
-import { chromium } from 'playwright-core';
+import { REPO_ROOT, startServer, launchBrowser } from './browser.mjs';
 
-const REPO_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const args = process.argv.slice(2);
 const getArg = (f, d) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : d; };
 
@@ -19,36 +17,6 @@ const IS_THUMB = args.includes('--thumb');
 const RENDER_DIR = path.join(REPO_ROOT, 'renders', EP_ID);
 fs.mkdirSync(RENDER_DIR, { recursive: true });
 
-const CHROME_EXEC =
-  process.env.CHROME_PATH ||
-  '/Users/juandi/Library/Caches/ms-playwright/chromium-1259/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing';
-
-const MIME = {
-  '.html': 'text/html; charset=utf-8',
-  '.js': 'application/javascript; charset=utf-8',
-  '.mjs': 'application/javascript; charset=utf-8',
-  '.json': 'application/json; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.png': 'image/png',
-  '.jpg': 'image/jpeg'
-};
-
-function startServer() {
-  return new Promise((resolve) => {
-    const server = http.createServer((req, res) => {
-      const cleanUrl = (req.url || '/').split('?')[0];
-      const rel = cleanUrl === '/' ? 'engine/src/index.html' : cleanUrl.replace(/^\/+/, '');
-      const fullPath = path.join(REPO_ROOT, rel);
-      if (!fullPath.startsWith(REPO_ROOT) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
-        res.writeHead(404); res.end('Not Found'); return;
-      }
-      res.writeHead(200, { 'Content-Type': MIME[path.extname(fullPath)] || 'application/octet-stream' });
-      fs.createReadStream(fullPath).pipe(res);
-    });
-    server.listen(0, '127.0.0.1', () => resolve({ server, port: server.address().port }));
-  });
-}
-
 async function run() {
   const L = LANG.toUpperCase();
   const { server, port } = await startServer();
@@ -61,11 +29,7 @@ async function run() {
   const entryHtml = STYLE === 'whiteboard' ? 'engine/src/whiteboard/index.html' : 'engine/src/index.html';
   const url = `http://127.0.0.1:${port}/${entryHtml}?${query.toString()}`;
 
-  const browser = await chromium.launch({
-    executablePath: fs.existsSync(CHROME_EXEC) ? CHROME_EXEC : undefined,
-    headless: true,
-    args: ['--no-sandbox', '--disable-setuid-sandbox', '--use-gl=angle', '--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist', '--window-size=1080,1920']
-  });
+  const browser = await launchBrowser();
   const context = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const page = await context.newPage();
 

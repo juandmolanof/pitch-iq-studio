@@ -52,9 +52,13 @@ for (const epId of EPS) {
   const renderDir = path.join(REPO_ROOT, 'renders', epId);
   console.log(`\n==================== ${epId} (${prod.sport} | ${locales.join(',')}) ====================`);
 
+  runNode('check-delivery.mjs', ['--eps', epId, '--script-only']);
   if (!SKIP_AUDIO) {
     runNode('generate-audio.mjs', ['--ep', epId, '--version', VERSION, ...STYLE_FLAG, ...REUSE_TTS]);
   }
+
+  // Stops here, before the slow MP4 export, if the first frame, the ending or the cover break the rules
+  if (STYLE === 'whiteboard') runNode('check-delivery.mjs', ['--eps', epId]);
 
   const versions = {};
   const qaRows = [];
@@ -113,6 +117,7 @@ ${qaRows.join('\n')}
 - Audio loudness: normalized via FFmpeg \`loudnorm=I=-16:TP=-1.5:LRA=11\` (48 kHz AAC stereo).
 - Subtitles: synced \`.srt\` generated for every required locale (${locales.map((L) => `\`${epId}_${L}_${VERSION}.srt\``).join(', ')}).
 - Visual QA sheets & covers: ${locales.map((L) => `\`preview_contact_sheet_${L}${STYLE_TAG}.png\`, \`thumbnail_${L}${STYLE_TAG}.png\``).join('; ')}.
+- Delivery check (\`check-delivery.mjs\`): PASS. Look at \`first_frame_<LANG>_WB.png\` and \`last_frame_<LANG>_WB.png\` before handing over.
 - Voices: Kokoro-82M (Apache-2.0), generated locally.
 `;
     fs.writeFileSync(path.join(renderDir, `qa_report${STYLE_TAG}.md`), qaMd);

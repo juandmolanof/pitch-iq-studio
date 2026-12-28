@@ -16,13 +16,14 @@ Great high line. One ball over the top and it's over. Whose job was it? 🧤
 A high line needs a high keeper.
 
 Goalkeepers: on your line or off it? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #goalkeeper #sweeperkeeper #footballtactics #footballiq
 ```
 
 ### TikTok
 ```
-High line? 🧤 Your keeper starts high. #football #soccer #goalkeeper #sweeperkeeper #footballtactics
+High line? 🧤 Your keeper starts high. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #goalkeeper #sweeperkeeper #footballtactics
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ High line? 🧤 Your keeper starts high. #football #soccer #goalkeeper #sweeperk
 A high back line with a goalkeeper on his goal line leaves a huge space behind. The keeper has to start high, near the edge of his box, read the pass early and get there first.
 
 Goalkeepers: on your line or off it?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #goalkeeper
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Goalkeepers: on your line or off it? 👇
 ```
@@ -57,13 +60,14 @@ Gran línea alta. Un balón a la espalda y se acabó. ¿De quién era? 🧤
 Una línea alta necesita un arquero adelantado.
 
 Arqueros: ¿en la línea o adelantados? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #arquero #portero #tácticadefútbol #entrenadordearqueros #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Línea alta? 🧤 Arquero adelantado. #fútbol #arquero #portero #tácticadefútbol #entrenadordearqueros
+¿Línea alta? 🧤 Arquero adelantado. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #arquero #portero #tácticadefútbol #entrenadordearqueros
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Arqueros: ¿en la línea o adelantados? 👇
 Una defensa adelantada con el arquero en su línea deja un espacio enorme a la espalda. El arquero tiene que arrancar alto, cerca del borde del área, leer el pase y llegar primero.
 
 Arqueros: ¿en la línea o adelantados?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #arquero #portero
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Arqueros: ¿en la línea o adelantados? 👇
 ```

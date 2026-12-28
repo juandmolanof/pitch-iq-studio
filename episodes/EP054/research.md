@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** After a wide serve pulls the returner out of court, the server hits his next shot back to where the returner already is.
 - **Solución:** Plan the +1 before serving: wide serve, then the first groundstroke into the open court, away from the returner.
 - **Regla para recordar:** The serve opens the court; the +1 goes where he isn't.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "Great serve. And then he hits it right back to him. Why?"
 - **CTA:** EN "Do you plan your next shot before you serve?"
 

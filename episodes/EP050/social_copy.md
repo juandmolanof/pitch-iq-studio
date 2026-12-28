@@ -1,85 +1,91 @@
-# EP050 · Nobody Pressing You? Carry It / ¿Nadie te presiona? Conduce · social_copy.md
+# EP050 · The Blind-Side Run / La carrera a la espalda · social_copy.md
 
 Publicación propuesta (calendario 2027-W06): **miércoles 10 feb 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** NO PRESSURE? / *carry it*
+**Texto de portada:** HE CAN'T SEE YOU / *run behind him*
 
 ### Instagram Reels
 ```
-Space in front, no pressure. And he passes it sideways. Why? ➡️
+Want to get behind him? Go where he can't see you. 👁️
 
-🔴 Pass sideways straight away → nothing gained, the press shifts
-🟢 Carry into the space → a defender steps out → pass to the one he left
+🔴 Come in front of him → he sees you → he cuts it out
+🟢 He watches the ball → you run around his back → in behind, onside
 
-Carry until someone comes.
+He can't mark what he can't see.
 
-Pass early or carry until someone comes? 👇
+Do you ask for it in front or behind? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #buildup #soccercoaching #footballiq
+#football #soccer #1v1 #striker #footballtactics #footballiq
 ```
 
 ### TikTok
 ```
-No pressure? ➡️ Carry it. #football #soccer #footballtactics #buildup #soccercoaching
+He can't see you 👁️ The blind-side run. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #striker #footballtactics
 ```
 
 ### YouTube Shorts
-**Título:** `Nobody pressing you? Carry it ⚽ #Shorts`
+**Título:** `The blind-side run: go where he can't see you ⚽ #Shorts`
 
 **Descripción:**
 ```
-With space ahead and nobody pressing, an early sideways pass gains nothing. Carry the ball into the space until a defender steps out to stop you, then pass to the teammate he just left.
+Come in front of your defender and he sees you and cuts it out. Wait until he watches the ball, then run around his back into the space behind him. Start level with him so you stay onside.
 
-Pass early or carry until someone comes?
+Do you ask for it in front or behind?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Centre-backs: pass early or carry? 👇
+Strikers: in front or behind, where do you ask for it? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** ¿SIN PRESIÓN? / *conduce*
+**Texto de portada:** NO TE VE / *ve a su espalda*
 
 ### Instagram Reels
 ```
-Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué? ➡️
+¿Quieres ganarle la espalda? Ve donde no te ve. 👁️
 
-🔴 Pase lateral inmediato → no ganas nada, la presión se acomoda
-🟢 Conduce al espacio → un rival sale → pasa al que dejó libre
+🔴 Te pones delante → te ve → corta el pase
+🟢 Él mira el balón → corres por su espalda → detrás de la defensa, habilitado
 
-Conduce hasta que alguien salga.
+No puede marcar lo que no ve.
 
-¿Pasas rápido o conduces hasta que alguien salga? 👇
+¿La pides delante o a la espalda? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #salidajugando #conducción #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #delantero #desmarque #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Sin presión? ➡️ Conduce. #fútbol #tácticadefútbol #salidajugando #conducción #entrenadordefútbol
+No te ve 👁️ La carrera a la espalda. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #delantero #desmarque #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `¿Nadie te presiona? Conduce ⚽ #Shorts`
+**Título:** `La carrera a la espalda: ve donde no te ve ⚽ #Shorts`
 
 **Descripción:**
 ```
-Con espacio adelante y sin presión, un pase lateral inmediato no gana nada. Conduce hacia el espacio hasta que un defensor salga a frenarte, y pasa al compañero que dejó libre.
+Si te pones delante de tu defensor, te ve y corta el pase. Espera a que mire el balón y corre por su espalda al espacio que hay detrás. Sal en línea con él para no quedar en fuera de juego.
 
-¿Pasas rápido o conduces hasta que alguien salga?
+¿La pides delante o a la espalda?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #salidajugando
+#fútbol #1contra1 #delantero
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Centrales: ¿pasan rápido o conducen? 👇
+Delanteros: ¿delante o a la espalda, dónde la piden? 👇
 ```

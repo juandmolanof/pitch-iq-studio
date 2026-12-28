@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** Everyone runs down the middle near the ball; two defenders can stop three players bunched together.
 - **Solución:** The wings sprint wide in the side lanes and the ball handler stays in the middle; one defender must stop the ball and the other can't cover both wings.
 - **Regla para recordar:** On the break, run wide: make two defenders guard three lanes.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel beginner
 - **Hook:** EN "Three on two, and they still can't score. Why?"
 - **CTA:** EN "On the break: do you run wide or follow the ball?"
 

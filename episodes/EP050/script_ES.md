@@ -1,34 +1,35 @@
-# EP050 — ¿Nadie te presiona? Conduce · script_ES.md
+# EP050 — La carrera a la espalda · script_ES.md
 
-Status: **SCRIPT_READY** · v01 · 34.5 s · 1080×1920 @ 30 fps · channels: football-en, football-es
+Status: **SCRIPT_READY** · v01 · 39.0 s · 1080×1920 @ 30 fps · channels: football-en, football-es
 Language: Español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha').
-VO word count: **75** (~30 s spoken at 150 wpm; the rest is pauses and freezes).
+VO word count: **88** (~35 s spoken at 150 wpm; the rest is pauses and freezes).
 
-**Hook:** Espacio adelante, sin presión. Y la pasa al costado. ¿Por qué?
+**Hook:** ¿Quieres ganarle la espalda? Ve donde no te ve.
 
-**CTA:** Hablado + en pantalla: '¿Pasas rápido o conduces hasta que alguien salga?'
+**CTA:** Hablado + en pantalla: '¿La pides delante o a la espalda?'
 
 ## VO notes
-- S6: 'y pasa al que dejó libre' despacio.
+- S5: 'mientras él mira el balón' más despacio.
 - Ritmo ~150 ppm; dejar respirar los congelados.
 
 ## Full read (for the voice talent)
 
-Espacio adelante, sin presión. Y la pasa al costado. Nadie lo presiona. Hay espacio adelante. La pasa al costado enseguida. No gana nada, y su delantero solo se acomoda. Mismo inicio. Ahora conduce hacia el espacio. Un volante sale a frenarlo, y pasa al jugador que ese volante dejó. Si conduces, alguien tiene que salir. El que sale deja libre a un compañero. Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces?
+¿Quieres ganarle la espalda? Ve donde no te ve. Él mira el balón. Tú estás detrás de su hombro. Te pones delante de él. Te ve, y se adelanta para cortar. Mismo inicio. Ahora, mientras él mira el balón, corres por su espalda, saliendo en línea con él. No puede marcar lo que no ve. Sal en línea con él, para no quedar en fuera de juego. Corre donde no te ve. ¿La pides delante o a la espalda? Síguenos: una jugada nueva cada lunes, miércoles y viernes.
 
 ## Per scene
 
 | Scene | Time | Narration (literal) | On-screen text | Captions (provisional) |
 |---|---|---|---|---|
-| S1 Hook: sideways | 00.00–03.50 | Espacio adelante, sin presión. Y la pasa al costado. | **ESPACIO** (polygon:(32,30)(46,30)(46,46)(32,46)) | 00.15–01.98 Espacio adelante, sin presión.<br>01.98–03.35 Y la pasa al costado. |
-| S2 Setup: free ball | 03.50–07.00 | Nadie lo presiona. Hay espacio adelante. | **SIN PRESIÓN** (A4) | 03.65–05.16 Nadie lo presiona.<br>05.16–06.85 Hay espacio adelante. |
-| S3 A · Pass sideways | 07.00–13.50 | La pasa al costado enseguida. No gana nada, y su delantero solo se acomoda. | **NADA GANADO** (A5) | 07.15–09.53 La pasa al costado enseguida.<br>09.53–10.82 No gana nada,<br>10.82–13.35 y su delantero solo se acomoda. |
-| S4 Reset: same start | 13.50–15.50 | Mismo inicio. | **MISMO INICIO** (screen) | 13.65–15.35 Mismo inicio. |
-| S5 B · Carry it | 15.50–23.50 | Ahora conduce hacia el espacio. Un volante sale a frenarlo, y pasa al jugador que ese volante dejó. | **CONDUCE** (A4 path)<br>**EL QUE DEJÓ** (A8) | 15.65–18.13 Ahora conduce hacia el espacio.<br>18.13–20.34 Un volante sale a frenarlo,<br>20.34–23.35 y pasa al jugador que ese volante dejó. |
-| S6 Why: someone has to come | 23.50–29.50 | Si conduces, alguien tiene que salir. El que sale deja libre a un compañero. | **SALE** (D8)<br>**LIBRE** (A8) | 23.65–26.47 Si conduces, alguien tiene que salir.<br>26.47–29.35 El que sale deja libre a un compañero. |
-| S7 Rule card + CTA | 29.50–34.50 | Conduce hasta que alguien salga y pasa al que dejó. ¿Qué haces? | **CONDUCE** (screen)<br>**¿Sin presión? Conduce** (screen)<br>**Pasa al que dejó libre** (screen)<br>**¿Pasas rápido o conduces hasta que alguien salga?** (screen) | 29.65–31.49 Conduce hasta que alguien<br>31.49–33.33 salga y pasa al que dejó.<br>33.33–34.35 ¿Qué haces? |
+| S1 Hook: where he can't see | 00.00–03.50 | ¿Quieres ganarle la espalda? Ve donde no te ve. | **NO TE VE
+ve a su espalda** (screen)<br>**TÚ** (A9) | 00.15–02.03 ¿Quieres ganarle la espalda?<br>02.03–03.35 Ve donde no te ve. |
+| S2 Setup: he watches the ball | 03.50–07.50 | Él mira el balón. Tú estás detrás de su hombro. | **TÚ** (A9)<br>**LO QUE VE** (B5) | 03.65–05.12 Él mira el balón.<br>05.12–07.35 Tú estás detrás de su hombro. |
+| S3 A · In front of him | 07.50–14.50 | Te pones delante de él. Te ve, y se adelanta para cortar. | **TÚ** (A9)<br>**TE VE** (A9) | 07.65–10.51 Te pones delante de él.<br>10.51–14.35 Te ve, y se adelanta para cortar. |
+| S4 Reset: same start | 14.50–16.50 | Mismo inicio. | **MISMO INICIO** (screen) | 14.65–16.35 Mismo inicio. |
+| S5 B · Around his back | 16.50–24.50 | Ahora, mientras él mira el balón, corres por su espalda, saliendo en línea con él. | **TÚ** (A9)<br>**HABILITADO** (x=84)<br>**A SU ESPALDA** (A9) | 16.65–19.71 Ahora, mientras él mira el balón,<br>19.71–21.91 corres por su espalda,<br>21.91–24.35 saliendo en línea con él. |
+| S6 Why: he can't see you | 24.50–30.50 | No puede marcar lo que no ve. Sal en línea con él, para no quedar en fuera de juego. | **TÚ** (A9)<br>**EN LÍNEA = HABILITADO** (x=84)<br>**FIFA TC · Regla 11 IFAB** (screen) | 24.65–26.64 No puede marcar lo que no ve.<br>26.64–28.12 Sal en línea con él,<br>28.12–30.35 para no quedar en fuera de juego. |
+| S7 Rule card + CTA | 30.50–39.00 | Corre donde no te ve. ¿La pides delante o a la espalda? Síguenos: una jugada nueva cada lunes, miércoles y viernes. | **CARRERA A LA ESPALDA** (screen)<br>**Espera a que mire el balón** (screen)<br>**Corre a su espalda, habilitado** (screen)<br>**¿La pides delante o a la espalda?** (screen)<br>**SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE** (screen) | 30.65–32.22 Corre donde no te ve.<br>32.22–34.49 ¿La pides delante o a la espalda?<br>34.49–35.36 Síguenos:<br>35.36–37.34 una jugada nueva cada lunes,<br>37.34–38.85 miércoles y viernes. |
 
-Brand chip (whole piece): **PITCH IQ · CONDUCCIÓN**  
-Section chips: ¿POR QUÉ? → EL PUNTO DE PARTIDA → A · AL COSTADO → MISMO INICIO → B · CONDUCE → POR QUÉ → PRINCIPIO CLAVE
+Brand chip (whole piece): **PITCH IQ · 1V1**  
+Section chips: ¿A LA ESPALDA? → EL PUNTO DE PARTIDA → A · DELANTE → MISMO INICIO → B · LADO CIEGO → POR QUÉ → PRINCIPIO CLAVE
 
 Captions are provisional: re-align them to the real VO waveform before render. If a line does not fit its scene, rewrite the line; never move the sporting action.

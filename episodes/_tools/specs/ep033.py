@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP033", "football", "2027-W03", "2027-01-22",
+    E = Ep("EP033", "football", "2027-W03", "2027-01-22", variable=dict(actors=["D8"]),
       title=("Cover Your Teammate: The Second Defender", "Cubre a tu compañero: el segundo defensor"),
       brand=("PITCH IQ · COVER", "PITCH IQ · COBERTURA"),
       hook=("One dribble beats two defenders. How is that possible?", "Un regate supera a dos defensores. ¿Cómo es posible?"),
@@ -57,8 +57,8 @@ def build():
             transition="rewind_effect", sfx=[(0.6, "touch"), (2.2, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
     E.scene("B · Behind, at an angle", 8.0, ("B · COVER", "B · COBERTURA"), ("Now you drop behind him, at an angle. He gets beaten, but you're already there.", "Ahora te pones detrás de él, en ángulo. Lo superan, pero tú ya estás ahí."),
-            [mv(0.0, "D8", (72, 55), 0.8, "cover_angle"), mv(0.2, "D6", (64, 50), 0.4, "press"), mv(1.0, "A10", (70, 47), 1.2, "beat_presser"),
-             mv(1.2, "D6", (66, 47), 0.6, "turn"), mv(1.4, "D8", (73, 48), 0.8, "engage"), freeze_at(2.3, 5.7, "D8 engages A10, no foul.")],
+            [mv(0.0, "D8", (72, 55), 0.8, "cover_angle"), mv(0.2, "D6", (64, 50), 0.4, "press"), mv(0.6, "A10", (73, 45), 1.5, "beat_presser"),
+             mv(0.8, "D6", (66, 47), 0.6, "turn"), mv(1.4, "D8", (73, 47), 0.8, "engage"), freeze_at(2.3, 5.7, "D8 engages A10, no foul.")],
             [o(0.0, 8.0, "cover_angle_green", "COVER", "COBERTURA", "D6-D8"), o(2.3, 8.0, "label_chip_green_check", "ALREADY THERE", "YA ESTÁS AHÍ", "D8")],
             transition="flash_to_freeze", sfx=[(1.0, "touch"), (2.3, "freeze click")])
     E.still("Why: behind, at an angle", 6.0, ("THE RULE", "LA REGLA"), ("Behind, at an angle, never level. And with cover, your teammate can press harder.", "Detrás, en ángulo, nunca en línea. Y con cobertura, tu compañero puede presionar más fuerte."),

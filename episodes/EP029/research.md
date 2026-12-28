@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The whole defense flows toward the play side and the running back keeps running wide into the pursuit and the edge defender.
 - **Solución:** The back presses the edge, sees the defenders overflow, plants and cuts back through the backside lane.
 - **Regla para recordar:** Press the edge; if they all flow, the space is behind them.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "The whole defense runs one way. So why run with them?"
 - **CTA:** EN "Running backs: bounce it or cut it back?"
 

@@ -16,13 +16,14 @@ Good approach. Perfect position at the net. Still passed. Why? 🎾
 Approach down the line, follow the ball.
 
 Where do you hit your approach? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### TikTok
 ```
-Still passed at the net? 🎾 Approach down the line. #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
+Still passed at the net? 🎾 Approach down the line. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #tennisstrategy #sportsiq #tenniscoach
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Still passed at the net? 🎾 Approach down the line. #tennis #tennistips #tenni
 Approach cross-court and run to the middle of the net, and the line is wide open for the passing shot. Approach down the line and follow the ball: the line is covered and the cross-court pass is a harder shot.
 
 Where do you hit your approach?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #tennisstrategy
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Where do you hit your approach? 👇
 ```

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The midfielder tries to beat the defender alone; the defender only has to wait and win the ball.
 - **Solución:** Dribble at the defender to commit him, pass into a teammate beside him and sprint past for the one-touch return.
 - **Regla para recordar:** Draw the defender first; pass, then run past him.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel beginner
 - **Hook:** EN "One defender. Two passes. He's out of the game." / ES "Un defensor. Dos pases. Queda fuera de la jugada."
 - **CTA:** EN "Who's your go-to wall pass partner?" / ES "¿Con quién tiras más paredes?"
 

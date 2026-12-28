@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The attacking midfielder drops in front of the opponent midfield line to ask for the ball; he receives marked and facing his own goal, and no line is broken.
 - **Solución:** Move up into the pocket between two opponent midfielders and in front of the defence, so one pass through the gap breaks the midfield line.
 - **Regla para recordar:** Don't come short in front of them; find the gap behind their midfield.
-- **Formato:** error / rewind / solution · duración 35.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel intermediate
 - **Hook:** EN "He comes closer to help. Why does that help nobody?" / ES "Se acerca para ayudar. ¿Por qué no ayuda a nadie?"
 - **CTA:** EN "Where would you ask for the ball?" / ES "¿Dónde pedirías el balón?"
 

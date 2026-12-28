@@ -1,62 +1,66 @@
-"""EP030 · tennis · Inside-Out Forehand (2027-W02), multisport-en."""
+"""EP030 · basketball · Attack the Closeout (2027-W02), multisport-en. Replaces the tennis inside-out forehand (Juan, 2026-12-27: only American football and basketball for two weeks). Offensive answer to EP028 (the closeout)."""
 from epkit import *
 
 def build():
-    E = Ep("EP030", "tennis", "2027-W02", "2027-01-16",
-      title=("Run Around It: The Inside-Out Forehand",),
-      brand="SPORT IQ · INSIDE-OUT",
-      hook=("Why do pros run all the way around their backhand?",),
-      cta=("Do you run around your backhand?",),
-      objective=("With time on a ball to your backhand side, run around it and hit an inside-out forehand into the opponent's backhand corner",),
-      problem="A slow ball comes to the backhand side; the player hits a neutral backhand cross-court into the opponent's forehand and gives him the attack.",
-      solution="He moves around the ball, hits a forehand inside-out to the opponent's backhand corner and keeps control of the rally.",
-      takeaway="Time on the ball? Run around it and send your forehand to his backhand.",
-      fmt="error / rewind / solution", category="singles patterns", difficulty="intermediate", score=4.2,
-      hypothesis="'Why do pros...' hook: does a pro-pattern question beat a correction hook for tennis?",
-      risk_notes="Only with time on the ball; the VO says running around leaves the forehand side open. No point outcome shown.",
-      key=["PA", "PB"],
+    E = Ep("EP030", "basketball", "2027-W02", "2027-01-16",
+      title=("Attack the Closeout: Read It Before the Catch",),
+      brand="SPORT IQ · CLOSEOUT",
+      hook=("You catch it wide open. Two seconds later, you're not.",),
+      cta=("Do you catch and hold, or attack?",),
+      objective=("Read the closeout before the catch: short closeout, be ready to shoot; hard closeout, attack on the catch",),
+      problem="The shooter catches and holds the ball; the defender closes out without consequence and the advantage is gone.",
+      solution="Scan before the catch. If the defender closes out short, shoot; if he flies at you, drive past him on the catch.",
+      takeaway="You're most open on the catch: short closeout, shoot; hard closeout, drive.",
+      fmt="error / rewind / solution", category="offense / 1v1", difficulty="beginner", score=4.3,
+      hypothesis="Offensive 1v1 on SPORT IQ (growth test) and a direct pair with Tuesday's EP028 closeout: does the attack side get more shares?",
+      risk_notes="Billy Donovan's view is reported by Breakthrough Basketball, not quoted from a primary source; the video does not name him. No shot result or foul shown.",
+      key=["O3", "X3"],
       research=[
-        "Top Tennis Training (fuente 1): el drive invertido (inside-out) es cuando te mueves alrededor de tu revés para golpear de derecha cruzado hacia el revés de un diestro.",
-        "Video 'Why is the inside out / in forehand so effective?' (fuente 2): los profesionales corren alrededor de su revés para usar más su derecha.",
-        "Riesgo didáctico: correr alrededor deja abierta la zona de derecha; por eso el video dice 'si tienes tiempo'.",
+        "Breakthrough Basketball, Attacking Closeouts (fuente 1): el jugador suele estar más libre justo al recibir; si agarra y se queda con el balón, deja que el defensor cierre sin consecuencia. Si mira antes de recibir: closeout corto, listo para tirar; closeout fuerte, listo para atacar al recibir. (El artículo cuenta que Billy Donovan pondría esta habilidad como prioridad n.º 1 en juveniles; no se usa en el video.)",
+        "Breakthrough Basketball, drill 1v1 fill cut (fuente 2): si el defensor cierra fuerte, atacar el aro; si no está en rango, finta de tiro para acercarlo y luego atacar.",
       ],
-      sources=[("Top Tennis Training — How to hit the perfect inside-out forehand", "https://www.top-tennis-training.com/how-to-hit-the-perfect-inside-out-forehand-in-tennis/", "Move around your backhand and hit the forehand cross-court into a right-hander's backhand."),
-               ("YouTube — Why is the inside out / in forehand in tennis so effective?", "https://www.youtube.com/watch?v=ZMkiPrlJGKY", "Pros run around their backhand to maximise their forehand.")],
-      assumptions=["Ambos jugadores diestros. Sin jugadores, marcas ni torneos reales."],
-      glossary=[("inside-out forehand", "a forehand hit from the backhand side, cross-court"), ("run around", "moving so the ball is on your forehand side"), ("backhand corner", "the corner on the opponent's backhand side")],
-      vo_notes_en=["S5: 'only when you have time' clearly."],
-      handoff=["Ambos diestros: el revés de PB está en y alta (vista de A).",
-               "S3: PA golpea de revés cruzado a la derecha de PB; PB ataca. Congelar.",
-               "S5: PA se desplaza a la izquierda, golpea de derecha invertida a la esquina de revés de PB. Congelar con PB estirado de revés."],
-      qa=["Same incoming ball in A and B", "PA's body clearly left of the ball in B", "No point outcome shown"],
-      pub={"en": dict(titles=["Run around it: the inside-out forehand", "Why do pros run around their backhand?"],
-                      desc="A slow ball to your backhand side: hit a neutral backhand cross-court and you feed his forehand. With time, run around it and send an inside-out forehand to his backhand corner. Only when you have time: it leaves your forehand side open.",
-                      cover="WHY RUN AROUND? / *inside-out*", tags=["#tennis", "#tennistips", "#forehand", "#sportsiq", "#tenniscoach"])},
-      social={"en": dict(ig="Why do pros run all the way around their backhand? 🎾\n\n🔴 Neutral backhand cross-court → into his forehand, he attacks\n🟢 Run around, inside-out forehand → into his backhand corner\n\nTime on the ball? Your forehand to his backhand.",
-                         tt="Why run around the backhand? 🎾", yt="Run around it: the inside-out forehand 🎾",
-                         pin="Do you run around your backhand? 👇")})
+      sources=[("Breakthrough Basketball — Attacking Closeouts", "https://www.breakthroughbasketball.com/coaching/youth-attack-closeouts", "Most open on the catch; closing out short → shoot; closing out hard → attack on the catch."),
+               ("Breakthrough Basketball — 1v1 fill cut drill", "https://www.breakthroughbasketball.com/drills/1v1-fill-cut", "If the defender is closing out hard, attack the rim.")],
+      assumptions=["Media cancha 5 contra 5 genérica; mismo punto de partida que EP028 visto desde el ataque. Sin equipos ni jugadores reales."],
+      glossary=[("closeout", "a defender running out to a player who just caught the ball"), ("catch and hold", "catching and keeping the ball without a quick decision"), ("drive", "dribbling hard toward the rim")],
+      vo_notes_en=["S6: two short beats: 'Short closeout? Shoot. Hard closeout? Drive.'"],
+      handoff=["Mismo punto de partida que EP028 (O3 en la esquina, X3 ayudando). Etiqueta 'YOU' sobre O3.",
+               "S3: O3 recibe y se queda con el balón; X3 cierra tranquilo y queda bien plantado. S5: O3 mira antes de recibir; X3 llega volando; O3 penetra por línea de fondo al recibir. Congelar antes de cualquier tiro o contacto."],
+      qa=["S5: O3 scans before the catch", "S5: drive starts on the catch, X3 past O3", "No shot result, contact or foul shown"],
+      pub={"en": dict(titles=["Attack the closeout: read it before the catch", "You're most open on the catch"],
+                      desc="You're most open the moment you catch it. Catch and hold, and the defender closes out for free. Read him before the catch: short closeout, shoot; hard closeout, drive past him.",
+                      cover="WIDE OPEN? / *not for long*", tags=["#basketball", "#hoops", "#basketballtips", "#basketballcoach", "#sportsiq"])},
+      social={"en": dict(ig="You catch it wide open. Two seconds later, you're not. 🏀\n\n🔴 Catch and hold → he closes out for free\n🟢 Read him before the catch → he flies at you → drive on the catch\n\nShort closeout? Shoot. Hard closeout? Drive.",
+                         tt="Wide open? Not for long 🏀 Attack the closeout.", yt="Attack the closeout: read it before the catch 🏀",
+                         pin="Shooters: what do you do when he flies at you? 👇")})
     p = E.p
-    p("PA", "PA", "Our player (right-handed)", 10, 50); p("PB", "PB", "Opponent (right-handed)", 90, 50)
-    E.setup(holder="PB", ball=(89.5, 50), cam_target=(50, 50), fov=50, cam_type="behind_baseline_high", cam_desc="Behind our baseline, ~6 m behind, 9 m high, looking toward +x")
-    incoming = lambda: [ball(0.3, "PB", "groundstroke", None, 1.2, to=(14, 38))]
-    E.scene("Hook: why run around?", 3.5, "WHY?", ("Why do pros run all the way around their backhand?",),
-            [hl(0.2, "PA", 3.3)], [o(0.6, 3.5, "label_chip_question", "WHY?", "", "PA")], move="slow push-in 5%", sfx=[(0.0, "court ambience"), (3.2, "short riser 0.3 s")])
-    E.scene("Setup: a slow ball", 3.5, "THE SETUP", ("A slow ball to your backhand side. You have time.",),
-            [hl(0.3, "PA", 3.0)], [o(0.3, 3.5, "label_chip_white", "TIME", "", "PA")])
-    E.scene("A · Backhand cross", 7.0, "A · BACKHAND", ("You hit a safe backhand cross-court. Straight into his forehand, and now he attacks.",),
-            incoming() + [mv(0.4, "PA", (12, 42), 0.9, "set_up_backhand"), ball(1.5, "PA", "groundstroke", None, 1.0, to=(84, 30)),
-                          mv(1.6, "PB", (86, 32), 0.8, "step_in_forehand"), freeze_at(2.6, 4.4, "PB set on his forehand.")],
-            [o(1.5, 2.5, "shot_line_white", "", "", "PA->(84,30)"), o(2.6, 7.0, "red_x_icon_and_ring", "HIS FOREHAND", "", "PB")],
-            transition="rewind_effect", sfx=[(0.3, "racquet hit"), (1.5, "racquet hit"), (2.6, "freeze click + short negative tone")])
+    p("O1", "O", "Ball handler at the top", 55, 50); p("O3", "O", "YOU (corner)", 90, 8); p("O2", "O", "Wing", 62, 85)
+    p("O5", "O", "Big man on the block", 84, 62); p("X1", "X", "Guards O1", 60, 50); p("X3", "X", "Help defender (CLOSES OUT)", 80, 36)
+    p("X2", "X", "Guards O2", 66, 80); p("X5", "X", "Guards O5", 86, 58)
+    E.setup(holder="O1", ball=(55.5, 50), cam_target=(84, 22), fov=50, cam_type="overhead_tilted", cam_desc="Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline")
+    E.scene("Hook: open, then not", 3.5, "WHY?", ("You catch it wide open. Two seconds later, you're not.",),
+            [hl(0.2, "O3", 3.3)], [o(0.0, 3.5, "player_tag_you", "YOU", "", "O3"), o(0.6, 3.5, "label_chip_question", "WIDE OPEN?", "", "O3")],
+            move="slow push-in 5%", sfx=[(0.0, "gym ambience"), (3.2, "short riser 0.3 s")])
+    E.scene("Setup: he has to run", 3.5, "THE SETUP", ("The help defender has to run out to you.",),
+            [hl(0.3, "X3", 3.0)], [o(0.0, 3.5, "player_tag_you", "YOU", "", "O3"), o(0.6, 3.5, "distance_bar_neutral", "", "", "X3->O3")])
+    E.scene("A · Catch and hold", 6.5, "A · HOLD", ("You catch and hold. He closes out, no problem.",),
+            [ball(0.2, "O1", "skip_pass", "O3", 0.6), act(0.8, "catch_and_hold", "O3", 1.0, "Ball held at the chest, no decision."),
+             mv(0.2, "X3", (87.5, 13), 1.4, "controlled_closeout"), freeze_at(1.8, 4.7, "Freeze: X3 set in front of O3.")],
+            [o(0.0, 6.5, "player_tag_you", "YOU", "", "O3"), o(0.2, 0.8, "pass_line_solid_white", "", "", "O1->O3"), o(1.8, 6.5, "red_x_icon_and_ring", "ADVANTAGE GONE", "", "O3")],
+            transition="rewind_effect", sfx=[(0.2, "pass"), (1.8, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
-    E.scene("B · Run around it", 7.5, "B · INSIDE-OUT", ("Now you run around it and hit your forehand inside-out, into his backhand corner. Only when you have time.",),
-            incoming() + [mv(0.3, "PA", (12, 31), 1.0, "run_around"), ball(1.5, "PA", "groundstroke", None, 1.0, to=(84, 72)),
-                          mv(1.6, "PB", (86, 68), 0.9, "stretch_backhand"), freeze_at(2.6, 4.9, "PB stretched on his backhand.")],
-            [o(0.3, 1.3, "run_line_dashed_blue", "RUN AROUND", "", "PA path"), o(1.5, 2.5, "shot_line_white", "", "", "PA->(84,72)"), o(2.6, 7.5, "label_chip_green_check", "HIS BACKHAND", "", "PB")],
-            transition="flash_to_freeze", sfx=[(0.3, "racquet hit"), (1.5, "racquet hit"), (2.6, "freeze click")])
-    E.still("Why: your best shot to his weaker side", 6.0, "WHY", ("Your best shot to his weaker side. The price: your forehand side opens.",),
-            of=5, at=1.5, events=[hl(0.2, "PA", 5.5)], overlays=[o(0.2, 6.0, "ground_zone_red_translucent", "OPEN", "", "polygon:(11,55)(30,55)(30,78)(11,78)")],
+    E.scene("B · Read it, then drive", 7.5, "B · ATTACK", ("Now you read him before the catch. He's flying at you, so you drive on the catch.",),
+            [act(0.0, "scan_head_turn", "O3", 0.4, "Reads X3 before the ball arrives."), ball(0.2, "O1", "skip_pass", "O3", 0.6),
+             mv(0.2, "X3", (88, 11), 0.6, "hard_closeout"), mv(0.8, "X3", (93, 4), 0.4, "fly_by"),
+             mv(0.85, "O3", (88, 30), 0.8, "baseline_drive_on_catch"), freeze_at(1.8, 5.7, "Freeze: O3 past X3, lane open, no shot.")],
+            [o(0.0, 7.5, "player_tag_you", "YOU", "", "O3"), o(0.2, 0.8, "pass_line_solid_white", "", "", "O1->O3"), o(0.85, 1.7, "arrow_blue_dribble", "", "", "O3 path"),
+             o(1.8, 7.5, "label_chip_green_check", "ATTACK ON THE CATCH", "", "O3")],
+            transition="flash_to_freeze", sfx=[(0.2, "pass"), (0.9, "dribble"), (1.8, "freeze click")])
+    E.still("Why: read the closeout", 6.0, "WHY", ("Short closeout? Shoot. Hard closeout? Drive by him. You're most open on the catch.",),
+            of=5, at=0.8, events=[hl(0.2, "X3", 5.5)],
+            overlays=[o(0.0, 6.0, "player_tag_you", "YOU", "", "O3"), o(0.4, 6.0, "split_card_two_cases", "SHORT → SHOOT | HARD → DRIVE", "", "screen"),
+                      o(1.6, 6.0, "source_chip_small", "Breakthrough Basketball", "", "screen")],
             transition="dark_dissolve_0.4s", sfx=[(0.0, "freeze click + ambience ducks -12 dB")])
-    E.rule(5.0, ("Time on the ball? Forehand to his backhand. Do you run around it?",), ("INSIDE-OUT", ""),
-           [("Only with time", ""), ("Forehand to his backhand", "")], ("Do you run around your backhand?", ""))
+    E.rule(5.0, ("You're most open on the catch. Catch and hold, or attack?",), ("ATTACK THE CLOSEOUT", ""),
+           [("Read him before the catch", ""), ("Short: shoot. Hard: drive", "")], ("Do you catch and hold, or attack?", ""))
     return E

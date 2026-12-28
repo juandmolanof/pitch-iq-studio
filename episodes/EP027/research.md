@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The winger comes inside to ask for the ball; the full-back follows him and the inside space gets crowded.
 - **Solución:** The winger stays on the touchline; the full-back can't leave him, so the gap between full-back and centre-back opens for the midfielder's run.
 - **Regla para recordar:** Stay wide to pin the full-back; the space appears inside.
-- **Formato:** error / rewind / solution · duración 35.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel intermediate
 - **Hook:** EN "The winger touches the ball less. And the team creates more. How?" / ES "El extremo toca menos el balón. Y el equipo crea más. ¿Cómo?"
 - **CTA:** EN "Winger: stay wide or come inside?" / ES "Extremo: ¿te quedas abierto o te metes?"
 

@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** Against man coverage, two crossing routes run far apart: each defender just follows his man and nobody gets open.
 - **Solución:** The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.
 - **Regla para recordar:** Against man, make them run through traffic.
-- **Formato:** error / rewind / solution · duración 34.0 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 37.5 s · nivel intermediate
 - **Hook:** EN "Two receivers almost collide on purpose. Why?"
 - **CTA:** EN "Seen this on Sundays? Spot the mesh next time 👇"
 

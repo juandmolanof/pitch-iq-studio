@@ -12,7 +12,7 @@
   "version": "v01",
   "sport": "basketball",
   "visual_format": "error / rewind / solution",
-  "duration_sec": 34.0,
+  "duration_sec": 37.5,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -102,7 +102,7 @@
           "y": 50
         },
         "fov_deg_vertical": 60,
-        "movement": "slow push-in 5%"
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
       },
       "initial_state": {
         "positions": {
@@ -144,6 +144,13 @@
         }
       ],
       "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "3 v 2\nand no score?",
+          "target": "screen"
+        },
         {
           "start_sec": 0.6,
           "end_sec": 3.5,
@@ -252,6 +259,13 @@
           "type": "three_lanes_white",
           "text_en": "LEFT · MIDDLE · RIGHT",
           "target": "court"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(40,50)"
         },
         {
           "start_sec": 3.5,
@@ -424,6 +438,13 @@
         {
           "start_sec": 7.0,
           "end_sec": 13.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(40,50)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
           "type": "section_chip_top_left_2",
           "text_en": "A · BUNCHED",
           "target": "screen"
@@ -549,6 +570,13 @@
           "type": "rewind_chevrons_center",
           "text_en": "SAME START",
           "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(40,50)"
         },
         {
           "start_sec": 13.5,
@@ -735,8 +763,8 @@
           "target": "court"
         },
         {
-          "start_sec": 17.2,
-          "end_sec": 17.7,
+          "start_sec": 17.8,
+          "end_sec": 23.0,
           "type": "pass_line_solid_white",
           "text_en": "",
           "target": "O1->O3"
@@ -747,6 +775,13 @@
           "type": "label_chip_green_check",
           "text_en": "OPEN LANE",
           "target": "O3"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(40,50)"
         },
         {
           "start_sec": 15.5,
@@ -859,6 +894,13 @@
         {
           "start_sec": 23.0,
           "end_sec": 29.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(40,50)"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
           "type": "section_chip_top_left_2",
           "text_en": "WHY",
           "target": "screen"
@@ -901,7 +943,7 @@
       "id": "S7",
       "name": "Rule card + CTA",
       "start_sec": 29.0,
-      "end_sec": 34.0,
+      "end_sec": 37.5,
       "camera": {
         "type": "overhead_tilted",
         "position_desc": "High overhead tilted along the full court, ~14 m high, framing x 30-100",
@@ -947,21 +989,21 @@
       "overlays": [
         {
           "start_sec": 29.1,
-          "end_sec": 34.0,
+          "end_sec": 37.5,
           "type": "title_card",
           "text_en": "FILL THE LANES",
           "target": "screen"
         },
         {
           "start_sec": 29.5,
-          "end_sec": 34.0,
+          "end_sec": 37.5,
           "type": "rule_line_1",
           "text_en": "Wings sprint wide",
           "target": "screen"
         },
         {
           "start_sec": 30.3,
-          "end_sec": 34.0,
+          "end_sec": 37.5,
           "type": "rule_line_2",
           "text_en": "Ball stays in the middle",
           "target": "screen"
@@ -974,31 +1016,48 @@
           "target": "screen"
         },
         {
+          "start_sec": 34.0,
+          "end_sec": 37.5,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY TUE · THU · SAT",
+          "target": "screen"
+        },
+        {
           "start_sec": 29.0,
-          "end_sec": 34.0,
+          "end_sec": 37.5,
           "type": "section_chip_top_left_2",
           "text_en": "KEY PRINCIPLE",
           "target": "screen"
         },
         {
           "start_sec": 29.0,
-          "end_sec": 34.0,
+          "end_sec": 37.5,
           "type": "brand_chip_top_left",
           "text_en": "SPORT IQ · FAST BREAK",
           "target": "screen"
         }
       ],
-      "voiceover_en": "On the break, run wide. Run wide or follow the ball?",
+      "voiceover_en": "On the break, run wide. Run wide or follow the ball? Follow for a new play every Tuesday, Thursday and Saturday.",
       "caption_cues_en": [
         {
           "start_sec": 29.15,
-          "end_sec": 31.31,
+          "end_sec": 30.94,
           "text": "On the break, run wide."
         },
         {
-          "start_sec": 31.31,
-          "end_sec": 33.85,
+          "start_sec": 30.94,
+          "end_sec": 33.04,
           "text": "Run wide or follow the ball?"
+        },
+        {
+          "start_sec": 33.04,
+          "end_sec": 35.63,
+          "text": "Follow for a new play every Tuesday,"
+        },
+        {
+          "start_sec": 35.63,
+          "end_sec": 37.35,
+          "text": "Thursday and Saturday."
         }
       ],
       "transition": "end",
@@ -1019,7 +1078,7 @@
       },
       "pronunciation": [],
       "word_count": {
-        "en": 74
+        "en": 84
       }
     },
     "music": {
@@ -1069,7 +1128,16 @@
     "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
     "English only: no Spanish fields, captions or overlays in this multisport episode",
     "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
-    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O1's starting spot (40,50) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what Ball handler (middle lane) (O1) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'Three on two, and they still can't score. Why?' → expected: 'On the break, run wide: make two defenders guard three lanes.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
   ],
   "initial_state": {
     "ball_holder": "O1",

@@ -49,13 +49,14 @@ def build():
     E.scene("Setup: defenders running back", 4.0, ("THE SETUP", "EL PUNTO DE PARTIDA"), ("Defenders are running toward their own goal.", "Los defensores corren hacia su propio arco."),
             [hl(0.3, "D4", 3.5)], [o(0.4, 4.0, "arrow_orange", "FACING THEIR GOAL", "MIRANDO SU ARCO", "D4, D5")])
     E.scene("A · High cross", 6.5, ("A · CROSS", "A · CENTRO"), ("He lifts it into the crowd. The defender is facing it, and heads it away.", "La levanta al montón. El defensor la ve de frente y la despeja."),
-            [mv(0.2, "D4", (95, 52), 0.8, "retreat"), mv(0.2, "D5", (95, 60), 0.8, "retreat"), ball(0.6, "A7", "cross_lofted", "D4", 1.0),
+            [mv(0.0, "A8", (88.5, 53), 1.8, "late_run_to_spot"), mv(0.0, "A9", (95, 50), 1.0, "attack_six_yard_box", "Drags D4 deeper."),
+             mv(0.2, "D4", (95, 52), 0.8, "retreat"), mv(0.2, "D5", (95, 60), 0.8, "retreat"), ball(0.6, "A7", "cross_lofted", "D4", 1.0),
              ball(1.6, "D4", "header", None, 0.8, to=(80, 62)), freeze_at(1.8, 4.7, "Freeze on the header clear.")],
             [o(0.6, 1.6, "pass_arc_white", "", "", "A7->D4"), o(1.8, 6.5, "red_x_icon_and_ring", "CLEARED", "DESPEJADO", "D4")],
             transition="rewind_effect", sfx=[(0.6, "cross"), (1.6, "header"), (1.8, "freeze click + short negative tone")])
     E.rewind(risk="Must end in the exact S2 state.")
     E.scene("B · Cutback", 8.0, ("B · CUTBACK", "B · PASE ATRÁS"), ("Now he pulls it back to the spot. The late runner arrives facing goal, and nobody is with him.", "Ahora tira el pase atrás al punto penal. El que llega lo hace de frente, y nadie lo marca."),
-            [mv(0.2, "D4", (96, 52), 1.0, "retreat"), mv(0.2, "D5", (96, 60), 1.0, "retreat"), mv(0.0, "A8", (88.5, 53), 1.8, "late_run_to_spot"),
+            [mv(0.2, "D4", (95, 52), 0.8, "retreat"), mv(0.2, "D5", (95, 60), 0.8, "retreat"), mv(0.0, "A8", (88.5, 53), 1.8, "late_run_to_spot"),
              mv(0.0, "A9", (95, 50), 1.0, "attack_six_yard_box", "Drags D4 deeper."), ball(1.2, "A7", "cutback", "A8", 0.7), freeze_at(2.0, 6.0, "Freeze on A8's first touch, no shot.")],
             [o(1.2, 1.9, "pass_line_solid_white", "", "", "A7->A8"), o(1.2, 8.0, "ground_zone_green_translucent", "THE ZONE", "LA ZONA", "polygon:(85,46)(91,46)(91,60)(85,60)"),
              o(2.0, 8.0, "label_chip_green_check", "FACING GOAL", "DE FRENTE", "A8")],

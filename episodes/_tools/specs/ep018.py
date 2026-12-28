@@ -2,7 +2,7 @@
 from epkit import *
 
 def build():
-    E = Ep("EP018", "basketball", "2026-W53", "2027-01-02",
+    E = Ep("EP018", "basketball", "2026-W53", "2027-01-02", variable=dict(actors=["O2"]),
       title=("Beat the Denial: the Backdoor Cut",),
       brand="SPORT IQ · BACKDOOR CUT",
       hook=("He's denied every time. So stop fighting for the ball.",),

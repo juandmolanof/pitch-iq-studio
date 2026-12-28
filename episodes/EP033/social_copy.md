@@ -16,13 +16,14 @@ One dribble beats two defenders. How is that possible? 🛡️
 Behind. At an angle. Never level.
 
 Do you stand level or behind your teammate? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #defending #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Never level 🛡️ Cover your teammate. #football #soccer #footballtactics #defending #soccercoaching
+Never level 🛡️ Cover your teammate. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #defending #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -33,12 +34,14 @@ Never level 🛡️ Cover your teammate. #football #soccer #footballtactics #def
 If you stand level with your teammate who is pressing, one dribble beats you both. Drop goal-side, at an angle, a few metres behind: if he's beaten, you're already there.
 
 Do you stand level or behind your teammate?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defenders: tag the teammate who always covers you 👇
 ```
@@ -57,13 +60,14 @@ Un regate supera a dos defensores. ¿Cómo es posible? 🛡️
 Detrás. En ángulo. Nunca en línea.
 
 ¿Te pones en línea o detrás de tu compañero? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-Nunca en línea 🛡️ Cubre a tu compañero. #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol
+Nunca en línea 🛡️ Cubre a tu compañero. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #defensa #cobertura #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -74,12 +78,14 @@ Nunca en línea 🛡️ Cubre a tu compañero. #fútbol #tácticadefútbol #defe
 Si te pones en línea con tu compañero que presiona, un regate los supera a los dos. Ubícate detrás, en ángulo y entre el balón y el arco: si lo superan, ya estás ahí.
 
 ¿Te pones en línea o detrás de tu compañero?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #defensa
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Defensores: etiqueta al compañero que siempre te cubre 👇
 ```

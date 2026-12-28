@@ -1,31 +1,32 @@
-# EP044 — Get Out of His Shadow: Support Angles / Sal de su sombra: ángulos de apoyo · research.md
+# EP044 — First Touch Past Him / Primer toque para superarlo · research.md
 
 Estado: **SCRIPT_READY v01 (2026-12-15)**. Pendiente de la aprobación de Juan. Canales: football-en + football-es (una animación maestra, EN y ES).
 Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** en `editorial/weekly/2027-W05/calendar.json`, porque Codex no había preparado esta semana. Revisión editorial de Codex: pendiente.
 
 ## 1. Concepto
 
-- **Objetivo de aprendizaje:** Move out of the defender's cover shadow to create a passing angle and a triangle / Salir de la sombra del defensor para crear una línea de pase y un triángulo
-- **Problema:** The midfielder stands right behind the pressing defender; he looks free but the pass is blocked by the defender's body.
-- **Solución:** Two or three steps sideways take him out of the cover shadow; now there is a clear passing lane and a triangle with the passer.
-- **Regla para recordar:** Free isn't enough; step out of his shadow.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel beginner
-- **Hook:** EN "He's open. So why can't he get the ball?" / ES "Está solo. ¿Por qué no le llega el balón?"
-- **CTA:** EN "Do you check your angle before asking for it?" / ES "¿Miras tu ángulo antes de pedirla?"
+- **Objetivo de aprendizaje:** Use a directional first touch into the space beside a pressing defender, away from his run, instead of stopping the ball dead / Usar un control orientado al espacio junto al defensor que presiona, lejos de su carrera, en vez de parar el balón en seco
+- **Problema:** The player stops the ball dead under his foot; the pressing defender arrives and he is stuck.
+- **Solución:** Directional first touch into the space beside the defender, away from his run: one touch and he is past before the defender can stop.
+- **Regla para recordar:** Make your first touch a move: touch it away from his run.
+- **Formato:** error / rewind / solution · duración 39.0 s · nivel intermediate
+- **Hook:** EN "Your first touch can beat him before he even arrives." / ES "Tu primer toque puede superarlo antes de que llegue."
+- **CTA:** EN "Stop it, or take it past him?" / ES "¿La paras o lo superas?"
 
 ## 2. Verificación del concepto
 
-- Coach-OS (fuente 1): dos compañeros alineados detrás del defensor no forman un triángulo sino una fila; ambos quedan en la misma sombra y un solo movimiento de presión los corta. La 'sombra' es el espacio detrás del defensor que tapa con su cuerpo.
-- Villarreal Houston (fuente 2): el triángulo favorece los ángulos de apoyo; el apoyo plano deja a los jugadores en la misma línea de pase.
+- FIFA Training Centre, sesión 06-5 (fuente 1): animar a los atacantes a usar distintos tipos de control orientado y fintas para superar al defensor.
+- FIFA Training Centre, sesión 3-05-6 (fuente 2): orientar el primer toque según la presión del defensor; un primer toque positivo para encararlo.
+- Deducción didáctica: un defensor que corre a presionar no puede frenar y cambiar de dirección al instante; el toque hacia el lado contrario a su carrera aprovecha eso. Sin cifras.
 
 ## 3. Fuentes (consultadas el 2026-12-15)
 
-1. **Coach-OS — The triangle in football: training passing options** — https://www.coach-os.com/en/wiki/dreieck-fussball-anspielstationen — Cover shadow: the area behind a defender screened by his body shape.
-2. **Villarreal Houston — 8 youth soccer passing drills** — https://www.villarrealhouston.com/post/youth-soccer-passing-drills — Triangles encourage support angles; flat support stands in the same lane.
+1. **FIFA Training Centre — Finishing: Dribbling past the defender and scoring (06-5)** — https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-dribbling-past-the-defender-and-scoring.php — Different types of directional controls and feints to beat the defender.
+2. **FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)** — https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php — Orientate the first touch to the defender's pressure; positive first touch to engage him.
 
 ## 4. Supuestos y límites
 
-- Salida en campo propio; se muestra el sector central.
+- Ejemplo simulado: tú eres A7 (azul), recibes por el carril derecho interior; B3 sale a presionarte.
 - Ejemplo **simulado** con fines didácticos: no reproduce un partido, equipo ni jugador reales.
 - Las posiciones son ilustrativas y se eligieron para que la idea se lea en un celular; no son medidas de un caso real.
 - No se vio ningún reel ajeno sobre este tema en esta sesión: no se afirma nada sobre cómo lo tratan otros perfiles.
@@ -37,11 +38,10 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 
 ## 6. Glosario EN / ES
 
-- cover shadow = sombra (del defensor)
-- support angle = ángulo de apoyo
-- passing lane = línea de pase
-- triangle = triángulo
+- directional first touch = control orientado
+- stop it dead = pararla en seco
+- press = presionar / salir al cruce
 
 ## 7. Hipótesis de la semana
 
-- Cover-shadow graphic: does a visible 'shadow' cone make the idea instantly clear for youth players? Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.
+- Growth test: technique-led offensive 1v1 in second person. 'One touch and he's gone' payoff for rewatches. Medir a 24 h y 7 días por canal, idioma y plataforma; no cambiar otras variables.

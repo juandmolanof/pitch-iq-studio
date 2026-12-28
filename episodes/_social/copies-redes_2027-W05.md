@@ -20,13 +20,14 @@ Four attackers against two defenders. Why does it fail? ⚡
 On the counter, the wide runs open the middle.
 
 On the counter: run wide or straight? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #counterattack #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-4 v 2 and it fails? ⚡ Run wide. #football #soccer #footballtactics #counterattack #soccercoaching
+4 v 2 and it fails? ⚡ Run wide. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #counterattack #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -37,12 +38,14 @@ On the counter: run wide or straight? 👇
 On a counter, if every runner sprints down the middle, two defenders can cover them all. Split wide toward the touchlines: the defenders have to spread, and the lane opens in the middle for the ball carrier.
 
 On the counter: run wide or straight?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 On the counter: run wide or straight? 👇
 ```
@@ -61,13 +64,14 @@ Cuatro atacantes contra dos defensores. ¿Por qué falla? ⚡
 En el contraataque, abrir la carrera abre el centro.
 
 En el contraataque: ¿abres o vas recto? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #contraataque #transición #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-4 contra 2 y falla ⚡ Abre la carrera. #fútbol #tácticadefútbol #contraataque #transición #entrenadordefútbol
+4 contra 2 y falla ⚡ Abre la carrera. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #contraataque #transición #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -78,12 +82,14 @@ En el contraataque: ¿abres o vas recto? 👇
 En un contraataque, si todos corren por el centro, dos defensores tapan a todos. Abran hacia las bandas: los defensores se separan y se abre el carril central para el que lleva el balón.
 
 En el contraataque: ¿abres o vas recto?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #contraataque
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 En el contraataque: ¿abres o vas recto? 👇
 ```
@@ -108,13 +114,14 @@ He's taller, he jumps higher. And he loses the rebound. Why? 🏀
 Find, hit, hold.
 
 Do you find your man or chase the ball? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #basketball #rebounding #hoops #basketballcoach #sportsiq
 ```
 
 ### TikTok
 ```
-Taller but loses the rebound? 🏀 Box out. #basketball #rebounding #hoops #basketballcoach #sportsiq
+Taller but loses the rebound? 🏀 Box out. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #basketball #rebounding #hoops #basketballcoach #sportsiq
 ```
 
 ### YouTube Shorts
@@ -125,102 +132,110 @@ Taller but loses the rebound? 🏀 Box out. #basketball #rebounding #hoops #bask
 Watch the ball and your man runs right past you for the rebound. When the shot goes up, find your man, put your back into him and hold him out. Then go get the ball.
 
 Do you find your man or chase the ball?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #basketball #rebounding #hoops
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Coaches: what's your box-out cue? 👇
 ```
 
 ---
 
-# EP044 · Get Out of His Shadow: Support Angles / Sal de su sombra: ángulos de apoyo
+# EP044 · First Touch Past Him / Primer toque para superarlo
 
 Publicación propuesta (calendario 2027-W05): **miércoles 3 feb 2027**. Copies para Instagram Reels, TikTok y YouTube Shorts. No publicar sin el visto bueno de Juan.
 
 ## EN · PITCH IQ English
 
-**Texto de portada:** OPEN? / *not in his shadow*
+**Texto de portada:** ONE TOUCH / *and he's gone*
 
 ### Instagram Reels
 ```
-He's open. So why can't he get the ball? 🔦
+Your first touch can beat him before he even arrives. ✨
 
-🔴 Right behind the pressing defender → in his shadow → pass blocked
-🟢 Two steps sideways → out of the shadow → clear lane + triangle
+🔴 Stop it dead → he arrives → you're stuck
+🟢 Touch it into the space beside him, away from his run → one touch, you're past
 
-Free isn't enough. Step out of his shadow.
+Make your first touch a move.
 
-Do you check your angle before asking for it? 👇
+Stop it, or take it past him? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
-#football #soccer #footballtactics #passing #soccercoaching #footballiq
+#football #soccer #1v1 #firsttouch #footballskills #footballiq
 ```
 
 ### TikTok
 ```
-Open but no ball? 🔦 Get out of his shadow. #football #soccer #footballtactics #passing #soccercoaching
+One touch and he's gone ✨ Make your first touch a move. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #1v1 #firsttouch #footballskills
 ```
 
 ### YouTube Shorts
-**Título:** `Get out of his shadow: support angles ⚽ #Shorts`
+**Título:** `One touch and he's gone ⚽ #Shorts`
 
 **Descripción:**
 ```
-Standing right behind the pressing defender, you look free but the pass is blocked by his body. Two or three steps sideways take you out of his shadow: clear lane, and a triangle with the passer.
+The defender is sprinting to press you. Stop it dead and he arrives. Make your first touch go into the space beside him, away from his run: one touch, and you're past before he can stop.
 
-Do you check your angle before asking for it?
+Stop it, or take it past him?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
-#football #soccer #footballtactics
+#football #soccer #1v1
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Coaches: how do you teach cover shadows? 👇
+Which foot do you use for your first touch? 👇
 ```
 
 ## ES · PITCH IQ Español
 
-**Texto de portada:** ¿SOLO? / *no en su sombra*
+**Texto de portada:** UN TOQUE / *y lo pasaste*
 
 ### Instagram Reels
 ```
-Está solo. ¿Por qué no le llega el balón? 🔦
+Tu primer toque puede superarlo antes de que llegue. ✨
 
-🔴 Justo detrás del defensor que presiona → en su sombra → pase tapado
-🟢 Dos pasos al costado → fuera de la sombra → línea limpia + triángulo
+🔴 La paras en seco → llega → quedas atrapado
+🟢 La tocas al espacio a su lado, lejos de su carrera → un toque, lo pasaste
 
-Estar solo no basta. Sal de su sombra.
+Que tu primer toque sea un movimiento.
 
-¿Miras tu ángulo antes de pedirla? 👇
+¿La paras o lo superas? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
-#fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol #inteligenciatáctica
+#fútbol #1contra1 #controlorientado #consejosdefútbol #futbolamateur #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Solo y no le llega? 🔦 Sal de su sombra. #fútbol #tácticadefútbol #apoyos #pases #entrenadordefútbol
+Un toque y lo pasaste ✨ Que tu primer toque sea un movimiento. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #1contra1 #controlorientado #consejosdefútbol #futbolamateur
 ```
 
 ### YouTube Shorts
-**Título:** `Sal de su sombra: ángulos de apoyo ⚽ #Shorts`
+**Título:** `Un toque y lo pasaste ⚽ #Shorts`
 
 **Descripción:**
 ```
-Si te quedas justo detrás del defensor que presiona, pareces libre pero su cuerpo tapa el pase. Dos o tres pasos al costado te sacan de su sombra: línea de pase limpia y un triángulo con el que la tiene.
+El defensor corre a presionarte. Si la paras en seco, llega. Haz que tu primer toque vaya al espacio a su lado, lejos de su carrera: un toque, y lo pasaste antes de que pueda frenar.
 
-¿Miras tu ángulo antes de pedirla?
+¿La paras o lo superas?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
-#fútbol #tácticadefútbol #apoyos
+#fútbol #1contra1 #controlorientado
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
-Entrenadores: ¿cómo enseñan la sombra del defensor? 👇
+¿Con qué pie das tu primer toque? 👇
 ```
 
 ---
@@ -243,13 +258,14 @@ Three defenders deep. Four receivers running at them. Do the math. 🏈
 Three can't cover four.
 
 Which seam would you throw? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### TikTok
 ```
-3 deep v 4 receivers 🏈 Do the math. #americanfootball #nfl #footballiq #quarterback #sportsiq
+3 deep v 4 receivers 🏈 Do the math. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #americanfootball #nfl #footballiq #quarterback #sportsiq
 ```
 
 ### YouTube Shorts
@@ -260,12 +276,14 @@ Which seam would you throw? 👇
 Cover 3 has three deep defenders. Send only two receivers deep and they cover them easily. Send four and the middle safety can only take one seam: throw to the other.
 
 Which seam would you throw?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #americanfootball #nfl #footballiq
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Which seam would you throw? 👇
 ```
@@ -290,13 +308,14 @@ A full-back in midfield? He's lost. Or is he? 🔄
 Step inside to win the middle.
 
 Full-back: wide or inside in build-up? 👇
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 #football #soccer #footballtactics #invertedfullback #soccercoaching #footballiq
 ```
 
 ### TikTok
 ```
-Full-back in midfield? 🔄 On purpose. #football #soccer #footballtactics #invertedfullback #soccercoaching
+Full-back in midfield? 🔄 On purpose. Follow for a new play every Monday, Wednesday and Friday. 🔔 #football #soccer #footballtactics #invertedfullback #soccercoaching
 ```
 
 ### YouTube Shorts
@@ -307,12 +326,14 @@ Full-back in midfield? 🔄 On purpose. #football #soccer #footballtactics #inve
 If the full-back stays wide, the holding midfielder is alone against two pressers. Step inside next to him: the two can't mark both, and one of you is free to receive facing forward.
 
 Full-back: wide or inside in build-up?
+Follow for a new play every Monday, Wednesday and Friday. 🔔
 
 Simulated example for teaching purposes.
 #football #soccer #footballtactics
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Full-back: wide or inside in build-up? 👇
 ```
@@ -331,13 +352,14 @@ Full-back: wide or inside in build-up? 👇
 Meterse al medio para ganar el medio.
 
 Lateral: ¿abierto o por dentro en la salida? 👇
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol #inteligenciatáctica
 ```
 
 ### TikTok
 ```
-¿Lateral en el medio? 🔄 A propósito. #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol
+¿Lateral en el medio? 🔄 A propósito. Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔 #fútbol #tácticadefútbol #lateral #salidajugando #entrenadordefútbol
 ```
 
 ### YouTube Shorts
@@ -348,12 +370,14 @@ Lateral: ¿abierto o por dentro en la salida? 👇
 Si el lateral se queda abierto, el volante queda solo contra dos que presionan. Si se mete a su lado, los dos rivales no pueden marcar a ambos, y uno queda libre para recibir de frente.
 
 Lateral: ¿abierto o por dentro en la salida?
+Síguenos: una jugada nueva cada lunes, miércoles y viernes. 🔔
 
 Ejemplo simulado con fines didácticos.
 #fútbol #tácticadefútbol #lateral
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Lateral: ¿abierto o por dentro en la salida? 👇
 ```
@@ -378,13 +402,14 @@ He's glued to the net. You keep hitting it at him. Why? 🎾
 The closer he comes, the more space behind him.
 
 Against a net rusher: pass or lob? 👇
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 #tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### TikTok
 ```
-Glued to the net? 🎾 Go over him. #tennis #tennistips #lob #sportsiq #tennisstrategy
+Glued to the net? 🎾 Go over him. Follow for a new play every Tuesday, Thursday and Saturday. 🔔 #tennis #tennistips #lob #sportsiq #tennisstrategy
 ```
 
 ### YouTube Shorts
@@ -395,12 +420,14 @@ Glued to the net? 🎾 Go over him. #tennis #tennistips #lob #sportsiq #tennisst
 When your opponent closes in tight on the net, a hard drive at him is just an easy volley. Lift it over him, deep: he has to turn and run back.
 
 Against a net rusher: pass or lob?
+Follow for a new play every Tuesday, Thursday and Saturday. 🔔
 
 Simulated example for teaching purposes.
 #tennis #tennistips #lob
 ```
 
 ### Comentario fijado (todas las plataformas)
+Publicarlo y fijarlo en el mismo momento en que sale el video. Responder los comentarios el mismo día.
 ```
 Against a net rusher: pass or lob? 👇
 ```

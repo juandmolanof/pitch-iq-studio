@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Fútbol: abrir la carrera en el contraataque, salir de la sombra del defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, cuatro verticales contra Cover 3 en fútbol americano y el globo contra el que sube a la red en tenis.
+Fútbol: abrir la carrera en el contraataque, el control orientado para superar al defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, cuatro verticales contra Cover 3 en fútbol americano y el globo contra el que sube a la red en tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-02-01 | EP043 | football | football | Counterattack: Run Wide, Open the Middle | Contraataque: abre la carrera, abre el centro | error / rewind / solution | 34 s |
-| 2027-02-03 | EP044 | football | football | Get Out of His Shadow: Support Angles | Sal de su sombra: ángulos de apoyo | error / rewind / solution | 34 s |
-| 2027-02-05 | EP045 | football | football | The Inverted Full-Back: Why He Steps Inside | El lateral por dentro: por qué se mete al medio | error / rewind / solution | 35 s |
-| 2027-02-02 | EP046 | multisport-en | basketball | Box Out: Find Him Before the Ball | — | error / rewind / solution | 34 s |
-| 2027-02-04 | EP047 | multisport-en | american_football | Four Verticals: Four Runners, Three Deep | — | error / rewind / solution | 34 s |
-| 2027-02-06 | EP048 | multisport-en | tennis | He Rushed the Net? Go Over Him | — | error / rewind / solution | 34 s |
+| 2027-02-01 | EP043 | football | football | Counterattack: Run Wide, Open the Middle | Contraataque: abre la carrera, abre el centro | error / rewind / solution | 38 s |
+| 2027-02-03 | EP044 | football | football | First Touch Past Him | Primer toque para superarlo | error / rewind / solution | 39 s |
+| 2027-02-05 | EP045 | football | football | The Inverted Full-Back: Why He Steps Inside | El lateral por dentro: por qué se mete al medio | error / rewind / solution | 38 s |
+| 2027-02-02 | EP046 | multisport-en | basketball | Box Out: Find Him Before the Ball | — | error / rewind / solution | 38 s |
+| 2027-02-04 | EP047 | multisport-en | american_football | Four Verticals: Four Runners, Three Deep | — | error / rewind / solution | 38 s |
+| 2027-02-06 | EP048 | multisport-en | tennis | He Rushed the Net? Go Over Him | — | error / rewind / solution | 38 s |
 
 ## EP043 · Counterattack: Run Wide, Open the Middle / Contraataque: abre la carrera, abre el centro
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.25
 - Fuentes: [Sport Session Planner — 2014 P2: Creating space](https://www.sportsessionplanner.com/s/pZb8i/2014-P2-Creating-Space.html?interface=en); [Sport Session Planner — Condensing the space in the centre](https://www.sportsessionplanner.com/s/T0LHh/Condensing-the-space-in-the-centre-and-blocking-the-direct-path-to-goal.html?interface=en)
 
-## EP044 · Get Out of His Shadow: Support Angles / Sal de su sombra: ángulos de apoyo
+## EP044 · First Touch Past Him / Primer toque para superarlo
 
-- Hook EN: He's open. So why can't he get the ball?  
-- Hook ES: Está solo. ¿Por qué no le llega el balón?
-- Objetivo: Move out of the defender's cover shadow to create a passing angle and a triangle
-- Problema → solución: The midfielder stands right behind the pressing defender; he looks free but the pass is blocked by the defender's body. → Two or three steps sideways take him out of the cover shadow; now there is a clear passing lane and a triangle with the passer.
-- Regla: Free isn't enough; step out of his shadow.
-- CTA: Do you check your angle before asking for it? / ¿Miras tu ángulo antes de pedirla?
-- Hipótesis: Cover-shadow graphic: does a visible 'shadow' cone make the idea instantly clear for youth players?
-- Riesgos: Show the cover shadow as a soft cone behind the defender. No turnover consequence shown beyond the interception.
-- Puntuación editorial: 4.2
-- Fuentes: [Coach-OS — The triangle in football: training passing options](https://www.coach-os.com/en/wiki/dreieck-fussball-anspielstationen); [Villarreal Houston — 8 youth soccer passing drills](https://www.villarrealhouston.com/post/youth-soccer-passing-drills)
+- Hook EN: Your first touch can beat him before he even arrives.  
+- Hook ES: Tu primer toque puede superarlo antes de que llegue.
+- Objetivo: Use a directional first touch into the space beside a pressing defender, away from his run, instead of stopping the ball dead
+- Problema → solución: The player stops the ball dead under his foot; the pressing defender arrives and he is stuck. → Directional first touch into the space beside the defender, away from his run: one touch and he is past before the defender can stop.
+- Regla: Make your first touch a move: touch it away from his run.
+- CTA: Stop it, or take it past him? / ¿La paras o lo superas?
+- Hipótesis: Growth test: technique-led offensive 1v1 in second person. 'One touch and he's gone' payoff for rewatches.
+- Riesgos: FIFA coaching point paraphrased (different types of directional controls and feints to beat the defender; positive first touch to engage). No foul or goal shown.
+- Puntuación editorial: 4.3
+- Fuentes: [FIFA Training Centre — Finishing: Dribbling past the defender and scoring (06-5)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-dribbling-past-the-defender-and-scoring.php); [FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php)
 
 ## EP045 · The Inverted Full-Back: Why He Steps Inside / El lateral por dentro: por qué se mete al medio
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).
+One variable per concept: paradox numbers hook (EP043), technique 1v1 'one touch' payoff (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).
 
 ## Bloqueos
 

@@ -34,7 +34,7 @@
       "solution": "The winger pulls the ball back to the penalty-spot area, where a late runner arrives facing goal while defenders run toward their own goal.",
       "key_takeaway": "At the byline, look back: the late runner at the spot is facing goal.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
+      "target_duration_sec": 38,
       "cta_en": "Cross or cutback: what do you choose?",
       "cta_es": "¿Centro o pase atrás: qué eliges?",
       "sources": [
@@ -70,45 +70,39 @@
         "ES"
       ],
       "sport": "football",
-      "category": "set pieces",
+      "category": "offensive 1v1 / receiving",
       "difficulty": "beginner",
       "proposed_publish_date": "2027-01-27",
-      "title_en": "Short Corners: Why Play It Short?",
-      "hook_en": "A corner, and they play it short. Waste of time?",
-      "learning_objective_en": "Use a 2-on-1 at the corner flag to change the crossing angle and pull a defender out of the box",
-      "title_es": "Córner en corto: ¿para qué?",
-      "hook_es": "Un córner y lo juegan en corto. ¿Pérdida de tiempo?",
-      "learning_objective_es": "Usar el 2 contra 1 junto al banderín para cambiar el ángulo del centro y sacar a un defensor del área",
-      "problem": "The direct corner goes into a set, crowded box; the defenders face the ball and head it clear.",
-      "solution": "If only one defender comes out, play short: two against one near the flag, then the return pass gives a new crossing angle with a defender pulled out of the box.",
-      "key_takeaway": "Two against one at the flag: change the angle, then deliver.",
+      "title_en": "Move Onto the Pass",
+      "hook_en": "You wait for the ball. And the defender gets there first.",
+      "learning_objective_en": "Move onto the pass instead of waiting for it, to arrive first and gain momentum and an advantage over the defender",
+      "title_es": "Ataca el pase",
+      "hook_es": "Esperas el balón. Y el defensor llega primero.",
+      "learning_objective_es": "Ir hacia el pase en lugar de esperarlo, para llegar primero y ganar impulso y ventaja sobre el defensor",
+      "problem": "The forward stands still and waits for the ball; the defender steps in tight before it arrives.",
+      "solution": "Move onto the pass: meet the ball first, already running, so the defender has to react to you.",
+      "key_takeaway": "Don't wait for the ball: meet it with speed.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 35,
-      "cta_en": "Short corner: smart or a waste?",
-      "cta_es": "Córner en corto: ¿inteligente o pérdida de tiempo?",
+      "target_duration_sec": 39,
+      "cta_en": "Do you wait or attack the pass?",
+      "cta_es": "¿Esperas o atacas el pase?",
       "sources": [
         {
-          "title": "The Mastermind Site — The case for short corners",
-          "url": "https://themastermindsite.com/2022/11/01/the-case-for-short-corners/",
+          "title": "FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php",
           "accessed_on": "2026-12-15",
-          "note": "New crossing angles, overloads out wide, disorganising the opposition."
+          "note": "Players move onto the pass to gain momentum and an advantage over the defender."
         },
         {
-          "title": "Successful corners (coaching PDF)",
-          "url": "https://cdn1.sportngin.com/attachments/document/0074/3320/successfulcorners.pdf",
+          "title": "FIFA Training Centre — Finishing: Offering to receive and score (06-4)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php",
           "accessed_on": "2026-12-15",
-          "note": "Practise short corners to give a better angle to cross."
-        },
-        {
-          "title": "IFAB — Law 17: The corner kick",
-          "url": "https://www.theifab.com/laws/latest/the-corner-kick/",
-          "accessed_on": "2026-12-15",
-          "note": "Opponents at least 9.15 m from the corner arc until the ball is in play."
+          "note": "Passer-runner coordination so the receiver meets the ball with good timing."
         }
       ],
-      "score": 4.2,
-      "performance_hypothesis": "Debate format: does an 'is this a waste of time?' hook raise comments versus teaching hooks?",
-      "risk_notes": "Opponents start 9.15 m from the corner arc (Law 17). The return pass is made with the receiver behind the ball (no offside). Short corners are a choice, not always better.",
+      "score": 4.3,
+      "performance_hypothesis": "Growth test: offensive 1v1 with a single habit ('don't wait'). Does a one-word fix keep retention high?",
+      "risk_notes": "FIFA wording paraphrased: 'move onto the pass to gain momentum and an advantage over the defender'. No interception or goal shown.",
       "production_notes": "One master animation; see episodes/EP038/handoff.md.",
       "status": "PLANNED",
       "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
@@ -138,7 +132,7 @@
       "solution": "Sprint on a line toward your own goal, get goal-side of the attacker, then slow down and engage.",
       "key_takeaway": "Recover toward your goal first, then toward the ball.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "When you lose it: chase the ball or run to your goal?",
       "cta_es": "Cuando la pierdes: ¿persigues el balón o corres a tu arco?",
       "sources": [
@@ -182,7 +176,7 @@
       "solution": "The shooter spaces to the corner three; if his defender helps, the kick-out leaves him too far to recover.",
       "key_takeaway": "When a teammate drives, get wide: distance makes the kick-out open.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Where do you stand when a teammate drives?",
       "sources": [
         {
@@ -225,7 +219,7 @@
       "solution": "The two receivers cross shoulder to shoulder; a defender chasing his man runs into traffic and his receiver comes out free.",
       "key_takeaway": "Against man, make them run through traffic.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "Seen this on Sundays? Spot the mesh next time 👇",
       "sources": [
         {
@@ -268,7 +262,7 @@
       "solution": "He hits down the middle between both opponents: no angle to play, and a moment of 'yours or mine?'.",
       "key_takeaway": "In doubles, the middle takes away the angle and asks them a question.",
       "visual_format": "error / rewind / solution",
-      "target_duration_sec": 34,
+      "target_duration_sec": 38,
       "cta_en": "In doubles, who takes the middle ball?",
       "sources": [
         {
@@ -301,7 +295,7 @@
     }
   ],
   "candidates": [],
-  "weekly_experiment": "One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
+  "weekly_experiment": "One variable per concept: 'why not just cross?' debate hook (EP037), one-habit 1v1 fix (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
   "blockers": [
     "NO_DATA: no published channel performance supplied yet.",
     "Voice, music, SFX and font licences are still PENDING for every episode.",

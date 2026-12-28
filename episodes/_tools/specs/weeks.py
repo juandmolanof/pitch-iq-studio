@@ -27,43 +27,43 @@ WEEKS["2026-W53"] = dict(start="2026-12-28", episodes=["EP013", "EP014", "EP015"
   blockers=COMMON_BLOCKERS + ["Holiday week: 31 Dec, 1 Jan and 2 Jan slots may underperform or be moved by Juan."])
 
 WEEKS["2027-W01"] = dict(start="2027-01-04", episodes=["EP019", "EP020", "EP021", "EP022", "EP023", "EP024"],
-  summary="Primera semana del año. Fútbol: recibir entre líneas, saque de meta usando la Regla 16 y la pared. SPORT IQ: la defensa en transición en básquet (aro, balón, tu hombre), la RPO en fútbol americano y el split step en tenis.",
+  summary="Primera semana del año. Fútbol: recibir entre líneas, el 1 contra 1 «¿encima o lejos?» (leer al defensor antes de recibir) y la pared. SPORT IQ: la defensa en transición en básquet (aro, balón, tu hombre), la RPO y la pantalla al centro en fútbol americano.",
   backups=[{"channel_id": "football", "title_en": "Timing the Run: Stay Onside", "title_es": "El tiempo del desmarque: no quedes en fuera de juego", "note": "Reserve; scheduled for 2027-W02. No ID."},
            {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: The Closeout", "note": "Reserve; scheduled for 2027-W02. No ID."}],
-  experiment="One variable per concept: drawn horizontal lines (EP019), rule-based hook (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), timing-only lesson with little movement (EP024).",
+  experiment="One variable per concept: drawn horizontal lines (EP019), first offensive 1v1 in second person (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), contrarian 'let them in' hook (EP024).",
   blockers=COMMON_BLOCKERS)
 
 WEEKS["2027-W02"] = dict(start="2027-01-11", episodes=["EP025", "EP026", "EP027", "EP028", "EP029", "EP030"],
-  summary="Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), cuándo subir o retroceder la línea y la amplitud del extremo. SPORT IQ: closeout en básquet, la zona exterior con corte hacia atrás en fútbol americano y la derecha invertida en tenis.",
+  summary="Fútbol: desmarque en curva para no quedar en fuera de juego (Regla 11), soltar a tu marca con un doble movimiento y la amplitud del extremo. SPORT IQ: closeout en básquet, la zona exterior con corte hacia atrás en fútbol americano y atacar el closeout en básquet.",
   backups=[{"channel_id": "football", "title_en": "The False Nine Drop", "title_es": "El falso nueve", "note": "Reserve; scheduled for 2027-W03. No ID."},
            {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: Beat the 2-3 Zone", "note": "Reserve; scheduled for 2027-W03. No ID."}],
-  experiment="One variable per concept: rule graphic (offside line, EP025), two-word rule for defenders (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), 'why do pros...' hook in tennis (EP030).",
+  experiment="One variable per concept: rule graphic (offside line, EP025), offensive 1v1 off the ball in second person (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), attack side of Tuesday's closeout (EP030).",
   blockers=COMMON_BLOCKERS)
 
 WEEKS["2027-W03"] = dict(start="2027-01-18", episodes=["EP031", "EP032", "EP033", "EP034", "EP035", "EP036"],
-  summary="Fútbol: el falso nueve, atacar el primer palo y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, atacar la zona 2-3 por el poste alto en básquet y cómo atacar la Cover 2.",
+  summary="Fútbol: el falso nueve, el 1 contra 1 por la banda (toma lo que te da) y la cobertura del segundo defensor. SPORT IQ: aproximación paralela en tenis, atacar la zona 2-3 por el poste alto en básquet y cómo atacar la Cover 2.",
   backups=[{"channel_id": "football", "title_en": "The Cutback Zone", "title_es": "La zona del pase atrás", "note": "Reserve; scheduled for 2027-W04. No ID."},
            {"channel_id": "multisport-en", "sport": "american_football", "title_en": "The Mesh vs Man Coverage", "note": "Reserve; scheduled for 2027-W04. No ID."}],
-  experiment="One variable per concept: famous-concept title (EP031), 'whose fault?' hook (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).",
+  experiment="One variable per concept: famous-concept title (EP031), wide 1v1 debate CTA (EP032), two-defender rule (EP033), lane graphics in tennis (EP034), zone-buster for amateur coaches (EP035), zone shading (EP036).",
   blockers=COMMON_BLOCKERS)
 
 WEEKS["2027-W04"] = dict(start="2027-01-25", episodes=["EP037", "EP038", "EP039", "EP040", "EP041", "EP042"],
-  summary="Fútbol: el pase atrás desde la línea de fondo, el córner en corto y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, el mesh contra marca personal en fútbol americano y el 'por el medio' en dobles de tenis.",
+  summary="Fútbol: el pase atrás desde la línea de fondo, atacar el pase en vez de esperarlo y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, el mesh contra marca personal en fútbol americano y el 'por el medio' en dobles de tenis.",
   backups=[{"channel_id": "football", "title_en": "Counterattack: Run Wide", "title_es": "Contraataque: abre la carrera", "note": "Reserve; scheduled for 2027-W05. No ID."},
            {"channel_id": "multisport-en", "sport": "basketball", "title_en": "Basketball: Box Out", "note": "Reserve; scheduled for 2027-W05. No ID."}],
-  experiment="One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
+  experiment="One variable per concept: 'why not just cross?' debate hook (EP037), one-habit 1v1 fix (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).",
   blockers=COMMON_BLOCKERS)
 
 WEEKS["2027-W05"] = dict(start="2027-02-01", episodes=["EP043", "EP044", "EP045", "EP046", "EP047", "EP048"],
-  summary="Fútbol: abrir la carrera en el contraataque, salir de la sombra del defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, cuatro verticales contra Cover 3 en fútbol americano y el globo contra el que sube a la red en tenis.",
+  summary="Fútbol: abrir la carrera en el contraataque, el control orientado para superar al defensor y el lateral que se mete al medio. SPORT IQ: box out en básquet, cuatro verticales contra Cover 3 en fútbol americano y el globo contra el que sube a la red en tenis.",
   backups=[{"channel_id": "football", "title_en": "Low Block: Shift as One", "title_es": "Bloque bajo: muévanse juntos", "note": "Reserve; scheduled for 2027-W06. No ID."},
            {"channel_id": "multisport-en", "sport": "tennis", "title_en": "Tennis: Serve +1", "note": "Reserve; scheduled for 2027-W06. No ID."}],
-  experiment="One variable per concept: paradox numbers hook (EP043), cover-shadow cone graphic (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
+  experiment="One variable per concept: paradox numbers hook (EP043), technique 1v1 'one touch' payoff (EP044), modern-role 'or is he?' hook (EP045), fundamentals paradox hook (EP046), 'do the math' numbers hook (EP047), satisfying-shot payoff (EP048).",
   blockers=COMMON_BLOCKERS)
 
 WEEKS["2027-W06"] = dict(start="2027-02-08", episodes=["EP049", "EP050", "EP051", "EP052", "EP053", "EP054"],
-  summary="Fútbol: el bloque bajo que bascula junto, conducir cuando nadie presiona y el arquero adelantado detrás de una línea alta. SPORT IQ: llenar los carriles en el contraataque de básquet, la contención contra el bootleg y el patrón saque +1 en tenis.",
+  summary="Fútbol: el bloque bajo que bascula junto, la carrera a la espalda del defensor y el arquero adelantado detrás de una línea alta. SPORT IQ: llenar los carriles en el contraataque de básquet, la contención contra el bootleg y el patrón saque +1 en tenis.",
   backups=[{"channel_id": "football", "title_en": "Third-Man Run, Part 2: The Lay-off", "title_es": "Tercer hombre, parte 2: la descarga", "note": "Idea only; needs Juan's OK because EP001 is his finished episode. No ID."},
            {"channel_id": "multisport-en", "sport": "american_football", "title_en": "Two-Minute Drill: Use the Sideline", "note": "Reserve idea for 2027-W07; needs a rulebook source before scripting. No ID."}],
-  experiment="One variable per concept: block-wide shift graphic (EP049), decision lesson for centre-backs (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
+  experiment="One variable per concept: block-wide shift graphic (EP049), off-the-ball 1v1 with vision cone (EP050), goalkeeper-only topic (EP051), full-court adapter (EP052), single-assignment defensive lesson (EP053), two-shot pattern (EP054).",
   blockers=COMMON_BLOCKERS)

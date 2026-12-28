@@ -2,18 +2,18 @@
 
 ## Resumen ejecutivo
 
-Fútbol: el pase atrás desde la línea de fondo, el córner en corto y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, el mesh contra marca personal en fútbol americano y el 'por el medio' en dobles de tenis.
+Fútbol: el pase atrás desde la línea de fondo, atacar el pase en vez de esperarlo y el repliegue hacia el propio arco. SPORT IQ: penetrar y doblar en básquet, el mesh contra marca personal en fútbol americano y el 'por el medio' en dobles de tenis.
 
 Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había preparado esta semana. Las fuentes están verificadas en cada `research.md`; la puntuación es criterio editorial, no probabilidad de viralidad. Revisión de Codex pendiente. Sin datos de rendimiento (NO_DATA).
 
 | Fecha | EP | Canal | Deporte | Título EN | Título ES | Formato | Dur. |
 |---|---|---|---|---|---|---|---|
-| 2027-01-25 | EP037 | football | football | The Cutback: Pass It Back to the Spot | El pase atrás: al punto penal | error / rewind / solution | 35 s |
-| 2027-01-27 | EP038 | football | football | Short Corners: Why Play It Short? | Córner en corto: ¿para qué? | error / rewind / solution | 35 s |
-| 2027-01-29 | EP039 | football | football | Recovery Run: Run to Your Goal, Not the Ball | Repliegue: corre a tu arco, no al balón | error / rewind / solution | 34 s |
-| 2027-01-26 | EP040 | multisport-en | basketball | Drive and Kick: Spacing Makes It Work | — | error / rewind / solution | 34 s |
-| 2027-01-28 | EP041 | multisport-en | american_football | Mesh: Why the Receivers Cross So Close | — | error / rewind / solution | 34 s |
-| 2027-01-30 | EP042 | multisport-en | tennis | Doubles: Down the Middle | — | error / rewind / solution | 34 s |
+| 2027-01-25 | EP037 | football | football | The Cutback: Pass It Back to the Spot | El pase atrás: al punto penal | error / rewind / solution | 38 s |
+| 2027-01-27 | EP038 | football | football | Move Onto the Pass | Ataca el pase | error / rewind / solution | 39 s |
+| 2027-01-29 | EP039 | football | football | Recovery Run: Run to Your Goal, Not the Ball | Repliegue: corre a tu arco, no al balón | error / rewind / solution | 38 s |
+| 2027-01-26 | EP040 | multisport-en | basketball | Drive and Kick: Spacing Makes It Work | — | error / rewind / solution | 38 s |
+| 2027-01-28 | EP041 | multisport-en | american_football | Mesh: Why the Receivers Cross So Close | — | error / rewind / solution | 38 s |
+| 2027-01-30 | EP042 | multisport-en | tennis | Doubles: Down the Middle | — | error / rewind / solution | 38 s |
 
 ## EP037 · The Cutback: Pass It Back to the Spot / El pase atrás: al punto penal
 
@@ -28,18 +28,18 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 - Puntuación editorial: 4.35
 - Fuentes: [Sport Session Planner — Session 69: Cutback and finish](https://www.sportsessionplanner.com/s/BN2ai/Session-69.-Cutback-and-finish..html?interface=en); [Futbol Island — Cutback in soccer](https://futbolisland.app/learn/soccer-terms/cutback)
 
-## EP038 · Short Corners: Why Play It Short? / Córner en corto: ¿para qué?
+## EP038 · Move Onto the Pass / Ataca el pase
 
-- Hook EN: A corner, and they play it short. Waste of time?  
-- Hook ES: Un córner y lo juegan en corto. ¿Pérdida de tiempo?
-- Objetivo: Use a 2-on-1 at the corner flag to change the crossing angle and pull a defender out of the box
-- Problema → solución: The direct corner goes into a set, crowded box; the defenders face the ball and head it clear. → If only one defender comes out, play short: two against one near the flag, then the return pass gives a new crossing angle with a defender pulled out of the box.
-- Regla: Two against one at the flag: change the angle, then deliver.
-- CTA: Short corner: smart or a waste? / Córner en corto: ¿inteligente o pérdida de tiempo?
-- Hipótesis: Debate format: does an 'is this a waste of time?' hook raise comments versus teaching hooks?
-- Riesgos: Opponents start 9.15 m from the corner arc (Law 17). The return pass is made with the receiver behind the ball (no offside). Short corners are a choice, not always better.
-- Puntuación editorial: 4.2
-- Fuentes: [The Mastermind Site — The case for short corners](https://themastermindsite.com/2022/11/01/the-case-for-short-corners/); [Successful corners (coaching PDF)](https://cdn1.sportngin.com/attachments/document/0074/3320/successfulcorners.pdf); [IFAB — Law 17: The corner kick](https://www.theifab.com/laws/latest/the-corner-kick/)
+- Hook EN: You wait for the ball. And the defender gets there first.  
+- Hook ES: Esperas el balón. Y el defensor llega primero.
+- Objetivo: Move onto the pass instead of waiting for it, to arrive first and gain momentum and an advantage over the defender
+- Problema → solución: The forward stands still and waits for the ball; the defender steps in tight before it arrives. → Move onto the pass: meet the ball first, already running, so the defender has to react to you.
+- Regla: Don't wait for the ball: meet it with speed.
+- CTA: Do you wait or attack the pass? / ¿Esperas o atacas el pase?
+- Hipótesis: Growth test: offensive 1v1 with a single habit ('don't wait'). Does a one-word fix keep retention high?
+- Riesgos: FIFA wording paraphrased: 'move onto the pass to gain momentum and an advantage over the defender'. No interception or goal shown.
+- Puntuación editorial: 4.3
+- Fuentes: [FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php); [FIFA Training Centre — Finishing: Offering to receive and score (06-4)](https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/finishing-offering-to-receive-and-score.php)
 
 ## EP039 · Recovery Run: Run to Your Goal, Not the Ball / Repliegue: corre a tu arco, no al balón
 
@@ -97,7 +97,7 @@ Planificado por **Claude a pedido de Juan (2026-12-15)**: Codex no había prepar
 
 ## Experimento de la semana
 
-One variable per concept: 'why not just cross?' debate hook (EP037), 'waste of time?' hook (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).
+One variable per concept: 'why not just cross?' debate hook (EP037), one-habit 1v1 fix (EP038), effort-is-not-enough angle (EP039), single-player spacing (EP040), 'near collision' curiosity hook (EP041), first doubles episode (EP042).
 
 ## Bloqueos
 

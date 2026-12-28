@@ -9,7 +9,7 @@ Planificación: concepto propuesto por **Claude a pedido de Juan (2026-12-15)** 
 - **Problema:** The backside defensive end crashes inside to chase the run fake; the quarterback keeps the ball and runs outside with nobody there.
 - **Solución:** The end squeezes down but keeps outside leverage; when the quarterback bootlegs, he runs straight into him.
 - **Regla para recordar:** Backside end: squeeze, but never give up the outside.
-- **Formato:** error / rewind / solution · duración 34.5 s · nivel intermediate
+- **Formato:** error / rewind / solution · duración 38.0 s · nivel intermediate
 - **Hook:** EN "He chased the running back. The quarterback had the ball."
 - **CTA:** EN "Defensive ends: crash or keep contain?"
 

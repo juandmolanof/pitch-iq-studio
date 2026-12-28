@@ -12,10 +12,10 @@ const STYLE = getArg('--style', '3d').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const REUSE_TTS = args.includes('--reuse-tts');
 const IS_DRAFT = !args.includes('--final');
-// kokoro = local Kokoro-82M (Apache-2.0, cleared for publishing); edge = msedge-tts, DRAFT previews only
-const TTS_PROVIDER = (process.env.TTS_PROVIDER || 'edge').toLowerCase();
+// kokoro = local Kokoro-82M (Apache-2.0, cleared for publishing) and the default; edge = msedge-tts, internal tests only
+const TTS_PROVIDER = (process.env.TTS_PROVIDER || 'kokoro').toLowerCase();
 if (!IS_DRAFT && TTS_PROVIDER !== 'kokoro') {
-  throw new Error('--final needs a licensed voice: set TTS_PROVIDER=kokoro (msedge-tts is DRAFT-only)');
+  throw new Error('--final needs the approved Kokoro voices: unset TTS_PROVIDER (msedge-tts is DRAFT-only)');
 }
 const KOKORO_PROFILES = {
   es: { voice: process.env.KOKORO_VOICE_ES || 'em_alex', lang: 'es-419', speed: '1.08' },

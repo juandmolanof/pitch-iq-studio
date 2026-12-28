@@ -23,5 +23,19 @@ El QA report debe incluir: rutas reales, estado de cada idioma, duración, resol
 ## First run / Primera ejecución
 Construye la base reutilizable con EP001 Third Man Run como piloto, usando el video adjunto solo como referencia visual y los archivos de Claude como especificación. Compara calidad contra referencia: claridad espacial, ritmo, rewind, pases, textos, iluminación y legibilidad. El objetivo es un episodio reproducible en dos idiomas, con un motor que permita producir EP002 en adelante cambiando principalmente los datos de la escena, no reconstruyendo todo. No pases al resto del calendario antes de comprobar que el piloto funciona y Juan aprueba la estética y el formato.
 
+## Voces aprobadas / Approved voices (Juan, 2026-12-28)
+Desde EP013, todos los videos usan Kokoro-82M (licencia Apache-2.0, gratis, corre en local). Es el valor por defecto de `engine/scripts/generate-audio.mjs`.
+
+| Contenido | Voz | Idioma | Velocidad |
+|---|---|---|---|
+| Fútbol en inglés | `bm_george` | `en-gb` | 1.08 |
+| Fútbol en español | `em_alex` | `es-419` | 1.08 |
+| Multideporte (inglés) | `am_michael` | `en-us` | 1.08 |
+
+- No uses `msedge-tts` en ningún video que se vaya a publicar. No cambies de voz ni de velocidad sin que Juan lo apruebe.
+- Preparación única: `pip install kokoro-onnx soundfile` y descarga `kokoro-v1.0.onnx` y `voices-v1.0.bin` desde https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 a una carpeta fuera del repositorio. Exporta `KOKORO_DIR` con esa ruta y, si hace falta, `KOKORO_PYTHON` con el intérprete donde lo instalaste.
+- No uses `--reuse-tts` en episodios cuyo audio en caché se generó con `msedge-tts`: genera la voz de nuevo.
+- La voz ya no obliga a marcar DRAFT. La etiqueta se quita solo con `--final`, después de que Juan apruebe el episodio.
+
 ## Studio v3 production handoff
 Read config/channels.v3.json and the production contract before rendering. Preserve the football engine and original EP001 media. Use sport adapters for court, field, track, rink, actors, equipment, rules, motion, camera and overlays; do not force non-ball sports into a ball schema. Football: one visual master with EN and ES voice, captions and render files. Multisport: one EN-only master/export with no ES output. Manifest versions, real media checks and QA must match the episode's required locales. Keep owner script and final approval gates; no unapproved publication or spending.

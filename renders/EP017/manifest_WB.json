@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP017",
+  "visual_master_id": "EP017-engine-v3-whiteboard-v02",
+  "style": "whiteboard",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "release_mode": "FINAL",
+  "versions": {
+    "EN": {
+      "media_path": "renders/EP017/EP017_EN_v02_WB.mp4",
+      "sha256": "139d21cdd62d33862622085cd3b911b9bb32f7340ae7f64dbb5b13d597c1bdcd",
+      "duration_sec": 29.562
+    }
+  },
+  "storage_note": "Local workstation renders (gitignored); review contact sheets and qa_report.md before Juan final approval."
+}

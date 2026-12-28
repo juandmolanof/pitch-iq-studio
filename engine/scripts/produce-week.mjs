@@ -114,7 +114,7 @@ ${qaRows.join('\n')}
 - Audio loudness: normalized via FFmpeg \`loudnorm=I=-16:TP=-1.5:LRA=11\` (48 kHz AAC stereo).
 - Subtitles: synced \`.srt\` generated for every required locale (${locales.map((L) => `\`${epId}_${L}_${VERSION}${SUFFIX}.srt\``).join(', ')}).
 - Visual QA sheets & covers: ${locales.map((L) => `\`preview_contact_sheet_${L}${STYLE_TAG}.png\`, \`thumbnail_${L}${STYLE_TAG}${SUFFIX}.png\``).join('; ')}.
-- Licensing blocker for final publish: voices use provisional \`msedge-tts\` (\`PROVISIONAL_NON_COMMERCIAL_DRAFT\`); replace with approved commercial TTS or recorded VO before removing \`_DRAFT\`.
+${IS_FINAL ? '- Voices: Kokoro-82M (Apache-2.0), generated locally.' : `- Licensing blocker for final publish: voices use provisional \`msedge-tts\` (\`PROVISIONAL_NON_COMMERCIAL_DRAFT\`); replace with approved commercial TTS or recorded VO before removing \`_DRAFT\`.`}
 `;
     fs.writeFileSync(path.join(renderDir, `qa_report${STYLE_TAG}.md`), qaMd);
   }

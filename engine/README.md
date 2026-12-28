@@ -61,6 +61,8 @@ node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --versi
 node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --version v01 --skip-mp4
 
 # Final release (ONLY after Juan approves scripts via pipeline.py approve and commercial voices are active)
+# Licensed voices: pip install kokoro-onnx soundfile, download kokoro-v1.0.onnx + voices-v1.0.bin into KOKORO_DIR,
+# then export TTS_PROVIDER=kokoro KOKORO_DIR=/path/to/models (KOKORO_PYTHON if python3 is not the right interpreter)
 node engine/scripts/produce-week.mjs --eps EP002 --version v01 --final
 ```
 

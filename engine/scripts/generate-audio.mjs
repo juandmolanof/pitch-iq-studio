@@ -1,7 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
 
 const REPO_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const args = process.argv.slice(2);
@@ -13,6 +12,16 @@ const STYLE = getArg('--style', '3d').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const REUSE_TTS = args.includes('--reuse-tts');
 const IS_DRAFT = !args.includes('--final');
+// kokoro = local Kokoro-82M (Apache-2.0, cleared for publishing); edge = msedge-tts, DRAFT previews only
+const TTS_PROVIDER = (process.env.TTS_PROVIDER || 'edge').toLowerCase();
+if (!IS_DRAFT && TTS_PROVIDER !== 'kokoro') {
+  throw new Error('--final needs a licensed voice: set TTS_PROVIDER=kokoro (msedge-tts is DRAFT-only)');
+}
+const KOKORO_PROFILES = {
+  es: { voice: process.env.KOKORO_VOICE_ES || 'em_alex', lang: 'es-419', speed: '1.08' },
+  football: { voice: process.env.KOKORO_VOICE_EN_FB || 'bm_george', lang: 'en-gb', speed: '1.08' },
+  multisport: { voice: process.env.KOKORO_VOICE_EN_MS || 'am_michael', lang: 'en-us', speed: '1.08' }
+};
 const PROD_PATH = path.join(REPO_ROOT, 'episodes', EP_ID, 'production.json');
 const RENDER_DIR = path.join(REPO_ROOT, 'renders', EP_ID);
 const AUDIO_DIR = path.join(RENDER_DIR, 'audio');
@@ -177,7 +186,8 @@ async function synthesizeLocale(production, locale) {
 
   // Approved Spanish voice profile for future football-es episodes: Gonzalo Enérgico
   // (es-CO-GonzaloNeural, rate +11%, pitch +4Hz; existing W51 videos stay untouched)
-  const voiceId = l === 'es'
+  const kokoro = l === 'es' ? KOKORO_PROFILES.es : KOKORO_PROFILES[production.sport === 'football' ? 'football' : 'multisport'];
+  const voiceId = TTS_PROVIDER === 'kokoro' ? `kokoro-82m/${kokoro.voice}` : l === 'es'
     ? (process.env.TTS_VOICE_ES || 'es-CO-GonzaloNeural')
     : (production.sport === 'football'
       ? (process.env.TTS_VOICE_EN_FB || 'en-GB-RyanNeural')
@@ -193,6 +203,14 @@ async function synthesizeLocale(production, locale) {
       .replace(/[‘’]/g, "'")
       .replace(/\s+/g, ' ')
       .trim();
+    if (TTS_PROVIDER === 'kokoro') {
+      const out = path.join(outDir, 'audio.wav');
+      execFileSync(process.env.KOKORO_PYTHON || 'python3', [
+        path.join(REPO_ROOT, 'engine/scripts/kokoro_tts.py'), kokoro.voice, kokoro.lang, kokoro.speed
+      ], { input: JSON.stringify([{ text: cleanText, out }]), stdio: ['pipe', 'ignore', 'inherit'] });
+      return out;
+    }
+    const { MsEdgeTTS, OUTPUT_FORMAT } = await import('msedge-tts');
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
         const tts = new MsEdgeTTS();
@@ -354,7 +372,7 @@ async function synthesizeLocale(production, locale) {
     sport: production.sport,
     lang: L,
     voice_id: voiceId,
-    voice_license_status: 'PROVISIONAL_NON_COMMERCIAL_DRAFT',
+    voice_license_status: TTS_PROVIDER === 'kokoro' ? 'APACHE_2_0' : 'PROVISIONAL_NON_COMMERCIAL_DRAFT',
     fps: production.fps || 30,
     duration_sec: totalDuration,
     total_frames: Math.ceil(totalDuration * (production.fps || 30)),

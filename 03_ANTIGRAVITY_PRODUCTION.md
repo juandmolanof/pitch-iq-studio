@@ -41,6 +41,7 @@ Desde EP013, todos los videos usan Kokoro-82M (licencia Apache-2.0, gratis, corr
 - Juan sigue aprobando cada episodio antes de publicar. Mientras tanto el manifiesto dice `PENDING_APPROVAL`. Usa `--final` solo después de su aprobación; no cambia el video, solo el estado.
 - Sube la versión (`v02`, `v03`) en cada cambio, para no sobrescribir un archivo aprobado.
 - Entrega la portada junto a cada video.
+- Portadas centradas: TikTok e Instagram recortan la portada 9:16 a cerca de 3:4 (se ve de y=240 a y=1680) y TikTok pone la fecha o las vistas encima del borde inferior. Título, etiqueta y cancha van centrados entre y=270 e y=1510; el motor ya lo hace con `--thumb`. Antes de entregar, recorta cada portada a 3:4 y comprueba que no se corte nada.
 
 ## Studio v3 production handoff
 Read config/channels.v3.json and the production contract before rendering. Preserve the football engine and original EP001 media. Use sport adapters for court, field, track, rink, actors, equipment, rules, motion, camera and overlays; do not force non-ball sports into a ball schema. Football: one visual master with EN and ES voice, captions and render files. Multisport: one EN-only master/export with no ES output. Manifest versions, real media checks and QA must match the episode's required locales. Keep owner script and final approval gates; no unapproved publication or spending.

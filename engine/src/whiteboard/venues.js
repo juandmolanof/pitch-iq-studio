@@ -4,8 +4,16 @@ import { drawSketchLine, drawSketchCircle } from './sketch-draw.js';
 // Drawn with soft watercolor washes + progressive hand-inked chalk/marker lines on warm studio whiteboard paper!
 
 export function getVenueViewport(sport, isThumb = false) {
-  const yBase = isThumb ? 455 : 365;
-  const hBase = isThumb ? 1040 : 1005;
+  if (isThumb) {
+    // Covers: TikTok and Instagram grids crop 9:16 to about 3:4 (y 240-1680) and TikTok lays the date or
+    // view count over the bottom of that crop, so header + board stay inside y 270-1510, centred.
+    const vertical = sport === 'tennis' || sport === 'basketball' || sport === 'american_football';
+    const w = sport === 'formula_1' ? 900 : 790;
+    const h = sport === 'formula_1' ? 684 : 850;
+    return { x: (1080 - w) / 2, y: 642 + (850 - h) / 2, w, h, rotateVertical: vertical };
+  }
+  const yBase = 365;
+  const hBase = 1005;
   // Board drawing area inside 1080x1920 vertical frame (clear of top header/cards tray & bottom kinetic captions!)
   if (sport === 'tennis') {
     return { x: 96, y: yBase, w: 888, h: hBase, rotateVertical: true };

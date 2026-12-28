@@ -123,11 +123,10 @@
       box-shadow: 4px 5px 0 rgba(24, 24, 27, 0.25);
     }
 
-    /* Thumbnail Mode (?thumb=1): crisp title cleanly ABOVE whiteboard (zero overlap!) */
+    /* Thumbnail Mode (?thumb=1): header + board centred inside the 3:4 crop of the TikTok/Instagram grids */
     #thumb-overlay {
-      display: none; position: absolute; inset: 0; z-index: 40;
-      background: none;
-      flex-direction: column; align-items: center; padding: 78px 64px 0 64px; text-align: center;
+      display: none; position: absolute; top: 270px; left: 60px; right: 60px; height: 318px; z-index: 40;
+      flex-direction: column; align-items: center; justify-content: center; text-align: center;
     }
     .thumb-pill {
       background: #18181B; color: #FFE047; font-size: 25px; font-weight: 900;
@@ -135,7 +134,7 @@
       text-transform: uppercase;
     }
     .thumb-title {
-      color: #18181B; font-size: 70px; font-weight: 950; line-height: 1.03;
+      color: #18181B; font-size: 104px; font-weight: 950; line-height: 1.0; text-wrap: balance;
       text-transform: uppercase; letter-spacing: -0.02em;
     }
     .thumb-sub {

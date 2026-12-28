@@ -147,7 +147,13 @@ async function boot() {
 
   const baseFov = production.scenes?.[0]?.camera?.fov_deg_vertical || 54;
   const vp = getVenueViewport(production.sport, isThumb);
-  const toScreen = createWhiteboardMapper(production.sport, vp, baseFov);
+  const mapToBoard = createWhiteboardMapper(production.sport, vp, baseFov);
+  // Covers only: vertical pan that centres the play on half-court boards (0 in the video)
+  let coverPanY = 0;
+  const toScreen = (x, y, fx, fy, z) => {
+    const p = mapToBoard(x, y, fx, fy, z);
+    return { x: p.x, y: p.y + coverPanY };
+  };
   const paperCanvas = createPaperCanvas();
   const canvas = document.getElementById('wb-canvas');
   const ctx = canvas.getContext('2d');
@@ -253,7 +259,16 @@ async function boot() {
       : `SPORT IQ · ${production.sport.replace(/_/g, ' ').toUpperCase()}`;
     document.getElementById('thumb-title').textContent = parts[0].trim();
     document.getElementById('thumb-sub').textContent = (parts[1] || (lang === 'es' ? 'EXPLICADO EN 30 SEGUNDOS' : 'DRAWN LIVE IN 30 SEC')).trim();
-    document.getElementById('thumb-overlay').style.display = 'flex';
+    document.getElementById('progress-track').style.display = 'none';
+    const thumbBox = document.getElementById('thumb-overlay');
+    thumbBox.style.display = 'flex';
+    // Largest title that keeps the whole header inside its fixed box
+    const titleEl = document.getElementById('thumb-title');
+    await document.fonts.ready;
+    for (let size = 104; size > 48; size -= 2) {
+      titleEl.style.fontSize = `${size}px`;
+      if (thumbBox.scrollHeight <= thumbBox.clientHeight && titleEl.scrollWidth <= thumbBox.clientWidth) break;
+    }
   }
 
   // Pick an iconic hero frame where a tactical arrow or key play is active
@@ -292,10 +307,6 @@ async function boot() {
     // 1. Paint tactile studio whiteboard paper
     ctx.drawImage(paperCanvas, 0, 0);
 
-    // 2. Draw hand-inked venue (progressively sketches in during first 1.1s for immediate scroll-stop!)
-    const venueDrawProg = isThumb ? 1 : clamp01(0.42 + (t / 1.15) * 0.58);
-    drawWhiteboardVenue(ctx, production.sport, vp, toScreen, focusX, focusY, zoom, venueDrawProg);
-
     // 3. Evaluate players in normalized space
     const evalPos = (time) => {
       const out = {};
@@ -321,6 +332,14 @@ async function boot() {
     };
 
     const normNow = evalPos(t);
+    if (isThumb && (production.sport === 'basketball' || production.sport === 'american_football')) {
+      const ys = playerIds.map((pid) => mapToBoard(normNow[pid].x, normNow[pid].y, focusX, focusY, zoom).y);
+      coverPanY = vp.y + vp.h / 2 - (Math.min(...ys) + Math.max(...ys)) / 2;
+    }
+
+    // 2. Draw hand-inked venue (progressively sketches in during first 1.1s for immediate scroll-stop!)
+    const venueDrawProg = isThumb ? 1 : clamp01(0.42 + (t / 1.15) * 0.58);
+    drawWhiteboardVenue(ctx, production.sport, vp, toScreen, focusX, focusY, zoom, venueDrawProg);
     const normNext = evalPos(Math.min(durationSec, t + dt));
     const screenPlayers = {};
     for (const pid of playerIds) {

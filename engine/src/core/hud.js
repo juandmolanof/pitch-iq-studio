@@ -18,13 +18,12 @@ function formatKineticCaptionHtml(text, progress = 0) {
     .join(' ');
 }
 
-export function createHudSystem(lang = 'en', isDraft = false, channelBrand = {}) {
+export function createHudSystem(lang = 'en', channelBrand = {}) {
   const topBar = document.querySelector('.top-bar');
   const brandPillText = document.getElementById('brand-text');
   const brandAccent = document.getElementById('brand-accent');
   const sectionPill = document.getElementById('section-pill');
   const sectionText = document.getElementById('section-text');
-  const draftPill = document.getElementById('draft-pill');
   const tagsLayer = document.getElementById('tags-layer');
   const cardsLayer = document.getElementById('cards-layer');
   const f1Panel = document.getElementById('f1-panel');
@@ -46,10 +45,6 @@ export function createHudSystem(lang = 'en', isDraft = false, channelBrand = {})
     topBar.style.display = 'none';
     captionText.style.display = 'none';
     f1Panel.style.display = 'none';
-  }
-  if (draftPill) {
-    draftPill.style.display = isDraft && lang !== 'clean' ? 'flex' : 'none';
-    draftPill.textContent = lang === 'es' ? 'BORRADOR • DRAFT' : 'DRAFT';
   }
 
   const tmpVec = new THREE.Vector3();

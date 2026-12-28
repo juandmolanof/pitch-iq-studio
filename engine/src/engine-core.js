@@ -19,7 +19,6 @@ async function boot() {
   const params = new URLSearchParams(window.location.search);
   const epId = params.get('ep') || 'EP002';
   const lang = (params.get('lang') || 'en').toLowerCase();
-  const isDraft = params.get('draft') === '1';
   const isThumb = params.get('thumb') === '1';
 
   const prodResp = await fetch(`/episodes/${epId}/production.json`);
@@ -88,7 +87,7 @@ async function boot() {
   const actors = createActorSystem(scene, production, sportAdapter);
   const ball = createBallSystem(scene, production.sport, sportAdapter);
   const overlays3D = createTacticalOverlaySystem3D(scene, sportAdapter);
-  const hud = createHudSystem(isThumb ? 'clean' : lang, isDraft, channelBrand);
+  const hud = createHudSystem(isThumb ? 'clean' : lang, channelBrand);
 
   // Configure Thumbnail Cover Mode
   if (isThumb) {
@@ -99,11 +98,6 @@ async function boot() {
     const parts = title.split(':');
     document.getElementById('thumb-headline').textContent = parts[0].trim();
     document.getElementById('thumb-sub').textContent = (parts[1] || (lang === 'es' ? 'ANÁLISIS TÁCTICO' : 'TACTICAL BREAKDOWN')).trim();
-    if (isDraft) {
-      const stamp = document.getElementById('thumb-draft-stamp');
-      stamp.style.display = 'block';
-      stamp.textContent = lang === 'es' ? 'BORRADOR • DRAFT' : 'DRAFT PREVIEW';
-    }
     thumbBox.style.display = 'flex';
   }
 

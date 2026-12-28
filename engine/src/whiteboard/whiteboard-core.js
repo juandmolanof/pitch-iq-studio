@@ -129,7 +129,6 @@ async function boot() {
   const params = new URLSearchParams(window.location.search);
   const epId = params.get('ep') || 'EP007';
   const lang = (params.get('lang') || 'es').toLowerCase();
-  const isDraft = params.get('draft') === '1';
   const isThumb = params.get('thumb') === '1';
 
   const prodResp = await fetch(`/episodes/${epId}/production.json`);
@@ -237,7 +236,6 @@ async function boot() {
   const brandTextEl = document.getElementById('brand-text');
   const brandDotEl = document.getElementById('brand-dot');
   const sectionEl = document.getElementById('section-chip');
-  const draftEl = document.getElementById('draft-chip');
   const tagsLayer = document.getElementById('tags-layer');
   const cardsLayer = document.getElementById('cards-layer');
   const captionEl = document.getElementById('caption-text');
@@ -245,10 +243,6 @@ async function boot() {
   const progressFill = document.getElementById('progress-fill');
 
   if (production.sport !== 'football') brandDotEl.style.background = '#F97316';
-  if (isDraft && !isThumb && lang !== 'clean') {
-    draftEl.style.display = 'block';
-    draftEl.textContent = lang === 'es' ? 'BORRADOR' : 'DRAFT';
-  }
   if (isThumb) {
     document.querySelector('.top-bar').style.display = 'none';
     document.getElementById('caption-wrap').style.display = 'none';
@@ -259,11 +253,6 @@ async function boot() {
       : `SPORT IQ · ${production.sport.replace(/_/g, ' ').toUpperCase()}`;
     document.getElementById('thumb-title').textContent = parts[0].trim();
     document.getElementById('thumb-sub').textContent = (parts[1] || (lang === 'es' ? 'EXPLICADO EN 30 SEGUNDOS' : 'DRAWN LIVE IN 30 SEC')).trim();
-    if (isDraft) {
-      const ds = document.getElementById('thumb-draft');
-      ds.style.display = 'block';
-      ds.textContent = lang === 'es' ? 'BORRADOR · WHITEBOARD' : 'DRAFT · WHITEBOARD';
-    }
     document.getElementById('thumb-overlay').style.display = 'flex';
   }
 

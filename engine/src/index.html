@@ -50,11 +50,6 @@
       color: #D9FFEC; font-size: 19px; font-weight: 800; letter-spacing: 0.07em;
       padding: 8px 16px; border-radius: 10px; text-transform: uppercase;
     }
-    #draft-pill {
-      display: none; align-items: center; background: rgba(234, 179, 8, 0.94); color: #0F172A;
-      font-size: 18px; font-weight: 900; letter-spacing: 0.08em; padding: 9px 14px; border-radius: 10px;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
-    }
 
     #tags-layer { position: absolute; inset: 0; z-index: 16; }
     .player-tag {
@@ -201,11 +196,6 @@
       margin-top: 14px; color: #FFD166; font-size: 46px; font-weight: 900; line-height: 1.12;
       text-transform: uppercase; text-shadow: 0 5px 22px rgba(0,0,0,0.85), 0 2px 0 rgba(10,14,18,0.96);
     }
-    .thumb-draft-stamp {
-      display: none; position: absolute; bottom: 92px;
-      background: rgba(234, 179, 8, 0.95); color: #0F172A;
-      font-size: 25px; font-weight: 900; letter-spacing: 0.14em; padding: 12px 28px; border-radius: 12px;
-    }
   </style>
 </head>
 <body>
@@ -217,7 +207,6 @@
         <div class="brand-pill"><span id="brand-accent"></span><span id="brand-text">PITCH IQ</span></div>
         <div id="section-pill"><span id="section-text"></span></div>
       </div>
-      <div id="draft-pill">DRAFT</div>
     </div>
     <div id="tags-layer"></div>
     <div id="cards-layer"></div>
@@ -235,7 +224,6 @@
       <div class="thumb-pill" id="thumb-pill">PITCH IQ</div>
       <div class="thumb-headline" id="thumb-headline"></div>
       <div class="thumb-sub" id="thumb-sub"></div>
-      <div class="thumb-draft-stamp" id="thumb-draft-stamp">DRAFT PREVIEW</div>
     </div>
   </div>
   <script type="importmap">

@@ -59,11 +59,6 @@
       padding: 6px 14px; border-radius: 10px; text-transform: uppercase;
       box-shadow: 3px 4px 0 #18181B;
     }
-    #draft-chip {
-      display: none; background: #FACC15; color: #18181B; border: 3px solid #18181B;
-      font-size: 18px; font-weight: 900; padding: 7px 14px; border-radius: 10px;
-      box-shadow: 3px 4px 0 #18181B;
-    }
 
     /* Handwritten Marker Callout Tags */
     #tags-layer { position: absolute; inset: 0; z-index: 20; }
@@ -148,12 +143,6 @@
       font-size: 38px; font-weight: 950; padding: 8px 26px; border-radius: 14px;
       box-shadow: 6px 6px 0 #18181B; text-transform: uppercase;
     }
-    .thumb-draft {
-      display: none; position: absolute; bottom: 96px;
-      background: #FACC15; color: #18181B; border: 3.5px solid #18181B;
-      font-size: 24px; font-weight: 900; padding: 11px 28px; border-radius: 12px;
-      box-shadow: 4px 5px 0 #18181B;
-    }
   </style>
 </head>
 <body>
@@ -165,7 +154,6 @@
         <div class="brand-chip"><span id="brand-dot"></span><span id="brand-text">PITCH IQ</span></div>
         <div id="section-chip"></div>
       </div>
-      <div id="draft-chip">DRAFT</div>
     </div>
     <div id="tags-layer"></div>
     <div id="cards-layer"></div>
@@ -177,7 +165,6 @@
       <div class="thumb-pill" id="thumb-pill">PITCH IQ</div>
       <div class="thumb-title" id="thumb-title"></div>
       <div class="thumb-sub" id="thumb-sub"></div>
-      <div class="thumb-draft" id="thumb-draft">DRAFT PREVIEW</div>
     </div>
   </div>
   <script type="module" src="/engine/src/whiteboard/whiteboard-core.js"></script>

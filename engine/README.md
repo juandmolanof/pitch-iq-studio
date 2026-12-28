@@ -54,14 +54,14 @@ npm install
 
 ### Produce a full week (e.g. W51: `EP002–EP006`)
 ```bash
-# DRAFT previews (default until script is SCRIPT_APPROVED and commercial voice licenses are configured)
+# Clean exports for Juan's review: no DRAFT/BORRADOR label in the image or the file name, manifest marked PENDING_APPROVAL
 node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --version v01
 
 # QA sheets + thumbnails + audio only (fast review pass before MP4 encoding)
 node engine/scripts/produce-week.mjs --eps EP002,EP003,EP004,EP005,EP006 --version v01 --skip-mp4
 
-# Final release (ONLY after Juan approves scripts via pipeline.py approve and commercial voices are active)
-# Licensed voices: pip install kokoro-onnx soundfile, download kokoro-v1.0.onnx + voices-v1.0.bin into KOKORO_DIR,
+# After Juan approves: --final writes manifest.json with release_mode FINAL (same clean media)
+# Licensed voices (required for every export): pip install kokoro-onnx soundfile, download kokoro-v1.0.onnx + voices-v1.0.bin into KOKORO_DIR,
 # then export KOKORO_DIR=/path/to/models (KOKORO_PYTHON if python3 is not the right interpreter)
 node engine/scripts/produce-week.mjs --eps EP002 --version v01 --final
 ```
@@ -85,5 +85,6 @@ node engine/scripts/render-episode.mjs --ep EP007 --lang es --style whiteboard
 
 ## Verification & Governance Rules
 - Always run `python3 scripts/pipeline.py validate` and `python3 -m unittest discover -s tests` before pushing.
-- Never write `manifest.json` without `--final` + Juan's `approvals.json` + commercial voice licensing; draft runs emit `manifest_DRAFT.json` and `_DRAFT` media files.
+- Never write `manifest.json` without `--final` + Juan's `approvals.json` + commercial voice licensing; unapproved runs emit `manifest_PENDING_APPROVAL.json`. Media is always clean and never carries a DRAFT/BORRADOR label (Juan, 2026-12-28); approval lives in the manifest and the registry, and nothing is published without it.
+- Bump `--version` for every change so an approved file is never overwritten.
 - Never commit binary `.mp4` or intermediate audio files (protected by `.gitignore`); commit code, `qa_report.md`, `*.srt`, and docs via Pull Requests.

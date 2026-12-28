@@ -13,12 +13,11 @@ const VERSION = getArg('--version', 'v01');
 const STYLE = getArg('--style', 'whiteboard').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const STYLE_FLAG = ['--style', STYLE];
+// Media is always exported clean. --final only records that Juan has already approved the episode.
 const IS_FINAL = args.includes('--final');
 const SKIP_AUDIO = args.includes('--skip-audio');
 const SKIP_MP4 = args.includes('--skip-mp4');
 const REUSE_TTS = args.includes('--reuse-tts') ? ['--reuse-tts'] : [];
-const MODE_FLAG = IS_FINAL ? ['--final'] : [];
-const SUFFIX = IS_FINAL ? '' : '_DRAFT';
 
 function runNode(script, scriptArgs) {
   execFileSync('node', [path.join(SCRIPTS_DIR, script), ...scriptArgs], { stdio: 'inherit' });
@@ -54,7 +53,7 @@ for (const epId of EPS) {
   console.log(`\n==================== ${epId} (${prod.sport} | ${locales.join(',')}) ====================`);
 
   if (!SKIP_AUDIO) {
-    runNode('generate-audio.mjs', ['--ep', epId, '--version', VERSION, ...STYLE_FLAG, ...REUSE_TTS, ...MODE_FLAG]);
+    runNode('generate-audio.mjs', ['--ep', epId, '--version', VERSION, ...STYLE_FLAG, ...REUSE_TTS]);
   }
 
   const versions = {};
@@ -62,11 +61,11 @@ for (const epId of EPS) {
 
   for (const loc of locales) {
     const l = loc.toLowerCase();
-    runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG, '--qa', ...MODE_FLAG]);
-    runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG, '--thumb', ...MODE_FLAG]);
+    runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG, '--qa']);
+    runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG, '--thumb']);
     if (!SKIP_MP4) {
-      runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG, ...MODE_FLAG]);
-      const mp4Name = `${epId}_${loc}_${VERSION}${STYLE_TAG}${SUFFIX}.mp4`;
+      runNode('render-episode.mjs', ['--ep', epId, '--lang', l, '--version', VERSION, ...STYLE_FLAG]);
+      const mp4Name = `${epId}_${loc}_${VERSION}${STYLE_TAG}.mp4`;
       const mp4Path = path.join(renderDir, mp4Name);
       const meta = probeMedia(mp4Path);
       const hash = sha256(mp4Path);
@@ -87,11 +86,11 @@ for (const epId of EPS) {
       style: STYLE,
       channel_targets: prod.channel_targets,
       required_locales: locales,
-      release_mode: IS_FINAL ? 'FINAL' : 'DRAFT',
+      release_mode: IS_FINAL ? 'FINAL' : 'PENDING_APPROVAL',
       versions,
       storage_note: 'Local workstation renders (gitignored); review contact sheets and qa_report.md before Juan final approval.'
     };
-    const manifestName = IS_FINAL ? `manifest${STYLE_TAG}.json` : `manifest${STYLE_TAG}_DRAFT.json`;
+    const manifestName = IS_FINAL ? `manifest${STYLE_TAG}.json` : `manifest${STYLE_TAG}_PENDING_APPROVAL.json`;
     fs.writeFileSync(path.join(renderDir, manifestName), JSON.stringify(manifestObj, null, 2) + '\n');
 
     const qaMd = `# QA Report — ${epId} (${prod.sport.toUpperCase()} | ${STYLE.toUpperCase()})
@@ -99,7 +98,7 @@ for (const epId of EPS) {
 - **Title (EN):** ${prod.title_en}
 - **Channel Targets:** ${prod.channel_targets.join(', ')}
 - **Required Locales:** ${locales.join(', ')}
-- **Release Classification:** ${IS_FINAL ? 'FINAL' : 'DRAFT (Awaiting Juan script approval + verified commercial voice license)'}
+- **Release Classification:** ${IS_FINAL ? 'FINAL' : 'PENDING_APPROVAL (clean export; do not publish until Juan approves)'}
 - **Engine:** \`pitch-iq-studio-engine v3.2.0\` (style=\`${STYLE}\`, sport=\`${prod.sport}\`)
 
 ## Verified Media Outputs (\`ffprobe\` + SHA-256)
@@ -112,9 +111,9 @@ ${qaRows.join('\n')}
 - Contract compliance: validated against \`config/production.schema.v3.json\` and \`scripts/pipeline.py validate\`.
 - Console / WebGL errors: \`0\`.
 - Audio loudness: normalized via FFmpeg \`loudnorm=I=-16:TP=-1.5:LRA=11\` (48 kHz AAC stereo).
-- Subtitles: synced \`.srt\` generated for every required locale (${locales.map((L) => `\`${epId}_${L}_${VERSION}${SUFFIX}.srt\``).join(', ')}).
-- Visual QA sheets & covers: ${locales.map((L) => `\`preview_contact_sheet_${L}${STYLE_TAG}.png\`, \`thumbnail_${L}${STYLE_TAG}${SUFFIX}.png\``).join('; ')}.
-${IS_FINAL ? '- Voices: Kokoro-82M (Apache-2.0), generated locally.' : `- Licensing blocker for final publish: voices use provisional \`msedge-tts\` (\`PROVISIONAL_NON_COMMERCIAL_DRAFT\`); replace with approved commercial TTS or recorded VO before removing \`_DRAFT\`.`}
+- Subtitles: synced \`.srt\` generated for every required locale (${locales.map((L) => `\`${epId}_${L}_${VERSION}.srt\``).join(', ')}).
+- Visual QA sheets & covers: ${locales.map((L) => `\`preview_contact_sheet_${L}${STYLE_TAG}.png\`, \`thumbnail_${L}${STYLE_TAG}.png\``).join('; ')}.
+- Voices: Kokoro-82M (Apache-2.0), generated locally.
 `;
     fs.writeFileSync(path.join(renderDir, `qa_report${STYLE_TAG}.md`), qaMd);
   }

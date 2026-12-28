@@ -15,7 +15,6 @@ const STYLE = getArg('--style', '3d').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const IS_QA = args.includes('--qa');
 const IS_THUMB = args.includes('--thumb');
-const IS_DRAFT = !args.includes('--final');
 
 const RENDER_DIR = path.join(REPO_ROOT, 'renders', EP_ID);
 fs.mkdirSync(RENDER_DIR, { recursive: true });
@@ -52,13 +51,11 @@ function startServer() {
 
 async function run() {
   const L = LANG.toUpperCase();
-  const suffix = IS_DRAFT ? '_DRAFT' : '';
   const { server, port } = await startServer();
 
   const query = new URLSearchParams({
     ep: EP_ID,
     lang: LANG,
-    draft: IS_DRAFT ? '1' : '0',
     thumb: IS_THUMB ? '1' : '0'
   });
   const entryHtml = STYLE === 'whiteboard' ? 'engine/src/whiteboard/index.html' : 'engine/src/index.html';
@@ -90,7 +87,7 @@ async function run() {
     if (IS_THUMB) {
       const f = Math.min(totalFrames - 1, Math.round(meta.thumbnailTimeSec * fps));
       await page.evaluate(({ frame, fpsVal }) => window.renderFrame(frame, fpsVal), { frame: f, fpsVal: fps });
-      const out = path.join(RENDER_DIR, `thumbnail_${L}${STYLE_TAG}${suffix}.png`);
+      const out = path.join(RENDER_DIR, `thumbnail_${L}${STYLE_TAG}.png`);
       await page.screenshot({ path: out, type: 'png' });
       console.log(`[${EP_ID} ${L}${STYLE_TAG}] Thumbnail -> ${out} (err=${consoleErrors.length + pageErrors.length})`);
     } else if (IS_QA) {
@@ -118,7 +115,7 @@ async function run() {
     } else {
       const outFile = LANG === 'clean'
         ? path.join(RENDER_DIR, `${EP_ID}_BASE_CLEAN_${VERSION}${STYLE_TAG}.mp4`)
-        : path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${STYLE_TAG}${suffix}.mp4`);
+        : path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${STYLE_TAG}.mp4`);
       const styledAudio = path.join(RENDER_DIR, 'audio', `master_${L}${STYLE_TAG}.wav`);
       const audioFile = (STYLE_TAG && fs.existsSync(styledAudio))
         ? styledAudio

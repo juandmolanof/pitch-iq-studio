@@ -11,11 +11,10 @@ const VERSION = getArg('--version', 'v01');
 const STYLE = getArg('--style', '3d').toLowerCase();
 const STYLE_TAG = STYLE === 'whiteboard' ? '_WB' : '';
 const REUSE_TTS = args.includes('--reuse-tts');
-const IS_DRAFT = !args.includes('--final');
-// kokoro = local Kokoro-82M (Apache-2.0, cleared for publishing) and the default; edge = msedge-tts, internal tests only
+// kokoro = local Kokoro-82M (Apache-2.0, cleared for publishing) and the only provider allowed: every export is clean, so it could be published
 const TTS_PROVIDER = (process.env.TTS_PROVIDER || 'kokoro').toLowerCase();
-if (!IS_DRAFT && TTS_PROVIDER !== 'kokoro') {
-  throw new Error('--final needs the approved Kokoro voices: unset TTS_PROVIDER (msedge-tts is DRAFT-only)');
+if (TTS_PROVIDER !== 'kokoro') {
+  throw new Error('Only the approved Kokoro voices are allowed: unset TTS_PROVIDER (msedge-tts is not licensed for publishing)');
 }
 const KOKORO_PROFILES = {
   es: { voice: process.env.KOKORO_VOICE_ES || 'em_alex', lang: 'es-419', speed: '1.08' },
@@ -383,8 +382,7 @@ async function synthesizeLocale(production, locale) {
     fs.writeFileSync(path.join(AUDIO_DIR, `sync_${L}.json`), JSON.stringify(syncData, null, 2));
   }
 
-  const suffix = IS_DRAFT ? '_DRAFT' : '';
-  const srtPath = path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}${suffix}.srt`);
+  const srtPath = path.join(RENDER_DIR, `${EP_ID}_${L}_${VERSION}.srt`);
   if (!REUSE_TTS || !fs.existsSync(srtPath)) {
     writeSrt(srtPath, captions);
   }
@@ -394,6 +392,14 @@ async function synthesizeLocale(production, locale) {
 const production = JSON.parse(fs.readFileSync(PROD_PATH, 'utf8'));
 ensureSfxLibrary();
 const reqLocales = production.required_locales || ['EN'];
+if (REUSE_TTS) {
+  for (const loc of reqLocales) {
+    const syncPath = path.join(AUDIO_DIR, `sync_${loc.toUpperCase()}.json`);
+    if (fs.existsSync(syncPath) && JSON.parse(fs.readFileSync(syncPath, 'utf8')).voice_license_status !== 'APACHE_2_0') {
+      throw new Error(`${EP_ID} ${loc}: cached voice is not Kokoro; run again without --reuse-tts`);
+    }
+  }
+}
 for (const loc of reqLocales) {
   await synthesizeLocale(production, loc);
 }

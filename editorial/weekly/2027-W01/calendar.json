@@ -1,0 +1,311 @@
+{
+  "week_id": "2027-W01",
+  "timezone": "America/Bogota",
+  "start_date": "2027-01-04",
+  "end_date": "2027-01-10",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP019",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "positioning in possession",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-04",
+      "title_en": "Receive Between the Lines",
+      "hook_en": "He comes closer to help. Why does that help nobody?",
+      "learning_objective_en": "Position in the gap behind the opponent midfield and in front of their defence to receive",
+      "title_es": "Recibe entre líneas",
+      "hook_es": "Se acerca para ayudar. ¿Por qué no ayuda a nadie?",
+      "learning_objective_es": "Ubicarse en el hueco detrás del medio rival y delante de su defensa para recibir",
+      "problem": "The attacking midfielder drops in front of the opponent midfield line to ask for the ball; he receives marked and facing his own goal, and no line is broken.",
+      "solution": "Move up into the pocket between two opponent midfielders and in front of the defence, so one pass through the gap breaks the midfield line.",
+      "key_takeaway": "Don't come short in front of them; find the gap behind their midfield.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 39,
+      "cta_en": "Where would you ask for the ball?",
+      "cta_es": "¿Dónde pedirías el balón?",
+      "sources": [
+        {
+          "title": "Soccer Coach Weekly — Between the lines",
+          "url": "https://www.soccercoachweekly.net/practice-plans/smart-sessions-advanced-skills/between-the-lines/",
+          "accessed_on": "2026-12-15",
+          "note": "Getting players and passes into the spaces between the opponent's lines."
+        },
+        {
+          "title": "Sport Session Planner — Defending the lines",
+          "url": "https://www.sportsessionplanner.com/s/Wv1Ri/Defending-the-Lines.html?interface=en",
+          "accessed_on": "2026-12-15",
+          "note": "Defensive view of the same spaces."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Line graphics test: do drawn horizontal 'lines' (opponent midfield and defence) make the idea clearer than zones?",
+      "risk_notes": "'Between the lines' needs the pass lane open; it is not always available. Freeze on the reception, no goal.",
+      "production_notes": "One master animation; see episodes/EP019/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP020",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "offensive 1v1 / receiving",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-06",
+      "title_en": "Tight or Loose? Read It Before You Receive",
+      "hook_en": "Your back to goal. Do you turn, or play it back?",
+      "learning_objective_en": "Check the defender before the pass: if he is tight, protect the ball on the safe side; if he is loose, take a positive first touch forward and face him",
+      "title_es": "¿Encima o lejos? Léelo antes de recibir",
+      "hook_es": "De espaldas al arco. ¿Te giras o la devuelves?",
+      "learning_objective_es": "Mirar al defensor antes del pase: si está encima, proteger del lado seguro; si está lejos, primer toque hacia adelante y encararlo",
+      "problem": "The player receives with his back to goal by habit, even when the defender is several metres away, and ends up playing it back.",
+      "solution": "Check the shoulder before the pass. Loose defender: first touch forward with the front foot, turn and face him 1v1.",
+      "key_takeaway": "Tight: protect it on the safe side. Loose: first touch forward and face him.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 39,
+      "cta_en": "Do you turn or play it back?",
+      "cta_es": "¿Te giras o la devuelves?",
+      "sources": [
+        {
+          "title": "FIFA Training Centre — 1v1 finishing: Beating the defender and scoring (3-05-6)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/1v1-finishing-beating-the-defender-and-score.php",
+          "accessed_on": "2026-12-15",
+          "note": "Orientate the first touch to the defender's pressure; if he is not tight, positive first touch with the front foot to engage him."
+        },
+        {
+          "title": "FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php",
+          "accessed_on": "2026-12-15",
+          "note": "Subtle, deceptive movements to get away from a marker and open space to take a touch into."
+        }
+      ],
+      "score": 4.4,
+      "performance_hypothesis": "Growth test (Juan, 2026-12-27): first offensive 1v1 episode in second person. Does 'you' framing raise saves and follows?",
+      "risk_notes": "FIFA coaching point quoted as written (defender not tight → positive first touch with the front foot instead of receiving on the safe side with the back to goal). No distance in metres is claimed as a rule.",
+      "production_notes": "One master animation; see episodes/EP020/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP021",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "combination play",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-08",
+      "title_en": "The Wall Pass",
+      "hook_en": "One defender. Two passes. He's out of the game.",
+      "learning_objective_en": "Draw the defender, pass into a teammate and run past for the first-time return",
+      "title_es": "La pared",
+      "hook_es": "Un defensor. Dos pases. Queda fuera de la jugada.",
+      "learning_objective_es": "Atraer al defensor, pasar al compañero y pasarlo corriendo para recibir la devolución de primera",
+      "problem": "The midfielder tries to beat the defender alone; the defender only has to wait and win the ball.",
+      "solution": "Dribble at the defender to commit him, pass into a teammate beside him and sprint past for the one-touch return.",
+      "key_takeaway": "Draw the defender first; pass, then run past him.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Who's your go-to wall pass partner?",
+      "cta_es": "¿Con quién tiras más paredes?",
+      "sources": [
+        {
+          "title": "Coaching American Soccer — Intermediate passing: the give-and-go",
+          "url": "https://coachingamericansoccer.com/intermediate-soccer-skills/soccer-give-and-go/",
+          "accessed_on": "2026-12-15",
+          "note": "Timing is critical; passer and receiver can't get too close to the defender."
+        },
+        {
+          "title": "Bennion Kearny — Give and go soccer drills",
+          "url": "https://www.bennionkearny.com/give-and-go-soccer-drills/",
+          "accessed_on": "2026-12-15",
+          "note": "The give and go / wall pass as a session theme."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Simple combination for beginners: does a 'two passes' hook reach younger players (comments from players vs coaches)?",
+      "risk_notes": "Timing is the key point; the passer must be close enough to commit the defender but not so close he is tackled. No goal shown.",
+      "production_notes": "One master animation; see episodes/EP021/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP022",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "defense / transition",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-05",
+      "title_en": "Transition Defense: Stop the Ball First",
+      "hook_en": "Everyone found their man. Nobody stopped the ball.",
+      "learning_objective_en": "In transition defense, the first player back protects the rim and stops the ball; matching up comes after",
+      "problem": "After a miss, every defender runs to find his own man; nobody stops the ball handler and he goes straight to the rim.",
+      "solution": "The first defender back sprints to the paint and steps up to stop the ball; the others match up behind him.",
+      "key_takeaway": "In transition: rim first, ball second, your man third.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Getting back on defense: find your man or stop the ball?",
+      "sources": [
+        {
+          "title": "BCoach — Basketball defense drills (transition defense: stop the ball)",
+          "url": "https://basket.bcoach.app/en/basketball-defense-drills/",
+          "accessed_on": "2026-12-15",
+          "note": "Defenders prioritise the rim and stopping the ball."
+        },
+        {
+          "title": "r/BasketballTips — Transition defense",
+          "url": "https://www.reddit.com/r/BasketballTips/comments/1murrgq/transition_defense/",
+          "accessed_on": "2026-12-15",
+          "note": "Community discussion on stopping the ball in transition (community source)."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Basketball defensive priorities as a simple 'order' (1-2-3): does a numbered rule get saved?",
+      "risk_notes": "Freeze before the layup; no score shown. Generic teams.",
+      "production_notes": "One master animation; see episodes/EP022/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP023",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offensive concept",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-07",
+      "title_en": "The RPO: One Defender, Two Jobs",
+      "hook_en": "Run or pass? The quarterback lets one defender decide.",
+      "learning_objective_en": "Understand a run-pass option: the quarterback reads one conflict defender after the snap",
+      "problem": "One linebacker is responsible for both the run and the short pass zone behind him.",
+      "solution": "RPO: the offense runs inside zone and a quick slant together; the quarterback watches that linebacker and does the opposite of what he does.",
+      "key_takeaway": "Read the defender with two jobs; whatever he picks, take the other.",
+      "visual_format": "two branches (rewind)",
+      "target_duration_sec": 38,
+      "cta_en": "Which read would you make?",
+      "sources": [
+        {
+          "title": "Coaching Football Insights — RPO football: the complete guide",
+          "url": "https://www.coachingfootballinsights.com/post/rpo-football-the-complete-guide-to",
+          "accessed_on": "2026-12-15",
+          "note": "Post-snap read of a conflict defender."
+        },
+        {
+          "title": "NFL Analytic — Explainer: run-pass option",
+          "url": "https://nflanalytic.com/explainer-rpo-run-pass-option.html",
+          "accessed_on": "2026-12-15",
+          "note": "The read defender can't defend both."
+        }
+      ],
+      "score": 4.25,
+      "performance_hypothesis": "Read-one-defender explainer: does a single highlighted defender make a complex concept watchable for non-American audiences?",
+      "risk_notes": "Linemen stay within 1 yd of the line of scrimmage on the pass branch (ineligible-downfield rules differ by level). No tackle, touchdown or interception shown.",
+      "production_notes": "One master animation; see episodes/EP023/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP024",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offense / screen",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-09",
+      "title_en": "The Middle Screen: Let Them Rush",
+      "hook_en": "Their rush is coming hard. What if you let them in?",
+      "learning_objective_en": "Run a middle screen: sell the drop, invite the rush, wait for it to clear, then lift the ball to the back settled behind it with linemen releasing in front",
+      "problem": "The quarterback throws the screen too early, before the rush has cleared; the rushers are still in the throwing lane.",
+      "solution": "Sell a normal drop, let the rushers run upfield past the back, then loft the ball over them; interior linemen release and lead through the middle.",
+      "key_takeaway": "Patience creates the screen: let them rush, then lift it over.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Screen: throw early or wait for the rush?",
+      "sources": [
+        {
+          "title": "CoachYouths — Middle Screen",
+          "url": "https://www.footballplaybookdesigner.com/library/article/middle-screen",
+          "accessed_on": "2026-12-15",
+          "note": "Delayed screen after drawing rushers upfield; sell the drop, invite the rush; common mistake: throwing too early."
+        },
+        {
+          "title": "CoachYouths — How to Defend Screen Plays",
+          "url": "https://www.footballplaybookdesigner.com/library/article/how-to-defend-screen-plays",
+          "accessed_on": "2026-12-15",
+          "note": "A screen tries to slow an aggressive pass rush, get the ball into space and use blockers in front of the ball."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Contrarian hook ('let them in') on SPORT IQ, American football focus for two weeks (growth test).",
+      "risk_notes": "Concept described as in the coaching source (counter to aggressive rushes; common youth mistake: throwing too early). No yardage, no tackle, no touchdown shown.",
+      "production_notes": "One master animation; see episodes/EP024/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "Timing the Run: Stay Onside",
+      "title_es": "El tiempo del desmarque: no quedes en fuera de juego",
+      "note": "Reserve; scheduled for 2027-W02. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "basketball",
+      "title_en": "Basketball: The Closeout",
+      "note": "Reserve; scheduled for 2027-W02. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: drawn horizontal lines (EP019), first offensive 1v1 in second person (EP020), beginner combination (EP021), numbered priority rule in basketball defense (EP022), read-one-defender explainer (EP023), contrarian 'let them in' hook (EP024).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

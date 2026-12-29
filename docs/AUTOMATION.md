@@ -22,3 +22,6 @@ For hands-free execution, configure each verified adapter in your local OS sched
 
 ## 4. Human approval and publishing
 Juan reviews the bilingual package in the correct branch and runs `python3 scripts/pipeline.py approve EP001 script --by Juan`, commits approval, then merges the PR. After QA and review of the actual files, run `python3 scripts/pipeline.py approve EP001 final --by Juan`. Never delegate approvals to agents. Publishing integrations are not enabled. Record actual URLs and status only after publication.
+
+## Studio v3 schedule migration
+Reuse the existing Thursday 09:00 America/Bogota editorial automation after this PR is merged and repository write access is confirmed. Its future prompt must plan six concepts and nine outputs using config/channels.v3.json, research both streams, maintain separate analytics and at least one reserve per stream, preserve IDs and open a PR. Do not create a second automation. The optional weekly-issue GitHub workflow remains disabled by default and never runs an agent. A PR or issue does not invoke Claude or Antigravity.

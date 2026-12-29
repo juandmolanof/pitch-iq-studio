@@ -1,0 +1,75 @@
+1
+00:00:00,140 --> 00:00:01,172
+He runs the most.
+
+2
+00:00:01,172 --> 00:00:02,646
+Why does he win nothing?
+
+3
+00:00:03,336 --> 00:00:05,121
+They're building from the back.
+
+4
+00:00:05,121 --> 00:00:06,575
+Your striker has to press.
+
+5
+00:00:07,265 --> 00:00:08,981
+He presses with no trigger.
+
+6
+00:00:08,981 --> 00:00:11,518
+The centre-back just passes around him.
+
+7
+00:00:11,518 --> 00:00:12,786
+The press is broken.
+
+8
+00:00:13,686 --> 00:00:14,678
+Same start.
+
+9
+00:00:15,418 --> 00:00:16,193
+Now he waits.
+
+10
+00:00:16,193 --> 00:00:17,603
+Back pass to the keeper:
+
+11
+00:00:17,603 --> 00:00:18,801
+that's the trigger.
+
+12
+00:00:18,801 --> 00:00:20,281
+He sprints while the ball
+
+13
+00:00:20,281 --> 00:00:21,903
+travels and curves his run.
+
+14
+00:00:22,593 --> 00:00:24,028
+The ball's travel time
+
+15
+00:00:24,028 --> 00:00:25,312
+is your sprint time.
+
+16
+00:00:25,312 --> 00:00:27,504
+The curve blocks the easy pass out.
+
+17
+00:00:28,194 --> 00:00:29,242
+Don't press on hope.
+
+18
+00:00:29,242 --> 00:00:30,229
+Press on a trigger.
+
+19
+00:00:30,229 --> 00:00:31,708
+What's your team's trigger?

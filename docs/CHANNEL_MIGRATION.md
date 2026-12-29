@@ -1,0 +1,12 @@
+# Studio v3 — channel and compatibility contract
+
+Issue #1. `config/channels.v3.json` is the versioned source of truth. `football-en` and `football-es` are independent publishing queues for the same three football concepts; `multisport-en` receives three different non-football concepts. One EP ID represents one concept. Six IDs and nine exports in a normal week. Sport choices are researched, not fixed quotas by sport.
+
+## Versioning and history
+The existing 2026-W51 calendar has no `schema_version`; it is accepted as legacy v2 with three bilingual seed proposals EP001–EP003. Keep its files, registry rows, original pilot MP4, hashes and approvals unchanged. Do not infer publication from PLANNED. `validate` reads legacy v2 with its original quota and bilingual fields. A new calendar declares `schema_version:3`, `channel_config_version:"3.0"`, exactly three `channel_id:"football"` and three `channel_id:"multisport-en"` episodes. Football has `channel_targets:["football-en","football-es"]` and `required_locales:["EN","ES"]`; multisport has `["multisport-en"]` and `["EN"]`, with no Spanish editorial fields. At least one backup idea per stream has its stream channel_id and no permanent ID. New registry rows append `channel_id,required_locales`; existing rows may leave them blank and retain v2 meaning. For football rows, channel_id is football-en as the representative concept stream, while required_locales is EN,ES and the calendar defines both export destinations. New multisport rows leave title_es, qa_es and published_es empty. Never rewrite historical approvals to accommodate a schema change.
+
+## Approvals and migration gate
+Existing script/final approval digests still bind the original v2 seven-file package. V3 football digests bind seven files and multisport six; final approval adds manifest and QA report. Only Juan runs approve and reviews the PR. Structural CI never proves identity, rights, playback, or sports accuracy. Do not run a new production pipeline until this migration merges and tests pass. Reconcile the next ISO calendar in a separate editorial PR after merge, preserving pending IDs and decisions.
+
+## Analytics and scheduling
+Record platform, channel_id, sport, locale, publication URL, measurement window and source; no invented numbers or cross-platform comparisons without denominators. Football Mon/Wed/Fri pairs, multisport Tue/Thu/Sat, Sunday buffer are proposals. The existing Thursday task is updated only after merge and confirmed access; GitHub's optional issue workflow stays disabled.

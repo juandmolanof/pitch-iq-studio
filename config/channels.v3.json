@@ -1,0 +1,10 @@
+{
+  "version": "3.0",
+  "channels": {
+    "football-en": {"display_name":"PITCH IQ English","sport_scope":"football","required_locales":["EN"],"weekly_exports":3},
+    "football-es": {"display_name":"PITCH IQ Español","sport_scope":"football","required_locales":["ES"],"weekly_exports":3},
+    "multisport-en": {"display_name":"SPORT IQ Multisport (working name)","sport_scope":"non-football","required_locales":["EN"],"weekly_exports":3}
+  },
+  "weekly_concepts":{"football":3,"multisport":3},
+  "weekly_exports":9
+}

@@ -26,3 +26,6 @@ Repositorio privado propuesto: `pitch-iq-studio`. Propietario y aprobador: Juan.
 | `scripts/`, `.github/` | Maintenance | Validation, approvals, dispatch and CI |
 
 Do not publish or spend money without Juan's explicit approval. Never make this repository public without an explicit new decision. Do not copy raw clips into a public repository or expose credentials in Git, issues, CI logs or prompts.
+
+## Studio v3 migration (Issue #1)
+The channel contract is `config/channels.v3.json`: PITCH IQ English (football EN), PITCH IQ Español (football ES), SPORT IQ Multisport (working name, non-football EN). The normal week has six unique concepts and nine exports. This PR changes routing and validation; it does not publish or produce media. The existing W51 calendar is a v2 seed, and EP001–EP003 and the private pilot remain intact. Read [migration and compatibility](docs/CHANNEL_MIGRATION.md). The older quick-start status above predates the live remote; this private repository is now the shared source of truth.

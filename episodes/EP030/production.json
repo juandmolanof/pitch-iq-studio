@@ -1,0 +1,1282 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP030",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Attack the Closeout: Read It Before the Catch",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 37.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler at the top",
+      "initial_position": {
+        "x": 55,
+        "y": 50
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "YOU (corner)",
+      "initial_position": {
+        "x": 90,
+        "y": 8
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Wing",
+      "initial_position": {
+        "x": 62,
+        "y": 85
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Big man on the block",
+      "initial_position": {
+        "x": 84,
+        "y": 62
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "Guards O1",
+      "initial_position": {
+        "x": 60,
+        "y": 50
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Help defender (CLOSES OUT)",
+      "initial_position": {
+        "x": 80,
+        "y": 36
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Guards O2",
+      "initial_position": {
+        "x": 66,
+        "y": 80
+      }
+    },
+    {
+      "id": "X5",
+      "team": "X",
+      "role_en": "Guards O5",
+      "initial_position": {
+        "x": 86,
+        "y": 58
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 55.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: open, then not",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 80,
+            "y": 36
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O3",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "WIDE OPEN?\nnot for long",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "O3"
+        },
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WIDE OPEN?",
+          "target": "O3"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You catch it wide open. Two seconds later, you're not.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.58,
+          "text": "You catch it wide open."
+        },
+        {
+          "start_sec": 1.58,
+          "end_sec": 3.35,
+          "text": "Two seconds later, you're not."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: he has to run",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 80,
+            "y": 36
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "X3",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "O3"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.0,
+          "type": "distance_bar_neutral",
+          "text_en": "",
+          "target": "X3->O3"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The help defender has to run out to you.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 6.85,
+          "text": "The help defender has to run out to you."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Catch and hold",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 80,
+            "y": 36
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "controlled_closeout",
+          "actor_id": "X3",
+          "from": {
+            "x": 80,
+            "y": 36
+          },
+          "to": {
+            "x": 87.5,
+            "y": 13
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.2,
+          "type": "skip_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 90,
+            "y": 8
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.8,
+          "type": "catch_and_hold",
+          "actor_id": "O3",
+          "duration_sec": 1.0,
+          "notes": "Ball held at the chest, no decision."
+        },
+        {
+          "time_sec": 8.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.7,
+          "notes": "Freeze: X3 set in front of O3."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "O3"
+        },
+        {
+          "start_sec": 8.8,
+          "end_sec": 13.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O3"
+        },
+        {
+          "start_sec": 8.8,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "ADVANTAGE GONE",
+          "target": "O3"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · HOLD",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You catch and hold. He closes out, no problem.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 9.87,
+          "text": "You catch and hold."
+        },
+        {
+          "start_sec": 9.87,
+          "end_sec": 13.35,
+          "text": "He closes out, no problem."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.2,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 8.8,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 80,
+            "y": 36
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 87.5,
+            "y": 13
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 90,
+          "y": 8,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Read it, then drive",
+      "start_sec": 15.5,
+      "end_sec": 23.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 80,
+            "y": 36
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 55.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.5,
+          "type": "scan_head_turn",
+          "actor_id": "O3",
+          "duration_sec": 0.4,
+          "notes": "Reads X3 before the ball arrives."
+        },
+        {
+          "time_sec": 15.7,
+          "type": "hard_closeout",
+          "actor_id": "X3",
+          "from": {
+            "x": 80,
+            "y": 36
+          },
+          "to": {
+            "x": 88,
+            "y": 11
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.7,
+          "type": "skip_pass",
+          "actor_id": "O1",
+          "target_id": "O3",
+          "from": {
+            "x": 55,
+            "y": 50
+          },
+          "to": {
+            "x": 90,
+            "y": 8
+          },
+          "duration_sec": 0.6,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.3,
+          "type": "fly_by",
+          "actor_id": "X3",
+          "from": {
+            "x": 88,
+            "y": 11
+          },
+          "to": {
+            "x": 93,
+            "y": 4
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.35,
+          "type": "baseline_drive_on_catch",
+          "actor_id": "O3",
+          "from": {
+            "x": 90,
+            "y": 8
+          },
+          "to": {
+            "x": 88,
+            "y": 30
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.7,
+          "notes": "Freeze: O3 past X3, lane open, no shot."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "O3"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 23.0,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O3"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 23.0,
+          "type": "arrow_blue_dribble",
+          "text_en": "",
+          "target": "O3 path"
+        },
+        {
+          "start_sec": 17.3,
+          "end_sec": 23.0,
+          "type": "label_chip_green_check",
+          "text_en": "ATTACK ON THE CATCH",
+          "target": "O3"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · ATTACK",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 23.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now you read him before the catch. He's flying at you, so you drive on the catch.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 18.62,
+          "text": "Now you read him before the catch."
+        },
+        {
+          "start_sec": 18.62,
+          "end_sec": 20.48,
+          "text": "He's flying at you,"
+        },
+        {
+          "start_sec": 20.48,
+          "end_sec": 22.85,
+          "text": "so you drive on the catch."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 15.7,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 16.4,
+          "desc": "dribble"
+        },
+        {
+          "time_sec": 17.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: read the closeout",
+      "start_sec": 23.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 90,
+            "y": 8
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 88,
+            "y": 11
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 90,
+          "y": 8,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 16.3
+      },
+      "events": [
+        {
+          "time_sec": 23.2,
+          "type": "highlight",
+          "actor_id": "X3",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "O3"
+        },
+        {
+          "start_sec": 23.4,
+          "end_sec": 29.0,
+          "type": "split_card_two_cases",
+          "text_en": "SHORT → SHOOT | HARD → DRIVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.6,
+          "end_sec": 29.0,
+          "type": "source_chip_small",
+          "text_en": "Breakthrough Basketball",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(90,8)"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 23.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Short closeout? Shoot. Hard closeout? Drive by him. You're most open on the catch.",
+      "caption_cues_en": [
+        {
+          "start_sec": 23.15,
+          "end_sec": 24.7,
+          "text": "Short closeout? Shoot."
+        },
+        {
+          "start_sec": 24.7,
+          "end_sec": 25.81,
+          "text": "Hard closeout?"
+        },
+        {
+          "start_sec": 25.81,
+          "end_sec": 26.86,
+          "text": "Drive by him."
+        },
+        {
+          "start_sec": 26.86,
+          "end_sec": 28.85,
+          "text": "You're most open on the catch."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 23.0,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 29.0,
+      "end_sec": 37.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "Overhead tilted from the top of the key side, ~10 m high, framing the left corner and baseline",
+        "target": {
+          "x": 84,
+          "y": 22
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 55,
+            "y": 50
+          },
+          "O3": {
+            "x": 88,
+            "y": 30
+          },
+          "O2": {
+            "x": 62,
+            "y": 85
+          },
+          "O5": {
+            "x": 84,
+            "y": 62
+          },
+          "X1": {
+            "x": 60,
+            "y": 50
+          },
+          "X3": {
+            "x": 93,
+            "y": 4
+          },
+          "X2": {
+            "x": 66,
+            "y": 80
+          },
+          "X5": {
+            "x": 86,
+            "y": 58
+          }
+        },
+        "ball_holder": "O3",
+        "ball_position": {
+          "x": 88,
+          "y": 30,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 23.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 29.1,
+          "end_sec": 37.5,
+          "type": "title_card",
+          "text_en": "ATTACK THE CLOSEOUT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.5,
+          "end_sec": 37.5,
+          "type": "rule_line_1",
+          "text_en": "Read him before the catch",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.3,
+          "end_sec": 37.5,
+          "type": "rule_line_2",
+          "text_en": "Short: shoot. Hard: drive",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 34.0,
+          "type": "cta_chip",
+          "text_en": "Do you catch and hold, or attack?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 34.0,
+          "end_sec": 37.5,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY TUE · THU · SAT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 37.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 37.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · CLOSEOUT",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "You're most open on the catch. Catch and hold, or attack? Follow for a new play every Tuesday, Thursday and Saturday.",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.15,
+          "end_sec": 31.29,
+          "text": "You're most open on the catch."
+        },
+        {
+          "start_sec": 31.29,
+          "end_sec": 33.19,
+          "text": "Catch and hold, or attack?"
+        },
+        {
+          "start_sec": 33.19,
+          "end_sec": 35.69,
+          "text": "Follow for a new play every Tuesday,"
+        },
+        {
+          "start_sec": 35.69,
+          "end_sec": 37.35,
+          "text": "Thursday and Saturday."
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.5,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 82
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball half-court adapter (floor, lines, hoop) from EP004",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: dribble, pass, catch, closeout, box-out stance",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: O3 scans before the catch",
+    "S5: drive starts on the catch, X3 past O3",
+    "No shot result, contact or foul shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at O3's starting spot (90,8) plus the court/field lines; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (corner) (O3) does changes; camera, scale, start, every other actor's path and speed are identical until +0 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'You catch it wide open. Two seconds later, you're not.' → expected: 'You're most open on the catch: short closeout, shoot; hard closeout, drive.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 55.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a HALF court",
+    "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+    "size_m": {
+      "x": 14.33,
+      "y": 15.24
+    },
+    "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+    "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+  }
+}

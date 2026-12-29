@@ -1,0 +1,521 @@
+{
+  "week_id": "2026-W52",
+  "timezone": "America/Bogota",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude drafted at Juan's request on 2026-12-15; Codex editorial review completed 2026-12-17. Scripts remain subject to Juan's review.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP007",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "movement off the ball",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-21",
+      "title_en": "The Blind-Side Run",
+      "hook_en": "The defender sees him. How does he get in behind?",
+      "learning_objective_en": "Start the run from the defender's blind side before attacking the space behind",
+      "title_es": "El desmarque por el lado ciego",
+      "hook_es": "El central lo ve. ¿Cómo se mete a la espalda?",
+      "learning_objective_es": "Arrancar el desmarque desde el lado ciego del defensor antes de atacar su espalda",
+      "problem": "The striker runs in front of the centre-back, inside his field of vision, and the defender simply goes with him.",
+      "solution": "Drift first to the side of the defender away from the ball (his blind side), then run off his shoulder into the space behind.",
+      "key_takeaway": "Get out of his sight first, then run in behind.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "Where would you start your run?",
+      "cta_es": "¿Desde dónde arrancarías tu desmarque?",
+      "sources": [
+        {
+          "title": "FIFA Training Centre — Inner channel runs: The best attacking run in football",
+          "url": "https://www.fifatrainingcentre.com/en/game/tournaments/fu17wc/2025/inner-channel-runs-the-best-attacking-run-in-football.php",
+          "accessed_on": "2026-12-17",
+          "note": "Blind-side movement and pass timing; adapt to a simulated generic example."
+        },
+        {
+          "title": "IFAB — Law 11: Offside",
+          "url": "https://www.theifab.com/laws/latest/offside/",
+          "accessed_on": "2026-12-17",
+          "note": "Check attacker position when teammate plays the pass; avoid showing an offside run as legal."
+        }
+      ],
+      "score": 4.72,
+      "performance_hypothesis": "Test the defender vision cone only; measure 24 h and 7 d saves per view by language/platform when available. Baseline NO_DATA.",
+      "risk_notes": "Offside: the striker must be level with or behind the second-last defender at the pass. Never show a goal. Confirm the exact pass frame under current IFAB Law 11; no guaranteed goal or real-match attribution.",
+      "production_notes": "One master animation; see episodes/EP007/handoff.md. Codex review: verify timing of run and onside pass frame against script.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP008",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "receiving / technique in context",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-23",
+      "title_en": "Receive on the Half-Turn",
+      "hook_en": "Same pass. Why can only one play forward?",
+      "learning_objective_en": "Open the body side-on before the ball arrives and receive on the back foot",
+      "title_es": "Recibe perfilado",
+      "hook_es": "Mismo pase. ¿Por qué solo uno juega hacia adelante?",
+      "learning_objective_es": "Perfilarse antes de que llegue el balón y recibir con el pie lejano",
+      "problem": "The midfielder receives square to his own goal (closed body); when pressure arrives the only safe pass is backwards.",
+      "solution": "Open the body side-on before the pass arrives and take the first touch with the back (far) foot, so the forward pass is already in view.",
+      "key_takeaway": "Open your body before the ball arrives; receive on the back foot.",
+      "visual_format": "comparison A/B",
+      "target_duration_sec": 36,
+      "cta_en": "Which foot do you receive with?",
+      "cta_es": "¿Con qué pie recibes tú?",
+      "sources": [
+        {
+          "title": "The FA — Top tips for receiving the ball",
+          "url": "https://www.thefa.com/bootroom/resources/coaching/top-tips-for-receiving-the-ball",
+          "accessed_on": "2026-12-17",
+          "note": "Scanning, body shape and first touch; receiving choice depends on pressure and next action."
+        },
+        {
+          "title": "The FA — How to help players improve their receiving skills",
+          "url": "https://www.thefa.com/bootroom/resources/coaching/how-to-help-players-improve-their-receiving-skills",
+          "accessed_on": "2026-12-17",
+          "note": "Opening the body to receive and turn on either side."
+        }
+      ],
+      "score": 4.72,
+      "performance_hypothesis": "Test A/B split framing only; measure 24 h and 7 d average watch time and saves per view by language/platform. Baseline NO_DATA.",
+      "risk_notes": "Do not present 'always receive on the back foot' as absolute: it depends on pressure and space. Same defender movement in A and B. Do not infer measured performance from EP003: no analytics rows exist.",
+      "production_notes": "One master animation; see episodes/EP008/handoff.md. Codex review: show identical pressure in A/B and adapt body position to context.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP009",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "pressing / out of possession",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2026-12-25",
+      "title_en": "Pressing Triggers: the Back Pass",
+      "hook_en": "He runs the most. Why does he win nothing?",
+      "learning_objective_en": "Press on a trigger (the back pass) instead of chasing, and curve the run to cut the return pass",
+      "title_es": "Señales de presión: el pase atrás",
+      "hook_es": "Es el que más corre. ¿Por qué no recupera nada?",
+      "learning_objective_es": "Presionar con una señal (el pase atrás) en vez de perseguir, y curvar la carrera para cortar el pase de vuelta",
+      "problem": "The striker sprints at a centre-back who has time and a free teammate; one square pass beats him and the press is broken.",
+      "solution": "Wait in a covering position; when the ball is played back to the goalkeeper, sprint while the ball travels and curve the run to cut off the return pass.",
+      "key_takeaway": "Wait for the trigger; sprint while the ball travels.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "What's your team's pressing trigger?",
+      "cta_es": "¿Cuál es la señal de presión de tu equipo?",
+      "sources": [
+        {
+          "title": "The FA — Out of possession core skills: pressing and challenging",
+          "url": "https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/out-of-possession-core-skills-pressing-and-challenging",
+          "accessed_on": "2026-12-17",
+          "note": "Backward pass is one possible pressing trigger; coordinate the next player's action."
+        },
+        {
+          "title": "FIFA Training Centre — Mexico: Dominating the final third",
+          "url": "https://www.fifatrainingcentre.com/en/fifa-world-cup-2026/mexico-dominating-the-final-third.php",
+          "accessed_on": "2026-12-17",
+          "note": "2026 match analysis illustrates an arced pressing run and denial of passing options; do not reenact match footage."
+        },
+        {
+          "title": "UEFA — Bayern’s dual defending approach",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ab-220189bca3ab-3e4f8ea9d65d-1000--champions-league-performance-insights-bayern-s-dual-defendin/",
+          "accessed_on": "2026-12-17",
+          "note": "Published 2026-11-06; recent editorial context for pressing versus retreat, not evidence of viewer demand."
+        }
+      ],
+      "score": 4.6,
+      "performance_hypothesis": "Test the prediction pause only; measure 24 h and 7 d average watch time and useful comments per view by language/platform. Baseline NO_DATA.",
+      "risk_notes": "Do not claim the press always wins the ball: freeze before the goalkeeper's decision. Publishing on 25 Dec: Juan may prefer to move it. Recent UEFA/FIFA examples are research context only; no match recreation or claims of trend popularity.",
+      "production_notes": "One master animation; see episodes/EP009/handoff.md. Codex review: show support closing the passing lane; no automatic turnover.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP010",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "team defense",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2026-12-22",
+      "title_en": "Help the Helper: Who Covers the Corner?",
+      "hook_en": "Great help defense. So why is the corner wide open?",
+      "learning_objective_en": "When a teammate helps on a drive, rotate to cover the player he left (help the helper)",
+      "problem": "The weak-side low man helps on a baseline drive and nobody rotates behind him, so the kick-out to the weak-side corner is open.",
+      "solution": "As the low man helps, the weak-side wing defender sinks to the corner (help the helper); the pass that remains is the longer one to the wing.",
+      "key_takeaway": "When your teammate helps, you help the helper.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 36,
+      "cta_en": "Who should cover the corner here?",
+      "sources": [
+        {
+          "title": "Level Up Basket — Low-man and tag rotations in basketball defense",
+          "url": "https://www.levelupbasket.com/blog/basketball-low-man-tag-rotation-explained",
+          "accessed_on": "2026-12-15",
+          "note": "Low helper tags; a second helper covers the corner (help the helper)."
+        },
+        {
+          "title": "THINK. Basketball — Help defense explained",
+          "url": "https://think.basketball/help-defense-explained/",
+          "accessed_on": "2026-12-15",
+          "note": "Over-helping leaves the corner three; help, then get back."
+        }
+      ],
+      "score": 4.38,
+      "performance_hypothesis": "Follow-up to EP004 (pick-and-roll): does a defensive rotation keep the same audience?",
+      "risk_notes": "Rotations vary by coaching system (sink-and-fill, X-out). Present it as one common rule, not the only one. No shot results shown.",
+      "production_notes": "One master animation; see episodes/EP010/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP011",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "tennis",
+      "category": "shot selection",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-24",
+      "title_en": "Tennis: Why Cross-Court Buys Time",
+      "hook_en": "Pulled wide. Why is down the line the risky choice?",
+      "learning_objective_en": "Under pressure from a wide ball, choose cross-court to gain margin and recovery time",
+      "problem": "Pulled wide, the player goes down the line: higher net, shorter court, and a long way back to cover the open court.",
+      "solution": "Go cross-court: the net is lower in the middle, the diagonal is longer, and the recovery to the middle is shorter.",
+      "key_takeaway": "Under pressure, cross-court buys time; change direction when you're in control.",
+      "visual_format": "comparison A/B",
+      "target_duration_sec": 36,
+      "cta_en": "When would you change direction?",
+      "sources": [
+        {
+          "title": "ITF — Rules of Tennis 2026 (Rule 1, The Court)",
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "accessed_on": "2026-12-15",
+          "note": "Net 0.914 m at the centre, 1.07 m at the posts; singles court 23.77 x 8.23 m."
+        },
+        {
+          "title": "Talking Tennis — How to practice consistent cross-court rallying",
+          "url": "https://talkingtennis.net/blog-posts/how-to-practice-consistent-cross-court-rallying",
+          "accessed_on": "2026-12-15",
+          "note": "Cross-court as the base rally pattern."
+        },
+        {
+          "title": "Essential Tennis — Direction change and recovery (social post)",
+          "url": "https://www.facebook.com/essentialtennis/posts/change-direction-down-the-line-out-of-a-cross-court-rally-and-you-have-justcreat/1733875102115807/",
+          "accessed_on": "2026-12-15",
+          "note": "Recovery after changing direction down the line."
+        }
+      ],
+      "score": 4.38,
+      "performance_hypothesis": "First tennis episode: does a geometry-based explanation (with real ITF measurements) hold retention?",
+      "risk_notes": "Down the line is not 'wrong': it is a good shot from a balanced position. The lesson is about shots from a stretched position.",
+      "production_notes": "One master animation; see episodes/EP011/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP012",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offensive concept",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2026-12-26",
+      "title_en": "The Screen Pass: Why the Line Lets Them In",
+      "hook_en": "Why would a line let the pass rush through?",
+      "learning_objective_en": "Recognise a screen pass: blockers let the rush in, then release in front of a short catch",
+      "problem": "An aggressive pass rush gets to the quarterback before deep routes open.",
+      "solution": "Screen: the line blocks briefly, lets the rushers run past, then releases in front of the running back for a short pass behind them.",
+      "key_takeaway": "A screen uses the rush against itself: let them in, then block in front of the ball.",
+      "visual_format": "pause and predict",
+      "target_duration_sec": 34,
+      "cta_en": "Mistake or plan: did you call it?",
+      "sources": [
+        {
+          "title": "Wikipedia — Screen pass",
+          "url": "https://en.wikipedia.org/wiki/Screen_pass",
+          "accessed_on": "2026-12-15",
+          "note": "Line protects 1-2 s, releases; receiver sets up behind the released linemen; risks."
+        },
+        {
+          "title": "ESPN — Football 101: The screen package (Bob Davie)",
+          "url": "https://www.espn.com/ncf/columns/davie/1433797.html",
+          "accessed_on": "2026-12-15",
+          "note": "Screen package as a tool against aggressive defenses."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Pause-and-predict test: does the 'mistake or plan?' freeze raise comments versus the A/B format?",
+      "risk_notes": "Linemen stay within 1 yd of the line of scrimmage until the catch behind the line (ineligible-downfield rules differ by level). No tackle or touchdown shown.",
+      "production_notes": "One master animation; see episodes/EP012/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "sport": "football",
+      "title_en": "Win the Second Ball After a Clearance",
+      "title_es": "Gana la segunda jugada tras un despeje",
+      "reason": "Distinct from existing W51 and planned W52–W06 topics; activate only if a selected episode is blocked. No ID.",
+      "sources": [
+        {
+          "title": "The FA — How to coach transition",
+          "url": "https://www.thefa.com/bootroom/resources/coaching/how-to-coach-transition",
+          "accessed_on": "2026-12-17",
+          "note": "Collective reaction after possession changes; develop a specific second-ball example before scripting."
+        }
+      ]
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "volleyball",
+      "title_en": "How Set Tempo Moves the Block",
+      "reason": "EN-only fallback for SPORT IQ; select only after checking rules, rotation and a specific sequence. No ID.",
+      "sources": [
+        {
+          "title": "FIVB — The perfect set",
+          "url": "https://www.fivb.com/video-the-perfect-set/",
+          "accessed_on": "2026-12-17",
+          "note": "Setter may vary height, speed and target; verify the proposed block response before scripting."
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "idea": "Blind-side run",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 5,
+        "audience": 4,
+        "originality": 4.5,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.72,
+      "decision": "selected",
+      "rationale": "One readable run; onside timing needs explicit check."
+    },
+    {
+      "idea": "Receive on the half-turn",
+      "sport": "football",
+      "criteria": {
+        "clarity": 5,
+        "visual": 4.5,
+        "audience": 5,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.72,
+      "decision": "selected",
+      "rationale": "Direct continuation of scanning; same pressure in A/B."
+    },
+    {
+      "idea": "Back-pass pressing cue",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 5,
+        "audience": 4.5,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.6,
+      "decision": "selected",
+      "rationale": "Clear decision cue; conditional and coordinated."
+    },
+    {
+      "idea": "Help the helper",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.38,
+      "decision": "selected",
+      "rationale": "One rotation, EN-only; retained from Claude plan."
+    },
+    {
+      "idea": "Cross-court buys time",
+      "sport": "tennis",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.38,
+      "decision": "selected",
+      "rationale": "Court geometry offers a compact visual; retained."
+    },
+    {
+      "idea": "Screen pass",
+      "sport": "american_football",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4.5,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.3,
+      "decision": "selected",
+      "rationale": "Deceptive sequence is visual; rules need precise review."
+    },
+    {
+      "idea": "Second ball after clearance",
+      "sport": "football",
+      "criteria": {
+        "clarity": 4.5,
+        "visual": 4,
+        "audience": 4,
+        "originality": 4.5,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.32,
+      "decision": "reserve",
+      "rationale": "Fresh football fallback; first touch and supporting runs must be scoped."
+    },
+    {
+      "idea": "Set tempo moves the block",
+      "sport": "volleyball",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4.5,
+        "audience": 4,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.23,
+      "decision": "reserve",
+      "rationale": "Fresh EN-only SPORT IQ fallback; one timing contrast."
+    },
+    {
+      "idea": "Protect the cutback lane",
+      "sport": "football",
+      "criteria": {
+        "clarity": 3.5,
+        "visual": 4.5,
+        "audience": 3.5,
+        "originality": 4.5,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4.05,
+      "decision": "defer",
+      "rationale": "Defer: defensive counterpart needs precise positioning research."
+    },
+    {
+      "idea": "Lob over an approaching player",
+      "sport": "tennis",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 3.5,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 3.93,
+      "decision": "defer",
+      "rationale": "Visual, but overlaps the tennis channel trial this week."
+    },
+    {
+      "idea": "Flare screen timing",
+      "sport": "basketball",
+      "criteria": {
+        "clarity": 3.5,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 3.85,
+      "decision": "defer",
+      "rationale": "More moving parts than the selected help rotation."
+    },
+    {
+      "idea": "Draw and pass in rugby",
+      "sport": "rugby_union",
+      "criteria": {
+        "clarity": 4,
+        "visual": 4,
+        "audience": 3.5,
+        "originality": 4,
+        "bilingual_or_locale_ease": 5
+      },
+      "weighted_score": 4,
+      "decision": "defer",
+      "rationale": "Already earmarked for a later week; avoid parallel production."
+    }
+  ],
+  "weekly_experiment": "EP007 vision cone; EP008 A/B split framing; EP009 prediction pause. One presentation variable per bilingual concept. For each channel, platform and language separately, capture views, average watch seconds, average percent viewed, completion if supplied, saves, shares and useful comments at 24 h and 7 d. Calculate rates with views as denominator; do not infer causality from three posts. NO_DATA until real observations exist.",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Dates are editorial targets; nothing is published without Juan's approval.",
+    "Holiday week: 24, 25 and 26 Dec publication slots may underperform or be moved by Juan; dates kept on the usual Mon-Sat pattern.",
+    "Codex reviewed EP007–EP009 on 2026-12-17; scripts remain SCRIPT_READY pending Juan's approval.",
+    "EP001 audit is provisional; original audio/rights and published performance remain unverified.",
+    "Repository PR #2 → #4 → #3 → #5 merge sequence remains pending; this review targets #5 and must not be treated as merged main."
+  ],
+  "editorial_review": {
+    "reviewed_on": "2026-12-17",
+    "scope": "EP007–EP009 bilingual football selection; EP010–EP012 and existing SCRIPT_READY packages preserved",
+    "performance": "NO_DATA: both repository and prior shared-file performance.csv contain headers only",
+    "pilot": "EP001 audit is provisional: prior frame inspection summarized; audio, rights and publication unverified",
+    "recent_opportunity": "UEFA 2026-11-06 analysis of high press and retreat supports the pressing series, without implying measured audience demand",
+    "sources_checked_on": "2026-12-17"
+  },
+  "scoring_method": "Editorial judgement, 0–5 each: tactical clarity 30%, visual potential 25%, audience relevance 20%, originality 15%, ease of required language production 10%. Scores are not viral probabilities or measured demand."
+}

@@ -1,0 +1,1773 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP016",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "The Blitz: Throw Where He Came From",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "american_football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 33.5,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); hashes: college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Quarterback (shotgun)",
+      "initial_position": {
+        "x": 20,
+        "y": 50
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Running back",
+      "initial_position": {
+        "x": 20,
+        "y": 56
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Left tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 42
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Left guard",
+      "initial_position": {
+        "x": 29,
+        "y": 46
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Center",
+      "initial_position": {
+        "x": 29,
+        "y": 50
+      }
+    },
+    {
+      "id": "O6",
+      "team": "O",
+      "role_en": "Right guard",
+      "initial_position": {
+        "x": 29,
+        "y": 54
+      }
+    },
+    {
+      "id": "O7",
+      "team": "O",
+      "role_en": "Right tackle",
+      "initial_position": {
+        "x": 29,
+        "y": 58
+      }
+    },
+    {
+      "id": "O8",
+      "team": "O",
+      "role_en": "Wide receiver left",
+      "initial_position": {
+        "x": 30,
+        "y": 10
+      }
+    },
+    {
+      "id": "O9",
+      "team": "O",
+      "role_en": "Wide receiver right",
+      "initial_position": {
+        "x": 30,
+        "y": 90
+      }
+    },
+    {
+      "id": "O10",
+      "team": "O",
+      "role_en": "Slot right (HOT)",
+      "initial_position": {
+        "x": 29.5,
+        "y": 76
+      }
+    },
+    {
+      "id": "O11",
+      "team": "O",
+      "role_en": "Slot left",
+      "initial_position": {
+        "x": 29.5,
+        "y": 26
+      }
+    },
+    {
+      "id": "D1",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 40
+      }
+    },
+    {
+      "id": "D2",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 47
+      }
+    },
+    {
+      "id": "D3",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31.5,
+        "y": 53
+      }
+    },
+    {
+      "id": "D4",
+      "team": "D",
+      "role_en": "Defensive end",
+      "initial_position": {
+        "x": 31.5,
+        "y": 60
+      }
+    },
+    {
+      "id": "D5",
+      "team": "D",
+      "role_en": "Linebacker",
+      "initial_position": {
+        "x": 38,
+        "y": 46
+      }
+    },
+    {
+      "id": "D6",
+      "team": "D",
+      "role_en": "Linebacker (BLITZ)",
+      "initial_position": {
+        "x": 37,
+        "y": 66
+      }
+    },
+    {
+      "id": "D7",
+      "team": "D",
+      "role_en": "Cornerback left",
+      "initial_position": {
+        "x": 36,
+        "y": 10
+      }
+    },
+    {
+      "id": "D8",
+      "team": "D",
+      "role_en": "Cornerback right",
+      "initial_position": {
+        "x": 36,
+        "y": 90
+      }
+    },
+    {
+      "id": "D9",
+      "team": "D",
+      "role_en": "Safety",
+      "initial_position": {
+        "x": 52,
+        "y": 40
+      }
+    },
+    {
+      "id": "D10",
+      "team": "D",
+      "role_en": "Safety",
+      "initial_position": {
+        "x": 50,
+        "y": 76
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O5",
+    "position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: you know the rest",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 37,
+            "y": 66
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "BLITZ",
+          "target": "D6"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "BLITZ",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He blitzed. The quarterback held the ball. You know the rest.",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 0.86,
+          "text": "He blitzed."
+        },
+        {
+          "start_sec": 0.86,
+          "end_sec": 2.36,
+          "text": "The quarterback held the ball."
+        },
+        {
+          "start_sec": 2.36,
+          "end_sec": 3.35,
+          "text": "You know the rest."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "stadium ambience"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: who's coming",
+      "start_sec": 3.5,
+      "end_sec": 7.0,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 37,
+            "y": 66
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 3.0,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.8,
+          "end_sec": 7.0,
+          "type": "count_chip_white",
+          "text_en": "5 v 6",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Five blockers, six rushers. Someone is free.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.57,
+          "text": "Five blockers, six rushers."
+        },
+        {
+          "start_sec": 5.57,
+          "end_sec": 6.85,
+          "text": "Someone is free."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Holds it",
+      "start_sec": 7.0,
+      "end_sec": 13.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 37,
+            "y": 66
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.2,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 20,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "blitz",
+          "actor_id": "D6",
+          "from": {
+            "x": 37,
+            "y": 66
+          },
+          "to": {
+            "x": 22,
+            "y": 54
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "quick_slant",
+          "actor_id": "O10",
+          "from": {
+            "x": 29.5,
+            "y": 76
+          },
+          "to": {
+            "x": 36,
+            "y": 64
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.3,
+          "type": "go_route",
+          "actor_id": "O9",
+          "from": {
+            "x": 30,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.5,
+          "type": "drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 18,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.6,
+          "type": "highlight",
+          "actor_id": "O9",
+          "duration_sec": 1.0,
+          "notes": "QB eyes on the deep route"
+        },
+        {
+          "time_sec": 8.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.9,
+          "notes": "D6 unblocked, before contact."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.3,
+          "end_sec": 8.5,
+          "type": "arrow_orange",
+          "text_en": "",
+          "target": "D6 path"
+        },
+        {
+          "start_sec": 8.6,
+          "end_sec": 13.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "UNBLOCKED",
+          "target": "D6"
+        },
+        {
+          "start_sec": 8.6,
+          "end_sec": 13.5,
+          "type": "ground_zone_neutral",
+          "text_en": "EMPTY",
+          "target": "polygon:(33,58)(40,58)(40,70)(33,70)"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · HOLDS IT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He looks deep and holds the ball. The blitzer is free.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.15,
+          "end_sec": 10.87,
+          "text": "He looks deep and holds the ball."
+        },
+        {
+          "start_sec": 10.87,
+          "end_sec": 13.35,
+          "text": "The blitzer is free."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.2,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 8.6,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 13.5,
+      "end_sec": 15.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 37,
+            "y": 66
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 18,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 50,
+            "y": 90
+          },
+          "O10": {
+            "x": 36,
+            "y": 64
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 22,
+            "y": 54
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 18,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 13.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 13.5,
+          "end_sec": 15.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 13.65,
+          "end_sec": 15.35,
+          "text": "Same start."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 13.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Throw hot",
+      "start_sec": 15.5,
+      "end_sec": 22.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 30,
+            "y": 90
+          },
+          "O10": {
+            "x": 29.5,
+            "y": 76
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 37,
+            "y": 66
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O5",
+        "ball_position": {
+          "x": 29.5,
+          "y": 50,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.7,
+          "type": "snap",
+          "actor_id": "O5",
+          "target_id": "O1",
+          "from": {
+            "x": 29,
+            "y": 50
+          },
+          "to": {
+            "x": 20,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "blitz",
+          "actor_id": "D6",
+          "from": {
+            "x": 37,
+            "y": 66
+          },
+          "to": {
+            "x": 22,
+            "y": 54
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "quick_slant",
+          "actor_id": "O10",
+          "from": {
+            "x": 29.5,
+            "y": 76
+          },
+          "to": {
+            "x": 36,
+            "y": 64
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 15.8,
+          "type": "go_route",
+          "actor_id": "O9",
+          "from": {
+            "x": 30,
+            "y": 90
+          },
+          "to": {
+            "x": 50,
+            "y": 90
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.0,
+          "type": "drop",
+          "actor_id": "O1",
+          "from": {
+            "x": 20,
+            "y": 50
+          },
+          "to": {
+            "x": 18,
+            "y": 50
+          },
+          "duration_sec": 0.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.4,
+          "type": "throw",
+          "actor_id": "O1",
+          "target_id": "O10",
+          "from": {
+            "x": 18,
+            "y": 50
+          },
+          "to": {
+            "x": 36,
+            "y": 64
+          },
+          "duration_sec": 0.5,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.0,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.5,
+          "notes": "O10 catches in the vacated space."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.4,
+          "end_sec": 16.9,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O10"
+        },
+        {
+          "start_sec": 17.0,
+          "end_sec": 22.5,
+          "type": "label_chip_green_check",
+          "text_en": "WHERE HE CAME FROM",
+          "target": "O10"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 22.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · THROW HOT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.5,
+          "end_sec": 22.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now he sees the blitz and throws right away, into the space the blitzer just left.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.65,
+          "end_sec": 17.5,
+          "text": "Now he sees the blitz"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 19.41,
+          "text": "and throws right away,"
+        },
+        {
+          "start_sec": 19.41,
+          "end_sec": 22.35,
+          "text": "into the space the blitzer just left."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 15.7,
+          "desc": "snap"
+        },
+        {
+          "time_sec": 16.4,
+          "desc": "throw"
+        },
+        {
+          "time_sec": 17.0,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: he left a space",
+      "start_sec": 22.5,
+      "end_sec": 28.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 20,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 33.33,
+            "y": 90.0
+          },
+          "O10": {
+            "x": 31.12,
+            "y": 73.0
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 34.5,
+            "y": 64.0
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 20,
+          "y": 50,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 16.0
+      },
+      "events": [
+        {
+          "time_sec": 22.7,
+          "type": "highlight",
+          "actor_id": "D6",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 22.7,
+          "end_sec": 28.5,
+          "type": "ground_zone_green_translucent",
+          "text_en": "HIS SPOT",
+          "target": "polygon:(33,58)(40,58)(40,72)(33,72)"
+        },
+        {
+          "start_sec": 22.5,
+          "end_sec": 28.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 22.5,
+          "end_sec": 28.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "A blitzer has to leave his spot to rush. That spot is your answer.",
+      "caption_cues_en": [
+        {
+          "start_sec": 22.65,
+          "end_sec": 26.06,
+          "text": "A blitzer has to leave his spot to rush."
+        },
+        {
+          "start_sec": 26.06,
+          "end_sec": 28.35,
+          "text": "That spot is your answer."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 22.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 28.5,
+      "end_sec": 33.5,
+      "camera": {
+        "type": "all22_high",
+        "position_desc": "All-22 style: high behind the offense, ~20 m up, tilted 55 deg; frame x 12-55, right side emphasised",
+        "target": {
+          "x": 30,
+          "y": 58
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 18,
+            "y": 50
+          },
+          "O2": {
+            "x": 20,
+            "y": 56
+          },
+          "O3": {
+            "x": 29,
+            "y": 42
+          },
+          "O4": {
+            "x": 29,
+            "y": 46
+          },
+          "O5": {
+            "x": 29,
+            "y": 50
+          },
+          "O6": {
+            "x": 29,
+            "y": 54
+          },
+          "O7": {
+            "x": 29,
+            "y": 58
+          },
+          "O8": {
+            "x": 30,
+            "y": 10
+          },
+          "O9": {
+            "x": 50,
+            "y": 90
+          },
+          "O10": {
+            "x": 36,
+            "y": 64
+          },
+          "O11": {
+            "x": 29.5,
+            "y": 26
+          },
+          "D1": {
+            "x": 31.5,
+            "y": 40
+          },
+          "D2": {
+            "x": 31.5,
+            "y": 47
+          },
+          "D3": {
+            "x": 31.5,
+            "y": 53
+          },
+          "D4": {
+            "x": 31.5,
+            "y": 60
+          },
+          "D5": {
+            "x": 38,
+            "y": 46
+          },
+          "D6": {
+            "x": 22,
+            "y": 54
+          },
+          "D7": {
+            "x": 36,
+            "y": 10
+          },
+          "D8": {
+            "x": 36,
+            "y": 90
+          },
+          "D9": {
+            "x": 52,
+            "y": 40
+          },
+          "D10": {
+            "x": 50,
+            "y": 76
+          }
+        },
+        "ball_holder": "O10",
+        "ball_position": {
+          "x": 36,
+          "y": 64,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 22.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 28.6,
+          "end_sec": 33.5,
+          "type": "title_card",
+          "text_en": "THROW HOT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 33.5,
+          "type": "rule_line_1",
+          "text_en": "See the blitz early",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.8,
+          "end_sec": 33.5,
+          "type": "rule_line_2",
+          "text_en": "Throw where he left",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.3,
+          "end_sec": 33.5,
+          "type": "cta_chip",
+          "text_en": "Quarterbacks: hold it or throw hot?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 28.5,
+          "end_sec": 33.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 28.5,
+          "end_sec": 33.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HOT ROUTE",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "When he comes, throw where he came from. Hold it or throw hot?",
+      "caption_cues_en": [
+        {
+          "start_sec": 28.65,
+          "end_sec": 31.61,
+          "text": "When he comes, throw where he came from."
+        },
+        {
+          "start_sec": 31.61,
+          "end_sec": 33.35,
+          "text": "Hold it or throw hot?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 29.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 74
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "gridiron adapter from EP005 (turf, yard lines, hashes, LOS line)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig with helmets/pads in generic colours",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "Same snap and blitz in A and B",
+    "No sack or hit shown",
+    "Linemen behind the line before the pass",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O5",
+    "ball_position": {
+      "x": 29.5,
+      "y": 50,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a 50-yard window of the field",
+    "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+    "size_m": {
+      "x": 45.72,
+      "y": 48.77
+    },
+    "hashes": "college/NFL-style hashes drawn generically at y 43.3 / 56.7 (NFL hash width 18.5 ft)"
+  }
+}

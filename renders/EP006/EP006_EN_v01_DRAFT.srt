@@ -1,0 +1,71 @@
+1
+00:00:00,140 --> 00:00:01,536
+Both cars pit.
+
+2
+00:00:01,536 --> 00:00:04,560
+The one behind comes out ahead.
+
+3
+00:00:04,560 --> 00:00:05,025
+How?
+
+4
+00:00:05,365 --> 00:00:07,951
+Car A is quicker, but it's stuck behind.
+
+5
+00:00:07,951 --> 00:00:10,066
+Passing on track isn't working.
+
+6
+00:00:10,756 --> 00:00:12,802
+So the team pits Car A first.
+
+7
+00:00:12,802 --> 00:00:14,936
+It loses time in the pit lane.
+
+8
+00:00:15,626 --> 00:00:16,619
+But on new tyres,
+
+9
+00:00:16,619 --> 00:00:17,896
+Car A laps much faster
+
+10
+00:00:17,896 --> 00:00:19,243
+than Car B on worn ones.
+
+11
+00:00:19,933 --> 00:00:21,291
+Car B pits one lap later,
+
+12
+00:00:21,291 --> 00:00:22,445
+loses the same time,
+
+13
+00:00:22,445 --> 00:00:23,667
+and comes out behind.
+
+14
+00:00:24,357 --> 00:00:26,198
+It only works if the fresh-tyre gain
+
+15
+00:00:26,198 --> 00:00:26,934
+beats the gap,
+
+16
+00:00:26,934 --> 00:00:28,468
+and Car A rejoins in clean air.
+
+17
+00:00:29,158 --> 00:00:31,967
+An undercut is a chance, not a guarantee.
+
+18
+00:00:31,967 --> 00:00:33,619
+When would you cover it?

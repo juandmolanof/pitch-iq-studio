@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PITCH IQ Studio render manifest v3",
+  "type":"object",
+  "required":["schema_version","episode_id","visual_master_id","channel_targets","required_locales","versions"],
+  "properties":{"schema_version":{"const":3},"episode_id":{"type":"string","pattern":"^EP[0-9]{3,}$"},"visual_master_id":{"type":"string","minLength":1},"required_locales":{"oneOf":[{"const":["EN","ES"]},{"const":["EN"]}]},"channel_targets":{"oneOf":[{"const":["football-en","football-es"]},{"const":["multisport-en"]}]},"versions":{"type":"object","properties":{"EN":{"$ref":"#/$defs/media"},"ES":{"$ref":"#/$defs/media"}}}},
+  "allOf":[{"if":{"properties":{"required_locales":{"const":["EN"]}}},"then":{"properties":{"channel_targets":{"const":["multisport-en"]},"versions":{"required":["EN"],"maxProperties":1}}}},{"if":{"properties":{"required_locales":{"const":["EN","ES"]}}},"then":{"properties":{"channel_targets":{"const":["football-en","football-es"]},"versions":{"required":["EN","ES"],"minProperties":2,"maxProperties":2}}}}],
+  "$defs":{"media":{"type":"object","required":["media_path","sha256","duration_sec"],"properties":{"media_path":{"type":"string"},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},"duration_sec":{"type":"number","minimum":20,"maximum":60}}}}
+}

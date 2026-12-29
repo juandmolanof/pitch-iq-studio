@@ -1,0 +1,311 @@
+{
+  "week_id": "2027-W02",
+  "timezone": "America/Bogota",
+  "start_date": "2027-01-11",
+  "end_date": "2027-01-17",
+  "data_status": "NO_DATA",
+  "planning_status": "REVIEWED",
+  "planned_by": "Claude (creative) at Juan's request on 2026-12-15, because no Codex calendar existed for this week. Codex editorial review: PENDING.",
+  "schema_version": 3,
+  "channel_config_version": "3.0",
+  "episodes": [
+    {
+      "episode_id": "EP025",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "movement / rules",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-11",
+      "title_en": "Stay Onside: Curve Your Run",
+      "hook_en": "Fastest player on the pitch. Flagged every time. Why?",
+      "learning_objective_en": "Time and shape the run so you are level or behind the last defender when the pass is played",
+      "title_es": "No quedes en fuera de juego: curva tu desmarque",
+      "hook_es": "El más rápido de la cancha. Siempre en fuera de juego. ¿Por qué?",
+      "learning_objective_es": "Dar tiempo y forma al desmarque para estar en línea o detrás del último defensor cuando sale el pase",
+      "problem": "The striker sprints straight in behind before the pass is played and is in an offside position at the moment of the pass.",
+      "solution": "Run across, along the defensive line, and bend the run forward only as the pass is played, so he is level or behind and already moving.",
+      "key_takeaway": "Run along the line, then bend it forward when the pass is played.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Do you run straight or curve your run?",
+      "cta_es": "¿Corres recto o curvas tu desmarque?",
+      "sources": [
+        {
+          "title": "IFAB — Law 11: Offside",
+          "url": "https://www.theifab.com/laws/latest/offside/",
+          "accessed_on": "2026-12-15",
+          "note": "Offside position judged when the ball is played by a team-mate; level is not offside."
+        },
+        {
+          "title": "The FA — Law 11: Offside",
+          "url": "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-11---offside",
+          "accessed_on": "2026-12-15",
+          "note": "Not in an offside position if level with the second-last opponent."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Rule + movement: does the offside line graphic (Law 11 moment of the pass) raise saves among younger players?",
+      "risk_notes": "Offside position is judged when a team-mate plays or touches the ball (Law 11); level with the second-last opponent is onside. The video shows a clear case, not a marginal one.",
+      "production_notes": "One master animation; see episodes/EP025/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP026",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "offensive 1v1 / movement off the ball",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-13",
+      "title_en": "Lose Your Marker: Fake, Then Go",
+      "hook_en": "You're marked tight. So how do you get free?",
+      "learning_objective_en": "Lose a tight marker with a double movement: take him away first, then dart into the space he leaves",
+      "title_es": "Suelta a tu marca: amaga y sal",
+      "hook_es": "Te marcan encima. ¿Cómo te sueltas?",
+      "learning_objective_es": "Soltarse de una marca encima con un doble movimiento: primero llevarlo lejos y luego entrar al espacio que deja",
+      "problem": "The player comes straight to the ball; the marker comes with him and he receives under pressure.",
+      "solution": "First move away (toward goal), the marker follows; then a sharp change of direction back into the space he left, and receive free.",
+      "key_takeaway": "Take him away first, then dart into the space he leaves.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 39,
+      "cta_en": "How do you lose your marker?",
+      "cta_es": "¿Cómo sueltas a tu marca?",
+      "sources": [
+        {
+          "title": "FIFA Training Centre — Finishing exercise: Feinting and finishing (11-3)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/11finishing-exercise-feinting-and-finishing.php",
+          "accessed_on": "2026-12-15",
+          "note": "Double movements and darting into space to get away from a marker."
+        },
+        {
+          "title": "FIFA Training Centre — 4v4 small-sided game: Winning your individual battles (3-05-5b)",
+          "url": "https://www.fifatrainingcentre.com/en/practice/talent-coach-programme/create-and-finish/4v4-small-sided-game-winning-your-individual-battles.php",
+          "accessed_on": "2026-12-15",
+          "note": "Find ways to lose the marker and offer passing options; sudden directional changes to deceive defenders."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Growth test: offensive 1v1 off the ball, second person. Does 'how do you get free?' hold viewers past 3 s?",
+      "risk_notes": "The FIFA wording (double movements, darting into space to get away from a marker; finding ways to lose the marker) is paraphrased, not quoted as a rule. No result shown after receiving.",
+      "production_notes": "One master animation; see episodes/EP026/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP027",
+      "channel_id": "football",
+      "channel_targets": [
+        "football-en",
+        "football-es"
+      ],
+      "required_locales": [
+        "EN",
+        "ES"
+      ],
+      "sport": "football",
+      "category": "positioning in possession",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-15",
+      "title_en": "Stay Wide to Open the Inside",
+      "hook_en": "The winger touches the ball less. And the team creates more. How?",
+      "learning_objective_en": "Hold the width so the opposing full-back is pinned and the channel inside opens for a runner",
+      "title_es": "Quédate abierto para abrir el centro",
+      "hook_es": "El extremo toca menos el balón. Y el equipo crea más. ¿Cómo?",
+      "learning_objective_es": "Mantener la amplitud para fijar al lateral rival y abrir el carril interior para un compañero",
+      "problem": "The winger comes inside to ask for the ball; the full-back follows him and the inside space gets crowded.",
+      "solution": "The winger stays on the touchline; the full-back can't leave him, so the gap between full-back and centre-back opens for the midfielder's run.",
+      "key_takeaway": "Stay wide to pin the full-back; the space appears inside.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 39,
+      "cta_en": "Winger: stay wide or come inside?",
+      "cta_es": "Extremo: ¿te quedas abierto o te metes?",
+      "sources": [
+        {
+          "title": "Coaches' Voice — The half-spaces: football tactics explained",
+          "url": "https://learning.coachesvoice.com/cv/half-spaces-football-tactics-explained/",
+          "accessed_on": "2026-12-15",
+          "note": "Wingers' wide positions let the eights push into the half-spaces."
+        },
+        {
+          "title": "Footy Eye — Half-spaces in soccer",
+          "url": "https://footyeye.com/tactics/half-space",
+          "accessed_on": "2026-12-15",
+          "note": "Two players can't own one lane; the defender has to choose."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Off-the-ball value: does a hook about 'touching the ball less' spark debate in comments?",
+      "risk_notes": "Staying wide is a team choice, not always right (inside forwards exist). CTA asks the viewer's view. No goal shown.",
+      "production_notes": "One master animation; see episodes/EP027/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP028",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "defense / technique",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-12",
+      "title_en": "The Closeout: Sprint, Then Chop",
+      "hook_en": "He sprints out to stop the shot. And gets beaten anyway. Why?",
+      "learning_objective_en": "Close out on a shooter: sprint most of the way, then short choppy steps with a high hand to arrive balanced",
+      "problem": "The help defender sprints all the way out to the shooter; one pump fake and he flies past, and the shooter drives.",
+      "solution": "Sprint the first part, then break down with short choppy steps and one hand high, arriving balanced: contest the shot and still guard the drive.",
+      "key_takeaway": "Sprint, then chop your feet; arrive balanced with a high hand.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Do you fly at shooters or chop your feet?",
+      "sources": [
+        {
+          "title": "Breakthrough Basketball — Defensive close out fundamentals: 5 keys",
+          "url": "https://www.breakthroughbasketball.com/defense/keys-close-outs",
+          "accessed_on": "2026-12-15",
+          "note": "Defensive stance, short choppy steps, under control."
+        },
+        {
+          "title": "WBCA — Closeout drills (PDF)",
+          "url": "https://wbca.org/wp-content/uploads/2023/11/Closeout%20Drills%20(6%20Drills).pdf",
+          "accessed_on": "2026-12-15",
+          "note": "Sprint out, break down, close out with a high hand and fast feet."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Pure technique in a tactics frame: does a footwork lesson perform as well as team concepts on SPORT IQ?",
+      "risk_notes": "Show a clean closeout without contact; no foul, no shot result shown.",
+      "production_notes": "One master animation; see episodes/EP028/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP029",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "american_football",
+      "category": "offense / run game",
+      "difficulty": "intermediate",
+      "proposed_publish_date": "2027-01-14",
+      "title_en": "Outside Zone: Why He Cuts Back",
+      "hook_en": "The whole defense runs one way. So why run with them?",
+      "learning_objective_en": "On outside zone, the running back presses the edge to make the defense flow, then cuts back into the lane they leave behind",
+      "problem": "The whole defense flows toward the play side and the running back keeps running wide into the pursuit and the edge defender.",
+      "solution": "The back presses the edge, sees the defenders overflow, plants and cuts back through the backside lane.",
+      "key_takeaway": "Press the edge; if they all flow, the space is behind them.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Running backs: bounce it or cut it back?",
+      "sources": [
+        {
+          "title": "CFB Track — Outside zone / stretch play guide",
+          "url": "https://cfbtrack.com/football-plays/run-plays/outside-zone-stretch",
+          "accessed_on": "2026-12-15",
+          "note": "Outside zone stretches the front and creates cutback lanes."
+        },
+        {
+          "title": "1footballgeek — The basics (running game)",
+          "url": "https://1footballgeek.wordpress.com/2012/03/26/the-basics-running-game/",
+          "accessed_on": "2026-12-15",
+          "note": "Inside zone and outside zone ('stretch') as the main zone runs."
+        }
+      ],
+      "score": 4.2,
+      "performance_hypothesis": "Run-game episode: do AF viewers engage with a running back decision as much as with passing concepts?",
+      "risk_notes": "No tackle or touchdown shown; freeze in the open lane. Blocks are simplified.",
+      "production_notes": "One master animation; see episodes/EP029/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    },
+    {
+      "episode_id": "EP030",
+      "channel_id": "multisport-en",
+      "channel_targets": [
+        "multisport-en"
+      ],
+      "required_locales": [
+        "EN"
+      ],
+      "sport": "basketball",
+      "category": "offense / 1v1",
+      "difficulty": "beginner",
+      "proposed_publish_date": "2027-01-16",
+      "title_en": "Attack the Closeout: Read It Before the Catch",
+      "hook_en": "You catch it wide open. Two seconds later, you're not.",
+      "learning_objective_en": "Read the closeout before the catch: short closeout, be ready to shoot; hard closeout, attack on the catch",
+      "problem": "The shooter catches and holds the ball; the defender closes out without consequence and the advantage is gone.",
+      "solution": "Scan before the catch. If the defender closes out short, shoot; if he flies at you, drive past him on the catch.",
+      "key_takeaway": "You're most open on the catch: short closeout, shoot; hard closeout, drive.",
+      "visual_format": "error / rewind / solution",
+      "target_duration_sec": 38,
+      "cta_en": "Do you catch and hold, or attack?",
+      "sources": [
+        {
+          "title": "Breakthrough Basketball — Attacking Closeouts",
+          "url": "https://www.breakthroughbasketball.com/coaching/youth-attack-closeouts",
+          "accessed_on": "2026-12-15",
+          "note": "Most open on the catch; closing out short → shoot; closing out hard → attack on the catch."
+        },
+        {
+          "title": "Breakthrough Basketball — 1v1 fill cut drill",
+          "url": "https://www.breakthroughbasketball.com/drills/1v1-fill-cut",
+          "accessed_on": "2026-12-15",
+          "note": "If the defender is closing out hard, attack the rim."
+        }
+      ],
+      "score": 4.3,
+      "performance_hypothesis": "Offensive 1v1 on SPORT IQ (growth test) and a direct pair with Tuesday's EP028 closeout: does the attack side get more shares?",
+      "risk_notes": "Billy Donovan's view is reported by Breakthrough Basketball, not quoted from a primary source; the video does not name him. No shot result or foul shown.",
+      "production_notes": "One master animation; see episodes/EP030/handoff.md.",
+      "status": "PLANNED",
+      "planned_by": "Claude at Juan's request (2026-12-15); Codex review pending"
+    }
+  ],
+  "backup_ideas": [
+    {
+      "channel_id": "football",
+      "title_en": "The False Nine Drop",
+      "title_es": "El falso nueve",
+      "note": "Reserve; scheduled for 2027-W03. No ID."
+    },
+    {
+      "channel_id": "multisport-en",
+      "sport": "basketball",
+      "title_en": "Basketball: Beat the 2-3 Zone",
+      "note": "Reserve; scheduled for 2027-W03. No ID."
+    }
+  ],
+  "candidates": [],
+  "weekly_experiment": "One variable per concept: rule graphic (offside line, EP025), offensive 1v1 off the ball in second person (EP026), off-the-ball value hook (EP027), pure technique (EP028), first run-game episode (EP029), attack side of Tuesday's closeout (EP030).",
+  "blockers": [
+    "NO_DATA: no published channel performance supplied yet.",
+    "Voice, music, SFX and font licences are still PENDING for every episode.",
+    "Planned by Claude because no Codex calendar existed for this week; Codex editorial review pending.",
+    "Dates are editorial targets; nothing is published without Juan's approval."
+  ]
+}

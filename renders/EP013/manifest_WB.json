@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP013",
+  "visual_master_id": "EP013-engine-v3-whiteboard-v02",
+  "style": "whiteboard",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "release_mode": "FINAL",
+  "versions": {
+    "EN": {
+      "media_path": "renders/EP013/EP013_EN_v02_WB.mp4",
+      "sha256": "284e46a5190d20160061e1b986f4b55d0ed8f9c1011b869593146f4ee8f7f2c8",
+      "duration_sec": 31.994
+    },
+    "ES": {
+      "media_path": "renders/EP013/EP013_ES_v02_WB.mp4",
+      "sha256": "526b0617ce6e75c946d8392e100b711df514bc39cf56fc491f2edd1effdaf41d",
+      "duration_sec": 29.214
+    }
+  },
+  "storage_note": "Local workstation renders (gitignored); review contact sheets and qa_report.md before Juan final approval."
+}

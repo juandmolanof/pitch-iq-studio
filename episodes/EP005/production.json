@@ -1,0 +1,2513 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP005",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Play-Action: One Step That Opens a Window",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "american_football",
+  "visual_format": "run vs play-action from identical pre-snap, with prediction pause",
+  "duration_sec": 42.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a 50-yard window of the field; x: 0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units; y: 0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units); landmarks: LOS x=30; hash marks drawn per level chosen by the adapter (NFL hashes y~45.3/54.7); yard lines every 5 yd (10 x-units); z: ball height not specified except the throw (spiral arc, apex ~4 m)",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "D",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "QB",
+      "team": "O",
+      "role_en": "Quarterback (shotgun, 5 yd deep)",
+      "initial_position": {
+        "x": 20,
+        "y": 50
+      }
+    },
+    {
+      "id": "RB",
+      "team": "O",
+      "role_en": "Running back (offset left of QB)",
+      "initial_position": {
+        "x": 20,
+        "y": 44
+      }
+    },
+    {
+      "id": "C",
+      "team": "O",
+      "role_en": "Center",
+      "initial_position": {
+        "x": 29.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "LG",
+      "team": "O",
+      "role_en": "Left guard",
+      "initial_position": {
+        "x": 29.5,
+        "y": 45.5
+      }
+    },
+    {
+      "id": "RG",
+      "team": "O",
+      "role_en": "Right guard",
+      "initial_position": {
+        "x": 29.5,
+        "y": 54.5
+      }
+    },
+    {
+      "id": "LT",
+      "team": "O",
+      "role_en": "Left tackle",
+      "initial_position": {
+        "x": 29.5,
+        "y": 41
+      }
+    },
+    {
+      "id": "RT",
+      "team": "O",
+      "role_en": "Right tackle",
+      "initial_position": {
+        "x": 29.5,
+        "y": 59
+      }
+    },
+    {
+      "id": "TE",
+      "team": "O",
+      "role_en": "Tight end (right, on the line)",
+      "initial_position": {
+        "x": 29.5,
+        "y": 63.5
+      }
+    },
+    {
+      "id": "X",
+      "team": "O",
+      "role_en": "Wide receiver, left (split end)",
+      "initial_position": {
+        "x": 29.5,
+        "y": 8
+      }
+    },
+    {
+      "id": "H",
+      "team": "O",
+      "role_en": "Slot receiver, left",
+      "initial_position": {
+        "x": 28,
+        "y": 28
+      }
+    },
+    {
+      "id": "Z",
+      "team": "O",
+      "role_en": "Wide receiver, right (flanker) - runs the CROSSING ROUTE",
+      "initial_position": {
+        "x": 28,
+        "y": 84
+      }
+    },
+    {
+      "id": "DE1",
+      "team": "D",
+      "role_en": "Defensive end (left of offense)",
+      "initial_position": {
+        "x": 31,
+        "y": 38
+      }
+    },
+    {
+      "id": "DT1",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31,
+        "y": 47
+      }
+    },
+    {
+      "id": "DT2",
+      "team": "D",
+      "role_en": "Defensive tackle",
+      "initial_position": {
+        "x": 31,
+        "y": 53
+      }
+    },
+    {
+      "id": "DE2",
+      "team": "D",
+      "role_en": "Defensive end (right of offense)",
+      "initial_position": {
+        "x": 31,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "M",
+      "team": "D",
+      "role_en": "Middle linebacker - KEY DEFENDER 1",
+      "initial_position": {
+        "x": 40,
+        "y": 46
+      }
+    },
+    {
+      "id": "W",
+      "team": "D",
+      "role_en": "Weak-side linebacker - KEY DEFENDER 2",
+      "initial_position": {
+        "x": 40,
+        "y": 56
+      }
+    },
+    {
+      "id": "CB1",
+      "team": "D",
+      "role_en": "Cornerback on X",
+      "initial_position": {
+        "x": 37,
+        "y": 8
+      }
+    },
+    {
+      "id": "NB",
+      "team": "D",
+      "role_en": "Nickel back on H",
+      "initial_position": {
+        "x": 38,
+        "y": 28
+      }
+    },
+    {
+      "id": "CB2",
+      "team": "D",
+      "role_en": "Cornerback on Z",
+      "initial_position": {
+        "x": 37,
+        "y": 84
+      }
+    },
+    {
+      "id": "FS",
+      "team": "D",
+      "role_en": "Free safety (deep)",
+      "initial_position": {
+        "x": 54,
+        "y": 40
+      }
+    },
+    {
+      "id": "SS",
+      "team": "D",
+      "role_en": "Strong safety (deep)",
+      "initial_position": {
+        "x": 54,
+        "y": 62
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: linebacker forward, ball backward",
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow push-in 5% on M and W"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 19.2,
+            "y": 50.0
+          },
+          "RB": {
+            "x": 22.6,
+            "y": 47.6
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 31,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 31,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 31,
+            "y": 41
+          },
+          "RT": {
+            "x": 31,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 33.71,
+            "y": 81.14
+          },
+          "DE1": {
+            "x": 31.6,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31.6,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31.6,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "M": {
+            "x": 37.0,
+            "y": 46.38
+          },
+          "W": {
+            "x": 37.37,
+            "y": 53.75
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37.0,
+            "y": 81.14
+          },
+          "FS": {
+            "x": 56.14,
+            "y": 40.0
+          },
+          "SS": {
+            "x": 56.14,
+            "y": 62.0
+          }
+        },
+        "ball_holder": "QB",
+        "ball_position": {
+          "x": 18.5,
+          "y": 50.6,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 19.0,
+        "note": "Preview: exact state of S5 at 19.0 s (fake done, QB dropping, linebackers stepping up)."
+      },
+      "events": [
+        {
+          "time_sec": 0.3,
+          "type": "highlight",
+          "actor_id": "M",
+          "duration_sec": 2.7,
+          "notes": "Orange arrow on M/W pointing forward (+x... toward the offense, i.e. -x on screen); blue arrow on the ball pointing back."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.3,
+          "end_sec": 3.0,
+          "type": "arrow_orange",
+          "text_en": "FORWARD",
+          "target": "M,W"
+        },
+        {
+          "start_sec": 0.9,
+          "end_sec": 3.0,
+          "type": "arrow_blue",
+          "text_en": "BACKWARD",
+          "target": "ball"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE QUESTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Why did the linebacker step forward when the ball went backward?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.1,
+          "end_sec": 1.6,
+          "text": "Why did the linebacker step forward"
+        },
+        {
+          "start_sec": 1.6,
+          "end_sec": 2.95,
+          "text": "when the ball went backward?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "crowd murmur"
+        },
+        {
+          "time_sec": 2.7,
+          "desc": "short riser"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Pre-snap: same formation, watch the linebackers",
+      "start_sec": 3.0,
+      "end_sec": 8.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 20,
+            "y": 50
+          },
+          "RB": {
+            "x": 20,
+            "y": 44
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 29.5,
+            "y": 41
+          },
+          "RT": {
+            "x": 29.5,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 28,
+            "y": 84
+          },
+          "DE1": {
+            "x": 31,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31,
+            "y": 64.5
+          },
+          "M": {
+            "x": 40,
+            "y": 46
+          },
+          "W": {
+            "x": 40,
+            "y": 56
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 84
+          },
+          "FS": {
+            "x": 54,
+            "y": 40
+          },
+          "SS": {
+            "x": 54,
+            "y": 62
+          }
+        },
+        "ball_holder": "C",
+        "ball_position": {
+          "x": 30.2,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.2,
+          "type": "pre_snap_set",
+          "actor_id": null,
+          "duration_sec": 4.8,
+          "notes": "Everyone set. QB scans. No motion (keeps both plays identical)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.4,
+          "end_sec": 8.0,
+          "type": "label_chip_orange_ring",
+          "text_en": "LINEBACKERS",
+          "target": "M,W"
+        },
+        {
+          "start_sec": 4.6,
+          "end_sec": 8.0,
+          "type": "ground_zone_translucent_white",
+          "text_en": "THE WINDOW",
+          "target": "polygon:(42,30)(52,30)(52,70)(42,70)"
+        },
+        {
+          "start_sec": 3.4,
+          "end_sec": 8.0,
+          "type": "line_of_scrimmage",
+          "text_en": "",
+          "target": "x=30"
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 8.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "PRE-SNAP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 8.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same formation every time. Watch the two linebackers. On a run, their job is to attack the line.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.2,
+          "end_sec": 5.0,
+          "text": "Same formation every time."
+        },
+        {
+          "start_sec": 5.0,
+          "end_sec": 6.4,
+          "text": "Watch the two linebackers."
+        },
+        {
+          "start_sec": 6.4,
+          "end_sec": 7.9,
+          "text": "On a run, their job is to attack the line."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 3.0,
+          "desc": "crowd murmur, cadence call (generic, no team words)"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "The run: linebackers fill the gap",
+      "start_sec": 8.0,
+      "end_sec": 15.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "follow ball, 0.2 s lag"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 20,
+            "y": 50
+          },
+          "RB": {
+            "x": 20,
+            "y": 44
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 29.5,
+            "y": 41
+          },
+          "RT": {
+            "x": 29.5,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 28,
+            "y": 84
+          },
+          "DE1": {
+            "x": 31,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31,
+            "y": 64.5
+          },
+          "M": {
+            "x": 40,
+            "y": 46
+          },
+          "W": {
+            "x": 40,
+            "y": 56
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 84
+          },
+          "FS": {
+            "x": 54,
+            "y": 40
+          },
+          "SS": {
+            "x": 54,
+            "y": 62
+          }
+        },
+        "ball_holder": "C",
+        "ball_position": {
+          "x": 30.2,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 8.5,
+          "type": "drive_block",
+          "actor_id": "LT",
+          "from": {
+            "x": 29.5,
+            "y": 41
+          },
+          "to": {
+            "x": 31,
+            "y": 41
+          },
+          "duration_sec": 0.6,
+          "notes": "Drive block."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "engage",
+          "actor_id": "DE1",
+          "from": {
+            "x": 31,
+            "y": 38
+          },
+          "to": {
+            "x": 31.6,
+            "y": 38
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "drive_block",
+          "actor_id": "LG",
+          "from": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "to": {
+            "x": 31,
+            "y": 45.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Drive block."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "engage",
+          "actor_id": "DT1",
+          "from": {
+            "x": 31,
+            "y": 47
+          },
+          "to": {
+            "x": 31.6,
+            "y": 47
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "drive_block",
+          "actor_id": "RG",
+          "from": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "to": {
+            "x": 31,
+            "y": 54.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Drive block."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "engage",
+          "actor_id": "DT2",
+          "from": {
+            "x": 31,
+            "y": 53
+          },
+          "to": {
+            "x": 31.6,
+            "y": 53
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "drive_block",
+          "actor_id": "RT",
+          "from": {
+            "x": 29.5,
+            "y": 59
+          },
+          "to": {
+            "x": 31,
+            "y": 59
+          },
+          "duration_sec": 0.6,
+          "notes": "Drive block."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "engage",
+          "actor_id": "DE2",
+          "from": {
+            "x": 31,
+            "y": 64.5
+          },
+          "to": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 8.5,
+          "type": "snap",
+          "actor_id": "C",
+          "target_id": "QB",
+          "from": {
+            "x": 30.2,
+            "y": 50
+          },
+          "to": {
+            "x": 20.6,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": "Shotgun snap to QB."
+        },
+        {
+          "time_sec": 8.8,
+          "type": "mesh",
+          "actor_id": "RB",
+          "from": {
+            "x": 20,
+            "y": 44
+          },
+          "to": {
+            "x": 21,
+            "y": 48
+          },
+          "duration_sec": 0.4,
+          "notes": "RB to the mesh point."
+        },
+        {
+          "time_sec": 9.2,
+          "type": "handoff",
+          "actor_id": "QB",
+          "target_id": "RB",
+          "from": {
+            "x": 20.6,
+            "y": 50
+          },
+          "to": {
+            "x": 21,
+            "y": 48
+          },
+          "duration_sec": 0.1,
+          "notes": "Real handoff. New ball holder: RB."
+        },
+        {
+          "time_sec": 9.3,
+          "type": "inside_run",
+          "actor_id": "RB",
+          "from": {
+            "x": 21,
+            "y": 48
+          },
+          "to": {
+            "x": 33,
+            "y": 46
+          },
+          "duration_sec": 1.5,
+          "notes": "Inside run between C and LG."
+        },
+        {
+          "time_sec": 9.1,
+          "type": "fill_gap",
+          "actor_id": "M",
+          "from": {
+            "x": 40,
+            "y": 46
+          },
+          "to": {
+            "x": 34,
+            "y": 46
+          },
+          "duration_sec": 1.0,
+          "notes": "Downhill: fills the A-gap."
+        },
+        {
+          "time_sec": 9.1,
+          "type": "fill_gap",
+          "actor_id": "W",
+          "from": {
+            "x": 40,
+            "y": 56
+          },
+          "to": {
+            "x": 35,
+            "y": 50
+          },
+          "duration_sec": 1.0,
+          "notes": "Fills behind the DT."
+        },
+        {
+          "time_sec": 9.3,
+          "type": "step_up_support",
+          "actor_id": "SS",
+          "from": {
+            "x": 54,
+            "y": 62
+          },
+          "to": {
+            "x": 50,
+            "y": 58
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.3,
+          "type": "step_up_support",
+          "actor_id": "FS",
+          "from": {
+            "x": 54,
+            "y": 40
+          },
+          "to": {
+            "x": 50,
+            "y": 44
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 10.8,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.2,
+          "notes": "Freeze at first contact (10.8 s). No tackle animation."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 9.2,
+          "end_sec": 15.0,
+          "type": "label_chip_white",
+          "text_en": "RUN",
+          "target": "RB"
+        },
+        {
+          "start_sec": 10.8,
+          "end_sec": 15.0,
+          "type": "label_chip_green_check",
+          "text_en": "GAP FILLED",
+          "target": "M"
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 15.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE RUN",
+          "target": "screen"
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 15.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "On the run, they step up and fill the gap. Good defense.",
+      "caption_cues_en": [
+        {
+          "start_sec": 8.6,
+          "end_sec": 11.0,
+          "text": "On the run, they step up and fill the gap."
+        },
+        {
+          "start_sec": 11.0,
+          "end_sec": 12.6,
+          "text": "Good defense."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 8.5,
+          "desc": "snap thud + pads"
+        },
+        {
+          "time_sec": 10.8,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Rewind: same snap",
+      "start_sec": 15.0,
+      "end_sec": 17.5,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 20,
+            "y": 50
+          },
+          "RB": {
+            "x": 33,
+            "y": 46
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 31,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 31,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 31,
+            "y": 41
+          },
+          "RT": {
+            "x": 31,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 28,
+            "y": 84
+          },
+          "DE1": {
+            "x": 31.6,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31.6,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31.6,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "M": {
+            "x": 34,
+            "y": 46
+          },
+          "W": {
+            "x": 35,
+            "y": 50
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 84
+          },
+          "FS": {
+            "x": 50,
+            "y": 44
+          },
+          "SS": {
+            "x": 50,
+            "y": 58
+          }
+        },
+        "ball_holder": "RB",
+        "ball_position": {
+          "x": 31.5,
+          "y": 46.2,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 15.0,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.5,
+          "notes": "Reverse S3 to master 8.0 s. Ends EXACTLY at restore_state_at_end."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME SNAP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "REWIND",
+          "target": "screen"
+        },
+        {
+          "start_sec": 15.0,
+          "end_sec": 17.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same snap.",
+      "caption_cues_en": [
+        {
+          "start_sec": 15.2,
+          "end_sec": 16.8,
+          "text": "Same snap."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 15.0,
+          "desc": "rewind whoosh"
+        }
+      ],
+      "restore_state_at_end": {
+        "positions": {
+          "QB": {
+            "x": 20,
+            "y": 50
+          },
+          "RB": {
+            "x": 20,
+            "y": 44
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 29.5,
+            "y": 41
+          },
+          "RT": {
+            "x": 29.5,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 28,
+            "y": 84
+          },
+          "DE1": {
+            "x": 31,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31,
+            "y": 64.5
+          },
+          "M": {
+            "x": 40,
+            "y": 46
+          },
+          "W": {
+            "x": 40,
+            "y": 56
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 84
+          },
+          "FS": {
+            "x": 54,
+            "y": 40
+          },
+          "SS": {
+            "x": 54,
+            "y": 62
+          }
+        },
+        "ball_holder": "C",
+        "ball_position": {
+          "x": 30.2,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 8.0
+      }
+    },
+    {
+      "id": "S5",
+      "name": "Same handoff look - pause and predict",
+      "start_sec": 17.5,
+      "end_sec": 21.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 20,
+            "y": 50
+          },
+          "RB": {
+            "x": 20,
+            "y": 44
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 29.5,
+            "y": 41
+          },
+          "RT": {
+            "x": 29.5,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 28,
+            "y": 84
+          },
+          "DE1": {
+            "x": 31,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31,
+            "y": 64.5
+          },
+          "M": {
+            "x": 40,
+            "y": 46
+          },
+          "W": {
+            "x": 40,
+            "y": 56
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 84
+          },
+          "FS": {
+            "x": 54,
+            "y": 40
+          },
+          "SS": {
+            "x": 54,
+            "y": 62
+          }
+        },
+        "ball_holder": "C",
+        "ball_position": {
+          "x": 30.2,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 18.0,
+          "type": "run_block_look",
+          "actor_id": "LT",
+          "from": {
+            "x": 29.5,
+            "y": 41
+          },
+          "to": {
+            "x": 31,
+            "y": 41
+          },
+          "duration_sec": 0.6,
+          "notes": "Run-look first step, then holds at the line (no further than 1 yd) and pass-protects."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "engage",
+          "actor_id": "DE1",
+          "from": {
+            "x": 31,
+            "y": 38
+          },
+          "to": {
+            "x": 31.6,
+            "y": 38
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "run_block_look",
+          "actor_id": "LG",
+          "from": {
+            "x": 29.5,
+            "y": 45.5
+          },
+          "to": {
+            "x": 31,
+            "y": 45.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Run-look first step, then holds at the line (no further than 1 yd) and pass-protects."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "engage",
+          "actor_id": "DT1",
+          "from": {
+            "x": 31,
+            "y": 47
+          },
+          "to": {
+            "x": 31.6,
+            "y": 47
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "run_block_look",
+          "actor_id": "RG",
+          "from": {
+            "x": 29.5,
+            "y": 54.5
+          },
+          "to": {
+            "x": 31,
+            "y": 54.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Run-look first step, then holds at the line (no further than 1 yd) and pass-protects."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "engage",
+          "actor_id": "DT2",
+          "from": {
+            "x": 31,
+            "y": 53
+          },
+          "to": {
+            "x": 31.6,
+            "y": 53
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "run_block_look",
+          "actor_id": "RT",
+          "from": {
+            "x": 29.5,
+            "y": 59
+          },
+          "to": {
+            "x": 31,
+            "y": 59
+          },
+          "duration_sec": 0.6,
+          "notes": "Run-look first step, then holds at the line (no further than 1 yd) and pass-protects."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "engage",
+          "actor_id": "DE2",
+          "from": {
+            "x": 31,
+            "y": 64.5
+          },
+          "to": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "duration_sec": 0.6,
+          "notes": "Engages the blocker at the line."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "snap",
+          "actor_id": "C",
+          "target_id": "QB",
+          "from": {
+            "x": 30.2,
+            "y": 50
+          },
+          "to": {
+            "x": 20.6,
+            "y": 50
+          },
+          "duration_sec": 0.3,
+          "notes": "Shotgun snap to QB."
+        },
+        {
+          "time_sec": 18.3,
+          "type": "mesh_fake",
+          "actor_id": "RB",
+          "from": {
+            "x": 20,
+            "y": 44
+          },
+          "to": {
+            "x": 21,
+            "y": 48
+          },
+          "duration_sec": 0.4,
+          "notes": "Same path as the real handoff."
+        },
+        {
+          "time_sec": 18.3,
+          "type": "ride_fake",
+          "actor_id": "QB",
+          "from": {
+            "x": 20.6,
+            "y": 50
+          },
+          "to": {
+            "x": 20.3,
+            "y": 49.5
+          },
+          "duration_sec": 0.5,
+          "notes": "QB extends the ball to the RB's belly and pulls it back at 18.8 s. QB KEEPS the ball."
+        },
+        {
+          "time_sec": 18.8,
+          "type": "fake_run",
+          "actor_id": "RB",
+          "from": {
+            "x": 21,
+            "y": 48
+          },
+          "to": {
+            "x": 29,
+            "y": 46
+          },
+          "duration_sec": 1.0,
+          "notes": "RB carries out the fake with empty hands, then stays in to block."
+        },
+        {
+          "time_sec": 18.4,
+          "type": "bite",
+          "actor_id": "M",
+          "from": {
+            "x": 40,
+            "y": 46
+          },
+          "to": {
+            "x": 36,
+            "y": 46.5
+          },
+          "duration_sec": 0.8,
+          "notes": "Reads run: two steps downhill."
+        },
+        {
+          "time_sec": 18.4,
+          "type": "bite",
+          "actor_id": "W",
+          "from": {
+            "x": 40,
+            "y": 56
+          },
+          "to": {
+            "x": 36.5,
+            "y": 53
+          },
+          "duration_sec": 0.8,
+          "notes": "Same."
+        },
+        {
+          "time_sec": 18.8,
+          "type": "drop_after_fake",
+          "actor_id": "QB",
+          "from": {
+            "x": 20.3,
+            "y": 49.5
+          },
+          "to": {
+            "x": 17,
+            "y": 51
+          },
+          "duration_sec": 0.6,
+          "notes": "Turns his back to the defense after the fake, then sets."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "stem",
+          "actor_id": "Z",
+          "from": {
+            "x": 28,
+            "y": 84
+          },
+          "to": {
+            "x": 36,
+            "y": 80
+          },
+          "duration_sec": 1.4,
+          "notes": "Vertical stem, sells a go route."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "backpedal",
+          "actor_id": "CB2",
+          "from": {
+            "x": 37,
+            "y": 84
+          },
+          "to": {
+            "x": 37,
+            "y": 80
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.0,
+          "type": "hold_depth",
+          "actor_id": "SS",
+          "from": {
+            "x": 54,
+            "y": 62
+          },
+          "to": {
+            "x": 57,
+            "y": 62
+          },
+          "duration_sec": 1.4,
+          "notes": "Safeties stay deep."
+        },
+        {
+          "time_sec": 18.0,
+          "type": "hold_depth",
+          "actor_id": "FS",
+          "from": {
+            "x": 54,
+            "y": 40
+          },
+          "to": {
+            "x": 57,
+            "y": 40
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 19.4,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 1.6,
+          "notes": "PREDICTION PAUSE 19.4-21.0 s. Full freeze; question chip."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 19.4,
+          "end_sec": 21.0,
+          "type": "question_card_center",
+          "text_en": "RUN OR PASS?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 19.4,
+          "end_sec": 21.0,
+          "type": "pause_icon",
+          "text_en": "",
+          "target": "screen"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 21.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "PAUSE & PREDICT",
+          "target": "screen"
+        },
+        {
+          "start_sec": 17.5,
+          "end_sec": 21.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same snap, same handoff look. Run or pass? Decide now.",
+      "caption_cues_en": [
+        {
+          "start_sec": 17.6,
+          "end_sec": 19.4,
+          "text": "Same snap, same handoff look."
+        },
+        {
+          "start_sec": 19.4,
+          "end_sec": 20.9,
+          "text": "Run or pass? Decide now."
+        }
+      ],
+      "transition": "unfreeze",
+      "sfx": [
+        {
+          "time_sec": 18.0,
+          "desc": "snap thud"
+        },
+        {
+          "time_sec": 19.4,
+          "desc": "pause tick"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Reveal: the window behind the linebackers",
+      "start_sec": 21.0,
+      "end_sec": 29.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "follow ball, 0.2 s lag; ease to frame Z by 22.4 s"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 17,
+            "y": 51
+          },
+          "RB": {
+            "x": 29,
+            "y": 46
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 31,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 31,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 31,
+            "y": 41
+          },
+          "RT": {
+            "x": 31,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 36,
+            "y": 80
+          },
+          "DE1": {
+            "x": 31.6,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31.6,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31.6,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "M": {
+            "x": 36,
+            "y": 46.5
+          },
+          "W": {
+            "x": 36.5,
+            "y": 53
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 37,
+            "y": 80
+          },
+          "FS": {
+            "x": 57,
+            "y": 40
+          },
+          "SS": {
+            "x": 57,
+            "y": 62
+          }
+        },
+        "ball_holder": "QB",
+        "ball_position": {
+          "x": 17.3,
+          "y": 51,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 21.0,
+          "type": "cross",
+          "actor_id": "Z",
+          "from": {
+            "x": 36,
+            "y": 80
+          },
+          "to": {
+            "x": 48,
+            "y": 45
+          },
+          "duration_sec": 2.6,
+          "notes": "Deep crossing route right-to-left, BEHIND the linebackers and IN FRONT of the safeties."
+        },
+        {
+          "time_sec": 21.0,
+          "type": "trail",
+          "actor_id": "CB2",
+          "from": {
+            "x": 37,
+            "y": 80
+          },
+          "to": {
+            "x": 46,
+            "y": 49
+          },
+          "duration_sec": 2.6,
+          "notes": "Trails Z by ~1.5 yd."
+        },
+        {
+          "time_sec": 21.4,
+          "type": "recover_depth",
+          "actor_id": "M",
+          "from": {
+            "x": 36,
+            "y": 46.5
+          },
+          "to": {
+            "x": 41,
+            "y": 46
+          },
+          "duration_sec": 1.2,
+          "notes": "Realises it is a pass and turns back. Late."
+        },
+        {
+          "time_sec": 21.4,
+          "type": "recover_depth",
+          "actor_id": "W",
+          "from": {
+            "x": 36.5,
+            "y": 53
+          },
+          "to": {
+            "x": 41,
+            "y": 54
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 21.8,
+          "type": "throw",
+          "actor_id": "QB",
+          "target_id": "Z",
+          "from": {
+            "x": 17.3,
+            "y": 51
+          },
+          "to": {
+            "x": 43.4,
+            "y": 58.5
+          },
+          "duration_sec": 0.8,
+          "notes": "Feet set, throws over the linebackers into the window. Arrives 22.6 s."
+        },
+        {
+          "time_sec": 22.6,
+          "type": "catch",
+          "actor_id": "Z",
+          "from": {
+            "x": 43.4,
+            "y": 58.5
+          },
+          "to": {
+            "x": 43.4,
+            "y": 58.5
+          },
+          "duration_sec": 0.0,
+          "notes": "Catch between linebacker level (x~41) and safety level (x~57). New ball holder: Z. Z keeps running on the cross path."
+        },
+        {
+          "time_sec": 23.6,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.4,
+          "notes": "Freeze 23.6-29.0 s. No touchdown, no tackle shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 21.0,
+          "end_sec": 29.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "THE WINDOW",
+          "target": "polygon:(41,30)(55,30)(55,70)(41,70)"
+        },
+        {
+          "start_sec": 21.8,
+          "end_sec": 22.6,
+          "type": "pass_line_solid_green",
+          "text_en": "",
+          "target": "QB->Z"
+        },
+        {
+          "start_sec": 21.0,
+          "end_sec": 29.0,
+          "type": "run_line_dashed_green",
+          "text_en": "",
+          "target": "Z path"
+        },
+        {
+          "start_sec": 23.6,
+          "end_sec": 29.0,
+          "type": "label_chip_green_check",
+          "text_en": "PLAY-ACTION",
+          "target": "Z"
+        },
+        {
+          "start_sec": 21.0,
+          "end_sec": 29.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE REVEAL",
+          "target": "screen"
+        },
+        {
+          "start_sec": 21.0,
+          "end_sec": 29.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "It's play-action. The QB kept the ball. The linebackers stepped forward, and the window behind them opened.",
+      "caption_cues_en": [
+        {
+          "start_sec": 21.1,
+          "end_sec": 22.6,
+          "text": "It's play-action."
+        },
+        {
+          "start_sec": 22.6,
+          "end_sec": 24.0,
+          "text": "The QB kept the ball."
+        },
+        {
+          "start_sec": 24.0,
+          "end_sec": 26.0,
+          "text": "The linebackers stepped forward,"
+        },
+        {
+          "start_sec": 26.0,
+          "end_sec": 28.4,
+          "text": "and the window behind them opened."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 21.8,
+          "desc": "throw"
+        },
+        {
+          "time_sec": 22.6,
+          "desc": "catch pop"
+        },
+        {
+          "time_sec": 23.6,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Why it works, and when it doesn't",
+      "start_sec": 29.0,
+      "end_sec": 35.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "slow 8-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 17,
+            "y": 51
+          },
+          "RB": {
+            "x": 29,
+            "y": 46
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 31,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 31,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 31,
+            "y": 41
+          },
+          "RT": {
+            "x": 31,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 40.62,
+            "y": 66.54
+          },
+          "DE1": {
+            "x": 31.6,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31.6,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31.6,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "M": {
+            "x": 38.5,
+            "y": 46.25
+          },
+          "W": {
+            "x": 38.75,
+            "y": 53.5
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 40.46,
+            "y": 68.08
+          },
+          "FS": {
+            "x": 57,
+            "y": 40
+          },
+          "SS": {
+            "x": 57,
+            "y": 62
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 25.8,
+          "y": 53.4,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 22.0,
+        "note": "Ball in the air between QB and Z."
+      },
+      "events": [
+        {
+          "time_sec": 29.2,
+          "type": "highlight",
+          "actor_id": "M",
+          "duration_sec": 2.8,
+          "notes": "Footprint trail: M's two steps forward (x 40 -> 36) glow orange; same for W."
+        },
+        {
+          "time_sec": 32.0,
+          "type": "highlight",
+          "actor_id": "Z",
+          "duration_sec": 3.0,
+          "notes": "Window polygon pulses; ruler shows its depth."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 29.2,
+          "end_sec": 35.0,
+          "type": "footprints_orange",
+          "text_en": "2 STEPS FORWARD",
+          "target": "M,W"
+        },
+        {
+          "start_sec": 32.0,
+          "end_sec": 35.0,
+          "type": "ground_zone_green_translucent",
+          "text_en": "SPACE BEHIND",
+          "target": "polygon:(41,30)(55,30)(55,70)(41,70)"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 35.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 29.0,
+          "end_sec": 35.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "The fake only works if the run looks real. A disciplined linebacker may not bite.",
+      "caption_cues_en": [
+        {
+          "start_sec": 29.2,
+          "end_sec": 31.2,
+          "text": "The fake only works"
+        },
+        {
+          "start_sec": 31.2,
+          "end_sec": 32.6,
+          "text": "if the run looks real."
+        },
+        {
+          "start_sec": 32.6,
+          "end_sec": 34.9,
+          "text": "A disciplined linebacker may not bite."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 29.0,
+          "desc": "ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S8",
+      "name": "Rule card + CTA",
+      "start_sec": 35.0,
+      "end_sec": 42.0,
+      "camera": {
+        "type": "top_down_tilted",
+        "position_desc": "High above and behind the offense, ~60 deg down, looking +x. Frame x 12-62 (LOS in lower third).",
+        "target": {
+          "x": 38,
+          "y": 50
+        },
+        "fov_deg_vertical": 52,
+        "movement": "static; frozen field blurred behind 80% overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "QB": {
+            "x": 17,
+            "y": 51
+          },
+          "RB": {
+            "x": 29,
+            "y": 46
+          },
+          "C": {
+            "x": 29.5,
+            "y": 50
+          },
+          "LG": {
+            "x": 31,
+            "y": 45.5
+          },
+          "RG": {
+            "x": 31,
+            "y": 54.5
+          },
+          "LT": {
+            "x": 31,
+            "y": 41
+          },
+          "RT": {
+            "x": 31,
+            "y": 59
+          },
+          "TE": {
+            "x": 29.5,
+            "y": 63.5
+          },
+          "X": {
+            "x": 29.5,
+            "y": 8
+          },
+          "H": {
+            "x": 28,
+            "y": 28
+          },
+          "Z": {
+            "x": 40.62,
+            "y": 66.54
+          },
+          "DE1": {
+            "x": 31.6,
+            "y": 38
+          },
+          "DT1": {
+            "x": 31.6,
+            "y": 47
+          },
+          "DT2": {
+            "x": 31.6,
+            "y": 53
+          },
+          "DE2": {
+            "x": 31.6,
+            "y": 64.5
+          },
+          "M": {
+            "x": 38.5,
+            "y": 46.25
+          },
+          "W": {
+            "x": 38.75,
+            "y": 53.5
+          },
+          "CB1": {
+            "x": 37,
+            "y": 8
+          },
+          "NB": {
+            "x": 38,
+            "y": 28
+          },
+          "CB2": {
+            "x": 40.46,
+            "y": 68.08
+          },
+          "FS": {
+            "x": 57,
+            "y": 40
+          },
+          "SS": {
+            "x": 57,
+            "y": 62
+          }
+        },
+        "ball_holder": null,
+        "ball_position": {
+          "x": 25.8,
+          "y": 53.4,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 22.0
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 35.1,
+          "end_sec": 42.0,
+          "type": "title_card",
+          "text_en": "PLAY-ACTION",
+          "target": "screen"
+        },
+        {
+          "start_sec": 35.6,
+          "end_sec": 42.0,
+          "type": "rule_line_1",
+          "text_en": "The fake may move a defender",
+          "target": "screen"
+        },
+        {
+          "start_sec": 36.2,
+          "end_sec": 42.0,
+          "type": "rule_line_2",
+          "text_en": "The QB still reads the coverage",
+          "target": "screen"
+        },
+        {
+          "start_sec": 36.8,
+          "end_sec": 42.0,
+          "type": "rule_line_3",
+          "text_en": "…and protects the ball",
+          "target": "screen"
+        },
+        {
+          "start_sec": 39.4,
+          "end_sec": 42.0,
+          "type": "cta_chip",
+          "text_en": "Would you bite on the run fake?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 35.0,
+          "end_sec": 42.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 35.0,
+          "end_sec": 42.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · PLAY-ACTION",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "One fake can move a defender. The quarterback still has to read the coverage. Would you bite on the run fake?",
+      "caption_cues_en": [
+        {
+          "start_sec": 35.2,
+          "end_sec": 37.0,
+          "text": "One fake can move a defender."
+        },
+        {
+          "start_sec": 37.0,
+          "end_sec": 38.0,
+          "text": "The quarterback still"
+        },
+        {
+          "start_sec": 38.0,
+          "end_sec": 39.4,
+          "text": "has to read the coverage."
+        },
+        {
+          "start_sec": 39.4,
+          "end_sec": 41.6,
+          "text": "Would you bite on the run fake?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 35.6,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm analyst, curious; ~150 wpm; real pause at the prediction card",
+        "accent": "American or international English",
+        "source_status": "PENDING: licensed TTS or human VO"
+      },
+      "pronunciation": [
+        {
+          "term": "play-action",
+          "note": "PLAY-AK-shun"
+        }
+      ],
+      "word_count": {
+        "en": 106
+      }
+    },
+    "music": {
+      "suggestion": "drum-led pulse, drops to silence for the 1.6 s prediction pause",
+      "status": "PENDING: original or licensed"
+    },
+    "sfx_status": "PENDING: original or licensed",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP"
+  },
+  "assets": [
+    {
+      "name": "gridiron adapter (turf, yard lines every 5 yd, hashes, LOS line) built from coordinate_system",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig with helmets/pads in generic team colours: stance, snap, block, handoff/fake, drop, throw, catch, backpedal",
+      "status": "to be built (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL)"
+    },
+    {
+      "name": "NFL/NCAA/team logos, uniforms or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player likenesses",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real team playbook diagrams",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md v3 (EN only, multisport-en)",
+    "S3 and S5 start from IDENTICAL pre-snap state; snap, OL first step and RB path identical until 18.8 s (fake)",
+    "QB never releases the ball in S5; handoff in S3 is real (holder RB), fake in S5 (holder QB)",
+    "Offensive linemen never more than 1 yd (2 x-units) beyond the LOS on the pass play",
+    "Z catches between linebacker depth and safety depth; no touchdown, no tackle, no injury shown",
+    "Prediction pause 19.4-21.0 s is a full freeze with the question card",
+    "Generic uniforms; no league or team marks; simulated play, not a real playbook",
+    "English only; captions <= 42 chars per cue, safe area y 250-1500 px"
+  ],
+  "initial_state": {
+    "ball_holder": "C",
+    "ball_position": {
+      "x": 30.2,
+      "y": 50,
+      "z_m": 0.1
+    },
+    "positions": "players[].initial_position",
+    "down_distance": "illustrative 1st & 10, not shown on screen"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a 50-yard window of the field",
+    "x": "0 = 15 yd behind the line of scrimmage, 100 = 35 yd beyond it; the offense attacks +x; LOS at x = 30; 1 yd = 2 x-units",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense (field width 53.33 yd; 1 yd = 1.875 y-units)",
+    "size_m": {
+      "x": 45.72,
+      "y": 48.77
+    },
+    "landmarks": "LOS x=30; hash marks drawn per level chosen by the adapter (NFL hashes y~45.3/54.7); yard lines every 5 yd (10 x-units)",
+    "z": "ball height not specified except the throw (spiral arc, apex ~4 m)"
+  }
+}

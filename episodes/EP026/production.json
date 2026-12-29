@@ -1,0 +1,1545 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP026",
+  "channel_targets": [
+    "football-en",
+    "football-es"
+  ],
+  "required_locales": [
+    "EN",
+    "ES"
+  ],
+  "title_en": "Lose Your Marker: Fake, Then Go",
+  "title_es": "Suelta a tu marca: amaga y sal",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "football",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 39.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100; x: longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x); y: transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x; origin: corner of team A goal line and left touchline; conversion: x_m = x*1.05, y_m = y*0.68; penalty_area: x >= 84.29 (own box x <= 15.71), y 20.35-79.65; z: ball height z_m; ground ball z_m = 0.11",
+  "teams": [
+    {
+      "id": "A",
+      "name_en": "Your team",
+      "name_es": "Tu equipo",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "B",
+      "name_en": "Opponent",
+      "name_es": "Rival",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "A4",
+      "team": "A",
+      "role_en": "Your centre-back (ON THE BALL)",
+      "role_es": "Tu central (CON BALÓN)",
+      "initial_position": {
+        "x": 35,
+        "y": 50
+      }
+    },
+    {
+      "id": "A10",
+      "team": "A",
+      "role_en": "YOU (marked)",
+      "role_es": "TÚ (con marca)",
+      "initial_position": {
+        "x": 62,
+        "y": 48
+      }
+    },
+    {
+      "id": "A6",
+      "team": "A",
+      "role_en": "Your midfielder",
+      "role_es": "Tu volante",
+      "initial_position": {
+        "x": 45,
+        "y": 30
+      }
+    },
+    {
+      "id": "A9",
+      "team": "A",
+      "role_en": "Your striker",
+      "role_es": "Tu delantero",
+      "initial_position": {
+        "x": 80,
+        "y": 50
+      }
+    },
+    {
+      "id": "A5",
+      "team": "A",
+      "role_en": "Your centre-back",
+      "role_es": "Tu central",
+      "initial_position": {
+        "x": 35,
+        "y": 72
+      }
+    },
+    {
+      "id": "B6",
+      "team": "B",
+      "role_en": "Their midfielder (YOUR MARKER)",
+      "role_es": "Su volante (TU MARCA)",
+      "initial_position": {
+        "x": 64.5,
+        "y": 49
+      }
+    },
+    {
+      "id": "B9",
+      "team": "B",
+      "role_en": "Their forward",
+      "role_es": "Su delantero",
+      "initial_position": {
+        "x": 48,
+        "y": 52
+      }
+    },
+    {
+      "id": "B8",
+      "team": "B",
+      "role_en": "Their midfielder",
+      "role_es": "Su volante",
+      "initial_position": {
+        "x": 58,
+        "y": 30
+      }
+    },
+    {
+      "id": "B4",
+      "team": "B",
+      "role_en": "Their centre-back",
+      "role_es": "Su central",
+      "initial_position": {
+        "x": 84,
+        "y": 46
+      }
+    },
+    {
+      "id": "B5",
+      "team": "B",
+      "role_en": "Their centre-back",
+      "role_es": "Su central",
+      "initial_position": {
+        "x": 84,
+        "y": 62
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "A4",
+    "position": {
+      "x": 35.6,
+      "y": 50,
+      "z_m": 0.11
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: marked tight",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "OPEN TIGHT: frame 0-1.2 s close-up on the key duel (players fill ~35-40% of frame height, ball visible), then pull out to the tactical framing by 2.0 s; then slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 62,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64.5,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 35.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "A10",
+          "duration_sec": 3.3,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.5,
+          "type": "hook_headline_xl",
+          "text_en": "MARKED TIGHT?\nfake, then go",
+          "target": "screen",
+          "text_es": "¿TE MARCAN ENCIMA?\namaga y sal"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A10",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_orange",
+          "text_en": "GLUED TO YOU",
+          "target": "B6",
+          "text_es": "PEGADO A TI"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "GET FREE?",
+          "target": "screen",
+          "text_es": "¿SOLTARTE?"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "You're marked tight. So how do you get free?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.66,
+          "text": "You're marked tight."
+        },
+        {
+          "start_sec": 1.66,
+          "end_sec": 3.35,
+          "text": "So how do you get free?"
+        }
+      ],
+      "voiceover_es": "Te marcan encima. ¿Cómo te sueltas?",
+      "caption_cues_es": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.75,
+          "text": "Te marcan encima."
+        },
+        {
+          "start_sec": 1.75,
+          "end_sec": 3.35,
+          "text": "¿Cómo te sueltas?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "low stadium ambience bed"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: man-marked",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 62,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64.5,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 35,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "B6",
+          "duration_sec": 3.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A10",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "tether_line_orange",
+          "text_en": "",
+          "target": "B6->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen",
+          "text_es": "EL PUNTO DE PARTIDA"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "Your centre-back has it. Your marker is glued to you.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.38,
+          "text": "Your centre-back has it."
+        },
+        {
+          "start_sec": 5.38,
+          "end_sec": 7.35,
+          "text": "Your marker is glued to you."
+        }
+      ],
+      "voiceover_es": "Tu central tiene el balón. Tu marca está pegada a ti.",
+      "caption_cues_es": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.5,
+          "text": "Tu central tiene el balón."
+        },
+        {
+          "start_sec": 5.5,
+          "end_sec": 7.35,
+          "text": "Tu marca está pegada a ti."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Straight to the ball",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 62,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64.5,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 35,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.7,
+          "type": "come_short",
+          "actor_id": "A10",
+          "from": {
+            "x": 62,
+            "y": 48
+          },
+          "to": {
+            "x": 52,
+            "y": 48
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 7.8,
+          "type": "track",
+          "actor_id": "B6",
+          "from": {
+            "x": 64.5,
+            "y": 49
+          },
+          "to": {
+            "x": 54,
+            "y": 48.5
+          },
+          "duration_sec": 1.4,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.1,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A10",
+          "from": {
+            "x": 35,
+            "y": 50
+          },
+          "to": {
+            "x": 52,
+            "y": 48
+          },
+          "duration_sec": 0.7,
+          "notes": ""
+        },
+        {
+          "time_sec": 9.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.6,
+          "notes": "Freeze before contact: B6 on A10's back."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A10",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 9.9,
+          "end_sec": 14.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A4->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 9.9,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "UNDER PRESSURE",
+          "target": "A10",
+          "text_es": "PRESIONADO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · STRAIGHT",
+          "target": "screen",
+          "text_es": "A · DIRECTO"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "You come straight to the ball. He comes with you, and you receive under pressure.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.14,
+          "text": "You come straight to the ball."
+        },
+        {
+          "start_sec": 10.14,
+          "end_sec": 11.8,
+          "text": "He comes with you,"
+        },
+        {
+          "start_sec": 11.8,
+          "end_sec": 14.35,
+          "text": "and you receive under pressure."
+        }
+      ],
+      "voiceover_es": "Vas directo al balón. Él viene contigo, y recibes presionado.",
+      "caption_cues_es": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.16,
+          "text": "Vas directo al balón."
+        },
+        {
+          "start_sec": 10.16,
+          "end_sec": 14.35,
+          "text": "Él viene contigo, y recibes presionado."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 9.1,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same start",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 62,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64.5,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 35.6,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 52,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 54,
+            "y": 48.5
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 52,
+          "y": 48,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME START",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen",
+          "text_es": "MISMO INICIO"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "Same start.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same start."
+        }
+      ],
+      "voiceover_es": "Mismo inicio.",
+      "caption_cues_es": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Mismo inicio."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Away, then back",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 62,
+            "y": 48
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64.5,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A4",
+        "ball_position": {
+          "x": 35.6,
+          "y": 50,
+          "z_m": 0.11
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.7,
+          "type": "fake_away",
+          "actor_id": "A10",
+          "from": {
+            "x": 62,
+            "y": 48
+          },
+          "to": {
+            "x": 68,
+            "y": 44
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 16.9,
+          "type": "track",
+          "actor_id": "B6",
+          "from": {
+            "x": 64.5,
+            "y": 49
+          },
+          "to": {
+            "x": 69,
+            "y": 46
+          },
+          "duration_sec": 0.9,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.5,
+          "type": "dart_back_short",
+          "actor_id": "A10",
+          "from": {
+            "x": 68,
+            "y": 44
+          },
+          "to": {
+            "x": 58,
+            "y": 50
+          },
+          "duration_sec": 1.3,
+          "notes": ""
+        },
+        {
+          "time_sec": 17.9,
+          "type": "late_recover",
+          "actor_id": "B6",
+          "from": {
+            "x": 69,
+            "y": 46
+          },
+          "to": {
+            "x": 64,
+            "y": 49
+          },
+          "duration_sec": 1.2,
+          "notes": ""
+        },
+        {
+          "time_sec": 18.4,
+          "type": "pass_ground",
+          "actor_id": "A4",
+          "target_id": "A10",
+          "from": {
+            "x": 35,
+            "y": 50
+          },
+          "to": {
+            "x": 58,
+            "y": 50
+          },
+          "duration_sec": 0.8,
+          "notes": ""
+        },
+        {
+          "time_sec": 19.3,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 5.2,
+          "notes": "Freeze: A10 receives with a clear gap to B6."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A10",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 24.5,
+          "type": "run_trail_v_shape_blue",
+          "text_en": "",
+          "target": "A10 path",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 24.5,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "A4->A10",
+          "text_es": ""
+        },
+        {
+          "start_sec": 19.3,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "FREE",
+          "target": "A10",
+          "text_es": "LIBRE"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · FAKE, THEN GO",
+          "target": "screen",
+          "text_es": "B · AMAGA Y SAL"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "Now go away first. He follows. Then you dart back into the space he left.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.73,
+          "text": "Now go away first."
+        },
+        {
+          "start_sec": 18.73,
+          "end_sec": 20.2,
+          "text": "He follows."
+        },
+        {
+          "start_sec": 20.2,
+          "end_sec": 24.35,
+          "text": "Then you dart back into the space he left."
+        }
+      ],
+      "voiceover_es": "Ahora primero aléjate. Él te sigue. Luego vuelves rápido al espacio que dejó.",
+      "caption_cues_es": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.97,
+          "text": "Ahora primero aléjate."
+        },
+        {
+          "start_sec": 18.97,
+          "end_sec": 20.46,
+          "text": "Él te sigue."
+        },
+        {
+          "start_sec": 20.46,
+          "end_sec": 24.35,
+          "text": "Luego vuelves rápido al espacio que dejó."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 17.5,
+          "desc": "sneaker cut"
+        },
+        {
+          "time_sec": 18.4,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 19.3,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: he reacts to move one",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 58,
+            "y": 50
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 58,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 19.2
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "B6",
+          "duration_sec": 5.5,
+          "notes": ""
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "player_tag_you",
+          "text_en": "YOU",
+          "target": "A10",
+          "text_es": "TÚ"
+        },
+        {
+          "start_sec": 24.9,
+          "end_sec": 30.5,
+          "type": "distance_bar_green",
+          "text_en": "YOUR SPACE",
+          "target": "A10->B6",
+          "text_es": "TU ESPACIO"
+        },
+        {
+          "start_sec": 26.1,
+          "end_sec": 30.5,
+          "type": "source_chip_small",
+          "text_en": "FIFA Training Centre",
+          "target": "screen",
+          "text_es": "FIFA Training Centre"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "fixed_reference_ground_mark",
+          "text_en": "",
+          "target": "(62,48)",
+          "text_es": ""
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen",
+          "text_es": "POR QUÉ"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "He reacts to your first move. The second move is yours, and you're free.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.05,
+          "text": "He reacts to your first move."
+        },
+        {
+          "start_sec": 27.05,
+          "end_sec": 30.35,
+          "text": "The second move is yours, and you're free."
+        }
+      ],
+      "voiceover_es": "Él reacciona a tu primer movimiento. El segundo es tuyo, y quedas libre.",
+      "caption_cues_es": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 27.53,
+          "text": "Él reacciona a tu primer movimiento."
+        },
+        {
+          "start_sec": 27.53,
+          "end_sec": 30.35,
+          "text": "El segundo es tuyo, y quedas libre."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 39.0,
+      "camera": {
+        "type": "tactical_high",
+        "position_desc": "High behind your team, ~20 m behind target, 24 m high, looking toward +x; frame x 30-88",
+        "target": {
+          "x": 56,
+          "y": 48
+        },
+        "fov_deg_vertical": 54,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "A4": {
+            "x": 35,
+            "y": 50
+          },
+          "A10": {
+            "x": 58,
+            "y": 50
+          },
+          "A6": {
+            "x": 45,
+            "y": 30
+          },
+          "A9": {
+            "x": 80,
+            "y": 50
+          },
+          "A5": {
+            "x": 35,
+            "y": 72
+          },
+          "B6": {
+            "x": 64,
+            "y": 49
+          },
+          "B9": {
+            "x": 48,
+            "y": 52
+          },
+          "B8": {
+            "x": 58,
+            "y": 30
+          },
+          "B4": {
+            "x": 84,
+            "y": 46
+          },
+          "B5": {
+            "x": 84,
+            "y": 62
+          }
+        },
+        "ball_holder": "A10",
+        "ball_position": {
+          "x": 58,
+          "y": 50,
+          "z_m": 0.11
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 39.0,
+          "type": "title_card",
+          "text_en": "FAKE, THEN GO",
+          "target": "screen",
+          "text_es": "AMAGA Y SAL"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 39.0,
+          "type": "rule_line_1",
+          "text_en": "Take him away first",
+          "target": "screen",
+          "text_es": "Primero llévatelo lejos"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 39.0,
+          "type": "rule_line_2",
+          "text_en": "Then dart into the space",
+          "target": "screen",
+          "text_es": "Luego entra al espacio"
+        },
+        {
+          "start_sec": 33.3,
+          "end_sec": 35.5,
+          "type": "cta_chip",
+          "text_en": "How do you lose your marker?",
+          "target": "screen",
+          "text_es": "¿Cómo sueltas a tu marca?"
+        },
+        {
+          "start_sec": 35.5,
+          "end_sec": 39.0,
+          "type": "follow_cta_card",
+          "text_en": "FOLLOW · NEW PLAY MON · WED · FRI",
+          "target": "screen",
+          "text_es": "SÍGUENOS · JUGADA NUEVA LUN · MIÉ · VIE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 39.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen",
+          "text_es": "PRINCIPIO CLAVE"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 39.0,
+          "type": "brand_chip_top_left",
+          "text_en": "PITCH IQ · 1V1",
+          "target": "screen",
+          "text_es": "PITCH IQ · 1V1"
+        }
+      ],
+      "voiceover_en": "Fake, then go. How do you lose your marker? Follow for a new play every Monday, Wednesday and Friday.",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 31.99,
+          "text": "Fake, then go."
+        },
+        {
+          "start_sec": 31.99,
+          "end_sec": 34.28,
+          "text": "How do you lose your marker?"
+        },
+        {
+          "start_sec": 34.28,
+          "end_sec": 37.04,
+          "text": "Follow for a new play every Monday,"
+        },
+        {
+          "start_sec": 37.04,
+          "end_sec": 38.85,
+          "text": "Wednesday and Friday."
+        }
+      ],
+      "voiceover_es": "Amaga y sal. ¿Cómo sueltas a tu marca? Síguenos: una jugada nueva cada lunes, miércoles y viernes.",
+      "caption_cues_es": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 31.84,
+          "text": "Amaga y sal."
+        },
+        {
+          "start_sec": 31.84,
+          "end_sec": 33.89,
+          "text": "¿Cómo sueltas a tu marca?"
+        },
+        {
+          "start_sec": 33.89,
+          "end_sec": 34.88,
+          "text": "Síguenos:"
+        },
+        {
+          "start_sec": 34.88,
+          "end_sec": 37.13,
+          "text": "una jugada nueva cada lunes,"
+        },
+        {
+          "start_sec": 37.13,
+          "end_sec": 38.85,
+          "text": "miércoles y viernes."
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "es": {
+        "style": "mismo tono, cercano; ~150 ppm",
+        "accent": "español latinoamericano neutro (tuteo; 'arco', 'balón', 'cancha')",
+        "source_status": "PENDING: misma condición de licencia"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 84,
+        "es": 72
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "football engine pitch + player rig (same as EP001-EP003)",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S5: B6 follows the first move before A10 changes direction",
+    "S5 freeze: clear gap between A10 and B6 on the reception",
+    "No contact or foul shown",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "EN and ES share the same animation; only VO, captions and overlay text differ; no mixed language",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text",
+    "S1 frame 0 already shows the XL headline (hook_headline_xl, 2 lines, top centre, inside safe area) and the shot opens tight on the key duel: players at least ~35% of frame height, then pull out to the tactical view",
+    "Final ends on the follow card: spoken + on-screen follow line with the publish days",
+    "Final export carries NO 'BORRADOR', 'DRAFT', 'PREVIEW' or any work-in-progress label/watermark",
+    "Each language version carries ONLY its own language: overlays, captions, headline, cover, title and the platform text (no English in the ES TikTok/Reel/Short)",
+    "Fixed reference in frame and anchored to the ground during the action: White ground mark at A10's starting spot (62,48) plus the pitch lines and mowing stripes; anchored to the ground, never moves with a player or the camera, in frame from the setup through the explanation",
+    "Single variable between A and B: Only what YOU (marked) (A10) does changes; camera, scale, start, every other actor's path and speed are identical until +0.2 s into the play",
+    "Path lines (passes, runs, arrows) appear only at the contact/freeze, drawn over the route just seen, and leave when play resumes",
+    "Nothing covers the action: captions 1-2 lines; the whole trajectory stays clear of text and of phone UI",
+    "Comprehension test without sound, done by a person: 'You're marked tight. So how do you get free?' → expected: 'Take him away first, then dart into the space he leaves.'. If nobody watched it: PENDIENTE: Juan in qa_report.md"
+  ],
+  "initial_state": {
+    "ball_holder": "A4",
+    "ball_position": {
+      "x": 35.6,
+      "y": 50,
+      "z_m": 0.11
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100",
+    "x": "longitudinal: 0 = team A own goal line, 100 = opponent goal line (A attacks +x)",
+    "y": "transversal: 0 = left touchline, 100 = right touchline, as seen by team A facing +x",
+    "origin": "corner of team A goal line and left touchline",
+    "pitch_size_m": {
+      "length": 105,
+      "width": 68
+    },
+    "conversion": "x_m = x*1.05, y_m = y*0.68",
+    "penalty_area": "x >= 84.29 (own box x <= 15.71), y 20.35-79.65",
+    "z": "ball height z_m; ground ball z_m = 0.11"
+  }
+}

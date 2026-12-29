@@ -1,0 +1,1307 @@
+{
+  "schema_version": 3,
+  "episode_id": "EP010",
+  "channel_targets": [
+    "multisport-en"
+  ],
+  "required_locales": [
+    "EN"
+  ],
+  "title_en": "Help the Helper: Who Covers the Corner?",
+  "status": "SCRIPT_READY",
+  "version": "v01",
+  "sport": "basketball",
+  "visual_format": "error / rewind / solution",
+  "duration_sec": 36.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "coordinate_system": "normalized 0-100; units: normalized 0-100 over a HALF court; x: 0 = half-court line, 100 = attacking baseline (offense attacks +x); y: 0 = left sideline, 100 = right sideline, as seen by the offense facing the basket; landmarks: rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5; conversion: x_m = x*0.1433, y_m = y*0.1524",
+  "teams": [
+    {
+      "id": "O",
+      "name_en": "Offense",
+      "kit_primary": "#2F6BFF",
+      "kit_secondary": "#FFFFFF",
+      "attack_direction": "+x"
+    },
+    {
+      "id": "X",
+      "name_en": "Defense",
+      "kit_primary": "#FF7A1A",
+      "kit_secondary": "#1A1A1A",
+      "attack_direction": "-x"
+    }
+  ],
+  "players": [
+    {
+      "id": "O1",
+      "team": "O",
+      "role_en": "Ball handler on the right wing (THE DRIVER)",
+      "initial_position": {
+        "x": 62,
+        "y": 82
+      }
+    },
+    {
+      "id": "O4",
+      "team": "O",
+      "role_en": "Weak-side corner shooter",
+      "initial_position": {
+        "x": 92,
+        "y": 6
+      }
+    },
+    {
+      "id": "O2",
+      "team": "O",
+      "role_en": "Weak-side wing",
+      "initial_position": {
+        "x": 60,
+        "y": 18
+      }
+    },
+    {
+      "id": "O3",
+      "team": "O",
+      "role_en": "Strong-side corner",
+      "initial_position": {
+        "x": 92,
+        "y": 94
+      }
+    },
+    {
+      "id": "O5",
+      "team": "O",
+      "role_en": "Top of the key",
+      "initial_position": {
+        "x": 40,
+        "y": 50
+      }
+    },
+    {
+      "id": "X1",
+      "team": "X",
+      "role_en": "On-ball defender (guards O1)",
+      "initial_position": {
+        "x": 65,
+        "y": 79
+      }
+    },
+    {
+      "id": "X4",
+      "team": "X",
+      "role_en": "LOW MAN: guards O4, first helper",
+      "initial_position": {
+        "x": 85,
+        "y": 38
+      }
+    },
+    {
+      "id": "X2",
+      "team": "X",
+      "role_en": "Guards O2: THE SECOND HELPER",
+      "initial_position": {
+        "x": 62,
+        "y": 30
+      }
+    },
+    {
+      "id": "X3",
+      "team": "X",
+      "role_en": "Guards O3",
+      "initial_position": {
+        "x": 88,
+        "y": 88
+      }
+    },
+    {
+      "id": "X5",
+      "team": "X",
+      "role_en": "Guards O5",
+      "initial_position": {
+        "x": 46,
+        "y": 50
+      }
+    }
+  ],
+  "initial_ball_state": {
+    "holder": "O1",
+    "position": {
+      "x": 62,
+      "y": 82,
+      "z_m": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "Hook: good help, open corner",
+      "start_sec": 0.0,
+      "end_sec": 3.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow push-in 5%"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 62,
+            "y": 82
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 65,
+            "y": 79
+          },
+          "X4": {
+            "x": 85,
+            "y": 38
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 62,
+          "y": 82,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 0.2,
+          "type": "highlight",
+          "actor_id": "O4",
+          "duration_sec": 3.3,
+          "notes": "Green ring pulses on O4 in the corner."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "type": "label_chip_question",
+          "text_en": "WHY OPEN?",
+          "target": "O4"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY OPEN?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Great help defense. So why is the corner wide open?",
+      "caption_cues_en": [
+        {
+          "start_sec": 0.15,
+          "end_sec": 1.44,
+          "text": "Great help defense."
+        },
+        {
+          "start_sec": 1.44,
+          "end_sec": 3.35,
+          "text": "So why is the corner wide open?"
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 0.0,
+          "desc": "gym ambience, ball dribble loop"
+        },
+        {
+          "time_sec": 3.2,
+          "desc": "short riser 0.3 s"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Setup: drive coming baseline",
+      "start_sec": 3.5,
+      "end_sec": 7.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 62,
+            "y": 82
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 65,
+            "y": 79
+          },
+          "X4": {
+            "x": 85,
+            "y": 38
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 62,
+          "y": 82,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 3.8,
+          "type": "highlight",
+          "actor_id": "X4",
+          "duration_sec": 3.5,
+          "notes": "Orange ring under X4."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "DRIVER",
+          "target": "O1"
+        },
+        {
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "type": "label_chip_orange_ring",
+          "text_en": "LOW MAN",
+          "target": "X4"
+        },
+        {
+          "start_sec": 4.7,
+          "end_sec": 7.5,
+          "type": "label_chip_white",
+          "text_en": "CORNER",
+          "target": "O4"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "THE SETUP",
+          "target": "screen"
+        },
+        {
+          "start_sec": 3.5,
+          "end_sec": 7.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Ball on the wing. The low man is ready to help.",
+      "caption_cues_en": [
+        {
+          "start_sec": 3.65,
+          "end_sec": 5.12,
+          "text": "Ball on the wing."
+        },
+        {
+          "start_sec": 5.12,
+          "end_sec": 7.35,
+          "text": "The low man is ready to help."
+        }
+      ],
+      "transition": "cut",
+      "sfx": []
+    },
+    {
+      "id": "S3",
+      "name": "A · Help, but nobody rotates",
+      "start_sec": 7.5,
+      "end_sec": 14.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 62,
+            "y": 82
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 65,
+            "y": 79
+          },
+          "X4": {
+            "x": 85,
+            "y": 38
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 62,
+          "y": 82,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 7.8,
+          "type": "baseline_drive",
+          "actor_id": "O1",
+          "from": {
+            "x": 62,
+            "y": 82
+          },
+          "to": {
+            "x": 84,
+            "y": 70
+          },
+          "duration_sec": 1.0,
+          "notes": "O1 beats X1 baseline."
+        },
+        {
+          "time_sec": 7.8,
+          "type": "trail_drive",
+          "actor_id": "X1",
+          "from": {
+            "x": 65,
+            "y": 79
+          },
+          "to": {
+            "x": 80,
+            "y": 74
+          },
+          "duration_sec": 1.0,
+          "notes": "X1 is beaten, trails on the hip."
+        },
+        {
+          "time_sec": 8.1,
+          "type": "low_man_help",
+          "actor_id": "X4",
+          "from": {
+            "x": 85,
+            "y": 38
+          },
+          "to": {
+            "x": 85,
+            "y": 60
+          },
+          "duration_sec": 0.8,
+          "notes": "X4 slides into the drive's path (help)."
+        },
+        {
+          "time_sec": 8.9,
+          "type": "skip_pass",
+          "actor_id": "O1",
+          "target_id": "O4",
+          "from": {
+            "x": 84,
+            "y": 70
+          },
+          "to": {
+            "x": 92,
+            "y": 6
+          },
+          "duration_sec": 0.9,
+          "notes": "Kick-out over the defense to the open weak-side corner."
+        },
+        {
+          "time_sec": 9.9,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 4.6,
+          "notes": "Freeze as O4 catches. No shot shown."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 8.1,
+          "end_sec": 14.5,
+          "type": "rotation_arrow_orange",
+          "text_en": "",
+          "target": "X4 help"
+        },
+        {
+          "start_sec": 8.9,
+          "end_sec": 9.8,
+          "type": "pass_line_solid_white",
+          "text_en": "",
+          "target": "O1->O4"
+        },
+        {
+          "start_sec": 9.9,
+          "end_sec": 14.5,
+          "type": "red_x_icon_and_ring",
+          "text_en": "NOBODY THERE",
+          "target": "O4"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "A · NO ROTATION",
+          "target": "screen"
+        },
+        {
+          "start_sec": 7.5,
+          "end_sec": 14.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "He drives, the low man helps. Good. But nobody covers his man. Easy kick-out to the corner.",
+      "caption_cues_en": [
+        {
+          "start_sec": 7.65,
+          "end_sec": 10.22,
+          "text": "He drives, the low man helps. Good."
+        },
+        {
+          "start_sec": 10.22,
+          "end_sec": 12.22,
+          "text": "But nobody covers his man."
+        },
+        {
+          "start_sec": 12.22,
+          "end_sec": 14.35,
+          "text": "Easy kick-out to the corner."
+        }
+      ],
+      "transition": "rewind_effect",
+      "sfx": [
+        {
+          "time_sec": 7.8,
+          "desc": "sneaker squeak"
+        },
+        {
+          "time_sec": 8.9,
+          "desc": "pass"
+        },
+        {
+          "time_sec": 9.9,
+          "desc": "freeze click + short negative tone"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Reset: same drive",
+      "start_sec": 14.5,
+      "end_sec": 16.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "ease back to the setup framing"
+      },
+      "restore_state_at_end": {
+        "positions": {
+          "O1": {
+            "x": 62,
+            "y": 82
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 65,
+            "y": 79
+          },
+          "X4": {
+            "x": 85,
+            "y": 38
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 62,
+          "y": 82,
+          "z_m": 1.0
+        },
+        "restored_from_time_sec": 0.0
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 84,
+            "y": 70
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 80,
+            "y": 74
+          },
+          "X4": {
+            "x": 85,
+            "y": 60
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O4",
+        "ball_position": {
+          "x": 92,
+          "y": 6,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 14.5,
+          "type": "rewind",
+          "actor_id": null,
+          "duration_sec": 2.0,
+          "notes": "Reverse the previous motion at ~4x with rewind treatment (desaturate 40%, chevrons) and end EXACTLY on restore_state_at_end (state at master time 0.0 s)."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "rewind_chevrons_center",
+          "text_en": "SAME DRIVE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "RESET",
+          "target": "screen"
+        },
+        {
+          "start_sec": 14.5,
+          "end_sec": 16.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Same drive.",
+      "caption_cues_en": [
+        {
+          "start_sec": 14.65,
+          "end_sec": 16.35,
+          "text": "Same drive."
+        }
+      ],
+      "transition": "cut",
+      "sfx": [
+        {
+          "time_sec": 14.5,
+          "desc": "rewind whoosh (original/licensed)"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "B · Help the helper",
+      "start_sec": 16.5,
+      "end_sec": 24.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 62,
+            "y": 82
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 65,
+            "y": 79
+          },
+          "X4": {
+            "x": 85,
+            "y": 38
+          },
+          "X2": {
+            "x": 62,
+            "y": 30
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 62,
+          "y": 82,
+          "z_m": 1.0
+        }
+      },
+      "events": [
+        {
+          "time_sec": 16.8,
+          "type": "baseline_drive",
+          "actor_id": "O1",
+          "from": {
+            "x": 62,
+            "y": 82
+          },
+          "to": {
+            "x": 84,
+            "y": 70
+          },
+          "duration_sec": 1.0,
+          "notes": "O1 beats X1 baseline."
+        },
+        {
+          "time_sec": 16.8,
+          "type": "trail_drive",
+          "actor_id": "X1",
+          "from": {
+            "x": 65,
+            "y": 79
+          },
+          "to": {
+            "x": 80,
+            "y": 74
+          },
+          "duration_sec": 1.0,
+          "notes": "X1 is beaten, trails on the hip."
+        },
+        {
+          "time_sec": 17.1,
+          "type": "low_man_help",
+          "actor_id": "X4",
+          "from": {
+            "x": 85,
+            "y": 38
+          },
+          "to": {
+            "x": 85,
+            "y": 60
+          },
+          "duration_sec": 0.8,
+          "notes": "X4 slides into the drive's path (help)."
+        },
+        {
+          "time_sec": 17.1,
+          "type": "sink_to_corner",
+          "actor_id": "X2",
+          "from": {
+            "x": 62,
+            "y": 30
+          },
+          "to": {
+            "x": 84,
+            "y": 12
+          },
+          "duration_sec": 1.0,
+          "notes": "X2 rotates down to take O4 as X4 leaves."
+        },
+        {
+          "time_sec": 18.2,
+          "type": "freeze_frame",
+          "actor_id": null,
+          "duration_sec": 6.3,
+          "notes": "Freeze with O1 looking at a covered corner. No pass, no shot."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 17.1,
+          "end_sec": 24.5,
+          "type": "rotation_arrow_orange",
+          "text_en": "",
+          "target": "X4 help"
+        },
+        {
+          "start_sec": 17.1,
+          "end_sec": 24.5,
+          "type": "rotation_arrow_green",
+          "text_en": "",
+          "target": "X2 -> corner"
+        },
+        {
+          "start_sec": 18.2,
+          "end_sec": 24.5,
+          "type": "label_chip_green_check",
+          "text_en": "CORNER COVERED",
+          "target": "X2"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "B · ROTATE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 16.5,
+          "end_sec": 24.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Now, as the low man helps, the wing defender sinks to the corner. He helps the helper. The easy pass is gone.",
+      "caption_cues_en": [
+        {
+          "start_sec": 16.65,
+          "end_sec": 18.55,
+          "text": "Now, as the low man helps,"
+        },
+        {
+          "start_sec": 18.55,
+          "end_sec": 21.16,
+          "text": "the wing defender sinks to the corner."
+        },
+        {
+          "start_sec": 21.16,
+          "end_sec": 22.7,
+          "text": "He helps the helper."
+        },
+        {
+          "start_sec": 22.7,
+          "end_sec": 24.35,
+          "text": "The easy pass is gone."
+        }
+      ],
+      "transition": "flash_to_freeze",
+      "sfx": [
+        {
+          "time_sec": 16.8,
+          "desc": "sneaker squeak"
+        },
+        {
+          "time_sec": 18.2,
+          "desc": "freeze click"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "Why: one help, one rotation",
+      "start_sec": 24.5,
+      "end_sec": 30.5,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "slow 6-degree orbit"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 84,
+            "y": 70
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 80,
+            "y": 74
+          },
+          "X4": {
+            "x": 85,
+            "y": 60
+          },
+          "X2": {
+            "x": 84,
+            "y": 12
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 84,
+          "y": 70,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 18.2
+      },
+      "events": [
+        {
+          "time_sec": 24.7,
+          "type": "highlight",
+          "actor_id": "X2",
+          "duration_sec": 5.5,
+          "notes": "Chain icon X4 -> X2; dashed long pass line O1 -> O2 in grey."
+        }
+      ],
+      "overlays": [
+        {
+          "start_sec": 24.7,
+          "end_sec": 30.5,
+          "type": "chain_icon",
+          "text_en": "HELP → ROTATE",
+          "target": "X4->X2"
+        },
+        {
+          "start_sec": 25.9,
+          "end_sec": 30.5,
+          "type": "pass_line_dashed_grey",
+          "text_en": "LONG PASS = TIME",
+          "target": "O1->O2"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "section_chip_top_left_2",
+          "text_en": "WHY",
+          "target": "screen"
+        },
+        {
+          "start_sec": 24.5,
+          "end_sec": 30.5,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "One defender helps, the next one fills his spot. The only pass left is the longest one.",
+      "caption_cues_en": [
+        {
+          "start_sec": 24.65,
+          "end_sec": 26.03,
+          "text": "One defender helps,"
+        },
+        {
+          "start_sec": 26.03,
+          "end_sec": 27.91,
+          "text": "the next one fills his spot."
+        },
+        {
+          "start_sec": 27.91,
+          "end_sec": 30.35,
+          "text": "The only pass left is the longest one."
+        }
+      ],
+      "transition": "dark_dissolve_0.4s",
+      "sfx": [
+        {
+          "time_sec": 24.5,
+          "desc": "freeze click + ambience ducks -12 dB"
+        }
+      ]
+    },
+    {
+      "id": "S7",
+      "name": "Rule card + CTA",
+      "start_sec": 30.5,
+      "end_sec": 36.0,
+      "camera": {
+        "type": "overhead_tilted",
+        "position_desc": "High behind the offense at half court, tilted ~55 deg down, looking toward the basket (+x); frame x 35-100, full width",
+        "target": {
+          "x": 72,
+          "y": 50
+        },
+        "fov_deg_vertical": 50,
+        "movement": "static; frozen pitch blurred behind 80% dark overlay"
+      },
+      "initial_state": {
+        "positions": {
+          "O1": {
+            "x": 84,
+            "y": 70
+          },
+          "O4": {
+            "x": 92,
+            "y": 6
+          },
+          "O2": {
+            "x": 60,
+            "y": 18
+          },
+          "O3": {
+            "x": 92,
+            "y": 94
+          },
+          "O5": {
+            "x": 40,
+            "y": 50
+          },
+          "X1": {
+            "x": 80,
+            "y": 74
+          },
+          "X4": {
+            "x": 85,
+            "y": 60
+          },
+          "X2": {
+            "x": 84,
+            "y": 12
+          },
+          "X3": {
+            "x": 88,
+            "y": 88
+          },
+          "X5": {
+            "x": 46,
+            "y": 50
+          }
+        },
+        "ball_holder": "O1",
+        "ball_position": {
+          "x": 84,
+          "y": 70,
+          "z_m": 1.0
+        },
+        "freeze_of_master_time_sec": 24.5
+      },
+      "events": [],
+      "overlays": [
+        {
+          "start_sec": 30.6,
+          "end_sec": 36.0,
+          "type": "title_card",
+          "text_en": "HELP THE HELPER",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.0,
+          "end_sec": 36.0,
+          "type": "rule_line_1",
+          "text_en": "Teammate helps? Cover his man",
+          "target": "screen"
+        },
+        {
+          "start_sec": 31.8,
+          "end_sec": 36.0,
+          "type": "rule_line_2",
+          "text_en": "Leave the longest pass",
+          "target": "screen"
+        },
+        {
+          "start_sec": 33.8,
+          "end_sec": 36.0,
+          "type": "cta_chip",
+          "text_en": "Who should cover the corner here?",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 36.0,
+          "type": "section_chip_top_left_2",
+          "text_en": "KEY PRINCIPLE",
+          "target": "screen"
+        },
+        {
+          "start_sec": 30.5,
+          "end_sec": 36.0,
+          "type": "brand_chip_top_left",
+          "text_en": "SPORT IQ · HELP THE HELPER",
+          "target": "screen"
+        }
+      ],
+      "voiceover_en": "Help, then rotate. Who should cover the corner here?",
+      "caption_cues_en": [
+        {
+          "start_sec": 30.65,
+          "end_sec": 32.63,
+          "text": "Help, then rotate."
+        },
+        {
+          "start_sec": 32.63,
+          "end_sec": 35.85,
+          "text": "Who should cover the corner here?"
+        }
+      ],
+      "transition": "end",
+      "sfx": [
+        {
+          "time_sec": 31.0,
+          "desc": "soft UI tick per rule line"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voiceover": {
+      "en": {
+        "style": "calm, confident coach; ~150 wpm",
+        "accent": "international English",
+        "source_status": "PENDING: licensed TTS or human VO; record in licenses/"
+      },
+      "pronunciation": [],
+      "word_count": {
+        "en": 88
+      }
+    },
+    "music": {
+      "suggestion": "light pulse loop; drops under the freeze/why scene",
+      "status": "PENDING: original or licensed; none selected"
+    },
+    "sfx_status": "PENDING: original or licensed; list each file in licenses/",
+    "mix_target": "-14 LUFS integrated, true peak <= -1.5 dBTP; VO ducks music 8-10 dB"
+  },
+  "assets": [
+    {
+      "name": "basketball half-court adapter (floor, lines, hoop) from EP004",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "player rig: dribble, pass, catch, closeout, box-out stance",
+      "status": "to be built in engine/ (original)"
+    },
+    {
+      "name": "font",
+      "status": "PENDING: open licence (OFL), record in licenses/"
+    },
+    {
+      "name": "broadcast footage",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "club, team or league crests and logos",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "real player or driver likenesses or names",
+      "status": "DO_NOT_USE"
+    },
+    {
+      "name": "third-party voices or music",
+      "status": "DO_NOT_USE"
+    }
+  ],
+  "qa_checks": [
+    "JSON validates against docs/PRODUCTION_CONTRACT.md and config/production.schema.v3.json",
+    "S3: X4 helps and X2 stays at the wing -> O4 open in the corner",
+    "S5: X2 rotates to the corner during X4's help",
+    "Freeze before any shot",
+    "Nothing teleports: every move starts where the actor is (checked by epkit/pitchlib); ball holder changes only by pass/receive",
+    "Rewind scenes end exactly on restore_state_at_end; A/B versions start from the identical state",
+    "No outcome shown after the freeze unless the storyboard says so; simulated example, not a real match",
+    "English only: no Spanish fields, captions or overlays in this multisport episode",
+    "Captions max 2 lines, <= 42 chars per cue, inside safe area y 250-1500 px; re-align to real VO before render",
+    "Blue/orange team pair; green/red meanings always also carried by icon and text"
+  ],
+  "initial_state": {
+    "ball_holder": "O1",
+    "ball_position": {
+      "x": 62,
+      "y": 82,
+      "z_m": 1.0
+    },
+    "positions": "players[].initial_position"
+  },
+  "coordinate_system_detail": {
+    "units": "normalized 0-100 over a HALF court",
+    "x": "0 = half-court line, 100 = attacking baseline (offense attacks +x)",
+    "y": "0 = left sideline, 100 = right sideline, as seen by the offense facing the basket",
+    "size_m": {
+      "x": 14.33,
+      "y": 15.24
+    },
+    "landmarks": "rim centre (88.8, 50); three-point arc 7.24 m from rim (corners y 5.9 / 94.1); free-throw line x 60.0; lane y 37.5-62.5",
+    "conversion": "x_m = x*0.1433, y_m = y*0.1524"
+  }
+}
